@@ -11,6 +11,10 @@
     "src": "5275729bceac",
     "pl": "Sprowadzasz kulę ubitego lodu i śniegu, którą możesz rzucić w jeden cel dystansowym {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g}. Trafienie śnieżką zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k6), a cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
+  "00b2e535-b4ea-47d4-b919-9f384c9ccb93": {
+    "src": "07b0b14a8092",
+    "pl": "Przyzywasz pierwotną moc pradawnej megafauny, aby zwiększyć {g|Encyclopedia:Size}rozmiar{/g} celu. {g|Encyclopedia:Spell}Czar{/g} wiąże się z żywymi stworzeniami z odległej przeszłości, więc nie działa na przybyszy, nieumarłych i stworzenia przywołane. Cel rośnie do legendarnych rozmiarów, o dwie kategorie większych. Jego wysokość się podwaja, a waga rośnie dwunastokrotnie. Cel otrzymuje {g|Encyclopedia:Bonus}premię{/g} +6 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i premię +4 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}. Zyskuje też premię +6 z postaci do naturalnego pancerza i {g|Encyclopedia:Damage_Reduction}RO{/g} 10/adamantyt. Broń do walki wręcz i dystansowa, której używa, zadaje większe {g|Encyclopedia:Damage}obrażenia{/g}."
+  },
   "0117ed73-d023-4ec8-80b5-770a7fe50a67": {
     "src": "98a27683a21e",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} tworzy wokół celu migoczące magiczne pole, które odwraca i odbija {g|Encyclopedia:Attack}ataki{/g}. Zapewnia celowi {g|Encyclopedia:Bonus}premię{/g} +2 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g}, a za każde sześć twoich poziomów premia rośnie o +1 (maksymalnie +5 z odbicia na 18. poziomie)."
@@ -23,6 +27,10 @@
     "src": "08fe700e9ba0",
     "pl": "Twoje {g|SpellsCallLightning}wezwanie błyskawic{/g}, {g|SpellsCallLightningStorm}wezwanie burzy z piorunami{/g} i wezwanie burzy zadają większe {g|Encyclopedia:Damage}obrażenia{/g}."
   },
+  "026381a4-b505-4d7b-97be-85ab09e2f16a": {
+    "src": "2c2d5e26c837",
+    "pl": "Zionięcie: linia elektryczności o długości 80 stóp.\nOdporność: elektryczność 20."
+  },
   "02c148dc-edf4-4088-a93e-aeebb63974e7": {
     "src": "9de02e778bb1",
     "pl": "Otaczasz dotknięte stworzenia stałą, poruszającą się wraz z nimi powłoką o grubości 1 cala, w której panują znośne warunki do życia. Pozwala ona swobodnie oddychać, nawet pod wodą i w próżni, a także uodparnia na szkodliwe gazy i opary, w tym na wdychane choroby i trucizny oraz na {g|Encyclopedia:Spell}czary{/g} takie jak {g|SpellsCloudkill}zabójcza chmura{/g} i {g|SpellsStinkingCloud}cuchnąca chmura{/g}."
@@ -30,6 +38,14 @@
   "02d64c0e-c40e-4b8d-ade6-adfdb9bc993d": {
     "src": "6b8cd04ce041",
     "pl": "Czuła noc"
+  },
+  "02d9d8f4-7cf2-4e2c-8276-bb8d2430b9a1": {
+    "src": "ac84a86546a6",
+    "pl": "Twoje ciało zmienia się w żywy lód, co zapewnia ci kilka zdolności. Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno, {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na ogień i {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia. Masz niewrażliwość na {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}, {g|ConditionBlind}ślepotę{/g}, {g|Encyclopedia:Critical}trafienia krytyczne{/g}, choroby, utonięcie, elektryczność, trucizny, {g|ConditionStunned}ogłuszenie{/g} oraz wszystkie {g|Encyclopedia:Spell}czary{/g} i {g|Encyclopedia:Attack}ataki{/g} wpływające na fizjologię lub oddychanie, bo na czas działania czaru nie masz ani jednego, ani drugiego. Nie możesz pić (a więc także używać mikstur).\nTwój {g|Encyclopedia:UnarmedAttack}atak bez broni{/g} zadaje {g|Encyclopedia:Damage}obrażenia{/g} jak pałka twojego rozmiaru ({g|Encyclopedia:Dice}1k4{/g} dla {g|Encyclopedia:Size}małych{/g} postaci lub 1k6 dla średnich) plus 1 punkt {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Atakując bez broni, liczysz się jako osoba uzbrojona."
+  },
+  "02de97ef-ad1e-4b0d-9d45-9e0be19d7ebd": {
+    "src": "7398a780d38b",
+    "pl": "Cel zmienia się w dużego żywiołaka ognia. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na zimno. Zyskuje też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność podpalenie. W postaci żywiołaka ma niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nPodpalenie: trafienie żywiołaka ognia w walce wręcz oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 1k8 {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Trafiony musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej stanie w ogniu i otrzyma 1k8 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez kolejne 1k4 rundy. Stworzenia, które trafią płonące stworzenie {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g}, otrzymują obrażenia od ognia, jakby to ono je trafiło, i muszą wykonać rzut obronny na Refleks, aby nie stanąć w ogniu."
   },
   "02eb1a17-34a9-4b1f-b4da-6d3e497278b0": {
     "src": "914570f24429",
@@ -55,6 +71,10 @@
     "src": "8206215e3b38",
     "pl": "Wgląd w odporność na energię"
   },
+  "044e8c63-771f-48de-a589-a7e6e655ae45": {
+    "src": "c53c4dd764a4",
+    "pl": "Zionięcie: linia kwasu o długości 80 stóp.\nOdporność: kwas 20."
+  },
   "0616a16b-32bd-49a6-856c-ded2eeb60658": {
     "src": "07b3f69da6f8",
     "pl": "Możesz {g|Encyclopedia:Healing}wyleczyć{/g} stworzenie, zranić nieumarłego lub wezwać niedawno zmarłe stworzenie, aby walczyło wbrew śmierci. Cel odzyskuje {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:HP}punktów wytrzymałości{/g} za każde 2 {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 10k8).\nTo leczenie może nawet przywrócić życie członkom drużyny, którzy zmarli w ciągu ostatnich 2 {g|Encyclopedia:Combat_Round}rund{/g}. Jeśli rzucisz {g|Encyclopedia:Spell}czar{/g} na stworzenie, którego ujemna wartość punktów wytrzymałości jest mniejsza niż jego {g|Encyclopedia:Constitution}Kondycja{/g}, wraca ono do życia, a jego stan stabilizuje się na nowej liczbie punktów wytrzymałości. Jeśli w ten sposób ożywisz zmarłego, wszyscy sojusznicy w promieniu 60 stóp, którzy widzą, jak odzyskuje przytomność, otrzymują na 1 minutę {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, bo lecznicza moc twojego bóstwa dodała im sił.\nW ten sposób nie można ożywić stworzeń zabitych efektami śmierci. Czar zadaje nieumarłym obrażenia, zamiast ich leczyć, i nie może przywrócić ich do życia."
@@ -70,6 +90,10 @@
   "08d704d5-3e6d-4e3f-88fb-2af775e89a2c": {
     "src": "5850b181288d",
     "pl": "Tworzysz międzywymiarową dziurę o głębokości 10 stóp za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 100 stóp). Dół potrafi ściskać i miażdżyć uwięzione w nim stworzenia.\nKażde stworzenie dużego lub mniejszego rozmiaru, które stoi w miejscu powstania dołu, musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby odskoczyć na najbliższe wolne miejsce. Krawędzie dołu są pochyłe, więc każde stworzenie, które kończy turę tuż obok niego, musi wykonać rzut obronny na Refleks z {g|Encyclopedia:Bonus}premią{/g} +2, aby do niego nie wpaść. Stworzenia, na które podziałał efekt mający wepchnąć je do dołu (na przykład szarża byka), nie wykonują rzutu obronnego przeciwko wpadnięciu.\nStworzenia, które wpadną do dołu, otrzymują zwykłe {g|Encyclopedia:Damage}obrażenia{/g} od upadku ({g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na każde 10 stóp). Ponadto każdy, kto jest w dole, otrzymuje w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} 4k6 punktów obrażeń obuchowych, gdy dół się zaciska, a potem wraca do zwykłego {g|Encyclopedia:Size}rozmiaru{/g} (udany rzut obronny na Refleks zmniejsza te obrażenia o połowę). Po ciągle poruszających się ścianach trudno się wspinać. Trzeba w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Athletics}Atletyka{/g} lub {g|Encyclopedia:Mobility}Mobilność{/g} o {g|Encyclopedia:DC}ST{/g} 35. Gdy czas działania {g|Encyclopedia:Spell}czaru{/g} minie, dno dołu w ciągu jednej rundy unosi stworzenia na powierzchnię."
+  },
+  "09e9b19a-f7e1-4aa9-9be7-6b7e798d1f65": {
+    "src": "3ac4dc505b4a",
+    "pl": "Twoje natchnione słowa napełniają innych nieziemską błogością. Wszyscy sojusznicy na obszarze działania zostają uwolnieni od efektów emocji. {g|Encyclopedia:Spell}Czar{/g} {g|Encyclopedia:Healing}leczy{/g} też u wszystkich sojuszników na obszarze {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
   "0a6b0fb8-c882-4b15-8043-19faa5330223": {
     "src": "16495a2d4e8f",
@@ -91,9 +115,21 @@
     "src": "c7c1a078ce14",
     "pl": "Przywołanie potwora VI (1k3 azat bralani lub czerwonych kapturków)"
   },
+  "0d31a4f4-654e-4a9e-be34-d63e3ce03d1b": {
+    "src": "214149ce3b4d",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k8), dwa ataki skrzydłami (1k6) i jedno uderzenie ogonem (1k8). Zionięcia możesz użyć tylko dwa razy na jedno rzucenie {g|Encyclopedia:Spell}czaru{/g} (każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut)."
+  },
+  "0d9213cd-caa2-4c0d-9f8c-85fc8d53b345": {
+    "src": "58af1d7331cd",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
   "0db8a765-8bd4-430a-899d-17da9eaac222": {
     "src": "4aa3f204f493",
     "pl": "Przekazujesz moc prawa, aby ukarać wrogów. Przybiera ona postać trójwymiarowej siatki energii. {g|Encyclopedia:Spell}Czar{/g} rani tylko {g|Encyclopedia:Alignment}chaotyczne i neutralne{/g} (nie praworządne) stworzenia.\nCzar zadaje chaotycznym stworzeniom {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każde dwa poziomy rzucającego (maksymalnie 5k8), a chaotycznym przybyszom 1k6 punktów obrażeń za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6), i {g|ConditionDaze}oszałamia{/g} je na 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} zmniejsza obrażenia o połowę i neguje oszołomienie.\nStworzeniom, które nie są ani chaotyczne, ani praworządne, czar zadaje tylko połowę obrażeń i ich nie oszałamia. Udany rzut obronny na Wolę zmniejsza te obrażenia o kolejną połowę (do jednej czwartej wyniku rzutu)."
+  },
+  "0dbb0abf-766b-4290-8895-072eb4041b25": {
+    "src": "28abf4d5fed0",
+    "pl": "Zionięcie: linia ognia o długości 80 stóp.\nOdporność: ogień 20."
   },
   "0e7c0803-ed79-4f7c-a834-84c2d72764fb": {
     "src": "cfd0f89e3830",
@@ -122,6 +158,10 @@
   "10ea854f-ef0a-4243-bf2e-cae406d2ed47": {
     "src": "247098352701",
     "pl": "Kości (lub szkielet zewnętrzny) celu pękają i zadają mu {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 15k6). Z bólu i wysiłku cel jest też {g|ConditionExhausted}wyczerpany{/g} przez 1 minutę za każdy poziom rzucającego.\nJeśli cel wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, otrzymuje połowę obrażeń i jest {g|ConditionFatigued}zmęczony{/g} zamiast wyczerpany."
+  },
+  "10f7145c-b3c9-44e2-8fc4-d86474602fcf": {
+    "src": "06484bfcbded",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
   },
   "1210055d-e0ea-4e13-84c0-cc9cc20d5c4f": {
     "src": "242731e539d0",
@@ -275,6 +315,10 @@
     "src": "38ac522f936f",
     "pl": "Ten czar zapewnia wszystkim sojusznikom w promieniu 25 stóp ograniczoną ochronę przed {g|Encyclopedia:Damage}obrażeniami{/g} od jednego wybranego rodzaju energii: kwasu, zimna, elektryczności, ognia lub dźwięku. Cel zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na wybraną energię: za każdym razem, gdy otrzymuje takie obrażenia (ze źródła naturalnego lub magicznego), są one zmniejszane o 10 punktów, zanim uszczuplą jego {g|Encyclopedia:HP}punkty wytrzymałości{/g}. Odporność rośnie do 20 punktów na 7. poziomie i do maksymalnie 30 punktów na 11. poziomie."
   },
+  "1df17f31-55a6-49b8-8307-41e252c647a4": {
+    "src": "cf5ed1729b1b",
+    "pl": "Masz teraz postać dużego żywiołaka powietrza. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na kwas. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność trąba powietrzna. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 30 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nTrąba powietrzna: żywiołak powietrza może zmienić się w trąbę powietrzną i z powrotem. Trąba ma 5 stóp szerokości, a każde stworzenie, które spędzi w niej {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej otrzyma 1k8 {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. W tej postaci żywiołak nie może atakować, ale może używać swoich zdolności."
+  },
   "1e0df1e3-0b6b-4405-b2c9-a81bcf861c45": {
     "src": "d8dfd8786bf7",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje jednego pożeracza dusz z innego planu, jeśli masz {g|Encyclopedia:Alignment}zły{/g} charakter, lub jednego aksjomitę z innego planu, jeśli nie masz. Przywołana istota pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
@@ -298,6 +342,10 @@
   "1f84e6f9-135a-4be5-a380-7fe3199644b1": {
     "src": "f1c759852b2f",
     "pl": "Dowolny występ barda"
+  },
+  "1fce86d0-c5ab-4c11-a855-e36b7bace4b8": {
+    "src": "d89c5b88bfd8",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
   },
   "2068da3d-b478-4316-8749-b712622c4b44": {
     "src": "0e1aecd2d750",
@@ -334,6 +382,10 @@
   "21f12f54-68ab-41b6-a986-fc62f3240dca": {
     "src": "96233492ab69",
     "pl": "Stworzenie porusza się i {g|Encyclopedia:Attack}atakuje{/g} znacznie wolniej. Stworzenia pod wpływem tego {g|Encyclopedia:Spell}czaru{/g} są {g|ConditionStaggered}zachwiane{/g}. Otrzymują też {g|Encyclopedia:Penalty}karę{/g} –1 do rzutów na atak, {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}. Spowolnione stworzenie porusza się z połową zwykłej {g|Encyclopedia:Speed}szybkości{/g}.\nEfekty kilku spowolnień się nie sumują. Spowolnienie rozprasza {g|SpellsHaste}przyspieszenie{/g}."
+  },
+  "21f5c805-20a1-4884-a00e-ee4ff644941e": {
+    "src": "496129dc1406",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsHoldPerson}unieruchomienie osoby{/g}, ale wpływa na wszystkie wrogie stworzenia w promieniu 30 stóp od celu."
   },
   "223eab56-16d8-4c02-9136-6b6beef13397": {
     "src": "b34e082d5f4d",
@@ -435,6 +487,10 @@
     "src": "85311ebf102a",
     "pl": "Otaczasz się wzburzoną kolumną czystej żywiołowej wody wysokości do 30 stóp, która wypełnia zajmowane przez ciebie miejsce. W morskim płaszczu normalnie widzisz, słyszysz i oddychasz, ale {g|Encyclopedia:Attack}ataki{/g} przeciwko tobie są traktowane tak, jakbyś był{mf||a} pod powierzchnią wody. Zyskujesz ulepszoną osłonę ({g|Encyclopedia:Bonus}premia{/g} +8 z osłony do {g|Encyclopedia:Armor_Class}KP{/g}, premia +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}) przeciwko wrogom, na których nie działa {g|SpellsFreedomOfMovement}swoboda ruchów{/g}. Zyskujesz też {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień. Osłona z morskiego płaszcza nie pozwala wykonywać {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g} i nie zapobiega {g|Encyclopedia:Attack_Of_Opportunity}atakom okazyjnym{/g}. Nie wpływa też na magiczne ataki przeciwko tobie, chyba że wymagają rzutów na atak."
   },
+  "2b1852f9-cae2-475b-8f0b-c6588b1907dd": {
+    "src": "6b9d8dafebf1",
+    "pl": "Zionięcie: stożek ognia o długości 40 stóp.\nOdporność: ogień 20."
+  },
   "2b26963a-50aa-4c2c-9fae-a9eb1d07a388": {
     "src": "2e083b201f8e",
     "pl": "Każde stworzenie ze znakiem Sithhuda, które wejdzie w zamieć, zyskuje efekt {g|BuffBlizzardAbyssIcyArmor}lodowego pancerza{/g}, który trwa, dopóki pancerz nie pęknie lub nie zostanie nałożony ponownie. Każde stworzenie bez znaku Sithhuda otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i karę –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, jego {g|Encyclopedia:Speed}szybkość{/g} zmniejsza się o 10 stóp, a w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Ponadto przy każdym rzucaniu czaru musi wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} = 15 + poziom {g|Encyclopedia:Spell}czaru{/g})."
@@ -457,7 +513,7 @@
   },
   "2d0c3a6e-f4f5-4680-a18f-991758cbb034": {
     "src": "b1f586c153c6",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje rycerza grobowego. Pojawia się on we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje rycerza grobu. Pojawia się on we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
   "2d234dc8-6080-41ed-818a-1b83b50dc132": {
     "src": "1fbdd247b640",
@@ -554,6 +610,10 @@
   "34dec557-ad81-4e58-a93b-a4f01287f668": {
     "src": "5281c741f0d1",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} ładuje twoją dłoń telekinetyczną mocą. Udany {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} za każdy poziom (maksymalnie 10k4) i odpycha cel od ciebie w linii prostej na odległość do 5 stóp za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje odepchnięcie, ale nie obrażenia."
+  },
+  "351d5b9d-d5ea-4b84-abfd-a6fcb4c50580": {
+    "src": "0897e407fe9f",
+    "pl": "Gardłowym okrzykiem uwalniasz nagły podmuch energii dźwięku, który uderza w przeciwnika. Cel otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} za każdy poziom (maksymalnie 20k6) i jest {g|ConditionStunned}ogłuszony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę i neguje ogłuszenie."
   },
   "35dc4761-adc8-48eb-90bf-8cd54ae4cde5": {
     "src": "17cc32944a37",
@@ -663,6 +723,10 @@
     "src": "0503e67b57c7",
     "pl": "Wydajesz potężny krzyk, który słyszy tylko jeden cel. Zostaje on {g|ConditionDaze}oszołomiony{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} i otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 5k6). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje oszołomienie i zmniejsza obrażenia o połowę."
   },
+  "3ba9de7d-94a6-456a-bde0-af7f61a739a1": {
+    "src": "e859caf5b65b",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "3c13dd71-0d76-47fb-a1c0-c2eded2b9bbc": {
     "src": "b389e6b5de78",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} leczy {g|Encyclopedia:Dice}5k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +25).\nW odróżnieniu od innych czarów {g|Encyclopedia:Healing}leczących{/g} tchnienie życia może przywrócić życie niedawno zabitym stworzeniom. Jeśli rzucisz je na stworzenie, które zmarło w ciągu ostatnich 2 {g|Encyclopedia:Combat_Round}rund{/g}, leczenie czaru działa na to stworzenie. Jeśli po nim ujemna wartość {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia jest mniejsza niż jego {g|Encyclopedia:Constitution}Kondycja{/g}, wraca ono do życia, a jego stan stabilizuje się na nowej liczbie punktów wytrzymałości. Jeśli jest równa Kondycji lub od niej większa, stworzenie pozostaje martwe. Stworzenie przywrócone do życia tchnieniem życia zyskuje tymczasowy negatywny poziom, który trwa 1 dzień.\nTchnienie życia nie może uratować stworzeń zabitych efektami śmierci.\nTak jak inne czary leczące, tchnienie życia zadaje nieumarłym obrażenia, zamiast ich leczyć, i nie może przywrócić ich do życia."
@@ -673,7 +737,7 @@
   },
   "3c61840c-ca12-4cf7-b4f8-7308abb8d64e": {
     "src": "addd35fc7ae9",
-    "pl": "Zaszczepiasz w umysłach celów złudzenie, że ich skóra gnije, na całym ciele otwierają się wielkie rany, a wnętrzności wylewają się do cuchnącej, na wpół płynnej kałuży u ich stóp. Ci, którzy uwierzą w widmową zgniliznę, natychmiast otrzymują {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Wisdom}Roztropności{/g}. Te {g|Encyclopedia:Damage}obrażenia{/g} są zadawane tylko raz.\nW każdej następnej {g|Encyclopedia:Combat_Round}rundzie{/g} cel wykonuje kolejny {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby przestać wierzyć w efekt. Jeśli rzut się nie powiedzie, musi wykonać udany rzut obronny na Wytrwałość, bo inaczej zemdleje i zaśnie jak pod wpływem czaru {g|SpellsSleep}sen{/g} (ale nie jest to efekt magicznego snu). Przebudzenie nie kończy {g|Encyclopedia:Spell}czaru{/g}. Cel musi w każdej rundzie ponawiać rzuty na Wolę, aby przestać wierzyć, i na Wytrwałość, aby nie zemdleć, dopóki czar się nie skończy lub cel nie przestanie wierzyć w iluzję."
+    "pl": "Zaszczepiasz w umysłach celów złudzenie, że ich skóra gnije, na całym ciele otwierają się wielkie rany, a wnętrzności wylewają się do cuchnącej, na wpół płynnej kałuży u ich stóp. Ci, którzy uwierzą w widmowy rozkład, natychmiast otrzymują {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Wisdom}Roztropności{/g}. Te {g|Encyclopedia:Damage}obrażenia{/g} są zadawane tylko raz.\nW każdej następnej {g|Encyclopedia:Combat_Round}rundzie{/g} cel wykonuje kolejny {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby przestać wierzyć w efekt. Jeśli rzut się nie powiedzie, musi wykonać udany rzut obronny na Wytrwałość, bo inaczej zemdleje i zaśnie jak pod wpływem czaru {g|SpellsSleep}sen{/g} (ale nie jest to efekt magicznego snu). Przebudzenie nie kończy {g|Encyclopedia:Spell}czaru{/g}. Cel musi w każdej rundzie ponawiać rzuty na Wolę, aby przestać wierzyć, i na Wytrwałość, aby nie zemdleć, dopóki czar się nie skończy lub cel nie przestanie wierzyć w iluzję."
   },
   "3c7c46b5-205d-497e-a5ea-41712d5b74b0": {
     "src": "d4a231887dbf",
@@ -723,6 +787,10 @@
     "src": "7182a8abf757",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsEntangle}oplątanie{/g}, ale rośliny przywierają do celów i wysysają z nich siły życiowe. Każde stworzenie, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciwko {g|ConditionEntangled}oplątaniu{/g} lub {g|Encyclopedia:Check}test{/g} uwolnienia się, otrzymuje 1k2 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
+  "3fb0a21d-c27e-4243-a2b5-0967aa5d7734": {
+    "src": "ee7b42be8658",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
   "404446d4-5737-41c2-9baa-399aade5a54c": {
     "src": "3cb1a94d4b53",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka ognia. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
@@ -767,6 +835,10 @@
     "src": "a301d0fbefa9",
     "pl": "To stworzenie jest wygłodniałym potworem, dzikim, krwiożerczym i bezmyślnym. Do końca działania {g|Encyclopedia:Spell}czaru{/g} ma następujące korzyści i wady:\nJego {g|Encyclopedia:Intelligence}Inteligencja{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1 i nie może ono rzucać czarów.\nOtrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nOtrzymuje {g|Encyclopedia:Bonus}premię{/g} +6 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Dice}2k8{/g} {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które znikają po zakończeniu czaru.\nW następnej {g|Encyclopedia:Combat_Round}rundzie{/g} po zakończeniu czaru stworzenie musi wykonać udany rzut obronny na Wolę, bo inaczej straci 1k4 punktów Inteligencji (wyssanie) i otrzyma 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} Charyzmy."
   },
+  "4532f63a-9a86-4116-9069-2776339db0dc": {
+    "src": "d1abae3edfcb",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
   "45c5cee4-7955-4f78-a73e-9eb26964879c": {
     "src": "0f8a01684061",
     "pl": "Uwalniasz potężne wyładowanie elektryczne, które zadaje każdemu stworzeniu na swoim obszarze {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6). Błyskawica zaczyna się na czubkach twoich palców."
@@ -778,6 +850,10 @@
   "465fd7fb-1f8c-4a19-a1c4-a2530f4eeaa7": {
     "src": "9ac322921af3",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku ogromnego żywiołaka ziemi. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
+  "46b2cacf-cb7f-40b5-b279-b80f0bcafd57": {
+    "src": "50b39ff5acb2",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
   },
   "46fa6300-6d9a-4157-97e3-21019c1dd375": {
     "src": "1a4a6d798a64",
@@ -890,6 +966,10 @@
   "4eb731c5-6bf3-418e-869d-7ba488d5920d": {
     "src": "86e575d3e6ac",
     "pl": "Zaglądasz do umysłu celu, aby poznać jego następne ruchy, i przekazujesz tę wiedzę myślą sojusznikom. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Touch_AC}KP dotykowej{/g} równą –1 za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie –10)."
+  },
+  "4ed27a25-a59f-46c9-a59c-fd03e9d18824": {
+    "src": "3ddbc6fea747",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k8), dwa ataki skrzydłami (1k6) i jedno uderzenie ogonem (1k8). Zionięcia możesz użyć tylko dwa razy na jedno rzucenie {g|Encyclopedia:Spell}czaru{/g} (każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut)."
   },
   "4ed7fe41-bc41-43ff-b9f7-04d7d8c6f624": {
     "src": "6988c98ddd0b",
@@ -1049,7 +1129,7 @@
   },
   "5c313aee-7dba-44fe-8403-072dc6e6e2e0": {
     "src": "dbb0922e5d8b",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje rycerza grobowego lub zbroję strażniczą. Przywołana istota pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje rycerza grobu lub zbroję strażniczą. Przywołana istota pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
   "5c57b422-f70c-4db0-92c1-1684b2a41471": {
     "src": "c5bcda056af0",
@@ -1090,6 +1170,10 @@
   "5f7be89f-d141-4996-8114-e078e9a19528": {
     "src": "fb07ea057c08",
     "pl": "Działa jak {g|SpellsDispelMagic}rozproszenie magii{/g}, ale wpływa na wszystko w promieniu 20 stóp lub może rozproszyć wiele {g|Encyclopedia:Spell}czarów{/g}, zaczynając od czaru o najwyższym {g|Encyclopedia:Caster_Level}poziomie rzucającego{/g} i przechodząc do coraz niższych."
+  },
+  "5f89d7a9-d014-497e-9c4a-98bccb978978": {
+    "src": "2c2d5e26c837",
+    "pl": "Zionięcie: linia elektryczności o długości 80 stóp.\nOdporność: elektryczność 20."
   },
   "5fe23247-3fe7-4499-83b9-8a9b0f3443a6": {
     "src": "9253f48c2c1e",
@@ -1167,6 +1251,14 @@
     "src": "173d0682d344",
     "pl": "Cel zapada na płomień umysłu. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nCzęstość: 1/dzień\nEfekt: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Inteligencji{/g}\nWyleczenie: 2 udane {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} z rzędu"
   },
+  "69a6e779-8fb0-4cd3-a411-c647c20192f8": {
+    "src": "6fa1d0fdadee",
+    "pl": "Cel zmienia się w dużego żywiołaka ziemi. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. Zyskuje też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na elektryczność. W postaci żywiołaka ma niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Jego {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}."
+  },
+  "69ee6167-a8a1-4476-b0e1-f9d875e3fdc0": {
+    "src": "a8058e3294d8",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "6a45d7fa-fcbf-4127-bb5d-f296542a8ba0": {
     "src": "c1d51dc492aa",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} błyskawicznie zmniejsza wszystkich sprzymierzonych humanoidów: ich wysokość, długość i szerokość maleją o połowę, a waga ośmiokrotnie. {g|Encyclopedia:Size}Rozmiar{/g} stworzeń zmienia się na następny mniejszy. Cele otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} (minimalnie do 1) oraz premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Armor_Class}KP{/g} z powodu mniejszego rozmiaru. Broń do walki wręcz i dystansowa, której używają, zadaje mniejsze {g|Encyclopedia:Damage}obrażenia{/g}.\nMały humanoid, który zmalał do rozmiaru drobnego, zajmuje 2,5 stopy i ma naturalny {g|Encyclopedia:Reach}zasięg{/g} 0 stóp (aby zaatakować, musi więc wejść na miejsce przeciwnika). Duży humanoid, który zmalał do rozmiaru średniego, zajmuje 5 stóp i ma naturalny zasięg 5 stóp. Czar nie zmienia {g|Encyclopedia:Speed}szybkości{/g} celu.\nPomniejszenie osoby rozprasza {g|SpellsEnlargePerson}powiększenie osoby{/g}."
@@ -1218,6 +1310,10 @@
   "6d143356-5f49-4b47-8850-e3720c278ff8": {
     "src": "1aa501798ffc",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} pozwala wyssać siły życiowe z okolicy i cisnąć nimi we wrogów. Wszyscy nieumarli na obszarze czaru otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii pozytywnej{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 12k6 na 12. poziomie)."
+  },
+  "6d161ff3-2743-4e02-81c1-59bf9483caa5": {
+    "src": "2c2d5e26c837",
+    "pl": "Zionięcie: linia elektryczności o długości 80 stóp.\nOdporność: elektryczność 20."
   },
   "6d9e5ab0-db3f-4ea0-847f-f5047ec831ad": {
     "src": "1e1e3b1039e6",
@@ -1282,6 +1378,10 @@
   "72e097b9-9ba4-4a0d-abfc-72b07c1dd5e2": {
     "src": "112183e7c54c",
     "pl": "Usuwa {g|ConditionParalyzed}paraliż{/g} z wybranego stworzenia."
+  },
+  "74b177db-2cb7-48f7-b613-3f014b23df60": {
+    "src": "bee24a3c3fab",
+    "pl": "Masz teraz postać dużego żywiołaka ziemi. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na elektryczność. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}."
   },
   "75086de4-af6b-4be0-a51d-f3e182e4e407": {
     "src": "19f7c6585356",
@@ -1467,6 +1567,10 @@
     "src": "96842ccb2c72",
     "pl": "Czerpiesz energię z Planu Cienia, aby rzucić na poły rzeczywistą, iluzoryczną wersję {g|Encyclopedia:Spell}czaru{/g} {g|SpellsFireball}kula ognia{/g}, {g|SpellsLightningBolt}błyskawica{/g}, {g|SpellsShout}okrzyk{/g}, {g|SpellsVolcanicStorm}wulkaniczna burza{/g} lub {g|SpellsIceStorm}lodowa burza{/g}. Czary zadające {g|Encyclopedia:Damage}obrażenia{/g} działają normalnie, chyba że stworzenie wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Niedowierzające stworzenie otrzymuje tylko jedną piątą obrażeń. Niezależnie od wyniku tego rzutu stworzeniu przysługuje też każdy rzut obronny (lub {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}), na jaki pozwala naśladowany czar, ale {g|Encyclopedia:DC}ST{/g} zależy od poziomu cienistego wywoływania (5.), a nie od zwykłego poziomu czaru."
   },
+  "86310b73-fb13-4f86-a49e-5e4996417142": {
+    "src": "4c4b1cde8cb2",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "865d8384-811d-4ca5-a5a1-78a59649092d": {
     "src": "2c5267e57f23",
     "pl": "Czempioni azat stworzyli ten {g|Encyclopedia:Spell}czar{/g} do walki z czartami o nieznanych odpornościach. Z twojej dłoni wystrzeliwuje promień wirujących barw i mknie do celu.\nAby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Promień zadaje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}, 2k6 punktów obrażeń od zimna, 2k6 punktów obrażeń od elektryczności i 2k6 punktów obrażeń od ognia.\nTen rodzaj energii, który zadał celowi najwięcej {g|Encyclopedia:Damage}obrażeń{/g}, działa dalej i zadaje kolejne 4k6 punktów obrażeń swojego rodzaju na {g|Encyclopedia:Combat_Round}rundę{/g} przez 1k4 rundy."
@@ -1479,6 +1583,14 @@
     "src": "9504a827b638",
     "pl": "Twoje nogi nadają się do {g|Encyclopedia:Speed}szybkiego{/g} biegu jak u deinonycha. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +20 stóp z usprawnienia do bazowej szybkości."
   },
+  "873383b1-d60f-44fb-835c-edc2723a383b": {
+    "src": "78cab5ca071c",
+    "pl": "Masz teraz postać dużego żywiołaka ognia. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na zimno. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność podpalenie. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nPodpalenie: trafienie żywiołaka ognia w walce wręcz oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 1k8 {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Trafiony musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej stanie w ogniu i otrzyma 1k8 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez kolejne 1k4 rundy. Stworzenia, które trafią płonące stworzenie {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g}, otrzymują obrażenia od ognia, jakby to ono je trafiło, i muszą wykonać rzut obronny na Refleks, aby nie stanąć w ogniu."
+  },
+  "873aa9dc-5022-4099-b52f-ff801e8c7542": {
+    "src": "352bda7a087b",
+    "pl": "Cel zmienia się w dużego żywiołaka powietrza. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na kwas. Zyskuje też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność trąba powietrzna. W postaci żywiołaka ma niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 30 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nTrąba powietrzna: żywiołak powietrza może zmienić się w trąbę powietrzną i z powrotem. Trąba ma 5 stóp szerokości, a każde stworzenie, które spędzi w niej {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej otrzyma 1k8 {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. W tej postaci żywiołak nie może atakować, ale może używać swoich zdolności."
+  },
   "87484964-dde0-45cc-915b-3ee4083d6895": {
     "src": "3d1a4dbb622d",
     "pl": "Twój udany {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k4)."
@@ -1490,6 +1602,10 @@
   "88242d1d-b6ac-4fd7-9982-61f751bc43e1": {
     "src": "a453544946b1",
     "pl": "Ta postać widzi wszystko takim, jakie jest naprawdę. Widzi w zwykłej i magicznej ciemności, dostrzega tajne drzwi ukryte magią, zna dokładne położenie stworzeń i przedmiotów pod wpływem {g|SpellsBlur}rozmycia{/g} lub {g|SpellsDisplacement}przemieszczenia{/g}, normalnie widzi {g|ConditionInvisible}niewidzialne{/g} stworzenia i przedmioty, przenika wzrokiem iluzje i widzi prawdziwą postać tego, co zostało przemienione."
+  },
+  "8840354f-18d7-4af1-a38a-39bba3a102ad": {
+    "src": "2ddce3a7b825",
+    "pl": "Cel zmienia się w dużego żywiołaka wody. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +6 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na ogień. Zyskuje też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność zamrożenie. W postaci żywiołaka ma niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Jego {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZamrożenie: trafienie żywiołaka wody w walce wręcz oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 1k8 {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Trafiony musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zacznie zamarzać i otrzyma 1k8 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez kolejne 1k4 rundy. Stworzenia, które trafią zamarzające stworzenie {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g}, otrzymują obrażenia od zimna, jakby to ono je trafiło, i muszą wykonać rzut obronny na Refleks, aby nie zacząć zamarzać."
   },
   "88e6a082-23da-455d-9ee6-f1d47308efe4": {
     "src": "88d050bd0853",
@@ -1719,6 +1835,10 @@
     "src": "1d28bac83220",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} sprawia, że wysoka trawa, chwasty i inne rośliny owijają się wokół stworzeń, które są na obszarze działania lub na niego wchodzą. Stworzenia, którym nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, zostają {g|ConditionEntangled}oplątane{/g}. Stworzenia, którym rzut się powiedzie, mogą poruszać się normalnie, ale jeśli pozostaną na tym obszarze, muszą ponawiać rzut w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Stworzenia, które wchodzą na obszar, wykonują rzut natychmiast.\nOplątane stworzenia mogą w każdej rundzie próbować się uwolnić, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Combat_Maneuvers}manewru bojowego{/g}, {g|Encyclopedia:Athletics}Atletyki{/g} lub {g|Encyclopedia:Mobility}Mobilności{/g} przeciwko {g|Encyclopedia:DC}ST{/g} tego czaru.\nDopóki efekt trwa, cały obszar liczy się jako trudny teren."
   },
+  "9c27fcda-f7e9-4d76-a6c7-3e87d84d07df": {
+    "src": "40c9122ce0d4",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
   "9c69ac5b-724a-4077-902b-2f857ee6e25c": {
     "src": "0d17f164f0e4",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku ogromnego żywiołaka ognia, wody, powietrza lub ziemi. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
@@ -1747,9 +1867,17 @@
     "src": "f8960283aa37",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje dewę movanicznego. Pojawia się on we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
+  "9e9f01a9-6e52-4bd3-9834-250ca2baeeab": {
+    "src": "c2595c07989a",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "a0257bb1-c228-48af-a5f3-bfce353f12f6": {
     "src": "14a9c7f353a9",
     "pl": "Z twojego wyciągniętego palca wystrzeliwuje cienki zielony promień. Aby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafione stworzenie otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 40k6). Stworzenie, którego {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadną od tego {g|Encyclopedia:Spell}czaru{/g} do 0 lub niżej, ulega całkowitej dezintegracji i zostaje po nim tylko odrobina drobnego pyłu. Jego ekwipunek pozostaje nietknięty. Promień działa na obiekty zbudowane w całości z mocy, takie jak potężna dłoń lub ściana mocy, ale nie na efekty magiczne takie jak kula nietykalności lub pole antymagiczne.\nNa stworzenie lub przedmiot, któremu powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, czar działa tylko częściowo i zadaje 5k6 punktów obrażeń. Jeśli obrażenia te zmniejszą punkty wytrzymałości celu do 0 lub niżej, ulega on całkowitej dezintegracji.\nCzar działa tylko na pierwsze trafione stworzenie lub przedmiot, czyli na jeden cel na rzucenie."
+  },
+  "a0ac2e0e-7cab-4edd-b7bc-7947acf0e1e5": {
+    "src": "1be751246177",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} zmienia sprzymierzone stworzenie w dużego smilodona, powłóczący kopiec, żywiołaka, wiwernę lub w smokopodobną istotę {g|Encyclopedia:Size}średniego{/g} rozmiaru. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy czar."
   },
   "a10e02d3-4c44-4279-94bc-a51e17c27bd3": {
     "src": "de1143e77497",
@@ -1783,6 +1911,10 @@
     "src": "d62e1a571174",
     "pl": "Do końca {g|Encyclopedia:Combat_Round}rundy{/g} twój ruch nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   },
+  "a24a3932-3583-4193-a380-706c41545de4": {
+    "src": "67a48579efe9",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "a2573421-1256-4211-a225-1d89bf3ba581": {
     "src": "46878c38906e",
     "pl": "Rozproszeniem magii możesz zakończyć jeden efekt obszarowy {g|Encyclopedia:Spell}czaru{/g} w wybranym punkcie.\nWykonujesz jeden {g|Encyclopedia:Check}test{/g} rozproszenia ({g|Encyclopedia:Dice}1k20{/g} + twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}) i porównujesz wynik z czarem o najwyższym poziomie rzucającego ({g|Encyclopedia:DC}ST{/g} = 11 + poziom rzucającego tego czaru). Jeśli test się powiedzie, czar się kończy. Jeśli nie, porównujesz ten sam wynik z czarem o następnym najwyższym poziomie rzucającego. Powtarzasz to, dopóki nie rozproszysz jednego efektu obszarowego w wybranym punkcie lub nie uda się rozproszyć żadnego."
@@ -1794,6 +1926,10 @@
   "a25c8bfb-ad4e-4f86-b047-61606309f4c7": {
     "src": "4680a61fec8f",
     "pl": "Widzisz wszystkie {g|ConditionInvisible}niewidzialne{/g} przedmioty i istoty w zasięgu swojego wzroku."
+  },
+  "a2d79f43-2a70-4163-b54e-2085ff2c3837": {
+    "src": "affca135225f",
+    "pl": "Z twoich ust bucha stożek trującej mgły, która zatruwa wszystkich na obszarze śmiertelną trucizną, jak czar {g|SpellsPoison}trucizna{/g}."
   },
   "a342c8a0-82ae-4235-9392-7903486691d6": {
     "src": "b3fb72f3c6c1",
@@ -2159,6 +2295,10 @@
     "src": "65c1062b246d",
     "pl": "Cel zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 12 + twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
   },
+  "c3ba0bc1-e690-4899-b2a9-a157fe56b48d": {
+    "src": "c9539b6ea934",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
   "c41bb561-bfad-406a-92b3-fb535403a368": {
     "src": "b4270baded25",
     "pl": "Wypełniasz umysł celu ogłuszającą kakofonią nieprzyjemnych dźwięków, które utrudniają mu działanie i {g|Encyclopedia:Concentration}koncentrację{/g}. Jeśli {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} się nie powiedzie, stworzenie ma {g|ConditionNauseated}mdłości{/g} przez czas działania {g|Encyclopedia:Spell}czaru{/g}."
@@ -2170,6 +2310,10 @@
   "c4e47d2a-7ca8-4d74-bf6d-4b295584f591": {
     "src": "a955d64c28d9",
     "pl": "{g|Encyclopedia:Saving_Throw}Wytrwałość{/g} neguje {g|ConditionStaggered}zachwianie{/g}"
+  },
+  "c4f2c24d-cefe-4f37-b0d6-431f136f4b0b": {
+    "src": "28abf4d5fed0",
+    "pl": "Zionięcie: linia ognia o długości 80 stóp.\nOdporność: ogień 20."
   },
   "c5216c11-54be-4327-920e-06fc0bdc0b7d": {
     "src": "8664525ff17b",
@@ -2207,6 +2351,10 @@
     "src": "a2e85a782733",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} (stan {g|ConditionDaze}oszołomienia{/g})"
   },
+  "c86f8461-86fe-4d64-9a1f-a7eba77a9165": {
+    "src": "6efed5b5aa9b",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsDragonkindI}smocza postać I{/g}, ale pozwala też przybrać postać {g|Encyclopedia:Size}dużej{/g} smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i odporność na jeden żywioł. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k8), dwa ataki skrzydłami (1k6) i jedno uderzenie ogonem (1k8). Zionięcia możesz użyć tylko dwa razy na jedno rzucenie czaru (każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut), a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}. Każde zionięcie zadaje 8k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Zionięcia w linii mają długość 80 stóp, a stożki 40 stóp."
+  },
   "c8744d92-279d-463e-9cc9-2685e2f7b0a8": {
     "src": "1babbd80937b",
     "pl": "Stoi na kolczastych kamieniach."
@@ -2214,6 +2362,10 @@
   "c8d472a5-49c3-49b4-b182-9f5817c6ddfb": {
     "src": "4daa7923c102",
     "pl": "Z twojej dłoni wystrzeliwuje zielony promień. Aby trafić, musisz wykonać dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafione stworzenie lub przedmiot pokrywa migoczące szmaragdowe pole, które całkowicie blokuje podróże międzywymiarowe. Kotwica wymiarowa uniemożliwia między innymi migotanie, {g|SpellsDimensionDoor}drzwi przez wymiary{/g}, przejście przez przestrzeń, teleportację i podobne {g|Encyclopedia:Special_Abilities}zdolności czaropodobne{/g}.\nKotwica wymiarowa nie przeszkadza w ruchu stworzeniom, które w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} mają już postać eteryczną lub astralną. Nie blokuje też międzywymiarowego postrzegania ani {g|Encyclopedia:Attack}ataków{/g}. Nie zapobiega również znikaniu przywołanych stworzeń po zakończeniu czaru przywołującego."
+  },
+  "c97c589d-cd96-4704-9fc2-2f9b77150888": {
+    "src": "c53c4dd764a4",
+    "pl": "Zionięcie: linia kwasu o długości 80 stóp.\nOdporność: kwas 20."
   },
   "c9991c17-eb89-4058-b75e-7ad230672e58": {
     "src": "35f18deefdda",
@@ -2234,6 +2386,10 @@
   "cd7cbee9-c66a-44e6-9485-380b7fc7b2f8": {
     "src": "edefc9d294bb",
     "pl": "Przejmujesz kontrolę nad szkieletem żywego stworzenia. Kości grzechoczą w jego ciele i ciężko je ranią. Cel otrzymuje {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} oraz dodatkowo 1k6 punktów obrażeń za każde 2 {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g}."
+  },
+  "ce381233-680d-4434-92e2-7f8710d0458b": {
+    "src": "6b9d8dafebf1",
+    "pl": "Zionięcie: stożek ognia o długości 40 stóp.\nOdporność: ogień 20."
   },
   "ce40c692-4718-479c-a119-2abdf0c432e2": {
     "src": "7a3f2bff1602",
@@ -2263,9 +2419,29 @@
     "src": "3d9abaefdeb6",
     "pl": "Zamykasz cel w litym lodzie. Jeśli {g|Encyclopedia:Saving_Throw}rzut obronny{/g} się nie powiedzie, stworzenie jest {g|ConditionParalyzed}sparaliżowane{/g}. Jeśli się powiedzie, jest {g|ConditionEntangled}oplątane{/g}, ale poza tym może działać normalnie. Niezależnie od wyniku w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której lód je paraliżuje lub oplątuje, otrzymuje 1 punkt {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. W każdej rundzie po zadziałaniu efektu stworzenie może rozbić lód udanym rzutem obronnym na Wytrwałość przeciwko zwykłemu {g|Encyclopedia:DC}ST{/g} twojego {g|Encyclopedia:Spell}czaru{/g}."
   },
+  "d18103e2-ff77-4c4d-abd6-5d912876925c": {
+    "src": "f4117c9ec5cc",
+    "pl": "Zionięcie: stożek kwasu o długości 40 stóp.\nOdporność: kwas 20."
+  },
+  "d1b573f2-1df3-4ff8-afee-2389a24b36cc": {
+    "src": "6b9d8dafebf1",
+    "pl": "Zionięcie: stożek ognia o długości 40 stóp.\nOdporność: ogień 20."
+  },
+  "d25fe57e-92bb-44fa-92db-88df366b0e01": {
+    "src": "746201d53efa",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut, a między użyciami musisz odczekać 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
+  "d347c039-093f-4af0-8a98-496dd8db1f02": {
+    "src": "8a8a72221980",
+    "pl": "Masz teraz postać dużego żywiołaka wody. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +6 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na ogień. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność zamrożenie. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZamrożenie: trafienie żywiołaka wody w walce wręcz oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 1k8 {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Trafiony musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zacznie zamarzać i otrzyma 1k8 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez kolejne 1k4 rundy. Stworzenia, które trafią zamarzające stworzenie {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g}, otrzymują obrażenia od zimna, jakby to ono je trafiło, i muszą wykonać rzut obronny na Refleks, aby nie zacząć zamarzać."
+  },
   "d3651bf9-f01a-43b9-bd5b-22176313b0cb": {
     "src": "e19e946dca11",
     "pl": "To stworzenie ugrzęzło w płynnym szkle i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} próbuje się uwolnić, wykonując {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Mobility}Mobilności{/g}."
+  },
+  "d39d04ce-a118-4c98-8a88-682f0475dd69": {
+    "src": "d580b7c4f22d",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
   },
   "d3a6c453-0f3d-4de2-81e6-28008c5af3f1": {
     "src": "25dc36346e8f",
@@ -2323,6 +2499,10 @@
     "src": "464a7f571431",
     "pl": "Przywołanie sojusznika natury IV (1k4+1 olbrzymich żab)"
   },
+  "d726a944-58d3-4c76-b017-a39ebb99e39a": {
+    "src": "ba5d52dc371c",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k8), dwa ataki skrzydłami (1k6) i jedno uderzenie ogonem (1k8). Zionięcia możesz użyć tylko dwa razy na jedno rzucenie {g|Encyclopedia:Spell}czaru{/g} (każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut)."
+  },
   "d7486745-d397-42cd-9533-bfe610f0c772": {
     "src": "33dc9768e413",
     "pl": "Wywołujesz u celu bolesną, swędzącą wysypkę. Cel jest {g|ConditionSickened}zamroczony{/g} i otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g} (kara nie może obniżyć Zręczności poniżej 0)."
@@ -2338,6 +2518,10 @@
   "d81945a6-54c0-4be3-8ea4-768db0a667d8": {
     "src": "c47f2df4bd8a",
     "pl": "Po rzuceniu {g|Encyclopedia:Spell}czaru{/g} ognista burza cały obszar przeszywają ściany ryczących płomieni. Wszystkie wrogie stworzenia na obszarze otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 20k6). Stworzenia, którym nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, stają w ogniu i w każdej następnej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymują 4k6 punktów obrażeń od ognia, dopóki nie ugaszą płomieni udanym rzutem obronnym na Refleks."
+  },
+  "d8276889-2b72-4e66-93e8-e93aad49dbec": {
+    "src": "f4117c9ec5cc",
+    "pl": "Zionięcie: stożek kwasu o długości 40 stóp.\nOdporność: kwas 20."
   },
   "d838be43-e363-4036-9589-9aefd46f164b": {
     "src": "d18663e7591e",
@@ -2387,6 +2571,10 @@
     "src": "a37040af9535",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje {g|Encyclopedia:Dice}1k4{/g}+1 złowieszczych wilków z innego planu. Pojawiają się one we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "d9e4487b-7ffd-4a6b-badc-cf6938499cac": {
+    "src": "de749b1c58c1",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "da6eb821-8cf9-4b1d-8828-767724b51bb2": {
     "src": "4d3a2f30904e",
     "pl": "To stworzenie ma teraz postać djinni."
@@ -2398,6 +2586,10 @@
   "db1ff7dd-5fbc-4068-b40d-55027d0448cd": {
     "src": "7492766c296f",
     "pl": "Czerpiesz energię z Planu Cienia, aby rzucić na poły rzeczywistą, iluzoryczną wersję czaru {g|SpellsFireball}kula ognia{/g}, {g|SpellsLightningBolt}błyskawica{/g}, {g|SpellsShout}okrzyk{/g}, {g|SpellsVolcanicStorm}wulkaniczna burza{/g} lub {g|SpellsIceStorm}lodowa burza{/g}. Czary zadające {g|Encyclopedia:Damage}obrażenia{/g} działają normalnie, chyba że stworzenie wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Niedowierzające stworzenie otrzymuje tylko jedną piątą obrażeń. Niezależnie od wyniku tego rzutu stworzeniu przysługuje też każdy rzut obronny (lub {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}), na jaki pozwala naśladowany czar, ale {g|Encyclopedia:DC}ST{/g} zależy od poziomu cienistego wywoływania (5.), a nie od zwykłego poziomu czaru."
+  },
+  "db29e933-5182-4426-9945-39c6e9733619": {
+    "src": "a7a67de11618",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k8), dwa ataki skrzydłami (1k6) i jedno uderzenie ogonem (1k8). Zionięcia możesz użyć tylko dwa razy na jedno rzucenie {g|Encyclopedia:Spell}czaru{/g} (każde użycie skraca czas działania tej zdolności o 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} minut)."
   },
   "db5e50fd-4564-40d7-861a-6e2af7ebe57b": {
     "src": "a61866146c02",
@@ -2539,9 +2731,17 @@
     "src": "8173656929a2",
     "pl": "Wszyscy sojusznicy w promieniu 30 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i premię +2 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Obie premie działają przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom stworzeń o odpowiednim {g|Encyclopedia:Alignment}charakterze{/g}.\nPonadto czar chroni cel przed próbami dominacji i zauroczenia."
   },
+  "e2a98f68-5f89-4e19-8a88-96e50e859667": {
+    "src": "559ada016827",
+    "pl": "Masz teraz postać smokopodobnej istoty. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "e2ddaa59-04fe-4c91-9b17-6c4e617255f1": {
     "src": "2217bb550ac8",
     "pl": "Ładunek dzikiej magii"
+  },
+  "e32cb67e-c3c7-4aa9-92d5-122812831520": {
+    "src": "111b7a896e40",
+    "pl": "Stworzenie cierpi na nieprzerwaną {g|ConditionConfusion}dezorientację{/g}, jak pod wpływem {g|SpellsConfusion}czaru{/g} o tej nazwie.\n{g|SpellsRemoveCurse}Usunięcie klątwy{/g} nie usuwa obłędu. Stworzenie może uleczyć {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g} lub {g|SpellsHeal}uzdrowienie{/g}."
   },
   "e34850a5-1bb5-4065-adb0-593e9a7ccada": {
     "src": "ca303cd96fcb",
@@ -2558,6 +2758,10 @@
   "e3f0e22a-b1e0-4ec1-b227-b943f4a431e3": {
     "src": "10d4b273b0ef",
     "pl": "Przywołanie sojusznika natury V (1k3 złowieszczych dzików)"
+  },
+  "e43fdd5b-6675-4275-b33c-dfb6a4874d05": {
+    "src": "8150f21c6f4b",
+    "pl": "Energia negatywna rozchodzi się we wszystkich kierunkach i zadaje pobliskim żywym wrogom {g|Encyclopedia:Dice}3k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +35).\nTak jak inne {g|Encyclopedia:Spell}czary{/g} zadające rany, {g|Encyclopedia:Healing}leczy{/g} nieumarłych na swoim obszarze, zamiast ich ranić. Kapłan, który potrafi spontanicznie rzucać czary zadające rany, może też spontanicznie rzucać ich zbiorowe wersje."
   },
   "e480f724-0396-4fc5-9f54-782d1f6931b7": {
     "src": "d30542f0e306",
@@ -2647,6 +2851,10 @@
     "src": "786f7ac36e72",
     "pl": "Z twojej dłoni wystrzeliwuje skrzący się promień. Aby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Strength}Siły{/g} równą {g|Encyclopedia:Dice}1k6{/g}+1 za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 1k6+5). Siła celu nie może spaść poniżej 1. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza karę o połowę. Kary z kilku promieni się nie sumują, działa tylko najwyższa."
   },
+  "edcdc0da-7de3-411f-8577-1190f600fd3c": {
+    "src": "3eb8b566c188",
+    "pl": "Cel zmienia się w średnią smokopodobną istotę. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren i {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20. Jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6), dwa ataki skrzydłami (1k4) i zionięcie. W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} cel może wrócić do zwykłej postaci, co kończy {g|Encyclopedia:Spell}czar{/g}.\nZionięcie: zadaje 6k8 punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} w linii o długości 60 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Można go użyć tylko raz na jedno rzucenie czaru."
+  },
   "ee44ac56-fdd0-4d8a-80b7-6084987b4a1e": {
     "src": "a7a5834916e6",
     "pl": "To stworzenie może tworzyć pułapki ze stalagmitów"
@@ -2679,6 +2887,10 @@
     "src": "d7565eb26298",
     "pl": "Kładziesz dłoń na stworzeniu i przekazujesz energię negatywną, która zadaje {g|Encyclopedia:Dice}3k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15).\nNieumarłych zasila energia negatywna, więc ten {g|Encyclopedia:Spell}czar{/g}, zamiast ich ranić, {g|Encyclopedia:Healing}leczy{/g} taką samą liczbę obrażeń."
   },
+  "f034abd9-c563-4d09-9ad1-377cd7989c49": {
+    "src": "5dac0ae0350d",
+    "pl": "Na ciebie i wszystkich sojuszników w promieniu 30 stóp działa czar {g|SpellsTrueSeeing}prawdziwe widzenie{/g}."
+  },
   "f0a1e639-213a-4f36-b251-62479f24e7e5": {
     "src": "f6ba5ebf2a73",
     "pl": "Aby rzucić ten {g|Encyclopedia:Spell}czar{/g}, musisz prowadzić występ barda. Efektownym akcentem natychmiast kończysz występ i usuwasz z jednego stworzenia w zasięgu jeden z tych stanów: {g|ConditionDazzled}olśnienie{/g}, {g|ConditionExhausted}wyczerpanie{/g}, {g|ConditionParalyzed}paraliż{/g}, {g|ConditionShaken}wstrząśnięcie{/g} lub {g|ConditionStunned}ogłuszenie{/g}."
@@ -2694,6 +2906,10 @@
   "f1dfb086-fd66-4c30-b026-5af72e4fc845": {
     "src": "f2b7b0fed5a3",
     "pl": "Stworzenie nie widzi. Otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} i traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do KP (jeśli ją ma). Uznaje się, że wszyscy przeciwnicy mają wobec {g|ConditionBlind}oślepionego{/g} stworzenia całkowite {g|Encyclopedia:Concealment}ukrycie{/g} (50% szansy na chybienie).\nŚlepotę można usunąć czarem {g|SpellsRemoveBlindness}usunięcie ślepoty{/g}."
+  },
+  "f1e2fd71-bb3a-4b8e-98b9-500ed5dec36e": {
+    "src": "16020d0df861",
+    "pl": "Zionięcie: stożek zimna o długości 40 stóp.\nOdporność: zimno 20."
   },
   "f240ad96-9001-4677-9dc4-c84bd042aa0a": {
     "src": "6badbd77d052",
@@ -2847,6 +3063,10 @@
     "src": "ff34611a0888",
     "pl": "Pogrążasz jednego przeciwnika w głębokim żalu. Nie może on wykonywać żadnych {g|Encyclopedia:CA_Types}akcji{/g}, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} i traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} (jeśli ją ma). W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} może wykonać nowy {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, aby przerwać efekt {g|Encyclopedia:Spell}czaru{/g}."
   },
+  "fd12c424-ae01-4642-8fc8-462649dc89ca": {
+    "src": "16020d0df861",
+    "pl": "Zionięcie: stożek zimna o długości 40 stóp.\nOdporność: zimno 20."
+  },
   "fd26f13b-5150-4132-bfd1-d9382562d131": {
     "src": "332ceeca9b6c",
     "pl": "Lśniący wzór ze splecionych barw tęczy fascynuje wszystkich, którzy się w nim znajdą, maksymalnie stworzenia o łącznej liczbie 24 {g|Encyclopedia:Hit_Dice}KW{/g}. Stworzenie, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, jest zafascynowane wzorem i {g|ConditionDaze}oszołomione{/g}."
@@ -2858,6 +3078,10 @@
   "fd69479f-3972-4d36-98f2-8d800f865695": {
     "src": "76189557ee80",
     "pl": "Kolumna ognia zsyła pionowy słup boskiego ognia. {g|Encyclopedia:Spell}Czar{/g} zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 15k6). Połowa to {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, a druga połowa pochodzi bezpośrednio od boskiej mocy, więc nie zmniejsza ich {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień."
+  },
+  "fe19f55c-c810-414d-b508-e1802f1c7072": {
+    "src": "16020d0df861",
+    "pl": "Zionięcie: stożek zimna o długości 40 stóp.\nOdporność: zimno 20."
   },
   "feb41853-b29a-4ff6-b3ad-807af4694492": {
     "src": "91bb41629336",
