@@ -3,6 +3,10 @@
     "src": "6611bf19125d",
     "pl": "Bomby to specjalny rodzaj {g|Encyclopedia:RangedAttack}ataków dystansowych{/g}, które najczęściej trafiają cały obszar. Ignorują niektóre {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} celu, więc łatwiej nimi trafić niż zwykłymi {g|Encyclopedia:Attack}atakami{/g} bronią. Bomby mogą wywoływać rozmaite efekty: od {g|Encyclopedia:Damage}obrażeń{/g} przez {g|ConditionBlind}ślepotę{/g} po rozpraszanie magii."
   },
+  "00153943-967e-45ce-856b-764c4d0ba89c": {
+    "src": "1ce3d39b0b40",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Potężniejsza walka na ślepo, Podstępność, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość."
+  },
   "004a8a08-5886-4e0f-bcb4-150b32470f63": {
     "src": "3f4cf0b7e376",
     "pl": "W Lekkomyślnej postawie barbarzyńca przekazuje jej {g|Encyclopedia:Bonus}premię{/g} i {g|Encyclopedia:Penalty}karę{/g} wszystkim chętnym sojusznikom w promieniu 30 stóp. Aby wybrać tę moc szału, musi mieć moc szału Lekkomyślna postawa."
@@ -18,6 +22,10 @@
   "00b019b2-9a9e-4917-8e65-c08a3fabce96": {
     "src": "0edec33a3267",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "00b5e38d-8eec-40ec-af25-70e096c5b409": {
+    "src": "39fb0da18752",
+    "pl": "Dodatkowy czar: ochrona przed energią"
   },
   "00bfb89c-dfb8-4453-b2f2-fca19e2eba5c": {
     "src": "945576e00e46",
@@ -59,6 +67,14 @@
     "src": "5d0f0c7b0e9c",
     "pl": "Ilekroć barbarzyńca podczas szału zabije żywe stworzenie o SW równej co najmniej połowie jego {g|Encyclopedia:Character_Level}poziomu postaci{/g}, {g|Encyclopedia:Healing}leczy{/g} 5 {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Jeśli ma już maksymalną ich liczbę, zyskuje zamiast tego 5 {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które nie kumulują się po zabiciu kilku stworzeń."
   },
+  "0398c766-c8b3-48f6-aa92-18b7d4edb125": {
+    "src": "50290c819e49",
+    "pl": "Smok: biały"
+  },
+  "03cccbd7-25dd-4f95-9f02-822ec87398a3": {
+    "src": "62938aa399d9",
+    "pl": "Nieskrępowana furia"
+  },
   "0460dd54-bd1e-497a-be64-e61b49843cc3": {
     "src": "88dd66827e15",
     "pl": "Od 12. poziomu fałszywa gwiazda może swoim występem osłabiać zdolności bojowe wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}, karę –1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i karę –3 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Na 17. poziomie kara do testów poziomu rzucającego rośnie do –4.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -74,6 +90,10 @@
   "0483fcad-fba2-4e36-96db-7acb61485c7c": {
     "src": "9510c657cab7",
     "pl": "Chronomancja"
+  },
+  "04c4e9ff-b5e9-455a-83bc-7810dc6ae41f": {
+    "src": "2e47144fbe6c",
+    "pl": "Prymalista"
   },
   "04f4a407-45d8-4dcc-b029-d5adb2330da8": {
     "src": "c7d1778468d4",
@@ -95,9 +115,17 @@
     "src": "85f75dd46224",
     "pl": "Unik z przewrotem"
   },
+  "0625e014-1d06-4506-ab36-ac5562a90f4d": {
+    "src": "292bea71d04c",
+    "pl": "Dodatkowy czar: ciało żywiołu I (powietrze)"
+  },
   "0633a613-4e97-4c89-9c2e-090df0096d36": {
     "src": "ea831a3d5b76",
     "pl": "Na 5. poziomie bestia bojowa wściekłego psa zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} Podcięcie.\nPodcięcie: ten atut pozwala wykonywać {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:CMB}PMB{/g} przy tym manewrze i premię +2 do {g|Encyclopedia:CMD}OMB{/g} podczas obrony przed nim.\nMożesz spróbować podciąć przeciwnika zamiast wykonać {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Jeśli manewr się powiedzie, cel zostaje {g|ConditionProne}powalony{/g}.\nJeśli cel ma więcej niż dwie nogi, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Attack}rzutu{/g} na manewr bojowy rośnie o 2 za każdą dodatkową nogę. Niektórych stworzeń, takich jak szlamy, stworzenia bez nóg i stworzenia latające, nie można podciąć."
+  },
+  "066ab2bd-70cc-4df4-902d-c880ad238854": {
+    "src": "4616155a9b48",
+    "pl": "Dodatkowy czar: magiczny pocisk"
   },
   "067551eb-6a43-426f-a50a-d137f565a727": {
     "src": "e709b06fe0f1",
@@ -119,6 +147,10 @@
     "src": "155cf597c204",
     "pl": "Pieśń zagłady"
   },
+  "06ccc051-cef2-4234-8907-73aef293a70a": {
+    "src": "f67b8e4ad4cd",
+    "pl": "Dodatkowy czar: płonące dłonie (elektryczność)"
+  },
   "070f76da-1254-45cf-9090-6650133705d3": {
     "src": "9d6f5178610e",
     "pl": "Od 1. poziomu poskramiacz bestii może swoim występem budzić zaciekłość w przywołanych i zwierzęcych sojusznikach (oraz w sobie), co chroni ich przed strachem i zwiększa ich zdolności bojowe. Aby występ zadziałał, sojusznik musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu oraz premię +1 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Na 5. poziomie i co sześć następnych poziomów barda premia rośnie o 1, maksymalnie do +4 na 17. poziomie."
@@ -126,6 +158,14 @@
   "0787cfe8-d75c-49a6-82f1-d4b78e1a5bf3": {
     "src": "4387698792b7",
     "pl": "Bóstwo, czyli bóg lub bogini, to istota albo siła o niewiarygodnej mocy, która potrafi obdarzać nią śmiertelników przez magię objawień. Bóstwo jest silnie związane z określonym {g|Encyclopedia:Alignment}charakterem{/g}, kilkoma domenami i planem.\nKażde bóstwo ogranicza też wybór początkowego charakteru i niektóre wybory w pewnych klasach. Bóstwa nie można później zmienić."
+  },
+  "07cff54e-21d5-4cef-998a-86559759a197": {
+    "src": "55fa785c1e1c",
+    "pl": "Bogowie światła uczą, że każdy ma prawo do odkupienia. Każdy oprócz demonów. Nawrócone czarty to demony, które weszły na ścieżkę dobra, choć w oczach większości żywych nadal wyglądają jak potwory. Nikt jednak nie ośmieli się wątpić, że wściekłość, z jaką walczą z istotami zła, to siła, której świat najbardziej potrzebuje w tych trudnych czasach."
+  },
+  "07ff88a7-9471-4673-88f6-823a0f52462c": {
+    "src": "46a058a50df3",
+    "pl": "Nasycasz {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} energią żywiołu. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} zadają one dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od twojego rodzaju energii."
   },
   "08090564-a603-4a43-8f68-3f60052dac67": {
     "src": "3f9827d2cef1",
@@ -135,6 +175,10 @@
     "src": "37b5a0e6ef2c",
     "pl": "Kadzidlana mgła: pokrzepiające kadzidło"
   },
+  "08ed5182-87ac-4bf4-91ff-65ca3f2595ef": {
+    "src": "5bb314ac3d5c",
+    "pl": "Dodatkowy czar: dotyk wampira"
+  },
   "091ef6ec-c901-4079-ba16-af056499f9d1": {
     "src": "86462a7fb3f1",
     "pl": "Chirurg"
@@ -143,6 +187,10 @@
     "src": "6fcb7e27ea78",
     "pl": "Oślepiające bomby"
   },
+  "093ffbe4-a0f7-499f-a32e-b10a81b61048": {
+    "src": "88e2e0690079",
+    "pl": "Dodatkowy czar: błyskawica"
+  },
   "09400387-46c6-4896-be17-f5a6979e9445": {
     "src": "0f45a9827d1b",
     "pl": "Mistyczna bariera"
@@ -150,6 +198,10 @@
   "09438d4a-6bbf-4519-8dec-2141a025a9be": {
     "src": "38e3b8d04e74",
     "pl": "Inspirowanie kompetencji"
+  },
+  "094c73ac-a360-47ab-be1e-e499a5110de3": {
+    "src": "005d45d863e2",
+    "pl": "Dodatkowy czar: ciało żywiołu I (ogień)"
   },
   "095cbb1a-47ef-437b-b4ea-982fee32a25d": {
     "src": "fd7c631f5356",
@@ -175,6 +227,10 @@
     "src": "c1af5b017a82",
     "pl": "Zabójcze wibrato"
   },
+  "0a771196-a5fe-4181-8a83-5992fe43db76": {
+    "src": "add960f38379",
+    "pl": "Smok: zielony"
+  },
   "0abfd3fd-1257-4024-b70d-b816a795b530": {
     "src": "5e00f5fa05bd",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
@@ -190,6 +246,18 @@
   "0b037161-0f37-4528-af7f-03bead9eb55a": {
     "src": "a499008ef23f",
     "pl": "Droga szarlatana"
+  },
+  "0b073d77-cf1d-48e8-bb01-84d62af0c5fa": {
+    "src": "c4ff0f2f15c7",
+    "pl": "Linia elektryczności o długości 60 stóp"
+  },
+  "0b162c2c-05dd-4e46-96e2-a19404e59dad": {
+    "src": "76c2fbbc80a4",
+    "pl": "Dodatkowy czar: unieruchomienie osoby"
+  },
+  "0b1b4372-5165-4737-90f0-e22c2970c3de": {
+    "src": "2ea7ba1b11bc",
+    "pl": "Linia kwasu o długości 60 stóp"
   },
   "0b3d860c-a581-4839-b66d-9d0377a89f80": {
     "src": "2fdebb3a8b74",
@@ -207,13 +275,29 @@
     "src": "0a3fd5220c0d",
     "pl": "Śmiertelny występ"
   },
+  "0cd6f34d-4ecc-467a-a444-fd248d65db4c": {
+    "src": "8a906793502e",
+    "pl": "Zamień moc rodowodu na dwie moce szału"
+  },
   "0d30a6bd-9d3d-4069-b929-3702a8db8751": {
     "src": "2e9b9d8db69a",
     "pl": "Kadzidlana mgła: ulepszone kadzidło"
   },
+  "0d9f4fa7-7f0e-48d7-b657-201dc5803e78": {
+    "src": "c34618eb557c",
+    "pl": "Na 8. poziomie raz na krwawy szał {g|Encyclopedia:Dice}ponawiasz{/g} pierwszy nieudany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} lub {g|Encyclopedia:Saving_Throw}rzut obronny{/g}."
+  },
   "0dbeff09-ad8a-4231-9655-6bc6169bfdc6": {
     "src": "42824744ddc6",
     "pl": "Na 5. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu szybciej: o 10 stóp więcej niż zwykle, maksymalnie do swojej {g|Encyclopedia:Speed}szybkości{/g}."
+  },
+  "0e176ecf-9426-4762-87f3-f0732c0a58c0": {
+    "src": "a98d39a22283",
+    "pl": "Zionięcie mosiężnego smoka"
+  },
+  "0e3a51f8-3d9d-49ff-93eb-33677d168664": {
+    "src": "9099a6d92fe3",
+    "pl": "Otchłań"
   },
   "0e6f64b0-ef32-4f4c-b456-68a1c7497b8d": {
     "src": "3fa0fa26acb4",
@@ -222,6 +306,10 @@
   "0ed6a52d-b2bb-4eb6-a79d-89058fea7ae7": {
     "src": "195b79e53f21",
     "pl": "Fałszywa gwiazda"
+  },
+  "0f748dc4-7ac1-4b05-8c8c-36db897ff6a8": {
+    "src": "15342db49aa5",
+    "pl": "Na 1. poziomie podczas krwawego szału wyrastają ci pazury. Liczą się jako {g|Encyclopedia:NaturalAttack}broń naturalna{/g} i pozwalają wykonać w ramach pełnego ataku dwa ataki pazurami z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g}. Każdy zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4 w przypadku małej postaci) + twój modyfikator {g|Encyclopedia:Strength}Siły{/g}. Na 4. poziomie pazury liczą się jako broń magiczna przy przełamywaniu odporności na obrażenia. Na 8. poziomie obrażenia rosną do 1k8 (1k6 w przypadku małej postaci). Na 12. poziomie pazury stają się {g|EnhancementFlaming}płonącą{/g} bronią i trafienie zadaje dodatkowe 1k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
   },
   "0fb2d4a7-7d48-4650-9889-8e4491c9af7d": {
     "src": "a1e09f28f6fd",
@@ -243,6 +331,14 @@
     "src": "e22e09c886c7",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "10759fb2-a325-4194-b812-73d009f0dd66": {
+    "src": "0cf00c57aa8c",
+    "pl": "Furiaci krwi potrafią posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g}, nosić lekkie i średnie pancerze oraz używać tarcz (z wyjątkiem tarcz wieżowych). W lekkim lub średnim pancerzu mogą rzucać {g|Encyclopedia:Spell}czary{/g} furiata krwi bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czaru wtajemniczeń{/g}. Nie dotyczy to czarów wtajemniczeń z innych klas. Jak inne postacie rzucające czary wtajemniczeń, furiat krwi w ciężkim pancerzu lub z tarczą ryzykuje niepowodzenie czaru z komponentami somatycznymi."
+  },
+  "10821f04-2d35-4944-ae30-b39629b76cab": {
+    "src": "c55b57a12b79",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Podstępność, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość bojowa, Twardość."
+  },
   "1103a3db-7be7-4c71-a26a-43b815e4336c": {
     "src": "b238901a2191",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 ze szczęścia do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektowi zniekształcenia anomalii. Jest też 33% szans, że zniekształcenie nie wystąpi."
@@ -258,6 +354,10 @@
   "11eef8cd-5412-4e5c-b85a-114fa9f5cf92": {
     "src": "cc9da00861ea",
     "pl": "Potężniejszy kognatogen: inteligencja i charyzma"
+  },
+  "122d0aa5-6339-4d26-a992-8293fa526131": {
+    "src": "086a4aaafa57",
+    "pl": "Szybki jeździec"
   },
   "123e24d0-c733-49d5-9409-7f9b818c305c": {
     "src": "c0ace2c3bfbd",
@@ -279,6 +379,10 @@
     "src": "c09a89729750",
     "pl": "Na 14. poziomie, gdy przyzywacz gromów używa zdolności Zew burzy, {g|Encyclopedia:Damage}obrażenia{/g} od błyskawic rosną do {g|Encyclopedia:Dice}5k6{/g} (lub 5k10 na otwartej przestrzeni podczas burzy)."
   },
+  "12c05ed5-d8ef-4560-a7ed-adbf8b6e9949": {
+    "src": "b9ee061ed00f",
+    "pl": "Przerażająca szarża"
+  },
   "12c32241-2c70-41de-bf70-be26ffb3a6f6": {
     "src": "cd76ef824793",
     "pl": "Dzięki temu odkryciu alchemik może używać ekstraktów nie tylko na sobie, lecz także na innych. Pod względem celów i zasięgu wszystkie jego ekstrakty działają dokładnie tak jak {g|Encyclopedia:Spell}czary{/g} o tych samych nazwach."
@@ -287,13 +391,25 @@
     "src": "1ccd3028f9e6",
     "pl": "Alchemiczna broń: fiolka kwasu"
   },
+  "138a34da-ef6f-4719-bb0f-c665e26c6344": {
+    "src": "326070f9087b",
+    "pl": "Na 3. poziomie furia zielonego furiata pozwala mu przedzierać się przez zarośla z przerażającą {g|Encyclopedia:Speed}szybkością{/g} i gracją. Przez każdy trudny teren porusza się ze zwykłą szybkością, bez {g|Encyclopedia:Damage}obrażeń{/g} i innych utrudnień."
+  },
   "13c0fcc6-f66b-4eff-90bc-afb6979ea9c0": {
     "src": "4fea4eed607a",
     "pl": "Na 2. poziomie w pożeraczu ciał budzi się nieposkromiony głód, który może zaspokoić tylko esencja magicznego stworzenia. Pożarcie ciała martwego stworzenia to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}, której można użyć na każdym {g|FlesheaterDragonBuff}smoku{/g}, {g|FlesheaterFeyBuff}istocie baśniowej{/g}, {g|FlesheaterMagicalBeastBuff}magicznej bestii{/g}, {g|FlesheaterOutsiderBuff}przybyszu{/g} lub {g|FlesheaterUndeadBuff}nieumarłym{/g}, które mają ciało. Dopóki głód nie zostanie zaspokojony, pożeracz ciał otrzymuje podczas szału dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko stworzeniom, których ciałem może się nasycić, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i 20% szans, że w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} będzie {g|ConditionConfusion}zdezorientowany{/g} przez 1 rundę. Przez 24 godziny po zaspokojeniu głodu zyskuje podczas szału mniejszą {g|Encyclopedia:Trait}cechę{/g} zależną od pożartego stworzenia, a także jeden punkt esencji. Na 9. i 18. poziomie premia przeciwko stworzeniom, które może pożreć, rośnie o 1. Naraz może mieć tylko jeden punkt esencji.\n{g|Encyclopedia:DC}ST{/g} wszystkich zdolności zapewnianych przez Pożeranie ciała to 10 + połowa poziomu pożeracza ciał + jego modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
+  "14400c9f-feba-4e8b-b891-a981b3ff4ccb": {
+    "src": "95705968df4b",
+    "pl": "Postać brązowego smoka"
+  },
   "14894d66-d51c-4499-af0c-6db037a5b2a6": {
     "src": "fca69a4342e2",
     "pl": "Od 3. poziomu mistyczny figlarz może przyjąć specjalną postawę, w której improwizuje ataki z zaskoczenia bez względu na czujność celów. Może ją utrzymywać przez jedną {g|Encyclopedia:Combat_Round}rundę{/g} dziennie i przez jedną więcej co dwa poziomy powyżej 3., maksymalnie przez 4 rundy na 9. poziomie. Cel improwizowanych ataków z zaskoczenia traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko tym {g|Encyclopedia:Attack}atakom{/g}. Zdolności można użyć przeciwko każdemu celowi, ale stworzenia, na które nie działają ataki z zaskoczenia, nie otrzymują dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} (choć i tak tracą premię ze Zręczności do KP przeciwko temu atakowi)."
+  },
+  "14ab6545-6a96-4476-acc4-c40eaa41aec6": {
+    "src": "851363bb46c8",
+    "pl": "Czarodziejskie pazury (usprawnienie +4)"
   },
   "1502a18a-1c7e-4369-93cc-287d26b66a67": {
     "src": "4ee9b2672d93",
@@ -315,6 +431,10 @@
     "src": "76058571ce44",
     "pl": "Bomba rozpraszająca"
   },
+  "159d0601-6443-4219-8a40-a2f23698c6d9": {
+    "src": "2fde24316e8a",
+    "pl": "Dodatkowy czar: szybki odwrót"
+  },
   "15eecb6f-73b7-46e7-a423-c6a4ba8b7cab": {
     "src": "c932b277145f",
     "pl": "Kognatogen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +6 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} umysłowego ({g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}) i premię alchemiczną +4 do drugiego. Dopóki kognatogen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do obu powiązanych atrybutów fizycznych, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z nich."
@@ -335,6 +455,10 @@
     "src": "e505418a040b",
     "pl": "Ułamek sekundy"
   },
+  "173885ae-6335-4578-b4a1-d0e8237fe53f": {
+    "src": "c4ff0f2f15c7",
+    "pl": "Linia elektryczności o długości 60 stóp"
+  },
   "174d2ffd-640a-49a0-b53c-94984d4e4a52": {
     "src": "31e918ee1a8a",
     "pl": "Sojusznik w butelce IV"
@@ -351,6 +475,10 @@
     "src": "5f1ea8fa434a",
     "pl": "Tancerz płomieni"
   },
+  "17f65b54-fed6-4761-a4f5-969bb5c4217c": {
+    "src": "d10cfee49077",
+    "pl": "Na 4. poziomie zyskujesz niewrażliwość na zwykłe i magiczne choroby, a na 8. poziomie także na trucizny."
+  },
   "180d7c82-6938-4988-a386-f9c328ed1f28": {
     "src": "9d456b29d95e",
     "pl": "Wszystkie stworzenia w promieniu 30 stóp muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Po nieudanym rzucie humanoidy i potworne humanoidy są {g|ConditionParalyzed}sparaliżowane{/g}, magiczne bestie i zwierzęta {g|ConditionFrightened}przerażone{/g}, a wszystkie inne stworzenia {g|ConditionConfusion}zdezorientowane{/g}. Efekty te trwają 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Stworzenie, któremu powiedzie się rzut, jest niewrażliwe na ten efekt przez 24 godziny. To efekt wzrokowy wpływający na umysł."
@@ -358,6 +486,10 @@
   "18247ba1-f224-493f-bb49-a45aa828b7ec": {
     "src": "99c83aaa3375",
     "pl": "Szybka śmierć"
+  },
+  "18422d46-e0c1-41df-9b2f-8bdc4932b79b": {
+    "src": "68a5d63961a1",
+    "pl": "Dodatkowy czar: krzyk"
   },
   "18581bfe-a75c-4f3f-8e78-eaadf6bbf3df": {
     "src": "96646b0ea8db",
@@ -371,6 +503,10 @@
     "src": "0fcd661e1538",
     "pl": "Kadzidlana mgła: potężniejsze święte kadzidło"
   },
+  "1891caa5-ade4-4a00-95b0-aa43f409bd79": {
+    "src": "277793f947fd",
+    "pl": "Redukcja obrażeń (nawrócony czart)"
+  },
   "18f825d6-7e16-45b9-b994-f7dec67c7602": {
     "src": "bb076bd19c01",
     "pl": "Emiter dzikiej magii"
@@ -378,6 +514,10 @@
   "19a69b00-5eec-4a18-a22f-22e7525e4d2a": {
     "src": "91ff3c6eebce",
     "pl": "Bardowie potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać ponownie."
+  },
+  "19b8ca5d-ee12-4197-a99e-7ddbbf752d08": {
+    "src": "37a4994335e0",
+    "pl": "Zyskujesz biegłość w tarczach wieżowych."
   },
   "19cbdb0c-5fd9-4f56-bcef-d5ca86db0f86": {
     "src": "d46c3c665ba3",
@@ -395,6 +535,10 @@
     "src": "0ce3a662d112",
     "pl": "Rzucanie czarów"
   },
+  "1a42f4cd-aa13-4a62-bea4-5842bdfc5066": {
+    "src": "a35f67ddfce3",
+    "pl": "Podczas krwawego szału wężowa natura napełnia cię złowrogim wdziękiem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Podstępność, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość bojowa, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsExpeditiousRetreat}szybki odwrót{/g} (7. poziom), {g|SpellsCatsGrace}gracja kota{/g} (10. poziom), {g|SpellsHoldPerson}unieruchomienie osoby{/g} (13. poziom), {g|SpellsTouchOfSlime}dotyk szlamu{/g} (16. poziom)."
+  },
   "1ae63ffd-281b-42a2-8f0f-870392ae617d": {
     "src": "0054ba0c31a5",
     "pl": "Na 7. poziomie zabójca może używać Znamienia śmierci w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
@@ -402,6 +546,18 @@
   "1b2d8283-d90f-4179-887d-70fb7cf2049b": {
     "src": "fbb12ace6054",
     "pl": "Na 1. poziomie żywe bóstwo zyskuje właściwości klasowe wyroczni Tajemnica i Klątwa wyroczni, ale klątwa nie daje mu korzyści wraz z kolejnymi poziomami. Przy wyborze bóstwa może wybrać tylko ateizm. W {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} używa {g|Encyclopedia:Charisma}Charyzmy{/g} zamiast {g|Encyclopedia:Wisdom}Roztropności{/g}. Na 1., 4., 12. i 20. poziomie zyskuje objawienie dostępne dla swojej tajemnicy."
+  },
+  "1b3baa47-e233-4b73-b8f3-443b71f9cdbc": {
+    "src": "a72388abdc10",
+    "pl": "Dodatkowy czar: palący promień (elektryczność)"
+  },
+  "1b6560a0-3f38-40e9-a9d2-e74107da2829": {
+    "src": "ace1c75d6848",
+    "pl": "Postać smoka"
+  },
+  "1ba55a20-7498-4a5d-9570-5c462e691597": {
+    "src": "972cc1d2d1bb",
+    "pl": "Zionięcie zielonego smoka"
   },
   "1baad93a-364f-4ca9-b3d9-f9bb8c58cac8": {
     "src": "83d8c16672ed",
@@ -414,6 +570,10 @@
   "1bbf795c-e2c9-4712-b4e7-785e83e4e755": {
     "src": "fd8f866181c2",
     "pl": "Fabrykacja czaru"
+  },
+  "1be95f9e-b3a3-4137-9977-372b178655de": {
+    "src": "56472f523094",
+    "pl": "Diabelska arogancja"
   },
   "1bf8dd09-e590-4b42-9b00-de048b288986": {
     "src": "b00a68436540",
@@ -430,6 +590,10 @@
   "1c303a0a-9b9a-4a05-8b4d-f659fce378e6": {
     "src": "d28e31602637",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione {g|ConditionBlind}oślepiającą{/g} bombą jest oślepione przez 1 minutę, chyba że powiedzie mu się rzut obronny na Wytrwałość. Stworzenia w zasięgu rozprysku, którym nie powiedzie się rzut obronny przeciwko bombie, są {g|ConditionDazzled}olśnione{/g} przez 1 minutę."
+  },
+  "1c63a07e-ed26-4881-ae4e-5fc4cb975091": {
+    "src": "01757fd5aa7f",
+    "pl": "Na 1. poziomie wyrastają ci pazury. Liczą się jako {g|Encyclopedia:NaturalAttack}broń naturalna{/g} i pozwalają wykonać w ramach pełnego ataku dwa ataki pazurami z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g}. Każdy zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4 w przypadku małej postaci) + twój modyfikator {g|Encyclopedia:Strength}Siły{/g}. Na 4. poziomie pazury liczą się jako broń magiczna przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Na 8. poziomie obrażenia rosną do 1k8 (1k6 w przypadku małej postaci). Na 12. poziomie trafienie pazurami zadaje dodatkowe 1k6 punktów obrażeń od twojego rodzaju energii."
   },
   "1c785039-aa29-4e55-a3b4-b3b558575468": {
     "src": "31fad6ae8b6c",
@@ -451,9 +615,21 @@
     "src": "c0e71d5f247d",
     "pl": "Publiczna egzekucja"
   },
+  "1d77dc9b-a82c-41d5-a2bf-fef6e93b1f97": {
+    "src": "a252e1d7b0a1",
+    "pl": "Na 20. poziomie zyskujesz niewrażliwość na {g|ConditionParalyzed}paraliż{/g}, sen i {g|Encyclopedia:Damage}obrażenia{/g} od twojego rodzaju energii. Zyskujesz też {g|Encyclopedia:Blindsense}ślepowyczucie{/g} w zasięgu 60 stóp. Zdolność działa stale, nawet poza krwawym szałem."
+  },
+  "1db84077-c28c-43bc-a6da-cea1f6d592ff": {
+    "src": "c749ad075a94",
+    "pl": "Na 8. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 5 na kwas, zimno i ogień. Na 16. poziomie odporności te rosną do 10."
+  },
   "1e0afa31-17b5-4417-b0ff-8560ea330d6e": {
     "src": "408e1bda5f08",
     "pl": "Wśród mistycznych przywódców są tacy, którzy przemawiają w imieniu duchów ziemi, niosą wiedzę przodków i głosem dudniącym jak grom ściągają na wrogów gniew niebios."
+  },
+  "1e7dfde2-aa75-48af-b2e8-478b24126f38": {
+    "src": "67d243c77eb6",
+    "pl": "Od 4. poziomu furiat mieszanej krwi może wybrać drugi rodowód, z którego korzysta jednocześnie."
   },
   "1ea84866-1e6c-4c86-a909-efb5cb17c655": {
     "src": "a32303b2a502",
@@ -491,9 +667,17 @@
     "src": "260dd5b96137",
     "pl": "Potężniejszy mutagen: kondycja i zręczność"
   },
+  "2196a670-ccc2-406a-abf0-a25dfcd8ee67": {
+    "src": "9cbcd4da8903",
+    "pl": "Dodatkowy czar: płonące dłonie (zimno)"
+  },
   "21983cff-1088-4018-b5cd-3b426bb60ebc": {
     "src": "c633e299b1e2",
     "pl": "Wybór bóstwa"
+  },
+  "21b74be1-b3e5-45e6-bba4-0a1dd7876293": {
+    "src": "8c31206bed20",
+    "pl": "Smok: srebrny"
   },
   "21dfd39d-86fa-49cd-8c6b-d23579af0db0": {
     "src": "93f958207f16",
@@ -527,9 +711,17 @@
     "src": "dfdbc2ba81b6",
     "pl": "Święta bomba"
   },
+  "233c9c7d-9e2d-47d1-a722-e754698a12f2": {
+    "src": "a6ab877d03df",
+    "pl": "Ugryzienie; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 6 rund\nEfekt: {g|Encyclopedia:Dice}1k3{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}\nWyleczenie: 2 udane rzuty z rzędu\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od Kondycji."
+  },
   "23624301-2f4f-4368-af47-3df328573b94": {
     "src": "7645d739b936",
     "pl": "Potężniejszy mutagen: zręczność i siła"
+  },
+  "236b57a7-4644-49ba-95dc-07a59d741dc2": {
+    "src": "084ab45b0493",
+    "pl": "Pierwotne wybory"
   },
   "23a1f126-616e-4acc-8cf9-b3f1ca1e49d5": {
     "src": "67ec897288a3",
@@ -575,6 +767,10 @@
     "src": "459f263f7035",
     "pl": "Mściwy monolog"
   },
+  "25e1fad0-c3e6-43b1-82df-850eeae6279f": {
+    "src": "b906244a2966",
+    "pl": "Wściekłe przywołanie"
+  },
   "25e2ca2b-b4bb-476b-a6f6-e0c8bb0c2b6d": {
     "src": "6c74583af8aa",
     "pl": "Wielki kognatogen: roztropność i inteligencja"
@@ -586,6 +782,10 @@
   "263842a8-8d89-4199-be53-d4beaa41a797": {
     "src": "3136682bc6bf",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły."
+  },
+  "26536175-606f-4c1f-b889-f278e772ed19": {
+    "src": "1ba5d2cd5978",
+    "pl": "Na 5. poziomie stalowokrwisty uczy się zwinniej poruszać w pancerzu. {g|Encyclopedia:Armor_Check_Penalty}Kara do testów z powodu pancerza{/g} maleje o 1 (maksymalnie do 0), a {g|Encyclopedia:Max_Dex_Bonus}maksymalna premia ze Zręczności{/g} dozwolona przez pancerz rośnie o 1. Co 4 następne poziomy (9., 13. i 17.) wartości tych {g|Encyclopedia:Bonus}premii{/g} rosną o 1, maksymalnie do zmniejszenia {g|Encyclopedia:Penalty}kary{/g} do testów o 4 i zwiększenia maksymalnej premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} o 4. Zdolność kumuluje się z właściwością klasową wojownika o tej samej nazwie."
   },
   "26702921-99f1-4e39-8f8c-24fed53e62f8": {
     "src": "6f271e034a56",
@@ -611,6 +811,10 @@
     "src": "ebeec9779f85",
     "pl": "Preparator to alchemik, który trzyma w butelkach zakonserwowane okazy i uwalnia je, aby pomagały mu w walce."
   },
+  "2710335c-b71f-4186-a140-8c835f01b65a": {
+    "src": "da1dd29f3235",
+    "pl": "Demoniczna postura"
+  },
   "271de5de-d650-4d51-880a-8fc4ef2e0d15": {
     "src": "a876a98ab3ea",
     "pl": "Na 14. poziomie preparator dodaje {g|SpellsSummonNaturesAllyVII}przywołanie sojusznika natury VII{/g} do księgi formuł jako ekstrakt 5. poziomu."
@@ -618,6 +822,18 @@
   "272d5f02-960c-4676-8746-7e4400a1f580": {
     "src": "1267982f5a9b",
     "pl": "Pogromca anomalii"
+  },
+  "27543930-286d-4718-98e5-cae4186bcef5": {
+    "src": "a967500e8de2",
+    "pl": "Na 12. poziomie podczas krwawego szału działa na ciebie efekt czaru {g|SpellsHaste}przyspieszenie{/g}."
+  },
+  "2765f5e2-de5c-404c-958d-dfdd88102644": {
+    "src": "30578d256bb6",
+    "pl": "Na 4. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 5 oraz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Na 8. poziomie odporność na ogień rośnie do 10, a premia przeciwko truciznom do +4."
+  },
+  "27c0503e-4b50-4af4-83ec-666bd20deb95": {
+    "src": "dd16eb32535f",
+    "pl": "Postać czarnego smoka"
   },
   "27cc8165-bb66-45ee-91c1-4bb9202ce0b0": {
     "src": "e936a00658e5",
@@ -647,6 +863,10 @@
     "src": "ad68d13557ab",
     "pl": "Na 11. poziomie i co 2 następne arkanista może zamiast zwykłej sztuczki arkanisty wybrać jedną z potężniejszych."
   },
+  "28d2acdc-225e-4a04-b43c-ce186792a619": {
+    "src": "a829427af0d1",
+    "pl": "Postać złotego smoka"
+  },
   "28e53d36-f97b-4d83-98ca-ce352f9b39b5": {
     "src": "6d22134e0952",
     "pl": "Zwiększona szybkość"
@@ -675,6 +895,10 @@
     "src": "d0a3eb187cf6",
     "pl": "Na 3., 6. i 8. poziomie czas działania trucizn zabójcy wydłuża się o 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
+  "2a9dd7bd-bd2e-43ca-8867-97890addab88": {
+    "src": "359579719ee8",
+    "pl": "Większość furiatów krwi woli lekkie pancerze, ale niektórzy poznali sekret używania ciężkich. Stalowokrwiści kroczą po polu bitwy, budzą strach i sieją rzeź z wnętrza stalowej skorupy."
+  },
   "2af7be20-2cbb-48a3-8bc3-9ad593b8de1e": {
     "src": "da8cc13e8c25",
     "pl": "Na 11. poziomie pożeracz ciał rośnie, gdy wpada w szał, jeśli stworzenie, którego ciało ostatnio pożarł, było co najmniej o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} większe od niego. Nieskrępowany szał działa jak czar {g|SpellsEnlargePerson}powiększenie osoby{/g}, ale zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}."
@@ -682,6 +906,18 @@
   "2afc0034-38f6-429a-b32c-2bb661648772": {
     "src": "c8366ab8f568",
     "pl": "Nieskrępowany szał"
+  },
+  "2b11d5f8-6756-4099-8227-caeadfa24eba": {
+    "src": "632e7dfb9b96",
+    "pl": "Mieszka w tobie moc żywiołów i czasem ledwo panujesz nad jej furią. Zawdzięczasz ją żywiołowemu przybyszowi w historii rodziny albo chwili, gdy ty lub twoi przodkowie zetknęliście się z potężną siłą żywiołu lub kataklizmem.\nPrzenika cię jeden z czterech żywiołów i podczas krwawego szału możesz czerpać z jego mocy. Wiele twoich zdolności zadaje {g|Encyclopedia:Damage}obrażenia{/g} i zapewnia odporności zależne od żywiołu.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rozpłatanie, Unik, Wielka wytrwałość, Ulepszona inicjatywa, Błyskawiczny refleks, Potężny atak, Skupienie na broni.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsBurningHands}płonące dłonie{/g}* (7. poziom), {g|SpellsScorchingRay}palący promień{/g}* (10. poziom), {g|SpellsProtectionFromEnergy}ochrona przed energią{/g} (13. poziom), {g|SpellsElementalBodyI}ciało żywiołu I{/g} (16. poziom). (Czary oznaczone gwiazdką [*] zawsze zadają {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} właściwej twojemu żywiołowi, bez względu na ich zwykłe efekty. Podtyp tych czarów zmienia się odpowiednio do rodzaju energii twojego żywiołu)."
+  },
+  "2b176849-0583-49a8-82f6-1d9332583c5d": {
+    "src": "9f622fbb9f99",
+    "pl": "Dodatkowy czar: strach"
+  },
+  "2b17ffc5-87d0-4145-8ad1-6f627ae6ad81": {
+    "src": "66b9519c7bfa",
+    "pl": "Plaga czarujących"
   },
   "2c101f31-98e5-47a6-aeb3-72933f981c9c": {
     "src": "4b2310e26896",
@@ -691,21 +927,45 @@
     "src": "3065f17aacd3",
     "pl": "Niszczycielski skupiony szał"
   },
+  "2c90a26a-c3b0-4bca-bd51-49223e47ebcb": {
+    "src": "16ff5aecb0b9",
+    "pl": "Bolesne rytuały wiedźm mogą odmienić każdą istotę dość wytrwałą, aby je znieść. Ci, którzy przeżyją i nie zmienią się w wiedźmy, są pokryci bliznami i przesyceni magiczną mocą. Nazywa się ich wiedźmim pomiotem."
+  },
+  "2cd8d6bd-de39-4e09-8cb7-b1467b1ff0d3": {
+    "src": "777f5b45bc35",
+    "pl": "Na 1. poziomie stalowokrwisty otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i do {g|Encyclopedia:CMD}OMB{/g} przeciwko taranowaniu. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
+  },
   "2d50a006-7543-4dc5-846e-dfd0a7b0533b": {
     "src": "94c204b68f83",
     "pl": "Spokojne zmysły"
+  },
+  "2dfacb6b-3a2e-4324-86ce-9da600a78a96": {
+    "src": "74587658faf7",
+    "pl": "Szarża z wyskoku"
   },
   "2e47d3a1-eda5-4b93-a3a9-baf5473a2e3a": {
     "src": "6d4b5b645ef3",
     "pl": "Sojusznik w butelce II"
   },
+  "2ef0438a-56a5-49c9-b994-708204294d61": {
+    "src": "23a9d38d3517",
+    "pl": "Czarodziejskie pazury (usprawnienie +3)"
+  },
   "2f412775-5635-4a7b-9ab6-f86dca780229": {
     "src": "c669886ca39b",
     "pl": "Na 20. poziomie przemieniający o brązowym futrze w pełni opanowuje moc przemian. Każdy rzucany przez niego {g|Encyclopedia:Spell}czar{/g} przemiany działa tak, jakby wpływał na niego {g|Encyclopedia:Feat}atut{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}, ale bez zmiany {g|Encyclopedia:Casting_Time}czasu rzucania{/g} i zużywanego miejsca. Potężna przemiana zwiększa {g|Encyclopedia:Bonus}premię{/g} o 4 zamiast o 2. Wspólna przemiana może teraz działać na chętne stworzenie w bliskim zasięgu."
   },
+  "2f6e8570-24e1-4a2f-8358-b28b3579251e": {
+    "src": "1f92daf01db0",
+    "pl": "Na 12. poziomie {g|Encyclopedia:Damage}obrażenia{/g} od Uderzeń żywiołu rosną do {g|Encyclopedia:Dice}2k6{/g}, a {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu rośnie o 2."
+  },
   "30685a6b-2ded-4915-8550-11cbe591e956": {
     "src": "62d9c02e437c",
     "pl": "Na 5. poziomie reanimator dodaje pomniejsze {g|SpellsAnimateDead}ożywienie zmarłych{/g} do księgi formuł jako ekstrakt 2. poziomu.\nPonadto każdy ożywiony przez niego nieumarły otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} na czas działania {g|Encyclopedia:Spell}czaru{/g}, który go ożywił."
+  },
+  "3074d8dc-22db-4a95-806d-d9a808c9131f": {
+    "src": "c52c706957eb",
+    "pl": "Nawrócony czart"
   },
   "30e0d060-d945-4047-9562-fac5e00b4d69": {
     "src": "4cf17dfaf883",
@@ -747,6 +1007,10 @@
     "src": "2f56117d3e1b",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa wyniszczenia.\nKlątwa wyniszczenia: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, rzutów obronnych oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
   },
+  "329f22d3-e628-48d2-9e6e-b8fe33373cd1": {
+    "src": "2a49910b208c",
+    "pl": "Na 1. poziomie twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} liczą się jako {g|Encyclopedia:Alignment}dobra{/g} broń przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Ponadto, gdy zadajesz {g|Encyclopedia:Damage}obrażenia{/g} atakiem wręcz złemu przybyszowi, zadajesz dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń. Kumulują się one z efektami takimi jak dostrojenie broni i ze zdolnością specjalną świętej broni."
+  },
   "330d909b-21c6-4346-b0cc-72feb2a7e296": {
     "src": "9cb883e5e51f",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nToksyczne kadzidło można wybrać do 3 razy. Efekty się kumulują."
@@ -787,6 +1051,22 @@
     "src": "1c9c9aeba32b",
     "pl": "Wrząca woda"
   },
+  "356e6f5c-d8cd-42b2-a2bf-eb4f7b497c2b": {
+    "src": "c6e35ba2debb",
+    "pl": "Ciało żywiołu: powietrze"
+  },
+  "35834e3b-6569-44c8-83cb-ca17bb74acf0": {
+    "src": "f89c73621097",
+    "pl": "Dodatkowy czar: zdominowanie potwora"
+  },
+  "35a12be5-daf1-4917-8d0d-03c9e4ca9154": {
+    "src": "63ee10678f8b",
+    "pl": "Smok: miedziany"
+  },
+  "35c986bf-595d-4d45-b2ad-1c6fd921c7e1": {
+    "src": "7ecb2c4e963b",
+    "pl": "Sanktuarium krwi"
+  },
   "360b7a06-cf8b-4bde-89d8-3873777cfbd7": {
     "src": "23d9d0d4f9b8",
     "pl": "Inspirowanie zaciekłości"
@@ -794,6 +1074,10 @@
   "361cd2f7-b968-4cfa-8d68-34393dff5d88": {
     "src": "f37c2ec7bc23",
     "pl": "Zimny umysł"
+  },
+  "364b3c0f-9b8d-428c-8eea-5dd0286318ac": {
+    "src": "946032a52f35",
+    "pl": "Niebianie"
   },
   "368f92b9-b9f2-4453-81f0-b03508f195e1": {
     "src": "3567821f5748",
@@ -807,6 +1091,10 @@
     "src": "d93699c9f477",
     "pl": "Precyzyjna bomba"
   },
+  "37364d78-99c8-4c85-a39e-24e4dbe188ee": {
+    "src": "23b42f1a58f3",
+    "pl": "Na 16. poziomie {g|Encyclopedia:Attack}atak{/g} na koniec twojej szarży zadaje dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} równe {g|Encyclopedia:Dice}1k6{/g} za każde cztery poziomy furiata krwi."
+  },
   "373a28c9-9ad8-4cad-a1e5-7155546a647e": {
     "src": "f305da9e5053",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -818,6 +1106,14 @@
   "37753156-a7db-426c-859b-09e8ae8066ba": {
     "src": "cae873fdde71",
     "pl": "Reanimator"
+  },
+  "3796c42f-482b-4792-aba4-fe9ea57137da": {
+    "src": "907c2e66b3df",
+    "pl": "Dodatkowy czar: siła byka"
+  },
+  "37993842-2f27-4eba-9ecc-f762b140b173": {
+    "src": "a9d4215ca27b",
+    "pl": "Stalowokrwisty"
   },
   "37c40ca1-6ccc-4006-b002-333bb1a9dda3": {
     "src": "a80753d87caf",
@@ -835,6 +1131,10 @@
     "src": "15e741a4b506",
     "pl": "Podczas szału barbarzyńca zyskuje dwa ataki pazurami. To ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} barbarzyńcy. Pazury zadają {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń siecznych{/g} (1k4, jeśli jest {g|Encyclopedia:Size}mały{/g}) + modyfikator {g|Encyclopedia:Strength}Siły{/g} barbarzyńcy. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
   },
+  "38134956-9096-4b08-a26f-a2112dd30dfb": {
+    "src": "2b954aa96424",
+    "pl": "Na 20. poziomie, gdy furiat krwi wpada w krwawy szał, {g|Encyclopedia:Bonus}premia{/g} z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} rośnie do +4, a premia z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} także do +4. Ponadto {g|Encyclopedia:Spell}czar{/g}, który może rzucić na siebie na początku krwawego szału dzięki Potężniejszemu krwawemu szałowi, nie musi już być czarem 2. lub niższego poziomu."
+  },
   "38209012-6855-453e-858d-379233472015": {
     "src": "b784574093a5",
     "pl": "Na początku każdej swojej tury otrzymujesz {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} możesz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby ugasić płomienie."
@@ -843,13 +1143,25 @@
     "src": "c903ba55ad0a",
     "pl": "Wielki mutagen: kondycja i siła"
   },
+  "38b44aae-f154-43ba-b50c-50c67f0ac3cd": {
+    "src": "27a40a3ef602",
+    "pl": "Postać żywiołu: woda"
+  },
   "38de5631-6889-463e-8b0a-6aa7fa5ba836": {
     "src": "312209168c88",
     "pl": "Od 1. poziomu bard może swoim występem dodawać odwagi sojusznikom (i sobie), co chroni ich przed strachem i zwiększa ich zdolności bojowe. Aby występ zadziałał, sojusznik musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu oraz premię +1 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Na 5. poziomie i co sześć następnych poziomów barda premia rośnie o 1, maksymalnie do +4 na 17. poziomie."
   },
+  "39408885-74c6-4f9b-b8ac-44968c262b00": {
+    "src": "a01e96e8b635",
+    "pl": "Dodatkowy czar: szał"
+  },
   "3945a449-33e3-4876-9f9c-db401e8e123e": {
     "src": "bdf0e90d5361",
     "pl": "Arkanista może cisnąć lancą błyskawic. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje ({g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty) punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} oraz dodatkowe 1k6 punktów obrażeń od elektryczności za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Cel ma też zaburzony wzrok i przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} traktuje wszystkie stworzenia tak, jakby miały {g|Encyclopedia:Concealment}ukrycie{/g} (20%). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje zaburzenie wzroku."
+  },
+  "39498877-7ac8-4309-8475-5257aa7c75fc": {
+    "src": "e68257e627ec",
+    "pl": "Smok: czarny"
   },
   "3969749c-e59d-42ff-b5cb-78d9bb78f6c6": {
     "src": "1a72e91b4193",
@@ -879,6 +1191,10 @@
     "src": "45e4642059b5",
     "pl": "Wraz z {g|Encyclopedia:XP}doświadczeniem{/g} bard zyskuje talenty, które mu pomagają i wprawiają wrogów w zakłopotanie. Na 2. poziomie zyskuje talent łotrzyka, jak dzięki właściwości klasowej łotrzyka o tej nazwie. Na 6. poziomie i co 4 następne zyskuje dodatkowy talent łotrzyka. Nie może wybrać talentu, który zmienia zdolność atak z zaskoczenia."
   },
+  "3a3a3c99-b5d8-4461-a8bc-a3814c4af177": {
+    "src": "0a263480a9cc",
+    "pl": "Zionięcie złotego smoka"
+  },
   "3a729151-584f-4553-86a5-86cf618a25d8": {
     "src": "4ef1f2f6c190",
     "pl": "Niektórzy alchemicy skupiają się na badaniu różnych kadzideł, które pomagają im i ich sojusznikom w walce z siłami zła."
@@ -891,13 +1207,33 @@
     "src": "a45d751fef88",
     "pl": "Od 15. poziomu bard może wzbudzić ogromny heroizm we wszystkich sojusznikach w promieniu 30 stóp. Otrzymują oni {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i premię +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g}. Efekt trwa, dopóki cele widzą występ."
   },
+  "3b3ff85f-fcd2-4c06-96e9-7f70a523685b": {
+    "src": "5e31c64529b4",
+    "pl": "Krew {g|Encyclopedia:Spell}pożeracza czarów{/g} pozwala mu powoli wracać do zdrowia. Na 2. poziomie podczas krwawego szału zyskuje {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 1. Na 7. poziomie i co 3 następne rośnie ono o 1 (maksymalnie do szybkiego leczenia 6 na 19. poziomie)."
+  },
+  "3b77a674-fc35-41f7-b2c5-6781b4bb7434": {
+    "src": "5cafdc3f39fc",
+    "pl": "Ugryzienie; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 5 rund\nEfekt: {g|Encyclopedia:Dice}1k2{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}\nWyleczenie: 1 udany rzut\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od Kondycji."
+  },
   "3b89d8b5-34a7-475e-8d02-edecb3bb55ec": {
     "src": "1c15f5bd593c",
     "pl": "Wielki mutagen: zręczność i siła"
   },
+  "3bd5acad-a09b-4e50-90f1-59dcdfa3fd66": {
+    "src": "a205d86f5891",
+    "pl": "Na 4. poziomie, wpadając w krwawy szał, możesz urosnąć o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} ponad swój zwykły rozmiar (jak pod wpływem {g|SpellsEnlargePerson}powiększenia osoby{/g}), nawet jeśli nie jesteś humanoidem."
+  },
+  "3c427b95-3854-4f2c-b39b-1db1ad9380f4": {
+    "src": "4aebd46039cc",
+    "pl": "Wężowa elastyczność"
+  },
   "3c538474-1403-499e-a74c-c40120b92ea5": {
     "src": "73ab90cf8b10",
     "pl": "Przeklęta bomba"
+  },
+  "3c5c8a35-a04d-4c09-a369-0ed005e0a2ce": {
+    "src": "7e2c23c65c84",
+    "pl": "Na 4. poziomie i co 4 następne prymalista może wybrać moc rodowodu albo dwie moce szału barbarzyńcy. Wybranych mocy szału może używać podczas krwawego szału. Przy określaniu ich efektów i wymagań poziom furiata krwi liczy się jako poziom barbarzyńcy. Pozostałe wymagania mocy szału musi spełniać. Zdolność ta nie liczy się jako właściwość klasowa Moc szału na potrzeby wymagań {g|Encyclopedia:Feat}atutów{/g} i innych wymagań."
   },
   "3c99a4f3-da63-4ff8-b2ab-e281e205de36": {
     "src": "c729a7675e34",
@@ -906,6 +1242,10 @@
   "3cab3d16-bc24-46f2-9586-438e071efd6c": {
     "src": "ff3e2a61a796",
     "pl": "Podsycanie płomieni"
+  },
+  "3cd157df-8351-4664-8ad9-1e16efd42aab": {
+    "src": "00551d9cddcb",
+    "pl": "Smok: czerwony"
   },
   "3d36c3c9-06af-4dc5-8453-46a5eb89957b": {
     "src": "2d2ac7af3903",
@@ -919,9 +1259,29 @@
     "src": "b4af569df605",
     "pl": "Zabójca to bezduszna, pozbawiona emocji maszyna do zabijania. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł, przymusu, strachu i emocji. Na 5. i 8. poziomie premia rośnie o 1."
   },
+  "3e2d3997-81f4-44c2-847a-9f310d993515": {
+    "src": "6cbc1e58c429",
+    "pl": "Stalowokrwisty zyskuje biegłość w ciężkich pancerzach. W ciężkim pancerzu może rzucać {g|Encyclopedia:Spell}czary{/g} furiata krwi bez {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czaru wtajemniczeń{/g}."
+  },
   "3e53551e-c6cd-480b-a6ac-df61812b718e": {
     "src": "37d69d930899",
     "pl": "Mistyczny figlarz może używać {g|Encyclopedia:Trickery}Złodziejstwa{/g} na odległość 30 stóp. Działanie na odległość zwiększa zwykłe {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g} o 5."
+  },
+  "3ea65376-b2b8-4520-b816-b4c15a1dfb89": {
+    "src": "68299dc4b9d4",
+    "pl": "Otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Concentration}testów koncentracji{/g}."
+  },
+  "3ea9ec31-f475-484b-bdc4-c8f1e36f59da": {
+    "src": "c697e188e2d5",
+    "pl": "Zionięcie srebrnego smoka"
+  },
+  "3f058a64-ca27-4963-92e3-4c3f8e205112": {
+    "src": "36b8978dd3f7",
+    "pl": "Na 8. poziomie twoja podstawowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp i otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i zdolnościom z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu."
+  },
+  "3f86bc3f-7759-4755-b700-70e6866581b9": {
+    "src": "5c8417a85927",
+    "pl": "Na 1. poziomie wrogowie w promieniu 10 stóp od ciebie otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. Kumuluje się ona z efektem {g|Encyclopedia:Feat}atutu{/g} Zakłócanie."
   },
   "3f884724-73a4-42a3-a0c1-5f424f1a3fdc": {
     "src": "d91676d35b23",
@@ -959,6 +1319,10 @@
     "src": "39d90793f2d8",
     "pl": "Na 3. poziomie metamorf zyskuje 25% szans na zanegowanie {g|Encyclopedia:Critical}trafień krytycznych{/g} i {g|Encyclopedia:Damage}obrażeń{/g} z precyzji, podobnie jak dzięki odkryciu Ochrona organów. Szansa ta rośnie do 50% na 6. poziomie i do 75% na 18. poziomie."
   },
+  "4233a831-6cec-44c8-a645-c47b55ec3fbb": {
+    "src": "dd7a7ac1b0a4",
+    "pl": "Na 16. poziomie raz dziennie, wpadając w krwawy szał, możesz przybrać postać żywiołu, jak {g|SpellsElementalBodyIV}ciało żywiołu IV{/g}."
+  },
   "42a95c86-ed08-4fff-bc42-c60849e9042a": {
     "src": "167751cccc11",
     "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 15 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
@@ -966,6 +1330,10 @@
   "42d87e5c-1da7-4cb1-8e8b-468c9dd3a252": {
     "src": "fba43670a839",
     "pl": "Po {g|Encyclopedia:Rest}odpoczynku{/g} arkanista wybiera ograniczoną liczbę {g|Encyclopedia:Spell}czarów{/g} na dany dzień. Wybrane czary może rzucać w dowolnych połączeniach: ten sam wiele razy lub różne po jednym razie."
+  },
+  "42d9235c-d790-4f18-b5bb-778b386258ac": {
+    "src": "6fd7213b7e6d",
+    "pl": "Zyskujesz biegłość w każdej {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g}."
   },
   "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
     "src": "a8c0f062feb6",
@@ -979,6 +1347,10 @@
     "src": "ee56c1cd3c06",
     "pl": "Wiedza barda"
   },
+  "44644ce9-7e41-46a1-8131-317df25df011": {
+    "src": "5af6b35b2afe",
+    "pl": "Na 1. poziomie zyskujesz atak ugryzieniem, który zadaje {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Damage}obrażeń{/g} (1k6 w przypadku {g|Encyclopedia:Size}małych{/g} stworzeń). Może też nałożyć truciznę, która przez 4 rundy zadaje 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g} na {g|Encyclopedia:Combat_Round}rundę{/g}. {g|Encyclopedia:DC}ST{/g} to 10 + połowa twojego poziomu furiata krwi + modyfikator Kondycji. Na 8. poziomie obrażenia rosną do 1k2 obrażeń Kondycji, a czas działania do 5 rund. Na 16. poziomie obrażenia rosną do 1k4 obrażeń Kondycji, a czas działania do 6 rund. Do wyleczenia potrzeba wtedy 2 udanych {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}."
+  },
   "446c5125-809e-4652-8084-7f44d4b5ab9f": {
     "src": "2e0ca7ea8d0b",
     "pl": "Wielki mutagen"
@@ -987,9 +1359,17 @@
     "src": "2eb070fe1088",
     "pl": "Niezrównane zmysły"
   },
+  "4490f863-cf56-4caf-984d-8d76fe6dc0c2": {
+    "src": "369e4b42a6ae",
+    "pl": "Ciało żywiołu: ziemia"
+  },
   "44e65c8b-4c95-4b36-b3d2-631991bf351e": {
     "src": "f88556c2f21c",
     "pl": "Na 3. poziomie barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko pułapkom i premię +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} pułapek. Premie te rosną o 1 co 3 następne poziomy (maksymalnie do +6 na 18. poziomie)."
+  },
+  "44f98602-ae31-4ec5-8d3f-a7f0c5b126dd": {
+    "src": "a44df2a4a1d2",
+    "pl": "Odporności demona"
   },
   "4552773a-63ca-411e-ae96-4d888a9045f8": {
     "src": "5866644f023e",
@@ -1031,6 +1411,10 @@
     "src": "e04ef7473ae5",
     "pl": "Na 4. poziomie magiczny wynalazca zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
   },
+  "465b6c66-4d10-4eee-9557-fff851a542fe": {
+    "src": "beb84f889e08",
+    "pl": "Wężowa postać"
+  },
   "46955b32-ac10-4f02-9fe7-bd13443276c8": {
     "src": "94dd83501e20",
     "pl": "Bomba mocy"
@@ -1046,6 +1430,10 @@
   "478ade58-bca8-425c-9ba1-0c482ed71b3f": {
     "src": "300f354796bc",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Zręczności."
+  },
+  "478b3ebb-7c53-4fe2-b917-5b40f9b6e2a6": {
+    "src": "0fadf26dd951",
+    "pl": "Dodatkowy czar: promień osłabienia"
   },
   "47af5e41-7d49-41db-bcbf-cfba99296a45": {
     "src": "b80bb94219b7",
@@ -1067,6 +1455,10 @@
     "src": "6995561db4c3",
     "pl": "Biegłości zabójcy"
   },
+  "4845b599-5480-44b8-8c2c-84c11c09b44a": {
+    "src": "b3692a834b75",
+    "pl": "Wewnętrzne źródło mocy pozwala furiatowi krwi wpadać w krwawy szał.\nNa 1. poziomie może to robić dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 4 + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Każdy poziom powyżej 1. zapewnia 2 dodatkowe rundy krwawego szału dziennie. Tymczasowe wzrosty Kondycji (na przykład z krwawego szału lub {g|Encyclopedia:Spell}czarów{/g} takich jak {g|SpellsBearsEndurance}wytrzymałość niedźwiedzia{/g}) nie zwiększają łącznej liczby rund. Dzienna liczba rund odnawia się po 8 godzinach {g|Encyclopedia:Rest}odpoczynku{/g}, które nie muszą następować po sobie.\nPodczas krwawego szału furiat krwi otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}. Gdy otrzymuje obrażenia, traci je w pierwszej kolejności. Znikają one po zakończeniu krwawego szału i nie odnawiają się, jeśli wpadnie w niego ponownie w ciągu 1 minuty.\nJeśli furiat krwi straci {g|Encyclopedia:Injury_Death}przytomność{/g}, krwawy szał natychmiast się kończy, co naraża go na śmierć.\nKrwawy szał liczy się jako właściwość klasowa barbarzyńcy Szał na potrzeby wymagań i zdolności {g|Encyclopedia:Feat}atutów{/g}, zdolności magicznych przedmiotów i efektów czarów."
+  },
   "486d64db-af27-4c1d-a174-9472e3604750": {
     "src": "13a5f9af77d4",
     "pl": "Na 20. poziomie mistyczne źródło może raz dziennie w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} odnowić swoje siły. Pozwala mu to przygotować nowe {g|Encyclopedia:Spell}czary{/g} i odzyskać liczbę punktów rezerwuaru magii równą 1/2 swojego poziomu."
@@ -1079,9 +1471,21 @@
     "src": "3256e9fcaed4",
     "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} barbarzyńcy przeciwko {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} {g|Encyclopedia:Alignment}zło{/g}. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom złych stworzeń."
   },
+  "499ad791-a058-46b5-be98-6f8d87931d8b": {
+    "src": "d3baf8f32245",
+    "pl": "Dodatkowy czar: odporność na energię"
+  },
   "499b593d-6aa6-4c50-92a2-66d3370f815c": {
     "src": "3e466a60dbb7",
     "pl": "Uderza!"
+  },
+  "49ad1879-a840-479a-bc60-fa97fda065a5": {
+    "src": "971f69c67ab7",
+    "pl": "Mroczne skrzydła"
+  },
+  "49b83909-9946-48bf-9b85-19a49eee4173": {
+    "src": "733fd348d8ab",
+    "pl": "Na 20. poziomie zyskujesz niewrażliwość na trucizny. Ponadto nigdy nie jesteś w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g} i nie prowokujesz {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Zdolność działa stale, nawet poza krwawym szałem."
   },
   "49b9fd0f-86fc-42a9-8cfa-7b65724e0c6c": {
     "src": "4347551a2eab",
@@ -1123,6 +1527,14 @@
     "src": "e9176910c050",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "4b29a6dd-4e4b-48db-b201-44a859e55922": {
+    "src": "0e5a95bba430",
+    "pl": "Dodatkowy czar: tarcza"
+  },
+  "4b2e2791-9215-4621-9b78-2e4747b95234": {
+    "src": "cd35a592f1ac",
+    "pl": "Na 8. poziomie, wpadając w krwawy szał, możesz nałożyć na siebie efekt czaru {g|SpellsDisplacement}przemieszczenie{/g} lub {g|SpellsHaste}przyspieszenie{/g}. Jest to dodatek do Magicznego krwawego szału i poza tym działa tak samo."
+  },
   "4b338f35-aa44-4bfc-9cde-66e31d3439aa": {
     "src": "70b69ac8ac30",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby ochronić się przed {g|Encyclopedia:Energy_Damage}obrażeniami od energii{/g}. Wybiera jeden rodzaj energii i zyskuje na niego odporność 10 na 1 minutę na poziom arkanisty. Ochrona rośnie o 5 co 5 poziomów arkanisty (maksymalnie do 30 na 20. poziomie)."
@@ -1134,6 +1546,10 @@
   "4b422936-de53-4d72-b1c7-fb78133b2772": {
     "src": "533c661e6f91",
     "pl": "Niepiśmienny arkanista"
+  },
+  "4baf3113-9cca-4f81-a316-e5fb7a44be7d": {
+    "src": "7e5646dbe418",
+    "pl": "Furiat mieszanej krwi"
   },
   "4be1f840-9442-4df6-9465-ea9f1543817b": {
     "src": "aed7ed22fc39",
@@ -1163,6 +1579,10 @@
     "src": "5257bcb7f2b1",
     "pl": "Szybkie stopy"
   },
+  "4cf1947d-5145-44d2-83b8-fbf5e8ce75cb": {
+    "src": "ece3ece72433",
+    "pl": "Rozmyty ruch"
+  },
   "4d044a3d-f6fe-464d-9440-9f096d432c07": {
     "src": "c996e2a985d0",
     "pl": "Na 14. poziomie dzięki Inspirowaniu zaciekłości wszystkie {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} objętych nim sojuszników liczą się jako wykonane adamantytem."
@@ -1171,9 +1591,21 @@
     "src": "d87471f4819e",
     "pl": "Wykrywa magiczne aury działających {g|Encyclopedia:Spell}czarów{/g} i artefaktów (także tych, które działały niedawno). Może określić {g|Encyclopedia:Magic_School}szkołę magii{/g}, do której należy czar. Używane w dialogach."
   },
+  "4d6224a8-8cb8-4649-a8c2-89df7e99bea8": {
+    "src": "3e5f12157fce",
+    "pl": "Na 4. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 5 na kwas i zimno. Na 12. poziomie odporności te rosną do 10."
+  },
+  "4d98d296-039c-449b-9c28-b9b211e10d10": {
+    "src": "e1ac52ec7d0e",
+    "pl": "Inni z twojego rodu mogą być potężnymi czarodziejami i zaklinaczami, ale mistyczna natura płynącej w tobie krwi czyni z ciebie postrach łamiący {g|Encyclopedia:Spell}czary{/g}.\nPodczas krwawego szału moc wtajemniczeń zmienia cię w niepowstrzymaną siłę, która powali nawet najostrożniejszego czarodzieja.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Refleks bojowy, Zakłócanie, Ulepszona inicjatywa, Żelazna wola, Potężny atak, Rzucanie czarów w walce, Magiczny cios.\nDodatkowe czary: {g|SpellsMagicMissile}magiczny pocisk{/g} (7. poziom), {g|SpellsInvisibility}niewidzialność{/g} (10. poziom), {g|SpellsLightningBolt}błyskawica{/g} (13. poziom), {g|SpellsDimensionDoor}drzwi przez wymiary{/g} (16. poziom)."
+  },
   "4db45cee-82d8-4e1b-be74-3b75807e76c2": {
     "src": "ae14f51c6bde",
     "pl": "Na 5. poziomie zabójca może używać {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Stealth}Skradanie się{/g} nawet wtedy, gdy jest obserwowany. Potrafi zniknąć z oczu na otwartej przestrzeni, choć nie ma się za czym schować."
+  },
+  "4defac02-bcf2-4083-9e12-677f4b432702": {
+    "src": "7de8d5d8a54a",
+    "pl": "Na dzikich ziemiach wierzchowiec daje przewagę zarówno w codziennym życiu, jak i w zadawaniu śmierci. W wielu plemionach barbarzyńców o pozycji wojownika decyduje jego kunszt i zaciekłość w walce konnej. Inne plemiona oceniają ją na grzbiecie straszliwych wierzchowców, których używają. Niektórzy furiaci krwi nie tylko opanowali sztukę walki wierzchem, ale też nauczyli się kierować magiczną energię wprost w swojego wierzchowca."
   },
   "4df0cbe9-5e9b-4fd2-ae25-680b3d2c148b": {
     "src": "7e33cc0a442c",
@@ -1191,6 +1623,10 @@
     "src": "8903dbef029c",
     "pl": "Na 4. poziomie magiczny zwodziciel zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
   },
+  "4ebb78ac-d61e-440f-8ddd-1bd59abca6de": {
+    "src": "f4aae5702386",
+    "pl": "Jedność z naturą"
+  },
   "4f465e91-a18e-49d3-9a18-cd53ecb33f30": {
     "src": "7a3974e30490",
     "pl": "Totem daemona"
@@ -1199,6 +1635,14 @@
     "src": "8ee80dda3f9a",
     "pl": "1k4 rundy"
   },
+  "4f72da26-b89d-4b88-a6c3-fa0733df9758": {
+    "src": "ff92cb999693",
+    "pl": "Na 6. poziomie magia zielonego furiata odkrywa przed nim tajniki przywoływania sojuszników natury. Do znanych {g|Encyclopedia:Spell}czarów{/g} furiata krwi 1. poziomu dodaje {g|SpellsSummonNaturesAllyI}przywołanie sojusznika natury I{/g} jako dodatkowy czar. Na 7. poziomie dodaje {g|SpellsSummonNaturesAllyII}przywołanie sojusznika natury II{/g} jako dodatkowy czar 2. poziomu, na 10. poziomie {g|SpellsSummonNaturesAllyIII}przywołanie sojusznika natury III{/g} jako dodatkowy czar 3. poziomu, a na 13. poziomie {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} jako dodatkowy czar 4. poziomu."
+  },
+  "4f750936-e568-4f40-b0e7-76440c4ff5c7": {
+    "src": "fb7665643ccc",
+    "pl": "Zionięcie brązowego smoka"
+  },
   "4f91d493-9c73-4d31-8266-b3aa3c78a26b": {
     "src": "c9023095f858",
     "pl": "Przemieniający o brązowym futrze"
@@ -1206,6 +1650,10 @@
   "4fa2e4ce-5a0c-4f58-b0ce-81ff5db5226d": {
     "src": "3c9f54345023",
     "pl": "Bard dodaje połowę {g|Encyclopedia:Class_Level}poziomu klasowego{/g} (minimum 1) do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo i może je wykonywać bez wyszkolenia."
+  },
+  "4fb20c1e-a757-405d-836a-6e718f956d67": {
+    "src": "c4ce88e4f46e",
+    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na {g|Encyclopedia:Energy_Damage}obrażenia od energii negatywnej{/g} i wszystkie {g|Encyclopedia:Spell}czary{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} klątwy. Ilekroć potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią do walki wręcz, możesz natychmiast użyć przeciwko celowi {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} {g|SpellsBestowCurse}rzucenie klątwy{/g} z losowym efektem klątwy."
   },
   "5005ee77-50d1-48c6-9cf5-186b6cfbe12f": {
     "src": "23ada5dddf3b",
@@ -1239,9 +1687,17 @@
     "src": "5bc4df8efafc",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "523ca413-bb6e-40eb-bb07-b981c4942ff8": {
+    "src": "01ea967dda67",
+    "pl": "Twój zwierzęcy towarzysz zyskuje biegłość w średnim ladrowaniu."
+  },
   "5282a3ec-7bff-423c-a650-69c0e1818866": {
     "src": "33faae47ffde",
     "pl": "Żywe tornado"
+  },
+  "5292882e-ac98-4157-9da9-33c019d6ae82": {
+    "src": "39571fba6c34",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Refleks bojowy, Zakłócanie, Ulepszona inicjatywa, Żelazna wola, Potężny atak, Rzucanie czarów w walce, Magiczny cios."
   },
   "52b7d533-13b0-4d00-85f1-1a5710705cc2": {
     "src": "59463d63501e",
@@ -1258,6 +1714,10 @@
   "538ecf3e-224a-4390-8cac-12f0e51f2b18": {
     "src": "1db5cfe44a11",
     "pl": "Od 3. poziomu bard może swoim występem pomagać sojusznikom w wykonywaniu zadań. Muszą być w promieniu 30 stóp oraz widzieć i słyszeć barda. Dopóki słyszą jego występ, otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Rośnie ona o 1 co cztery poziomy barda powyżej 3. (+3 na 7., +4 na 11., +5 na 15. i +6 na 19. poziomie)."
+  },
+  "54087e0a-c9be-4284-abee-7db7f9df39b3": {
+    "src": "89c2bcaa90b5",
+    "pl": "Zionięcie białego smoka"
   },
   "54644f1f-eff3-43ab-af28-0b7cd6e249d3": {
     "src": "5d6cba183951",
@@ -1283,6 +1743,10 @@
     "src": "1a282e1af96c",
     "pl": "Na 1. poziomie wściekłemu psu zaczyna służyć zwierzęcy towarzysz. Poziom barbarzyńcy liczy się przy tym jako poziom druida."
   },
+  "5536aa5b-19be-476c-8185-37ace09792af": {
+    "src": "c2a26bb2ef65",
+    "pl": "Wiedźmiemu pomiotowi wyrastają pazury, które liczą się jako {g|Encyclopedia:NaturalAttack}broń naturalna{/g}. Są to {g|Encyclopedia:Attack}ataki{/g} główne, a każdy zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k3 w przypadku {g|Encyclopedia:Size}małego{/g} stworzenia). Na 2. poziomie pazury liczą się jako broń magiczna przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Na 5. poziomie obrażenia rosną do 1k6 (1k4 w przypadku małego stworzenia). Na 9. poziomie ataki pazurami zyskują zdolność rozdarcie. Na 13. poziomie pazury zagrażają {g|Encyclopedia:Critical}trafieniem krytycznym{/g} przy naturalnym wyniku 19–20. Na 17. poziomie obrażenia rosną do 1k8 (1k6 w przypadku małego stworzenia), a udane ataki pazurami osłabiają wrogów.\nOsłabienie: ilekroć wiedźmi pomiot trafi wroga pazurami, ofiara otrzymuje 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}, chyba że wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + połowa poziomu wiedźmiego pomiotu + jego modyfikator {g|Encyclopedia:Constitution}Kondycji{/g})."
+  },
   "55f91f86-24d7-4877-913e-9f4c05b2a255": {
     "src": "066bc8cf0ad2",
     "pl": "Gniew Bezbarwnego Władcy"
@@ -1299,6 +1763,10 @@
     "src": "ecaea4f31c98",
     "pl": "Mdlące ciało"
   },
+  "56afd469-553a-41c3-b1f3-971a6a96e3ae": {
+    "src": "914137dbc435",
+    "pl": "Na 7. poziomie stalowokrwisty może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} poświęcić miejsce na {g|Encyclopedia:Spell}czar{/g} furiata krwi, aby otrzymać {g|Encyclopedia:Bonus}premię{/g} z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} równą poziomowi poświęconego czaru. Premia trwa do końca jego następnej tury."
+  },
   "56d061b7-5aa0-46f7-b43a-239d899fb2d9": {
     "src": "722cd8a2d5fd",
     "pl": "Od 14. poziomu barbarzyńca otrzymuje podczas szału {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} przy {g|Encyclopedia:Spell_Resistance}opieraniu się czarom zauroczenia{/g}. Kumuluje się ona ze wszystkimi innymi modyfikatorami, także z premią z morale do rzutów obronnych na Wolę zapewnianą przez szał."
@@ -1307,6 +1775,10 @@
     "src": "8e5e9b4e90f9",
     "pl": "Instynktowny wojownik dodaje {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Wisdom}Roztropności{/g} (jeśli ją ma) do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}."
   },
+  "57269daf-b027-4c3e-a167-550acc7a0ab9": {
+    "src": "0f7219730ac9",
+    "pl": "Na 7., 10., 13. i 16. poziomie furiat krwi uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g} związanego z rodowodem."
+  },
   "575e29ee-098a-4709-a308-88906f5b6c6f": {
     "src": "955eecac1e27",
     "pl": "Postać otrzymuje dodatkowe {g|Encyclopedia:HP}punkty wytrzymałości{/g} na każdym poziomie zdobytym w ulubionej klasie."
@@ -1314,6 +1786,10 @@
   "577abad3-a110-4ea4-a97e-2d929226b17a": {
     "src": "673030dafa02",
     "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "581a3d93-b081-499f-a7f7-1a363b6f1615": {
+    "src": "bbb9a8367fef",
+    "pl": "Wężowy kieł"
   },
   "58641bb4-e50e-4350-9d34-d42b0ba5d593": {
     "src": "44f7cc8c68ad",
@@ -1335,6 +1811,10 @@
     "src": "5c82e5f1aeff",
     "pl": "Trwały mutagen"
   },
+  "59e928df-ac5c-44bf-ba52-8c5da7bc999d": {
+    "src": "d304cb54a02a",
+    "pl": "Niestrudzony krwawy szał"
+  },
   "59ee4c5b-dceb-4070-a1b2-21a26b56e133": {
     "src": "a04233a73fa0",
     "pl": "Płynna lawa"
@@ -1343,9 +1823,17 @@
     "src": "0033db75d952",
     "pl": "Podczas szału barbarzyńca może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} odsłonić się na {g|Encyclopedia:Attack}ataki{/g} i szykować niszczycielskie kontrataki. Do początku jego następnej tury wrogowie otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko niemu, ale każdy ich atak przeciwko barbarzyńcy prowokuje jego {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
   },
+  "5a18271c-e256-4e66-aa17-77e7ed84f855": {
+    "src": "d09c99fa5133",
+    "pl": "Na 8. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na zimno i energię negatywną."
+  },
   "5a37bbdd-720f-4874-ba24-144e1cea4b5a": {
     "src": "2c8a343683ea",
     "pl": "Ilekroć alchemik wypije mutagen, zyskuje dwa ataki pazurami i ugryzienie. To ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} alchemika. Pazury zadają {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4, jeśli alchemik jest mały), a ugryzienie 1k8 (1k6, jeśli jest mały). Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu."
+  },
+  "5a80639c-c8ad-4582-a1a0-a7983624f965": {
+    "src": "8391fb3096c0",
+    "pl": "Uderzenia żywiołu: ziemia"
   },
   "5a80f6aa-fa8e-44cf-bb62-f4871ccd40a6": {
     "src": "6e2836c1c6bf",
@@ -1363,6 +1851,10 @@
     "src": "12b81042dd0e",
     "pl": "Od 14. poziomu bard może swoim występem budzić strach we wrogach. Wróg musi słyszeć występ i być w promieniu 30 stóp. Każdy wróg w zasięgu wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu barda + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}), który neguje efekt. Jeśli się powiedzie, stworzenie jest niewrażliwe na tę zdolność przez 24 godziny. Jeśli się nie powiedzie, cel jest {g|ConditionFrightened}przerażony{/g} i ucieka, dopóki słyszy występ barda."
   },
+  "5ac59bf6-9ec8-416a-83f6-601687546226": {
+    "src": "ff19b91d78cd",
+    "pl": "Wytrwałość wiedźmy"
+  },
   "5aec144a-c679-411c-8d0b-4757bb9ec9c5": {
     "src": "9c52319b6c5d",
     "pl": "Fascynacja"
@@ -1370,6 +1862,10 @@
   "5b132f34-c5f4-4fe2-99d4-2f19cc535389": {
     "src": "cb5d489214f9",
     "pl": "Używanie trucizn: Siła"
+  },
+  "5b6daa19-da6b-4a0f-b418-7771b77d3e9b": {
+    "src": "c4ca4c911b62",
+    "pl": "Smocze skrzydła"
   },
   "5b83bd6c-d954-4a23-ba8a-9cc86387f1ba": {
     "src": "4b421ab48d96",
@@ -1383,9 +1879,21 @@
     "src": "bd9af1fc9eef",
     "pl": "Źródło mocy"
   },
+  "5c13f9ef-ec53-4924-b89b-d26700bfe35e": {
+    "src": "9e48925e95ef",
+    "pl": "Odporność żywiołu"
+  },
+  "5c3e1140-3822-44df-9bb6-047b7f9c2d10": {
+    "src": "2139644475c7",
+    "pl": "Na 5. poziomie krwawemu jeźdźcowi zaczyna służyć dziki wierzchowiec. Działa to jak zwierzęcy towarzysz druida, a efektywny poziom druida jest równy poziomowi furiata krwi – 4. Towarzysz musi się nadawać na wierzchowca, którego jeździec może dosiadać. Podczas krwawego szału jeźdźca wierzchowiec otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
+  },
   "5c43b16f-f405-4f89-b081-569c711b15a6": {
     "src": "957e784baf5c",
     "pl": "Taktyka stada"
+  },
+  "5c6e72d5-25a8-4606-a171-f296f59db632": {
+    "src": "e20fda0a80fb",
+    "pl": "Biegłość w broni prostej"
   },
   "5c7164b3-cf0f-4b8e-a216-ea2220e12c3c": {
     "src": "57b3acab8dbf",
@@ -1415,6 +1923,10 @@
     "src": "993f5ebafebe",
     "pl": "Pożarte ciało: smok (kwas)"
   },
+  "5f2b25ac-ece2-44b1-8323-9044fefd8e6a": {
+    "src": "8d887a764545",
+    "pl": "Smok: złoty"
+  },
   "5f2ba000-ad0d-4ee1-b744-1c931c1f0f1b": {
     "src": "d93be6d8ce5b",
     "pl": "Improwizowany atak z zaskoczenia"
@@ -1423,9 +1935,17 @@
     "src": "e821cd5651ed",
     "pl": "Możesz przyjąć {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}, aby otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 z uniku do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Jeśli masz co najmniej 3 rangi w {g|Encyclopedia:Mobility}Mobilności{/g}, podczas walki defensywnej otrzymujesz zamiast tego premię +3 z uniku do KP."
   },
+  "5f3b188a-aeec-485f-b59d-29ae953ed7d8": {
+    "src": "9454d65c6f8f",
+    "pl": "Żywioł: ogień"
+  },
   "5f471b36-9b79-488c-b36e-7e31ab56347c": {
     "src": "fa3d17c42ded",
     "pl": "Akrobatyka (Mobilność)"
+  },
+  "5f4d8ab7-be65-4552-adc4-f81bc492d4ba": {
+    "src": "04e9672b156f",
+    "pl": "Przywołujący furiat"
   },
   "5f5fe0a6-4cdf-4e73-bcd9-cf0dd3657d54": {
     "src": "444fe4d72332",
@@ -1450,6 +1970,10 @@
   "610a829d-b56c-4c47-8aee-5f3c71e8d24d": {
     "src": "36832c131c17",
     "pl": "Gdy instynktowny wojownik nie nosi pancerza ani tarczy, dodaje premię z {g|Encyclopedia:Wisdom}Roztropności{/g} (jeśli ją ma) do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:CMD}OMB{/g}. Ponadto na 4. poziomie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do KP i OMB. Rośnie ona o 1 co cztery następne poziomy barbarzyńcy, maksymalnie do +5 na 20. poziomie."
+  },
+  "61b9faaa-6bd9-4192-a3bd-abaa7f2d19ee": {
+    "src": "7e970e1535a8",
+    "pl": "Furia istot baśniowych"
   },
   "62c356ed-f402-4063-99c0-c94eb9cd42cf": {
     "src": "9055fa1c7307",
@@ -1499,13 +2023,33 @@
     "src": "6ad56f926465",
     "pl": "Od 9. poziomu bard może swoim występem natchnąć wielkością wszystkich sojuszników w promieniu 30 stóp, co zwiększa ich zdolności bojowe. Natchnione stworzenie zyskuje 2 dodatkowe {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g} (k10), odpowiednią liczbę {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} (do tych kości dodaje się modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} celu, jeśli go ma), {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} i premię +1 z kompetencji do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}."
   },
+  "65ca5e3b-26f5-4e15-8d84-043169b8c8a6": {
+    "src": "21654fa33f57",
+    "pl": "{g|Encyclopedia:Speed}Szybkość{/g} furiata krwi na lądzie jest o 10 stóp większa niż typowa dla jego {g|Encyclopedia:Race}rasy{/g}. Działa to tylko wtedy, gdy nie nosi on pancerza lub ma lekki albo średni pancerz i nie dźwiga ciężkiego ładunku. Tę {g|Encyclopedia:Bonus}premię{/g} dolicza się przed zmianą szybkości z powodu pancerza lub obciążenia. Kumuluje się ona z innymi premiami do szybkości na lądzie."
+  },
   "65ec6ef1-65f3-40e5-adc3-83f7a62bb551": {
     "src": "b0561bf9c5d9",
     "pl": "Boskie rytuały pozwalają ci szybciej poruszać się po mapie świata."
   },
+  "6637bee8-6b42-4f83-be3f-180c2327ce04": {
+    "src": "00492968edc2",
+    "pl": "Uderzenia żywiołu: elektryczność"
+  },
   "66442cc1-9343-431c-924b-946a87f67f98": {
     "src": "4ea4c0baf704",
     "pl": "Niestabilny generator"
+  },
+  "66ad854c-a266-4ed6-8bf3-ba77ee267ca8": {
+    "src": "bdb0c57efa9b",
+    "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz wybrać jeden z tych {g|Encyclopedia:Spell}czarów{/g} i nałożyć na siebie jego efekt: {g|SpellsBeastShapeIV}kształt bestii IV{/g}, {g|SpellsDragonkindI}smocza postać I{/g} lub {g|SpellsTransformation}transformacja{/g}. Jest to dodatek do Magicznego krwawego szału i Potężniejszego magicznego krwawego szału i poza tym działa tak samo."
+  },
+  "66e07c96-0f8f-492a-b271-8fd5fb6aee7d": {
+    "src": "e31bfbe08ffa",
+    "pl": "Na 12. poziomie {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} z krwawego szału rośnie o 1, ale {g|Encyclopedia:Penalty}kara{/g} do {g|Encyclopedia:Armor_Class}KP{/g} wynosi –4 zamiast –2. Na 16. poziomie premia rośnie o 2, a na 20. o 3."
+  },
+  "67140daa-571b-4e72-be9e-a63303179c52": {
+    "src": "ec547d8c3722",
+    "pl": "Postać srebrnego smoka"
   },
   "6731d565-8829-4c4a-a9a8-4e5bf8aa2ab3": {
     "src": "bb871b6a9fae",
@@ -1519,6 +2063,10 @@
     "src": "ac6936a969dd",
     "pl": "Na 3. poziomie tancerz płomieni potrafi swoim występem odchylać płomienie od innych. Dopóki podtrzymuje występ, wszyscy sojusznicy w promieniu 30 stóp, którzy go słyszą lub widzą, mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 10. Rośnie ona do 20 na 6. poziomie i do 30 na 11. poziomie."
   },
+  "67d1c874-104a-464a-9b2f-5a1f2adc9c63": {
+    "src": "2ea7ba1b11bc",
+    "pl": "Linia kwasu o długości 60 stóp"
+  },
   "67d77539-f40a-4f55-8704-8c882bc55664": {
     "src": "9cfa2ef9b5a0",
     "pl": "W Zabójczej postawie mnożnik {g|Encyclopedia:Damage}obrażeń{/g} {g|Encyclopedia:Critical}trafienia krytycznego{/g} barbarzyńcy rośnie o 1 (×2 zmienia się w ×3, ×3 w ×4, a ×4 w ×5). Aby wybrać tę moc szału, musi mieć moce szału Zabójcza postawa i Śmiertelna celność oraz co najmniej 16. poziom."
@@ -1526,6 +2074,10 @@
   "67dcfa04-5696-48e0-a4e3-28ad6f486bf6": {
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "67eb89fa-e376-4586-9367-9aab8e83ffe3": {
+    "src": "3974790b6fa0",
+    "pl": "Krew życia"
   },
   "680164ae-1368-4364-8820-7d44c4debf93": {
     "src": "260dd5b96137",
@@ -1551,9 +2103,21 @@
     "src": "9bf048f2bcb1",
     "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +8 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} ({g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} lub {g|Encyclopedia:Constitution}Kondycji{/g}), premię alchemiczną +6 do drugiego atrybutu fizycznego i premię alchemiczną +4 do trzeciego. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "69193128-df7d-44f2-bc6f-df044cfe4db6": {
+    "src": "45b949627b65",
+    "pl": "Anielska ochrona"
+  },
   "697c90b1-cdc5-4b7e-88e4-0d4085c0773a": {
     "src": "dc3a17a2447e",
     "pl": "Nieustanny kontakt z dziwnymi chemikaliami poszerzył umysł alchemika. Jego {g|Encyclopedia:Intelligence}Inteligencja{/g} na stałe rośnie o 2 punkty."
+  },
+  "69960208-747b-4aec-991b-977224c5b83f": {
+    "src": "9f3f53a934d6",
+    "pl": "Zionięcie miedzianego smoka"
+  },
+  "69a9902b-dcbd-4704-b9bb-b1e4494105cb": {
+    "src": "e18a567be518",
+    "pl": "Krwawy jeździec"
   },
   "69b187f5-02de-463e-8a8d-4c27f8bca5e5": {
     "src": "7145cda50b0b",
@@ -1563,6 +2127,14 @@
     "src": "0e5748014ed2",
     "pl": "Ukierunkowany wybuch"
   },
+  "6a45789e-074f-4366-b990-1a87bb6f66c9": {
+    "src": "39fb0da18752",
+    "pl": "Dodatkowy czar: ochrona przed energią"
+  },
+  "6a47b27c-cf57-4799-8fa4-25e01d782e87": {
+    "src": "5203ca0fed5b",
+    "pl": "Ugryzienie; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 4 rund\nEfekt: 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}\nWyleczenie: 1 udany rzut\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od Kondycji."
+  },
   "6a575f01-7d19-4c71-810c-8fc2363d7ed5": {
     "src": "6c74583af8aa",
     "pl": "Wielki kognatogen: roztropność i inteligencja"
@@ -1571,9 +2143,21 @@
     "src": "f0a18999f4ae",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "6a803174-9d5c-4db7-bab6-fa7037bbbd24": {
+    "src": "6423e92f91f3",
+    "pl": "Dodatkowy czar: śnieżna kula"
+  },
+  "6aaf6949-0e86-4a8f-9fd8-b1564b750b60": {
+    "src": "15cc6f2a671d",
+    "pl": "Postać żywiołu: ogień"
+  },
   "6ac4e00c-0334-4afc-a60f-ad6d706aca7d": {
     "src": "5735334ba39c",
     "pl": "Potężniejszy totem daemona"
+  },
+  "6ae7dcd5-d7cc-442c-9d0d-8fa277ac8c25": {
+    "src": "a6d5ab0e7fa0",
+    "pl": "Demoniczne niewrażliwości"
   },
   "6ba78564-894e-48e7-92b4-93ce3941a788": {
     "src": "ac0cb0edb388",
@@ -1619,6 +2203,14 @@
     "src": "4271ef1b2a7a",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} za każde {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} bomby, {g|Encyclopedia:Saving_Throw}rzut obronny{/g} co rundę"
   },
+  "6d74bfee-32ef-4e9d-990c-29eadf3194b7": {
+    "src": "81349161e54d",
+    "pl": "Pożeranie czarów"
+  },
+  "6d915ef1-326a-41d4-a30b-65be66f2c6d1": {
+    "src": "6c1fe6dc3f15",
+    "pl": "Na 5. poziomie nawrócony czart otrzymuje podczas krwawego szału {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko {g|Encyclopedia:Alignment}złym{/g} stworzeniom. Premia rośnie o 1 co 5 poziomów."
+  },
   "6dd2dfc1-eca7-4ab3-9cb1-f15389c78dfe": {
     "src": "e7d44675262d",
     "pl": "Kwasowa bomba"
@@ -1655,9 +2247,21 @@
     "src": "65231ba0280a",
     "pl": "Wzbudzenie szału: wrogowie"
   },
+  "6f472f8a-de70-46bd-9f36-a4bd81e56f0a": {
+    "src": "c99bd10abd09",
+    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno, {g|ConditionParalyzed}paraliż{/g} i sen. {g|Encyclopedia:Damage_Reduction}RO{/g} z twojej zdolności Redukcja obrażeń rośnie do 8. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} nieumarłych. Zdolność działa stale, nawet poza krwawym szałem."
+  },
   "700baf7a-af90-4fe6-8b41-f1d2424f96a1": {
     "src": "a2eaca48392a",
     "pl": "Requiem banshee"
+  },
+  "7072b6c7-883e-406b-b1db-733f37e17fae": {
+    "src": "95c7d4e2829a",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rozpłatanie, Unik, Wielka wytrwałość, Ulepszona inicjatywa, Błyskawiczny refleks, Potężny atak, Skupienie na broni."
+  },
+  "7095a522-fc50-4020-8bb2-5e85d62a3dcb": {
+    "src": "ae110e4ad93f",
+    "pl": "Przeklinające pazury"
   },
   "70b0055a-8e8d-4c5c-bbf6-763fbbdee432": {
     "src": "b6bd584e9415",
@@ -1687,6 +2291,10 @@
     "src": "82b524e25e93",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, na przykład fiolką kwasu lub ogniem alchemicznym. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
   },
+  "724728d9-99da-46c7-930b-e1a487f1bf5b": {
+    "src": "0c0522d82b8f",
+    "pl": "Dodatkowy czar: ciało żywiołu I (woda)"
+  },
   "725933b6-b9ca-4ebb-82e6-a562b53ccc3f": {
     "src": "149338a09ee9",
     "pl": "Pożarte ciało: przybysz (chaotyczny)"
@@ -1694,6 +2302,10 @@
   "72c57b8c-fa91-4c0e-85ef-40dbe42a4987": {
     "src": "f6b61bb8797e",
     "pl": "Dzikie spojrzenie"
+  },
+  "72f23dbf-72d2-4897-89b2-0b9dedb0449a": {
+    "src": "6fc09c47c6e8",
+    "pl": "Szarża piekielnego ognia"
   },
   "7304d567-6995-4e09-9067-21e615ee54e0": {
     "src": "00e1a8bfecb2",
@@ -1707,6 +2319,10 @@
     "src": "35587e06323c",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "73ec12bf-1ded-4b44-b775-39ea03ee142d": {
+    "src": "55b49f7b1c6b",
+    "pl": "Zionięcie czarnego smoka"
+  },
   "7421e906-6850-460d-8ebf-80431906ffe2": {
     "src": "e805a68f4b4c",
     "pl": "Wielki mutagen: kondycja i zręczność"
@@ -1719,17 +2335,53 @@
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
   },
+  "746edc18-4f5a-4448-8e3a-fc6e6b53a270": {
+    "src": "f8a1b1cefe5d",
+    "pl": "Na 4. poziomie twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} liczą się tak, jakby miały zdolność specjalną broni Dotyk ducha."
+  },
+  "74a53899-2649-4739-b8da-094b58a41380": {
+    "src": "4815c93adbe6",
+    "pl": "Wiedźma"
+  },
   "74a723b9-58c3-4068-bc77-af225f9bdc62": {
     "src": "32d72b45e1c7",
     "pl": "Inspirowanie spokoju"
+  },
+  "74e086ad-57be-4e5f-8273-a5a41416a0f0": {
+    "src": "f83bdd4ad7d9",
+    "pl": "Ciało żywiołu: woda"
+  },
+  "75246d41-964d-46b9-84df-d74a7fe6cf01": {
+    "src": "39fb0da18752",
+    "pl": "Dodatkowy czar: ochrona przed energią"
   },
   "756390e0-a712-4956-8f69-763cc7293d6b": {
     "src": "7eef05f2db7f",
     "pl": "Władza nad śmiercią"
   },
+  "75acc2c0-4888-49c7-8715-82785b6cc843": {
+    "src": "19942ee026ae",
+    "pl": "Uderzenie piekielnego ognia"
+  },
+  "760fb9e5-1f2d-4c95-a019-7e695fd24e9a": {
+    "src": "2c97c9d6b42f",
+    "pl": "Na 8. poziomie trzy razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz spróbować {g|ConditionDaze}oszołomić{/g} przeciwnika w bliskim zasięgu hipnotycznym spojrzeniem. Cel wykonuje {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, aby oprzeć się efektowi ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu furiata krwi + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}). To efekt wzrokowy wpływający na umysł."
+  },
+  "769d4d94-65e6-4184-89c4-3a54183b957c": {
+    "src": "9d868169aea0",
+    "pl": "Stożek ognia o długości 30 stóp"
+  },
   "76c08a31-6047-4573-b167-2cf8b7a5b675": {
     "src": "f3dbc50d4551",
     "pl": "Gdy arkanista zużywa 1 punkt z rezerwuaru magii, aby zwiększyć {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} {g|Encyclopedia:Spell}czaru{/g}, poziom rośnie o 2 zamiast o 1. Gdy zużywa 1 punkt, aby zwiększyć {g|Encyclopedia:DC}ST{/g} czaru, rośnie on o 2 zamiast o 1."
+  },
+  "76cb1e0a-5958-4182-81cf-b23b68461b36": {
+    "src": "93006d6159aa",
+    "pl": "Magia wtajemniczeń"
+  },
+  "7731f512-dbdf-4291-8380-328187006cfc": {
+    "src": "d3baf8f32245",
+    "pl": "Dodatkowy czar: odporność na energię"
   },
   "7765f26a-a41e-40a6-be74-d156eb466570": {
     "src": "e23b4ad2f529",
@@ -1743,6 +2395,10 @@
     "src": "d301c609a7c2",
     "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
   },
+  "77f78ae3-0ad0-4693-ac9a-1e3cc737516c": {
+    "src": "db6c258c03be",
+    "pl": "Każdy furiat krwi pochodzi od kogoś z wrodzoną magią: smoków, istot baśniowych, diabłów i tym podobnych. Rodowód zapewnia mu {g|Encyclopedia:Spell}czary{/g}, {g|Encyclopedia:Feat}atuty{/g} i wyjątkowe zdolności do wyboru oraz pozwala wyspecjalizować się w określonym stylu walki."
+  },
   "7812ab27-ff2c-4473-b3bf-f44090384ff7": {
     "src": "e5f64011f76d",
     "pl": "Bomba rzucona przez alchemika nie wpływa na jego sojuszników."
@@ -1755,6 +2411,10 @@
     "src": "23dcd3b766f5",
     "pl": "Uwielbiasz eksperymenty i masz rękę do magicznych przedmiotów. Nosisz ze sobą ich imponującą kolekcję, aby zawsze mieć pod ręką narzędzia, którymi przechytrzysz los."
   },
+  "785d4932-69af-4cc9-8b2c-0aec69387f68": {
+    "src": "09fd7ea645cb",
+    "pl": "Zachowaj moc rodowodu"
+  },
   "78b38ebd-8c09-4213-91f7-509609766f9b": {
     "src": "a7f9cf60b93f",
     "pl": "Pusta iskra"
@@ -1766,6 +2426,10 @@
   "78f4c9c6-43c3-4092-ad90-152ab5fef648": {
     "src": "2a1da4a4b084",
     "pl": "Arkanista ma wrodzony zasób magicznej energii, z którego zasila sztuczki arkanisty i wzmacnia {g|Encyclopedia:Spell}czary{/g}. Rezerwuar magii może pomieścić najwyżej 3 + poziom arkanisty punktów. Każdego dnia podczas przygotowywania czarów napełnia się surową energią i zyskuje 3 + połowa poziomu arkanisty punktów. Punkty z poprzedniego dnia przepadają. Można je też odzyskiwać dzięki właściwości klasowej Pochłanianie czarów i niektórym sztuczkom arkanisty. Rezerwuar nigdy nie pomieści więcej punktów, niż wynosi podane maksimum, a nadwyżka przepada.\nPunkty z rezerwuaru zasilają wiele mocy arkanisty. Ponadto za każdym razem, gdy arkanista rzuca czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru, aby zwiększyć o 1 {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} lub {g|Encyclopedia:DC}ST{/g} tego czaru. Na jeden czar można w ten sposób zużyć najwyżej 1 punkt."
+  },
+  "7ab02f54-4a73-4809-9c99-d369d5d9fe73": {
+    "src": "597fc21236aa",
+    "pl": "Na 12. poziomie, gdy wpadasz w krwawy szał, z pleców wyrastają ci skórzaste skrzydła."
   },
   "7ac520a9-8f72-402a-a658-5603b8c6b997": {
     "src": "799d6296831d",
@@ -1787,6 +2451,10 @@
     "src": "263803e9eed8",
     "pl": "Kadzidlarz może od 1. poziomu tworzyć wokół siebie kadzidlaną mgłę na obszarze 15 stóp, aby zwiększyć zdolności bojowe sojuszników (i swoje). Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Zdolność aktywuje się w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} i trwa dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 3 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
   },
+  "7c518489-cdcf-4942-af5a-0079b072dc88": {
+    "src": "eb38d355044f",
+    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na elektryczność i trucizny. Zdolność działa stale, nawet poza krwawym szałem."
+  },
   "7c64b176-dcdd-4f6f-b96c-396f5393a32d": {
     "src": "5d8a1fccd8c4",
     "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od mocy{/g}. Bomby mocy zadają {g|Encyclopedia:Dice}1k4{/g} punktów obrażeń od mocy i dodatkowe 1k4 na każdym nieparzystym poziomie zamiast 1k6.\nStworzenie bezpośrednio trafione bombą mocy zostaje {g|ConditionProne}powalone{/g}, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}."
@@ -1794,6 +2462,14 @@
   "7c81d133-c3a9-42d0-8015-049f2833422e": {
     "src": "13a358853e22",
     "pl": "Każda ranga tej mocy zapewnia {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
+  },
+  "7c83b6ee-9996-4b5a-984b-15ae2744eb10": {
+    "src": "c46dd0ca2a7c",
+    "pl": "Nienawiść do zła"
+  },
+  "7c99481f-8f37-4282-b54a-0122b8f871df": {
+    "src": "313f2c0d4c87",
+    "pl": "Strażnik sabatu"
   },
   "7ca405ce-633b-4974-93ae-c668fbca63e2": {
     "src": "33e8a122cb26",
@@ -1843,6 +2519,14 @@
     "src": "917d13c818ad",
     "pl": "Wielki kognatogen: inteligencja i roztropność"
   },
+  "7e3a621c-04cb-4ea7-afe0-46cc7db6ae02": {
+    "src": "fa63c74869e2",
+    "pl": "Dodatkowy czar: niewidzialność"
+  },
+  "7e5189d2-c0bd-4e5c-9cf1-272fa9016c08": {
+    "src": "3f4a93fa1c1f",
+    "pl": "Postać czerwonego smoka"
+  },
   "7ea7c328-e425-47a0-963d-fcc15198e346": {
     "src": "d1d9ea654105",
     "pl": "Podstępne czary"
@@ -1855,9 +2539,17 @@
     "src": "96fc6eae5e1e",
     "pl": "Sojusznik w butelce VI"
   },
+  "7ecdb8c2-d99b-4042-bcff-99f7b26f455a": {
+    "src": "b930809fdab6",
+    "pl": "Dodatkowy czar: upiorny śmiech"
+  },
   "7f2fc8b0-52ab-4b2c-85db-151c6f777f29": {
     "src": "946044de2126",
     "pl": "Nieustraszony szał"
+  },
+  "7f53d6c3-96d1-4e64-a6ec-5708ba9372bc": {
+    "src": "7387da682d6a",
+    "pl": "Dodatkowy czar: palący promień"
   },
   "7f642989-8c60-4e4f-917a-d597faa113ad": {
     "src": "e5a23c558d27",
@@ -1875,6 +2567,10 @@
     "src": "a0861ec77dec",
     "pl": "Pancerny olbrzym otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i {g|Encyclopedia:CMD}OMB{/g} oraz do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} tratowania. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko atakom szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
   },
+  "804a0b88-cf12-4564-ba91-635b5eaec03f": {
+    "src": "dcd62b9ca461",
+    "pl": "Czarodziejskie pazury"
+  },
   "80605248-4b43-4f27-b9c0-52838f17e636": {
     "src": "159598784145",
     "pl": "Ta sztuczka działa jak Lanca błyskawic, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Wszystkie stworzenia obok celu otrzymują wtedy {g|Encyclopedia:Damage}obrażenia{/g} równe połowie wyrzuconych {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę. Rzut obronny celu nie ma wpływu na stworzenia obok niego. Aby wybrać tę sztuczkę, arkanista musi mieć Lancę błyskawic."
@@ -1890,6 +2586,14 @@
   "80e27b02-de37-4970-89a9-d7eaeda89059": {
     "src": "e709b06fe0f1",
     "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "81146a0d-ce09-411a-843f-707f731c46a6": {
+    "src": "8b5f627c68c4",
+    "pl": "Na 17. poziomie furiat krwi nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu krwawego szału."
+  },
+  "819c4210-94b9-4fa2-aebf-fa45964235c4": {
+    "src": "2dbc3d34b9ea",
+    "pl": "Jedną nogą w grobie"
   },
   "82073329-07db-481c-9fd0-f75a7ec85796": {
     "src": "ea901b5da0cb",
@@ -1907,13 +2611,33 @@
     "src": "cc42d2f46939",
     "pl": "Alchemiczne zamroczenie"
   },
+  "825c0a6f-ea3d-41af-b61f-6f961b07b7c1": {
+    "src": "014d5891977e",
+    "pl": "Na 12. poziomie, gdy wpadasz w krwawy szał, z pleców wyrastają ci skrzydła podobne do nietoperzych."
+  },
+  "82e14fd9-5df9-4817-af81-b02f2ae45361": {
+    "src": "4555a94832c0",
+    "pl": "Wyniesienie"
+  },
   "8343b94e-fbbf-44af-a79b-ba5680f826f9": {
     "src": "93e0178b20cb",
     "pl": "Na 6. poziomie grenadier może zdetonować bombę tak, aby rozprysnęła się w stożku o długości 30 stóp zamiast w promieniu. Stożek zaczyna się przy alchemiku i rozchodzi w wybranym kierunku. Każde stworzenie w stożku otrzymuje {g|Encyclopedia:Damage}obrażenia{/g} jak po bezpośrednim trafieniu bombą, ale udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + 1/2 poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}) zmniejsza je o połowę."
   },
+  "836e4ca4-f6b1-4fcd-a59b-31ae7fc8bbf0": {
+    "src": "88b820f8daa7",
+    "pl": "Na 5. poziomie wiedźmi pomiot może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zapewnić swoim pazurom {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia. Kumuluje się ona z istniejącymi premiami z usprawnienia (na przykład z czaru {g|SpellsMagicFang}magiczny kieł{/g} lub magicznych przedmiotów), łącznie maksymalnie do +5. Premia rośnie do +2 na 7. poziomie, +3 na 10. poziomie i +4 na 13. poziomie.\nOd 7. poziomu można poświęcić jeden punkt premii z Czarodziejskich pazurów, aby dodać pazurom jedną z tych właściwości broni: {g|EnhancementCorrosive}żrąca{/g}, {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g} lub {g|EnhancementVicious}okrutna{/g}.\nOd 10. poziomu można poświęcić dwa punkty premii, aby dodać jedną z tych właściwości: {g|EnhancementAnarchic}anarchiczna{/g}, {g|EnhancementCorrosiveBurst}żrący wybuch{/g}, {g|EnhancementFlamingBurst}płonący wybuch{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g}, {g|EnhancementShockingBurst}porażający wybuch{/g} lub {g|EnhancementUnholy}bluźniercza{/g}.\nOd 13. poziomu można poświęcić trzy punkty premii, aby dodać jedną z tych właściwości: {g|EnhancementNullifying}niwecząca{/g} lub {g|EnhancementSpeed}szybka{/g}.\nPrzed dodaniem specjalnych właściwości pazury muszą mieć co najmniej premię +1 z usprawnienia."
+  },
   "838ef192-9102-4611-b216-5f952b9b840a": {
     "src": "9ec3c041c16b",
     "pl": "Wybuchowe bomby"
+  },
+  "8392d8de-501b-4a42-a91d-5b87328a3b16": {
+    "src": "18dcd0c69b8f",
+    "pl": "Mieszany rodowód"
+  },
+  "84281d8a-1c1a-4200-a44d-476d7e791452": {
+    "src": "dc3fc58634c7",
+    "pl": "Postać żywiołu: powietrze"
   },
   "84851a5d-86ec-4ed8-8ee1-64e7c6ad75fa": {
     "src": "53e378e4d8d5",
@@ -1922,6 +2646,14 @@
   "84f97a67-901c-4472-b888-e2e4e43ccb63": {
     "src": "22b730277dc4",
     "pl": "Mistyczne źródło otrzymuje jedno dodatkowe miejsce na {g|Encyclopedia:Spell}czar{/g} na każdym poziomie czarów arkanisty, które potrafi rzucać. Liczba czarów, które może przygotować na każdym poziomie, maleje jednak o 1. Jeśli spadnie do 0, nadal otrzymuje miejsca na czary tego poziomu, których może używać do rzucania czarów z {g|Encyclopedia:Feat}atutami{/g} metamagicznymi."
+  },
+  "84ff1f65-e9f4-4475-81ce-9db34ae826bc": {
+    "src": "3e810efc00c3",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Unik, Ulepszona inicjatywa, Żelazna wola, Twardość, Skupienie na broni."
+  },
+  "8524155d-522c-40e9-8fff-8af5e70b4d1d": {
+    "src": "26b24b24c48b",
+    "pl": "Na 8. poziomie otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu."
   },
   "85259150-f18e-471e-9b2b-21e0f89757da": {
     "src": "00a38a878069",
@@ -1934,6 +2666,10 @@
   "85457254-0f98-489d-83b0-72ada3b5930e": {
     "src": "e0d65739ef4e",
     "pl": "Na 20. poziomie umysł zaklinacza spokoju całkowicie się zmienia. Staje się niewrażliwy na {g|ConditionConfusion}zdezorientowanie{/g} i efekty wpływające na umysł, a także liczy się jako przybysz."
+  },
+  "8551d13f-3e23-4055-9bdb-310c84980f57": {
+    "src": "06d85f301566",
+    "pl": "Na 4. poziomie zyskujesz odporność 5 na swój rodzaj energii i {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Na 8. poziomie {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię rośnie do 10, a premia z naturalnego pancerza do KP do +2. Na 16. poziomie premia z naturalnego pancerza rośnie do +4."
   },
   "8582477d-68e6-418a-b9c2-4849a07ca4a9": {
     "src": "7645d739b936",
@@ -1951,9 +2687,17 @@
     "src": "e36c423637cf",
     "pl": "Los sprzyja archeologowi. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} może wezwać jego przychylność, która zapewnia mu {g|Encyclopedia:Bonus}premię{/g} +1 ze szczęścia do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Zdolności może używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 4 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Każdy poziom powyżej 1. zapewnia 2 dodatkowe rundy dziennie. Podtrzymywanie premii to {g|Encyclopedia:Free_Action}akcja darmowa{/g}, ale premia natychmiast znika, jeśli archeolog zginie, zostanie {g|ConditionParalyzed}sparaliżowany{/g} lub {g|ConditionStunned}ogłuszony{/g}, straci {g|Encyclopedia:Injury_Death}przytomność{/g} albo z innego powodu nie może jej podtrzymać. Na potrzeby {g|Encyclopedia:Feat}atutów{/g}, zdolności i efektów, które wpływają na występ barda, Szczęście archeologa liczy się jako występ barda i tak samo nie można go podtrzymywać razem z innymi występami. Premia rośnie do +2 na 5. poziomie, +3 na 11. poziomie i +4 na 17. poziomie."
   },
+  "85e4ba7f-c0a3-4874-81bf-b667d19d0c6f": {
+    "src": "e7c73fabb32b",
+    "pl": "Żywioł: powietrze"
+  },
   "85f562b7-030b-4d19-a043-3dc54049acdb": {
     "src": "ceb1d2c6986d",
     "pl": "Na 3. poziomie pancerny olbrzym potrafi wykorzystać pancerz, aby unikać śmiertelnych ciosów. W ciężkim pancerzu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko {g|Encyclopedia:Dice}rzutom{/g} na potwierdzenie {g|Encyclopedia:Critical}trafienia krytycznego{/g}. Premia rośnie o 1 co 3 poziomy powyżej 3. (maksymalnie +6 na 18. poziomie)."
+  },
+  "8702dfea-af11-4d7c-9f06-8a194929142f": {
+    "src": "fef4daf1eb07",
+    "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz roztoczyć aurę ognia. Obejmuje ona obszar o promieniu 5 stóp wokół ciebie i zadaje ({g|Encyclopedia:Dice}2k6{/g} + twój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}) punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} stworzeniom, które kończą na nim turę."
   },
   "874c6379-efd5-4495-8308-28a2450bc8c2": {
     "src": "7eaf27912a87",
@@ -1967,6 +2711,10 @@
     "src": "1a4c581c8481",
     "pl": "Na 18. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIX}przywołanie sojusznika natury IX{/g} do księgi formuł jako ekstrakt 6. poziomu."
   },
+  "87a77323-a347-43f9-a37e-06eb156a6af5": {
+    "src": "4c69347813e7",
+    "pl": "Dodatkowy czar: bohaterstwo"
+  },
   "87f926dc-b824-4f9b-a1b7-36dc70aebaa6": {
     "src": "0b2b238022d9",
     "pl": "Arkaniści poznają sztuczki, które pozwalają im za punkty z rezerwuaru magii powielać proste {g|Encyclopedia:Spell}czary{/g} lub efekty {g|Encyclopedia:Feat}atutów{/g}."
@@ -1974,6 +2722,10 @@
   "87febf53-5044-465a-9abc-148844f80e5f": {
     "src": "722175538fc0",
     "pl": "Grenadierzy uczą się korzystać ze swoich talentów w wirze walki, nawet gdy nie są pod wpływem mutagenów. Poznają sposoby łączenia ataków bronią z alchemiczną magią i rezygnują z biegłości w truciznach, aby lepiej posługiwać się bombami lub łączyć alchemiczne przedmioty ze sztuką walki. Niezwykłym skutkiem ubocznym ich wprawy w szybkim używaniu bomb i alchemicznych przedmiotów jest to, że potrafią też szybko i bezpiecznie pić mikstury, eliksiry i mutageny, nie narażając się przy tym na niebezpieczeństwo."
+  },
+  "8849f6cf-e786-471c-a115-20a2edd02589": {
+    "src": "0f1c3f73bcdc",
+    "pl": "Dziki wierzchowiec"
   },
   "885eeafd-b263-439b-b060-e7a5010c8bdf": {
     "src": "ac37ff82c658",
@@ -1991,6 +2743,10 @@
     "src": "1df3854faa1e",
     "pl": "Niewrażliwy szaleniec"
   },
+  "890453ef-55cc-406e-9c09-5591cb131476": {
+    "src": "1908b83e7400",
+    "pl": "Wężowa trucizna"
+  },
   "89d5baf1-2268-4798-b16a-82c1638c4534": {
     "src": "8109cb345564",
     "pl": "Barbarzyńca może skupić swoją zaciekłość. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
@@ -1998,6 +2754,10 @@
   "89e97e72-985d-408a-a540-205931b5db88": {
     "src": "8ba1e4a13aff",
     "pl": "Ulepszona reanimacja"
+  },
+  "8a36c638-052b-4eac-af69-20b589b236ca": {
+    "src": "39fb0da18752",
+    "pl": "Dodatkowy czar: ochrona przed energią"
   },
   "8a405d8e-bc9b-4787-9b2c-00a7fa95fdfe": {
     "src": "d741b6f221b1",
@@ -2010,6 +2770,10 @@
   "8b18bd64-6b57-4fc2-bcbf-2c2334fee9dc": {
     "src": "c39a40f8fe63",
     "pl": "Razmirańska maska"
+  },
+  "8bc60892-f839-4b74-84f7-41a2f4258751": {
+    "src": "30ad4bc3d069",
+    "pl": "Na 12. poziomie podczas krwawego szału wyrastają ci pierzaste skrzydła."
   },
   "8c0fe875-1131-47f6-a18f-0f8d72874ece": {
     "src": "174de4f2f92a",
@@ -2063,6 +2827,14 @@
     "src": "10a597c219cd",
     "pl": "Barbarzyńca jest niewrażliwy na stany {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionFrightened}przerażenie{/g}. Aby wybrać tę moc szału, musi mieć co najmniej 12. poziom."
   },
+  "8d95b88c-d631-4674-8412-06a8f58561e0": {
+    "src": "7a6b8699d601",
+    "pl": "Linia ognia o długości 60 stóp"
+  },
+  "8dd852bb-eb7b-4a64-a45e-a9d9833e0ca3": {
+    "src": "127897effd81",
+    "pl": "Przerażające ciosy"
+  },
   "8dd9d65f-20c3-452a-a74d-5a7b0979b68c": {
     "src": "ed3e390d33f7",
     "pl": "Tłumienie odwagi"
@@ -2099,9 +2871,21 @@
     "src": "48367c93f8d7",
     "pl": "Tańcząca elektryczność"
   },
+  "8f76d282-cfa3-4a03-ae7d-64e96eb791c0": {
+    "src": "42ac2739c2a3",
+    "pl": "Podczas krwawego szału furiat krwi otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
   "8fb66ac5-95af-4745-bf10-96a4400f3b7f": {
     "src": "679588673d6b",
     "pl": "Od 17. poziomu instynktowny wojownik nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu szału."
+  },
+  "8fe56b90-7ca7-4ee4-9bf5-a8651cc6b286": {
+    "src": "d7362fd770fb",
+    "pl": "Niebiańskie odporności"
+  },
+  "8fec1570-7f9b-492f-9c4c-7c5ff0c897b9": {
+    "src": "4a1c7fad3a20",
+    "pl": "Na 2. poziomie stalowokrwisty porusza się szybciej w średnim i ciężkim pancerzu: o 5 stóp więcej niż zwykle, maksymalnie do swojej {g|Encyclopedia:Speed}szybkości{/g} bez obciążenia."
   },
   "8fefa1bd-cbb4-4032-abc7-d9db50185d21": {
     "src": "327876793f44",
@@ -2123,6 +2907,10 @@
     "src": "3567821f5748",
     "pl": "Mutagen: kondycja"
   },
+  "9123d2c2-f812-4968-9eac-f1a429d20e7f": {
+    "src": "8b40e7badd60",
+    "pl": "Dodatkowy czar: ostrze krzyżowca"
+  },
   "914ef46b-0df5-4f4b-85a5-3aba1691df9a": {
     "src": "562f4e65ad08",
     "pl": "Sława"
@@ -2143,9 +2931,21 @@
     "src": "d80870922b87",
     "pl": "Mistyczny potomek"
   },
+  "919c2d14-4be3-49f9-b1fe-9114fba17822": {
+    "src": "e8b5792aa1be",
+    "pl": "Na 11. poziomie wszystkie {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} nawróconego czarta liczą się jako {g|Encyclopedia:Alignment}dobre{/g}."
+  },
+  "91daa751-d099-4cee-b160-a1449426b5b6": {
+    "src": "297be1ead99d",
+    "pl": "Dodatkowy czar: żrący dotyk"
+  },
   "923428b6-1f10-43cf-8550-c422abc06f01": {
     "src": "89f2e9cbf55e",
     "pl": "Kadzidlana mgła: gęsta mgła"
+  },
+  "933cda2f-f6e9-4026-a9a2-42828051229e": {
+    "src": "82fcc01e3942",
+    "pl": "Wiedźmi pomiot"
   },
   "93409cb1-bfc0-426f-b795-2e1d772aa042": {
     "src": "824371454cf4",
@@ -2155,6 +2955,10 @@
     "src": "80b6e946a04c",
     "pl": "W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} pożeracz ciał może trysnąć krwią w linii o długości 60 stóp. Stworzenia na obszarze muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zadziała na nie czar {g|SpellsBalefulPolymorph}zgubna polimorfia{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi pożeracza ciał."
   },
+  "939c7f13-a452-4096-8c67-5800b10c6b1d": {
+    "src": "e8816f10894b",
+    "pl": "Na 16. poziomie wrogie zwierzęta i rośliny, które znajdą się w promieniu 15 stóp od ciebie, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa twojego poziomu furiata krwi + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}), bo inaczej będą zafascynowane. Zdolność działa nawet poza krwawym szałem."
+  },
   "93c96232-23c0-4a1a-8169-37f5a655062b": {
     "src": "ac0a79dd72ca",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby zapewnić sobie {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Odporność ta jest równa 6 + poziom arkanisty."
@@ -2162,6 +2966,10 @@
   "942dd8f4-87d7-4c90-bc0e-f4412cb1c788": {
     "src": "58596fb663d0",
     "pl": "Pożarte ciało: magiczna bestia"
+  },
+  "945134f6-ff3a-4419-aaba-cbd55f397b94": {
+    "src": "e684ed37feb1",
+    "pl": "Czarodziejskie pazury (usprawnienie +2)"
   },
   "947fb65a-2126-4813-ae5a-e6eb18d58a0e": {
     "src": "4e55908c714c",
@@ -2179,9 +2987,29 @@
     "src": "5bdf014ea30b",
     "pl": "Zwiększona redukcja obrażeń"
   },
+  "953f9292-4f8c-4d4d-86af-6f4db3a3374f": {
+    "src": "5a9f42fbc373",
+    "pl": "Żywioł: woda"
+  },
+  "956a1ff8-6d68-48e4-9ae2-d4c13035e0a3": {
+    "src": "aab7b32aa519",
+    "pl": "Na 20. poziomie przez twoje ciało przepływa moc żywiołu. Zyskujesz niewrażliwość na ataki z zaskoczenia, {g|Encyclopedia:Critical}trafienia krytyczne{/g} i {g|Encyclopedia:Damage}obrażenia{/g} od swojego rodzaju energii. Zdolność działa stale, nawet poza krwawym szałem."
+  },
   "956bf521-3bf0-4758-b937-b15e1627e17e": {
     "src": "5242384a44bf",
     "pl": "Choć nazwa pochodzi od dzikusów walczących u boku wściekłych psów, wściekłe psy biorą na towarzyszy broni najróżniejsze bestie."
+  },
+  "95d94527-ee9b-49da-ad85-93c282f73995": {
+    "src": "2c7771aacc39",
+    "pl": "Na 4. poziomie ignorujesz trudny teren. Poruszasz się po nim ze zwykłą {g|Encyclopedia:Speed}szybkością{/g} i nie przeszkadza ci on w szarży."
+  },
+  "960648cd-82f0-4b73-88c6-885b15bd9450": {
+    "src": "54f2644df773",
+    "pl": "Za sprawą niebiańskiego przodka lub boskiej interwencji krew aniołów napełnia twoje ciało świętą potęgą, która podczas krwawego szału zapewnia ci majestatyczne oblicze i anielskie moce.\nTwój rodowód daje ci różne odporności, a w krwawym szale zmienia twoją postać w coś anielskiego i strasznego zarazem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Unik, Ulepszona inicjatywa, Żelazna wola, Twardość, Skupienie na broni.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsBless}błogosławieństwo{/g} (7. poziom), {g|SpellsResistEnergy}odporność na energię{/g} (10. poziom), {g|SpellsHeroism}bohaterstwo{/g} (13. poziom), {g|SpellsCrusadersEdge}ostrze krzyżowca{/g} (16. poziom)."
+  },
+  "963e0d07-903f-48d2-a589-53cc049dc286": {
+    "src": "94d43b824b40",
+    "pl": "Droga odkupienia"
   },
   "96ec3b43-5c4c-4933-b815-d344fc484abd": {
     "src": "d3781ba24243",
@@ -2223,9 +3051,33 @@
     "src": "c5b908c8af17",
     "pl": "Na 10. poziomie Inspirowanie zaciekłości zapewnia wszystkim objętym nim sojusznikom efekt czaru {g|SpellsMagicFang}magiczny kieł{/g}. Ponadto wszystkie {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} liczą się jako wykonane srebrem i zimnym żelazem."
   },
+  "98bd2fc4-b314-4efa-b6ce-4d848b621fc8": {
+    "src": "1e1b2ccea039",
+    "pl": "Przyspieszony krwawy szał (przełączany)"
+  },
+  "98dfbbf2-c772-4c66-b4bb-983180ae328f": {
+    "src": "6698c3ba7ed7",
+    "pl": "Piekielna odporność"
+  },
+  "98f05e64-8ccd-4840-9528-ce0c265e996c": {
+    "src": "de51d49274c0",
+    "pl": "Prawdziwy magiczny krwawy szał"
+  },
+  "98fb104b-d089-48f5-9247-e0a9393c7134": {
+    "src": "e84ecb5a23c8",
+    "pl": "W dziedzictwie każdego furiata krwi kryje się źródło magii, które zasila jego krwawy szał, dodatkowe {g|Encyclopedia:Feat}atuty{/g} i dodatkowe {g|Encyclopedia:Spell}czary{/g}. Czasem jest nim dalekie pokrewieństwo z potężną istotą, a czasem niezwykłe zdarzenie z jej udziałem w przeszłości rodziny. Wpływ ten objawia się na wiele sposobów. Wybierając pierwszy poziom furiata krwi, trzeba wybrać jeden rodowód. Wyboru nie można później zmienić.\nFuriat krwi zyskuje moce rodowodu na 1. i 4. poziomie, a potem co 4 poziomy. Opisano je przy wybranym rodowodzie. Dla wszystkich czaropodobnych mocy rodowodu poziom furiata krwi liczy się jako {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}.\nNa 6. poziomie i co 3 następne furiat krwi otrzymuje jeden dodatkowy atut z listy właściwej rodowodowi. Musi spełniać jego wymagania. Na 7., 10., 13. i 16. poziomie uczy się dodatkowego czaru związanego z rodowodem.\nJeśli zyska poziomy w innej klasie zapewniającej rodowód, oba rodowody muszą być tego samego typu."
+  },
+  "991da82f-03bd-48e8-ac27-d0b6745748ef": {
+    "src": "959ebaa3325d",
+    "pl": "Wiedźmy często krzyżują się z innymi rasami, a dzieci, które wymkną się z ich szponów, mogą przekazać dziedzictwo późniejszym pokoleniom, zanim znów się ujawni. Silne humory wiedźmiej krwi lepiej pasują do zaciekłości furiata krwi niż do zwykłego rzucania czarów. Podczas krwawego szału ujawnia się w tobie fizyczna moc i magiczne spaczenie wiedźmy, od której pochodzisz.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Potężniejsza walka na ślepo, Podstępność, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsCorrosiveTouch}żrący dotyk{/g} (7. poziom), {g|SpellsBlindness}ślepota{/g} (10. poziom), {g|SpellsBestowCurse}rzucenie klątwy{/g} (13. poziom), {g|SpellsDominateMonster}zdominowanie potwora{/g} (16. poziom)."
+  },
   "9937c7e2-c0f9-4165-a583-eb6b353a0788": {
     "src": "73276ed3ebb7",
     "pl": "Podmuch dźwięku"
+  },
+  "999616bc-aa47-4b1c-966d-40b20ba67b0f": {
+    "src": "854638056d48",
+    "pl": "Na 12. poziomie raz na krwawy szał w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz napełnić {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} strachem. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} trafione nimi stworzenia są {g|ConditionShaken}wstrząśnięte{/g}. Stworzenia już wstrząśnięte są {g|ConditionFrightened}przerażone{/g}. To efekt strachu wpływający na umysł."
   },
   "9a1922af-c372-45e3-8866-1a92dfd7b945": {
     "src": "4f4e9dd0d7bf",
@@ -2235,9 +3087,21 @@
     "src": "772cdae6f3c2",
     "pl": "Potężna sztuczka"
   },
+  "9a64746d-1beb-4510-a533-9036c8136b74": {
+    "src": "c8e7bbd73034",
+    "pl": "Na 20. poziomie, gdy wpadasz w krwawy szał, wszystkie twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} zyskują zaklęcie {g|EnhancementBane}zguba{/g}. Nie kumuluje się ono z innymi rodzajami zguby."
+  },
+  "9a6ff969-6757-4708-98a7-eb7d17cd201e": {
+    "src": "204531936249",
+    "pl": "Na 20. poziomie przenika cię moc niebios. Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na kwas, zimno i petryfikację, a także {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na elektryczność i ogień oraz rasową {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Zdolność działa stale, nawet poza krwawym szałem."
+  },
   "9a92adc6-85db-4b1b-9117-43a4c7db8fba": {
     "src": "e94da060cc2a",
     "pl": "Potężniejszy totem czarta"
+  },
+  "9acb16c9-5d25-455c-b72a-4a1f3a38a6fa": {
+    "src": "49fe0e8c7bf1",
+    "pl": "Na 16. poziomie otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i premię +4 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom {g|Encyclopedia:Alignment}złych{/g} stworzeń."
   },
   "9af39fb6-c529-4323-91b0-434d142f6aa2": {
     "src": "485870572c51",
@@ -2259,9 +3123,17 @@
     "src": "b02bdcef1fac",
     "pl": "Śmiertelny atak: paraliż"
   },
+  "9be0103e-7b30-4dc6-b9cd-8768e8df8238": {
+    "src": "7f55b46d8aa6",
+    "pl": "Dodatkowy czar: fałszywe życie"
+  },
   "9c133640-3f42-472c-9621-08ef0f90af12": {
     "src": "e8c9a8a2c78b",
     "pl": "Potężniejszy mutagen: kondycja i siła"
+  },
+  "9c1501ea-cb8b-4c08-a129-bb3982482c3b": {
+    "src": "162a51cb4159",
+    "pl": "Przemiana w wiedźmę"
   },
   "9c3dee9d-5577-43fa-8e96-ef1657d0d338": {
     "src": "0be142668a3e",
@@ -2303,6 +3175,10 @@
     "src": "987221bc4699",
     "pl": "Głód ciała"
   },
+  "9e92df33-49a3-455f-bbad-1c77868da2fe": {
+    "src": "963d53b6fb76",
+    "pl": "Uderzenia żywiołu: zimno"
+  },
   "9ebfaa16-eab5-42e3-9369-c58ad3f759e9": {
     "src": "0ebcc83493e4",
     "pl": "Mistyczny łotr"
@@ -2311,6 +3187,10 @@
     "src": "6ab4be651eef",
     "pl": "Twój następny {g|Encyclopedia:Spell}czar{/g} arkanisty będzie mieć wyższy {g|Encyclopedia:DC}ST{/g}."
   },
+  "9f187cac-b209-4a9a-bc15-d22450acf5d4": {
+    "src": "37b4a142c796",
+    "pl": "Postać białego smoka"
+  },
   "9f4085b7-40b7-49ee-8f9f-171aa457c8a1": {
     "src": "9edaaa0fdce6",
     "pl": "Masz wrodzony mistyczny dar i używasz go dla własnej korzyści. Śladem Razmira ogłaszasz się głupim i łatwowiernym tłumom żywym bogiem i rozsiewasz najróżniejsze plotki o swojej rzekomej boskości."
@@ -2318,6 +3198,10 @@
   "9f53738b-562e-4606-97e5-55764cfb0cbc": {
     "src": "7b8b8740ae7c",
     "pl": "Zabójstwo celu"
+  },
+  "9f568a2f-df51-45d5-8832-ad02b2fbe910": {
+    "src": "9ba0e842dbe0",
+    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień i trucizny oraz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na kwas i zimno. Zdolność działa stale, nawet poza krwawym szałem."
   },
   "9f66cb22-f3f6-4520-9520-3d18a6256304": {
     "src": "1d59aa89e8bc",
@@ -2335,6 +3219,10 @@
     "src": "85ce2e4740e8",
     "pl": "Tarcza energii: zimno"
   },
+  "a0423235-6317-4a41-986c-3945c44c089a": {
+    "src": "707ab4621da2",
+    "pl": "Ciało żywiołu: ogień"
+  },
   "a04806c6-8729-4cba-9299-bb951a21e2db": {
     "src": "ab0c4c5b9a05",
     "pl": "Występ barda (akcja szybka)"
@@ -2346,6 +3234,10 @@
   "a089c80c-b309-498a-a6a7-58f2a2f8da8d": {
     "src": "08f3fa3c4c32",
     "pl": "Spokojna apoteoza"
+  },
+  "a090f7dc-9e5d-4817-87bc-393ec4bb5ef3": {
+    "src": "07ebbef55079",
+    "pl": "Czasem mieszana krew miota umysłem furiata sprzecznymi impulsami i czyni z niego niepowstrzymaną machinę wojenną."
   },
   "a0a29474-356e-4330-8e2c-889c49cb2a56": {
     "src": "d0a2820d8ee0",
@@ -2371,9 +3263,17 @@
     "src": "1025bbcb3669",
     "pl": "Bomba rzucona przez alchemika nie wpływa na sojuszników."
   },
+  "a1db8438-8047-4b9e-8b14-6a2fe8b65b1b": {
+    "src": "97f7b3f0ac6e",
+    "pl": "Postać niebieskiego smoka"
+  },
   "a1f87bac-b2b3-42ba-a487-978e20ed12f6": {
     "src": "1e73d71c3315",
     "pl": "Obeznanie"
+  },
+  "a23c94d2-b6e0-4aac-9a5b-db33ad4a4985": {
+    "src": "aa43cd1827b1",
+    "pl": "Dodatkowy czar: kamienna skóra"
   },
   "a25f5c00-bc5b-4da5-9b5c-4b0d73e00eec": {
     "src": "88370e6543be",
@@ -2411,9 +3311,33 @@
     "src": "0d4356d40ab4",
     "pl": "Wielki kognatogen: charyzma i roztropność"
   },
+  "a30c9618-e986-4f2f-9b77-6280cad10e72": {
+    "src": "52c524ebdde8",
+    "pl": "Przekonanie"
+  },
+  "a317b34f-88cb-4993-b9a7-ca614958999d": {
+    "src": "c492f2d80e28",
+    "pl": "Oszałamiające spojrzenie"
+  },
+  "a31a96b1-91ac-430f-a68a-85078c695b65": {
+    "src": "2385c4d8dd2c",
+    "pl": "Moc żywiołów"
+  },
+  "a3393ec7-cd70-41be-8f08-45d72fddaa7f": {
+    "src": "d5add6b2ac8b",
+    "pl": "Dodatkowy czar: kula ognia"
+  },
   "a3499b3b-6f0e-43a7-990c-d5dca4d4f7bd": {
     "src": "33d023443fe8",
     "pl": "Mutagen: siła"
+  },
+  "a3527f01-b1e8-441c-b84d-26514783a5ac": {
+    "src": "ae492b9bd5d3",
+    "pl": "Na 12. poziomie potrafisz zakłócać rzucanie czarów w swoim otoczeniu. Każdy wróg w promieniu 10 stóp od ciebie, aby rzucić {g|Encyclopedia:Spell}czar{/g}, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} o {g|Encyclopedia:DC}ST{/g} 15 + podwojony poziom czaru. Zdolność działa stale, nawet poza krwawym szałem."
+  },
+  "a372ae2b-a5ef-4850-98e6-8ffbf478cc81": {
+    "src": "d57f92b05e56",
+    "pl": "Kiedyś w historii twojej rodziny smok połączył się z twoim rodem. Dziś pradawna moc tego wspaniałego potwora zasila twój krwawy szał. Płynie przez ciebie smocza potęga, która ujawnia się na wiele sposobów.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Rozpłatanie, Wielka wytrwałość, Ulepszona inicjatywa, Potężny atak, Zastraszająca siła, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsShield}tarcza{/g} (7. poziom), {g|SpellsResistEnergy}odporność na energię{/g} (10. poziom), {g|SpellsHeroism}bohaterstwo{/g} (13. poziom), {g|SpellsFear}strach{/g} (16. poziom)."
   },
   "a3778670-524c-4991-9df9-ce4998cca574": {
     "src": "593bce4f1832",
@@ -2431,6 +3355,10 @@
     "src": "8b0123185caa",
     "pl": "Inspirowanie odwagi"
   },
+  "a3e24291-0468-4861-b680-31ad672bf323": {
+    "src": "a00d8d122038",
+    "pl": "Zyskujesz biegłość w puklerzach oraz lekkich i ciężkich tarczach."
+  },
   "a3f3ad40-fd9f-4b68-8505-5af4eb900769": {
     "src": "31c6690283e5",
     "pl": "Czary wiedźmy"
@@ -2442,6 +3370,10 @@
   "a40127b6-a493-4d54-a269-b609a4b309c1": {
     "src": "62b40a4f1b46",
     "pl": "Silna więź z istotami baśniowymi sprawia, że gnomy mają naturalne predyspozycje do magii Pierwszego Świata. Widmowi magowie poświęcają czas na poznanie nowoczesnych technik arkanistów i stają się prawdziwymi mistrzami metamagii w szkole iluzji."
+  },
+  "a459fc2d-ee5b-4dc7-96a8-3b9a03e3223e": {
+    "src": "e25720c77e92",
+    "pl": "Dzięki niezwykłemu dziedzictwu furiat mieszanej krwi może czerpać z mocy różnych rodowodów. Raz dziennie wybiera rodowód i do następnego wyboru korzysta ze wszystkich jego zalet."
   },
   "a48828b1-4464-47c0-b45c-32ad55bcb95d": {
     "src": "bb63496b311e",
@@ -2475,6 +3407,10 @@
     "src": "06274da56241",
     "pl": "Arkanista nasyca się wytrzymałością roślin, które bada. Może zużyć 1 punkt z rezerwuaru magii, aby na 1 minutę na poziom arkanisty otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} N/{g|Encyclopedia:Damage_Type}sieczne{/g}, gdzie N jest równe jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dopóki zdolność działa, na potrzeby zdolności i {g|Encyclopedia:Spell}czarów{/g} liczy się zarówno jako stworzenie swojego pierwotnego typu, jak i roślina."
   },
+  "a602218c-1bae-4e03-a54a-c8d335f5ef89": {
+    "src": "0d431b1007cd",
+    "pl": "Dodatkowy czar: ślepota"
+  },
   "a605b412-35bb-40e8-ac7c-1c11419dea54": {
     "src": "94f0d1d60744",
     "pl": "Wulkaniczny prąd"
@@ -2482,6 +3418,10 @@
   "a61b974a-0664-418f-a814-adf8a69cfddd": {
     "src": "cdea3a9cad30",
     "pl": "Dzięki temu odkryciu alchemik może tworzyć bomby tak szybko, że w jednej {g|Encyclopedia:Combat_Round}rundzie{/g} rzuca więcej niż jedną. Jeśli jego {g|Encyclopedia:BAB}bazowa premia do ataku{/g} zapewnia mu dodatkowe {g|Encyclopedia:Attack}ataki{/g}, w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} może przygotować i rzucić dodatkowe bomby. Działa to tak jak pełny {g|Encyclopedia:RangedAttack}atak bronią dystansową{/g}."
+  },
+  "a67f1d5f-cbf4-4aaa-b73d-f75b4c227fac": {
+    "src": "0645917cdf02",
+    "pl": "Na 4. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na swój rodzaj energii."
   },
   "a685e995-5b10-4bd1-b25a-d01db7490b41": {
     "src": "ef5df491dc21",
@@ -2491,6 +3431,10 @@
     "src": "3e883b85ad86",
     "pl": "Magiczny zwodziciel"
   },
+  "a75bef4f-9e31-4a54-90b1-1f48782854cb": {
+    "src": "dd4a691eb50d",
+    "pl": "Jest w tobie plugawe spaczenie nieumarłych. Kiedyś w przeszłości śmierć przeniknęła do twojego rodu. Ta więź z nieumarłymi zapewnia ci w krwawym szale budzącą grozę moc.\nGdy wpadasz w krwawy szał, ujawnia się moc nieumarłych: twoje {g|Encyclopedia:Attack}ataki{/g} budzą strach, a ciało zyskuje plugawe odporności.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Niezłomność, Unik, Wytrzymałość, Zastraszająca siła, Żelazna wola, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsSnowball}śnieżna kula{/g} (7. poziom), {g|SpellsFalseLife}fałszywe życie{/g} (10. poziom), {g|SpellsVampiricTouch}dotyk wampira{/g} (13. poziom), {g|SpellsEnervation}osłabienie energii{/g} (16. poziom)."
+  },
   "a78056a6-b63f-48b5-82fc-f7d532dcec5a": {
     "src": "c71f49b3f54a",
     "pl": "Na 4. poziomie manipulator czasu może przywrócić wszystkie {g|Encyclopedia:Spell}czary{/g} i zdolności sobie lub sojusznikowi, jak po pełnym {g|Encyclopedia:Rest}odpoczynku{/g} (bez innych jego korzyści). Dopóki cel naprawdę nie odpocznie, {g|Encyclopedia:DC}ST{/g} wszystkich jego czarów i zdolności jest niższe o 1 i ta zdolność nie może na niego ponownie zadziałać. Nie można jej używać w walce. Na 4. poziomie manipulator czasu może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
@@ -2498,6 +3442,10 @@
   "a7c64f4b-9c1d-4d20-b4a9-937694c75c13": {
     "src": "e87479c879db",
     "pl": "Wielki kognatogen: inteligencja i charyzma"
+  },
+  "a7dbd804-21ba-4296-9fd8-c90b2c568835": {
+    "src": "3fd33647f3ac",
+    "pl": "Smok: mosiężny"
   },
   "a8485c0a-117c-40c4-809f-6e0808ece448": {
     "src": "d40780cb45e5",
@@ -2523,6 +3471,10 @@
     "src": "4942e925b57d",
     "pl": "Podczas szału barbarzyńca zyskuje atak ugryzieniem. W ramach pełnego ataku wykonuje go z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} –5. Ugryzienie zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli barbarzyńca jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}."
   },
+  "a9854822-4f7a-4840-9c18-0081a2639a0b": {
+    "src": "1eabf31c69c7",
+    "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz przybrać postać wybranego smoka (jak {g|SpellsDragonkindII}smocza postać II{/g})."
+  },
   "a9a72874-1a13-4e04-8741-920f6708e505": {
     "src": "5090403935fb",
     "pl": "Ocalający spokój"
@@ -2534,6 +3486,14 @@
   "ab05b886-9194-495a-9797-bd72d1b80f26": {
     "src": "6745c99a2d1a",
     "pl": "Lecznicza infuzja"
+  },
+  "ab9560ac-0979-4bf3-9155-c8f9af48f29e": {
+    "src": "e82dbb7ede9b",
+    "pl": "Bezcielesny furiat krwi"
+  },
+  "abad6dbd-d78f-4738-8880-bb8c710f3387": {
+    "src": "b3ddd6ccd7bc",
+    "pl": "Inni furiaci krwi uczą się unikać drobnych obrażeń lub je ignorować. Pożeracze czarów sięgają po moc rodowodu, aby leczyć rany na bieżąco, a nawet pochłaniają własną magiczną energię, aby wyleczyć więcej obrażeń i dalej nacierać na wroga."
   },
   "ac1135b9-2bfe-44e3-a16a-9e4b85443970": {
     "src": "1c15f5bd593c",
@@ -2550,6 +3510,10 @@
   "aca0f5c9-5a6d-44bf-b715-a85b0356ab88": {
     "src": "d81a98b0be40",
     "pl": "Nawiedzone oczy"
+  },
+  "acb32451-225a-49e4-8030-461110e7c8e2": {
+    "src": "e5bca2f37654",
+    "pl": "Ruch żywiołu"
   },
   "ace394c4-8706-4129-8b80-ee7f1b7d7a0b": {
     "src": "34c4e0f93102",
@@ -2575,6 +3539,10 @@
     "src": "035bf3483af6",
     "pl": "Oplątujące bomby"
   },
+  "ae2c8252-1d74-42ac-a782-0389551f3786": {
+    "src": "7387da682d6a",
+    "pl": "Dodatkowy czar: palący promień"
+  },
   "ae461d9f-eed0-4f13-bd28-152699889776": {
     "src": "ccfebce59122",
     "pl": "Każda mikstura wypita przez alchemika działa dwa razy dłużej, jakby wpływał na nią {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureExtendSpell}Przedłużenie czaru{/g}."
@@ -2582,6 +3550,10 @@
   "ae56edf1-865f-42de-bfc2-989c7cd26e87": {
     "src": "15c1757ec348",
     "pl": "Na 10. poziomie alchemik zyskuje całkowitą niewrażliwość na trucizny."
+  },
+  "ae627da8-6401-4d82-8d1b-c12dceb51714": {
+    "src": "30fac3f31eca",
+    "pl": "Na 20. poziomie postacie rzucające czary w promieniu 10 stóp od ciebie automatycznie nie zdołają rzucić czaru defensywnie. Zdolność działa stale, nawet poza krwawym szałem."
   },
   "ae69c591-a6cf-4340-b57d-2d09bfa11c17": {
     "src": "1ad45c63131a",
@@ -2611,6 +3583,10 @@
     "src": "0c6f8bd3e691",
     "pl": "Metamorf dodaje {g|Encyclopedia:Stealth}Skradanie się{/g} do swoich {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
+  "af53a946-f90d-4057-ac3f-6aaf44555f41": {
+    "src": "f25959bb4809",
+    "pl": "Postać miedzianego smoka"
+  },
   "af64f6e2-7d05-4446-b82c-ea26db832a3a": {
     "src": "3850314230fd",
     "pl": "Rozszczepienie linii czasu"
@@ -2630,6 +3606,10 @@
   "afa8f7ef-6c48-434b-ad27-aa1d4b057b63": {
     "src": "be4094d17f30",
     "pl": "Oślepiająca bomba"
+  },
+  "afe37a21-de5c-44b0-89c7-17f6b945a0a4": {
+    "src": "d9994bf9ac4c",
+    "pl": "Uderzenie ducha"
   },
   "afeff809-523f-4c12-a966-5ef04ecca5c0": {
     "src": "9f42c02877d8",
@@ -2651,6 +3631,10 @@
     "src": "359a78d60149",
     "pl": "Bard żałobny"
   },
+  "b0b7e1bb-e12f-4ed9-977d-b9e968daa836": {
+    "src": "44b996edf979",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Refleks bojowy, Unik, Ulepszona inicjatywa, Błyskawiczny refleks, Ulepszony błyskawiczny refleks, Zastraszająca siła."
+  },
   "b0bba726-5ed5-4305-a165-d6b42af39e60": {
     "src": "d301c609a7c2",
     "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
@@ -2667,9 +3651,25 @@
     "src": "e981299fe35e",
     "pl": "Wzbudzenie szału: sojusznicy"
   },
+  "b1168ad7-ab94-40a5-b84d-0e7301611a06": {
+    "src": "eadd2172c8dd",
+    "pl": "Na 4. poziomie, wpadając w krwawy szał, możesz wybrać jeden z tych {g|Encyclopedia:Spell}czarów{/g} i nałożyć na siebie jego efekt: {g|SpellsBlur}rozmycie{/g}, {g|SpellsProtectionFromArrows}ochrona przed strzałami{/g} lub {g|SpellsResistEnergy}odporność na energię{/g} (wybierz jeden rodzaj energii)."
+  },
+  "b12a7d86-cbc3-46a6-93a2-ee5eeef670e4": {
+    "src": "b08dcbcab9cb",
+    "pl": "Piekło"
+  },
+  "b131151e-e065-4736-abc5-d696a81317d5": {
+    "src": "1a2cd33c77ce",
+    "pl": "Niszczycielski krwawy szał"
+  },
   "b1693f54-192d-4a95-8612-3bbbae4fde87": {
     "src": "eb22ceae5b2f",
     "pl": "Na 11. poziomie widmowy mag może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 2 punkty z rezerwuaru magii, aby na następny {g|Encyclopedia:Spell}czar{/g} iluzji arkanisty rzucony w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} zadziałał {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeaturePersistentSpell}Uporczywy czar{/g} lub {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}."
+  },
+  "b17f80ec-04b9-434d-8424-1bf50f97afac": {
+    "src": "9a8a2eacc3dd",
+    "pl": "Czarodziejskie pazury (usprawnienie +1)"
   },
   "b187fe2d-d8fe-47fa-addf-218042740629": {
     "src": "8e62b1b9d3fd",
@@ -2686,6 +3686,10 @@
   "b2a8a830-c9a6-4262-9ab5-828cbcc57fdb": {
     "src": "e4d3895c11f7",
     "pl": "Dusząca bomba"
+  },
+  "b33bdde8-f975-4458-96fb-4e21796c21ab": {
+    "src": "b484207b6c7c",
+    "pl": "Zielony furiat"
   },
   "b362ffd6-41f4-42a3-bfb1-322828beaef5": {
     "src": "5c3248090b07",
@@ -2751,6 +3755,10 @@
     "src": "b5b2b530eaae",
     "pl": "Potężniejsza odporność na czary"
   },
+  "b6fc0cac-d3b0-49f3-a5c3-56eb912f5b1f": {
+    "src": "a818892b7be5",
+    "pl": "Przewodnik klątw"
+  },
   "b74f6e3b-6989-44a4-8ba2-494f07004db3": {
     "src": "ddf3f17e52b4",
     "pl": "Odkrycie medyczne"
@@ -2775,6 +3783,10 @@
     "src": "128596b907e2",
     "pl": "Drogi zwodziciela"
   },
+  "b90314ad-3933-4f90-8721-39d42019cdd4": {
+    "src": "4646a409abe0",
+    "pl": "Na 16. poziomie raz dziennie możesz stać się bezcielesną istotą. Magiczne źródła cielesne zadają ci tylko połowę {g|Encyclopedia:Damage}obrażeń{/g}, a niemagiczna broń i przedmioty nie zadają ich wcale."
+  },
   "b92c5f0c-663d-4126-8cd0-d8a6ef7005fd": {
     "src": "917d13c818ad",
     "pl": "Wielki kognatogen: inteligencja i roztropność"
@@ -2791,6 +3803,10 @@
     "src": "2fe1eef932c5",
     "pl": "Ta zdolność zadziałała już dziś na ten cel"
   },
+  "ba2a581e-a8f8-4793-b5a5-5d5590b47aaa": {
+    "src": "db98d2fa6e5a",
+    "pl": "Dodatkowy czar: płonące dłonie (kwas)"
+  },
   "ba375093-02ef-4367-870f-54f02aaad4e3": {
     "src": "3008848a8b08",
     "pl": "Bomby mocy"
@@ -2798,6 +3814,10 @@
   "ba771723-04f8-4170-8bb7-d2d0e340f165": {
     "src": "1e7e336cdcf4",
     "pl": "Mistyczni łucznicy sieją śmierć z daleka i przerzedzają szeregi wrogów, gdy ich sojusznicy ruszają do walki wręcz. Potrafią zasypać wroga gradem strzał i są szczytowym osiągnięciem walki na dystans."
+  },
+  "bacf127d-5a1a-4964-a6b2-30daf3a6ed63": {
+    "src": "d56951c0d839",
+    "pl": "Dodatkowy czar: palący promień (zimno)"
   },
   "bb1b0de5-32a6-475b-91b7-5468218b8d7c": {
     "src": "f7b3cbb3718f",
@@ -2811,13 +3831,25 @@
     "src": "163694ba2713",
     "pl": "Na 8. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} do księgi formuł jako ekstrakt 3. poziomu."
   },
+  "bba39455-e7dc-401d-b2ab-63d93b52380b": {
+    "src": "881aa838119e",
+    "pl": "Dodatkowy czar: oplątanie"
+  },
   "bba5b798-d4db-4ff5-868b-6c1a77d3641f": {
     "src": "7eeaf94af2c5",
     "pl": "Potężna postawa"
   },
+  "bbc619a8-8438-46ec-8e80-cc847b5a7923": {
+    "src": "b9114d2b3858",
+    "pl": "Dodatkowy czar: dezorientacja"
+  },
   "bc006973-1ef8-40b1-bd6b-f8f2646589a7": {
     "src": "09fa4ec63633",
     "pl": "Barbarzyńca może skupić się na ciosach. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z kompetencji do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} i {g|Encyclopedia:Attack}rzutów na atak{/g} bronią miotaną. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
+  },
+  "bc2cb02c-0659-4085-b3c9-0ea46d2cadf6": {
+    "src": "8160e6e756b1",
+    "pl": "Magiczny krwawy szał"
   },
   "bc7a87e2-f618-4500-92c3-4ccf79253ff1": {
     "src": "c726056173c7",
@@ -2826,6 +3858,10 @@
   "bce4b56a-cc4f-4c5d-8fc1-446f4f8e754b": {
     "src": "2a9cbfea9ad8",
     "pl": "Pożeracz ciał zyskuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie). Na 8. poziomie zyskuje też Uchylanie się i Nieprawdopodobny unik (jak zdolności łotrzyka o tych nazwach)."
+  },
+  "bd8024f2-ad60-4e37-b074-0dafa6cbaa60": {
+    "src": "a08c5843b06c",
+    "pl": "Na 12. poziomie twój {g|Encyclopedia:Reach}zasięg{/g} podczas krwawego szału rośnie o 5 stóp."
   },
   "bda4d596-5ecc-4922-be0f-242df601fa3a": {
     "src": "54346becb2dc",
@@ -2854,6 +3890,10 @@
   "bebdc14d-346c-4728-bfc9-38016b166a6f": {
     "src": "86833fd79c15",
     "pl": "Magiczna supremacja"
+  },
+  "bf1068b9-e2d7-40e2-be12-432f75666e6b": {
+    "src": "2dbc3d34b9ea",
+    "pl": "Jedną nogą w grobie"
   },
   "bf152c61-b196-437b-a08d-d7a533fb8358": {
     "src": "a6a2beefef41",
@@ -2895,9 +3935,17 @@
     "src": "95300baba70d",
     "pl": "Na 13. poziomie mistyczne źródło może użyć Mistycznego przypływu, aby zmusić stworzenie do {g|Encyclopedia:Dice}ponowienia{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko jednemu {g|Encyclopedia:Spell}czarowi{/g} lub sztuczce arkanisty i wybrania niższego wyniku. Musi ogłosić użycie tej zdolności, zanim pozna wynik rzutu. Jeśli czar lub sztuczka wpływa na więcej niż jeden cel, zdolność działa tylko na jeden z nich."
   },
+  "c00b5958-cdca-4deb-80b4-84843a169005": {
+    "src": "d1b3f0cf8071",
+    "pl": "Na 12. poziomie twoja postać staje się w krwawym szale bardziej wykrzywiona i potężna, ale umysł mąci ślepa, niezdarna agresja. Upodabniasz się do wiedźmy annis i otrzymujesz rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu. Twoja premia do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} oraz {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną rośnie o 1 i zyskujesz zdolność {g|Encyclopedia:Scent}węch{/g}, ale do końca krwawego szału otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}.\nNa 16. poziomie premia do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} z krwawego szału działa też na rzuty na Wytrwałość i Refleks."
+  },
   "c00e16a3-4758-45ae-96d0-45a43a78085b": {
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
+  },
+  "c09078a7-b4ec-42d7-a0dc-515dc2542272": {
+    "src": "65359a4157f8",
+    "pl": "Smok: brązowy"
   },
   "c0abc639-974b-45ca-971b-a466e86dd1fd": {
     "src": "33b47bdf5b27",
@@ -2906,6 +3954,10 @@
   "c0d2c706-2d5e-4df0-9bc8-fa2b81110f4a": {
     "src": "2033f58d42d8",
     "pl": "Szybkość w pancerzu"
+  },
+  "c153eae2-8540-482e-96c5-92b43efb9b3c": {
+    "src": "1fa0260191e6",
+    "pl": "Wężowe ciało"
   },
   "c1584151-6426-4aaa-bb8e-cce59dfb485b": {
     "src": "ad4f3b50a138",
@@ -2935,6 +3987,14 @@
     "src": "ed3ba6ea9a84",
     "pl": "Odczuwasz skutki uboczne chronomancji. {g|Encyclopedia:DC}ST{/g} wszystkich twoich {g|Encyclopedia:Spell}czarów{/g} i zdolności maleje o 1. Efekt trwa, dopóki nie {g|Encyclopedia:Rest}odpoczniesz{/g}."
   },
+  "c310b189-9b33-4610-98a3-748b93c3aaed": {
+    "src": "0a263480a9cc",
+    "pl": "Zionięcie złotego smoka"
+  },
+  "c37c3b6f-eb95-49b5-94d7-8491dd89d863": {
+    "src": "5b47a85dd068",
+    "pl": "Natura najlepiej współgra zwykle z magią objawień, ale czasem więź ze światem przyrody objawia się w magicznym nurcie płynącym w żyłach furiatów krwi zwanych zielonymi furiatami. Przekuwają oni mistyczne dziedzictwo w zdolności, które pozwalają im wzywać potężnych sojuszników natury i wzmacniać ich krwawym szałem."
+  },
   "c3a288e3-0e33-423a-b160-f40de098beef": {
     "src": "4193bc858a12",
     "pl": "Czarodziej wyzyskiwacz"
@@ -2943,6 +4003,14 @@
     "src": "be235e93bc91",
     "pl": "Ilekroć właściciel tych wspomnień otrzyma {g|Encyclopedia:Critical}trafienie krytyczne{/g}, zyskuje niewrażliwość na trafienia krytyczne na następne 2 {g|Encyclopedia:Combat_Round}rundy{/g}."
   },
+  "c4265439-bccd-434f-be35-40d882855959": {
+    "src": "544936b2e7ac",
+    "pl": "Czart z Czeluści"
+  },
+  "c49b859a-fc0c-40b7-af78-831438bc0467": {
+    "src": "3dc714fc8ab4",
+    "pl": "Na 7. poziomie nawrócony czart zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 3/{g|Encyclopedia:Alignment}zło{/g}. Na 10. poziomie i co 3 następne redukcja rośnie o 3 punkty. Może zmniejszyć {g|Encyclopedia:Damage}obrażenia{/g} do 0, ale nie poniżej."
+  },
   "c4d2f5c6-7c32-4328-b4b3-24b79fbea054": {
     "src": "f1f265904a28",
     "pl": "Naginając, a czasem nawet łamiąc zasady magii, arkanista uczy się wykorzystywać luki i wyjątki w jej prawach. Niektóre z tych sztuczek pozwalają mu rozkładać różne postacie magii i dodawać ich esencję do rezerwuaru magii. Na 1. poziomie i co 2 następne arkanista poznaje nową sztuczkę. Tej samej nie można wybrać więcej niż raz ani później zmienić. Większość sztuczek arkanisty wymaga zużycia punktów z rezerwuaru magii. O ile nie zaznaczono inaczej, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko sztuczce arkanisty to 10 + połowa poziomu arkanisty + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -2950,6 +4018,10 @@
   "c57c939e-9374-49d5-846b-a5f707f3ce88": {
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
+  },
+  "c5a00f7f-406d-4c95-8077-bdfbff86831d": {
+    "src": "ac2d9b409ce1",
+    "pl": "Na 1. poziomie trzy razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz nasycić {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} energią żywiołu. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} zadają one dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od twojego rodzaju energii. Na 8. poziomie możesz używać tej zdolności do pięciu razy dziennie. Na 20. poziomie wszystkie twoje ataki wręcz zadają te obrażenia, a zdolność nie wymaga już akcji szybkiej."
   },
   "c5c0a20b-9eb6-4593-ad85-d0b5ca41ff66": {
     "src": "fe99140bbe1b",
@@ -2963,9 +4035,21 @@
     "src": "d69eecab2f76",
     "pl": "Wykrycie magii"
   },
+  "c61551eb-d96e-4cb0-8e59-e8bbe5fcfd51": {
+    "src": "0b8b5f90c57d",
+    "pl": "Dodatkowy czar: płonące dłonie"
+  },
   "c61be831-d96b-49b6-ab32-57a3b34ade87": {
     "src": "4736c489215f",
     "pl": "Na 1. poziomie pożeracz ciał zyskuje atak ugryzieniem. To atak dodatkowy, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli pożeracz ciał jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Na 5. poziomie obrażenia rosną do 1k6, a przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} ugryzienie liczy się jako zimne żelazo i srebro. Na 11. poziomie obrażenia rosną do 1k8, a ugryzienie wywołuje też krwawienie za 1k6 punktów obrażeń. Na 17. poziomie obrażenia rosną do 1k10.\nJeśli pożeracz ciał ma moc szału Zwierzęca furia, obrażenia od ugryzienia rosną podczas szału o jeden stopień (do 2k6 na 17. poziomie)."
+  },
+  "c6354d0e-7203-4457-8774-d6802c19eec3": {
+    "src": "ce281693d0d2",
+    "pl": "Dodatkowy czar: gracja kota"
+  },
+  "c66b1a3a-07fc-4a25-89f1-cfaff1fc8b73": {
+    "src": "f6e110109947",
+    "pl": "Stożek kwasu o długości 30 stóp"
   },
   "c7047c80-3351-46f4-8a78-7e4fc836eefa": {
     "src": "e73fdab0fb91",
@@ -2983,6 +4067,10 @@
     "src": "9e97911b2a2c",
     "pl": "Pożarte ciało: smok (zimno)"
   },
+  "c94eddae-3d37-4805-b12d-8d9215c18027": {
+    "src": "c0f508147ddc",
+    "pl": "Skrzydła niebios"
+  },
   "c9d5f6e8-0fad-4df1-8c23-273c05c5232c": {
     "src": "9e9530d71103",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
@@ -2991,6 +4079,14 @@
     "src": "18984f85cccb",
     "pl": "Niektórzy barbarzyńcy uczą się przyjmować wszystko, co przyniesie los, i z łatwością bagatelizują śmiertelne rany. Zachęcają wrogów do ataku, a ból podsyca ich szał."
   },
+  "caaf6e20-f221-42a4-9423-c1b07cc7b67d": {
+    "src": "053022109faf",
+    "pl": "Twoje {g|Encyclopedia:Spell}rzucanie czarów{/g} jest utrudnione. Aby rzucić czar, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} o {g|Encyclopedia:DC}ST{/g} 15 + podwojony poziom czaru."
+  },
+  "cb0aff62-898c-4c01-9c4b-1f2dbb156fc4": {
+    "src": "4b1df29fbe35",
+    "pl": "Na 9. poziomie stworzenia wezwane przez zielonego furiata {g|Encyclopedia:Spell}czarem{/g} przywołania sojusznika natury otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g} oraz zyskują zdolność druida Leśny krok. Premia rośnie do +6 na 11. poziomie i do +8 na 20. poziomie."
+  },
   "cb43c776-8f96-449e-8182-914cb635c3a1": {
     "src": "e7b4e7956166",
     "pl": "Na 2. poziomie ekstrakty chirurga {g|SpellsRemoveDisease}usunięcie choroby{/g}, {g|SpellsRemoveBlindness}usunięcie ślepoty{/g}, {g|SpellsNeutralizePoison}neutralizacja trucizny{/g} i {g|Encyclopedia:Spell}czary{/g} {g|Encyclopedia:Healing}leczące{/g} automatycznie działają jak infuzje, więc może używać ich nie tylko na sobie, lecz także na innych."
@@ -2998,6 +4094,10 @@
   "cb63914f-e16f-4931-981e-1b678fbf70f4": {
     "src": "e8c9a8a2c78b",
     "pl": "Potężniejszy mutagen: kondycja i siła"
+  },
+  "cb64a264-84fd-4893-9291-990e934632e3": {
+    "src": "c90d798e1649",
+    "pl": "Złowrogie spojrzenie"
   },
   "cb9545b8-277b-4dda-b76a-d39bfa9722b9": {
     "src": "07350316ae0c",
@@ -3015,9 +4115,17 @@
     "src": "a572fe43352b",
     "pl": "Na 3. poziomie przemieniający o brązowym futrze uczy się wzmacniać przemiany mocą swojej magii. Gdy rzuca {g|Encyclopedia:Spell}czar{/g} przemiany z miejsca na czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru magii, aby go wzmocnić. Jeśli czar zapewnia {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, premia ta rośnie wtedy o 2. Nie można w ten sposób zużyć więcej niż 1 punktu."
   },
+  "cc8641cd-1e65-4a70-b224-8e151b8666ee": {
+    "src": "640382f2feb6",
+    "pl": "Dodatkowy czar: ochrona przed dobrem"
+  },
   "cc94455e-6a4a-4bd4-8b24-af8a6d3c4541": {
     "src": "9960081fe6a9",
     "pl": "Zaklinacz mędrzec"
+  },
+  "cce3b767-57dd-423c-9984-513dd8c8156e": {
+    "src": "5b1a24e4d8d5",
+    "pl": "Dodatkowy czar: osłabienie energii"
   },
   "cce69aab-3b8d-4593-a504-79ed8503416f": {
     "src": "7279023b7a05",
@@ -3051,6 +4159,10 @@
     "src": "ef90572ae9bd",
     "pl": "Ta sztuczka działa jak Strumień kwasu, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, otrzymuje wtedy dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} w następnych {g|Encyclopedia:Combat_Round}rundach{/g}. W następnej rundzie otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} za każde 2k6 punktów obrażeń od kwasu zadanych pierwszym {g|Encyclopedia:Attack}atakiem{/g}. W kolejnych rundach nadal otrzymuje 1k6 punktów obrażeń od kwasu za każde 2k6 zadane w poprzedniej rundzie. Trwa to, dopóki obrażenia od kwasu z poprzedniej rundy nie spadną do 1k6. Na przykład arkanista na 9. poziomie zadaje (5k6 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}) punktów obrażeń od kwasu, w następnej rundzie 2k6, a w trzeciej i ostatniej 1k6. Aby wybrać tę sztuczkę, arkanista musi mieć Strumień kwasu."
   },
+  "ce4c64fe-98be-4012-a2d0-4ba7f6e2ed63": {
+    "src": "bb68e9b8a91a",
+    "pl": "Zionięcie niebieskiego smoka"
+  },
   "cf0275dd-71f6-4bbe-a6a7-8e3946457daa": {
     "src": "6fb93bd3c6f4",
     "pl": "Otrzymujesz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + poziom arkanisty."
@@ -3079,6 +4191,14 @@
     "src": "8d93e61c4bb8",
     "pl": "Niektórzy barbarzyńcy gardzą futrami i skórami, których większość ich pobratymców używa jako pancerzy. Opanowują za to najcięższe zbroje, nawet te stworzone przez bardziej cywilizowane ludy, aby zyskać w walce lepszą ochronę i stabilność."
   },
+  "d073ca61-194b-492a-b1b3-e5e89cae6463": {
+    "src": "fa4453465fec",
+    "pl": "Postać żywiołu: ziemia"
+  },
+  "d16ba925-6c71-482a-87f8-a7aad924e1a7": {
+    "src": "84e1acd2dcb4",
+    "pl": "Postać mosiężnego smoka"
+  },
   "d18babf5-6ae5-4fbd-805d-d27b0d99ae6f": {
     "src": "5f2afea0d111",
     "pl": "Święte bomby"
@@ -3086,6 +4206,10 @@
   "d19a9a25-2689-4b19-b66c-f9ddcab3af11": {
     "src": "db01af80bac8",
     "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g}.\nStworzenie bezpośrednio trafione mroźną bombą jest {g|ConditionStaggered}zachwiane{/g} przez jedną {g|Encyclopedia:Combat_Round}rundę{/g}, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}."
+  },
+  "d1f684b4-db25-4a28-b83c-42859342848c": {
+    "src": "0ba311e4a462",
+    "pl": "Biegłość w tarczach"
   },
   "d23d1ad7-089c-4a2c-a247-806beb7fbd95": {
     "src": "25666de43c91",
@@ -3103,9 +4227,21 @@
     "src": "88d76c614cb1",
     "pl": "Alter ego"
   },
+  "d3869158-c0cd-48d3-9f98-254297db093d": {
+    "src": "aa643779286f",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Rozpłatanie, Wielka wytrwałość, Ulepszona inicjatywa, Potężny atak, Zastraszająca siła, Twardość."
+  },
+  "d3e222c5-022c-400a-bbd1-5ec6fe532fe0": {
+    "src": "d82f735346c3",
+    "pl": "Dodatkowy czar: błogosławieństwo"
+  },
   "d4122468-ee15-4260-8e8c-ac170ea9c8ae": {
     "src": "eab4e467351b",
     "pl": "Umiejętności klasowe"
+  },
+  "d4264596-d394-4c0c-8b39-3db98d2b8b68": {
+    "src": "01869a875ff4",
+    "pl": "Na 8. poziomie podczas ruchu stajesz się rozmytą smugą. Jeśli przesuniesz się o co najmniej 10 stóp, zyskujesz na 1 {g|Encyclopedia:Combat_Round}rundę{/g} efekt czaru {g|SpellsBlur}rozmycie{/g}."
   },
   "d439ac86-88f1-4155-ba1d-f3df349a0837": {
     "src": "d8d1aeba4959",
@@ -3134,6 +4270,10 @@
   "d62222f7-af8d-4578-8cef-8ab27847c228": {
     "src": "5bc26ecefbe1",
     "pl": "Podrzynacz gardeł"
+  },
+  "d62742f6-deec-4466-af33-a589225fae2d": {
+    "src": "5de218f33087",
+    "pl": "Smok: niebieski"
   },
   "d65fc3e4-ebe9-4a24-aab0-a5c2d7cd8278": {
     "src": "6a1ec42936d5",
@@ -3167,9 +4307,17 @@
     "src": "92d7721abdfe",
     "pl": "Wybuchowa bomba"
   },
+  "d7d6b9a2-c164-4d24-9031-5cc5b9485864": {
+    "src": "863af6a4159c",
+    "pl": "Pokiereszowana skóra"
+  },
   "d84a0b20-9d1b-4b84-b3b5-d38f6477cb08": {
     "src": "8f7e4eb54179",
     "pl": "Magia Planu Cienia"
+  },
+  "d86bfed2-0b69-47d9-9e20-faa36a3165e2": {
+    "src": "df5ff0aaccfe",
+    "pl": "Dezorientujący krytyk"
   },
   "d8d648ed-7b97-4ed4-9fed-83f25db1867a": {
     "src": "edebc730f9de",
@@ -3187,9 +4335,25 @@
     "src": "86ce070a4d93",
     "pl": "Ilekroć to stworzenie trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} zależy od poziomu wyzwania wyspy), bo inaczej zachoruje na anemię."
   },
+  "da09d2ac-7305-42fb-b2c5-cbc90056712f": {
+    "src": "929fb3b2daff",
+    "pl": "Demoniczna aura"
+  },
+  "da666fcb-dd02-4f0c-84ae-9e19dffee3ba": {
+    "src": "7e57f8aec120",
+    "pl": "Na 3. poziomie dzięki mocy krwi furiat krwi może spokojnie stać wśród efektów {g|Encyclopedia:Spell}czarów{/g} rzucanych przez siebie lub sojuszników. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko tym czarom."
+  },
+  "da7785da-a175-4da7-a5fd-f0497a3b4ddc": {
+    "src": "d2bd663d2662",
+    "pl": "Zguba czarujących"
+  },
   "da7c6b62-b6fb-4807-ba99-5369f24cdb30": {
     "src": "ff1188acb673",
     "pl": "Mutagen: zręczność"
+  },
+  "da87b90e-4f70-40c0-b8e5-3703cde9f74a": {
+    "src": "ad1a8418172a",
+    "pl": "Smocza odporność"
   },
   "dac00f73-c3d1-4019-9185-ecb72205df0c": {
     "src": "7bb5e98c6c9e",
@@ -3199,6 +4363,10 @@
     "src": "4304c4181e15",
     "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Special_Abilities}zdolność specjalną{/g} {g|FeaturePounce}skok{/g}, która pozwala mu wykonać pełny {g|Encyclopedia:Attack}atak{/g} na koniec szarży. Ponadto {g|Encyclopedia:Damage}obrażenia{/g} od pazurów rosną do {g|Encyclopedia:Dice}1k8{/g} (1k6, jeśli jest {g|Encyclopedia:Size}mały{/g}), a {g|Encyclopedia:Critical}trafienie krytyczne{/g} pazurami zadaje potrójne (×3) obrażenia. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
   },
+  "dada7053-05d5-42f7-9191-61ddf90f7342": {
+    "src": "bd5def55b2fd",
+    "pl": "Wężowe odporności"
+  },
   "db179d4b-0f4f-4f27-a774-b06dbae0cec4": {
     "src": "50911d5a1f21",
     "pl": "Specjalista thassiloński: gniew"
@@ -3207,13 +4375,25 @@
     "src": "67bec27ff55e",
     "pl": "Kadzidlana mgła: niepokojąca mgła"
   },
+  "db898485-7240-4beb-991e-c2ccc0f3bac6": {
+    "src": "edc49dc79d80",
+    "pl": "Drugi mieszany rodowód"
+  },
   "dba24a81-3704-49f6-9dee-e13f8a4a7277": {
     "src": "4c06b2bfc120",
     "pl": "Metamorf"
   },
+  "dbe1136f-9134-43f4-b420-a80c39ccc892": {
+    "src": "eaf75d6ae377",
+    "pl": "Biegłość w pancerzach (średnie ladrowanie)"
+  },
   "dc0c8034-0827-43f8-a9b1-27ede756395e": {
     "src": "af2d19efdf59",
     "pl": "Na 20. poziomie fałszywa gwiazda może swoim występem ośmieszać i osłabiać wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "dc108bf7-92ab-4466-8225-3ce47133be01": {
+    "src": "be6c2cb1305e",
+    "pl": "Pożeracz czarów"
   },
   "dc151a8c-bbeb-45ae-8732-c7acaf9eae5b": {
     "src": "699add24d32c",
@@ -3259,9 +4439,17 @@
     "src": "d967394cf033",
     "pl": "Twój następny {g|Encyclopedia:Spell}czar{/g} arkanisty będzie mieć wyższy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
   },
+  "de99d9bd-9255-4d24-acf7-b77887c9c9d8": {
+    "src": "5d6e159218d4",
+    "pl": "Na 8. poziomie zyskujesz zionięcie, którego możesz użyć raz dziennie. Zadaje ono {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od twojego rodzaju energii za każdy poziom furiata krwi. Stworzenia na obszarze mogą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + połowa twojego poziomu furiata krwi + twój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Kształt zionięcia zależy od rodzaju smoka. Na 16. poziomie możesz użyć tej zdolności dwa razy dziennie, a na 20. trzy razy."
+  },
   "dee7e971-cabd-4886-83a4-d19c22b62d3f": {
     "src": "00fcb3d60145",
     "pl": "Cieszysz się zaufaniem Razmira. Przenikasz do społeczności i podkopujesz rządy, aby twój boski mistrz mógł łatwo przejąć władzę nad tymi ziemiami, gdy tylko zechce."
+  },
+  "def93d6e-a278-448d-b2c8-b7cca780ca56": {
+    "src": "737138facc0a",
+    "pl": "Zakłócający krwawy szał"
   },
   "df05e7e5-ea2e-410f-86e8-b1452ddc00de": {
     "src": "5b5da499ba2e",
@@ -3278,6 +4466,10 @@
   "df35455b-e805-4112-88ab-7ef23c9a6aea": {
     "src": "361ccc174e7e",
     "pl": "Przymierze równowagi"
+  },
+  "df3c2a1e-4ef5-48a0-972a-4b7b49a6e8da": {
+    "src": "1d54bd3639cf",
+    "pl": "Na 4. poziomie otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Na 8. poziomie i co 4 następne premie te rosną o 1."
   },
   "df5061a1-b411-40bb-bb7e-1f20b5e12b8d": {
     "src": "5b4e5421bfe2",
@@ -3311,9 +4503,17 @@
     "src": "1ef3a55aa519",
     "pl": "Refleks zmniejsza o połowę"
   },
+  "e13027cb-142b-4105-a9bf-a58697be7a82": {
+    "src": "5fb1183f29f1",
+    "pl": "Wśród twoich przodków była istota baśniowa albo jej kraina w jakiś sposób splotła się z twoim rodem. Wpływa to na twój krwawy szał w podstępny i zaskakujący sposób.\nPrzenika cię moc świata natury, która ujawnia się podczas krwawego szału.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Refleks bojowy, Unik, Ulepszona inicjatywa, Błyskawiczny refleks, Ulepszony błyskawiczny refleks, Zastraszająca siła.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsEntangle}oplątanie{/g} (7. poziom), {g|SpellsHideousLaughter}upiorny śmiech{/g} (10. poziom), {g|SpellsHaste}przyspieszenie{/g} (13. poziom), {g|SpellsConfusion}dezorientacja{/g} (16. poziom)."
+  },
   "e14025eb-4a18-47ee-8ec8-2ff9c6635859": {
     "src": "2efddac61173",
     "pl": "Tworząc bombę, alchemik może wybrać, że wybuchnie ona bardzo jasno.\nStworzenie bezpośrednio trafione {g|ConditionBlind}oślepiającą{/g} bombą jest oślepione przez 1 minutę, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}. Stworzenia w zasięgu rozprysku, którym nie powiedzie się rzut obronny przeciwko bombie, są {g|ConditionDazzled}olśnione{/g} przez 1 minutę."
+  },
+  "e1660a7d-9ccc-42d7-86dc-c4f95db4965a": {
+    "src": "446793fee970",
+    "pl": "Dodatkowy czar: przyspieszenie"
   },
   "e1d400cc-df17-4d74-a402-9f5f0d4381c0": {
     "src": "6bb2b746747d",
@@ -3335,6 +4535,10 @@
     "src": "d44af742a0f1",
     "pl": "Dzięki niezwykle rozwiniętemu szóstemu zmysłowi instynktowny wojownik ma {g|Encyclopedia:Blindsense}ślepowyczucie{/g} w zasięgu 30 stóp i ślepowidzenie w zasięgu 15 stóp."
   },
+  "e30db111-f748-4b1a-ab61-027d918fe219": {
+    "src": "924b39e303c3",
+    "pl": "Dodatkowy czar: dotyk szlamu"
+  },
   "e32b6abd-ab86-4dfa-8f5f-8e74bdb59a68": {
     "src": "f507619aef4b",
     "pl": "Zew gromu"
@@ -3346,6 +4550,10 @@
   "e3499924-04df-427e-aba6-f3cbad1e3e19": {
     "src": "9905a81f37ae",
     "pl": "Niepiśmienny arkanista nie prowadzi {g|Encyclopedia:Spell}księgi czarów{/g}. Zyskuje za to chowańca, w którym przechowuje czary tak jak wiedźma, choć nie otrzymuje patrona wiedźmy. Przy określaniu zdolności i korzyści zapewnianych przez chowańca poziom arkanisty liczy się jako poziom wiedźmy. Wszystko, co pozwoliłoby mu dodać czary do księgi, pozwala mu zamiast tego przekazać je chowańcowi."
+  },
+  "e366fd37-c3b6-41d0-ad9e-956953f3fd21": {
+    "src": "5a55165f8ba3",
+    "pl": "Na 1. poziomie możesz przekląć przeciwnika złowrogim spojrzeniem. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} nakładasz na jeden widoczny cel w promieniu 30 stóp {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Attack}rzutów na atak{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} na {g|Encyclopedia:Class_Level}poziom klasowy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} skraca ten czas do 1 rundy ({g|Encyclopedia:DC}ST{/g} = 10 + połowa twojego poziomu furiata krwi + twój modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator Charyzmy. Na 8. poziomie kara rośnie do –4."
   },
   "e3b840cd-4161-4eb1-8336-01db6e2169f9": {
     "src": "7f0f56ad275e",
@@ -3363,6 +4571,10 @@
     "src": "b43c1b223459",
     "pl": "Tarcza energii: ogień"
   },
+  "e45a8672-d5d0-422f-a536-1a45b99f6ed7": {
+    "src": "c03b4104bbf9",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Podstępność, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola."
+  },
   "e45ec73a-667e-4ae9-a430-e6e01a14122e": {
     "src": "744433967d6f",
     "pl": "{g|Encyclopedia:Spell}Czary{/g} cienia działają tak, jakby ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} był o 2 wyższy, i są o 10% bardziej rzeczywiste.\nAby rzucić czar, który używa światła lub ognia albo je tworzy, trzeba wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 20 + poziom czaru). Jeśli się nie powiedzie, czar nie działa, ale i tak przepada jako przygotowany czar lub miejsce na czar. Jeśli się powiedzie, czar działa normalnie."
@@ -3374,6 +4586,10 @@
   "e4cf7020-e546-40e1-882b-10a64a2acce7": {
     "src": "b588841cb874",
     "pl": "Na 2. poziomie każda {g|Encyclopedia:Bonus}premia{/g} z usprawnienia, którą przedmiot zapewnia magicznemu wynalazcy, rośnie o 1. Jeśli jest to premia z usprawnienia do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, rośnie o 2."
+  },
+  "e5143593-8d11-4ff3-894b-7e490a67e325": {
+    "src": "bbef567535b4",
+    "pl": "Pazury wiedźmy"
   },
   "e5461dda-4f0b-4a53-8b1e-4ecb5c8dbadc": {
     "src": "fcbcc194bfda",
@@ -3403,9 +4619,21 @@
     "src": "0578ad51f01f",
     "pl": "Tajemniczy dar: tajemnica"
   },
+  "e672e04d-3ce4-4a68-9379-a7229ccac642": {
+    "src": "dd2cea8e62ee",
+    "pl": "Na 1. poziomie, gdy trafisz stworzenie {g|Encyclopedia:Attack}atakiem{/g} szarży, jest ono {g|ConditionShaken}wstrząśnięte{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu furiata krwi (minimum 1). Efekt ten nie zmienia istniejącego wstrząśnięcia (z tej zdolności lub innego źródła) w {g|ConditionFrightened}przerażenie{/g}. To efekt strachu wpływający na umysł."
+  },
   "e6aa1b6f-5c21-484b-adb4-1e1e18c350bf": {
     "src": "c03c7f4259fb",
     "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
+  },
+  "e6ab3889-7d99-4f5b-82e4-bd3864c96b3a": {
+    "src": "3d33209c45eb",
+    "pl": "Na 14. poziomie furiat krwi otrzymuje podczas krwawego szału {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} przy {g|Encyclopedia:Spell_Resistance}opieraniu się czarom zauroczenia{/g}. Kumuluje się ona ze wszystkimi innymi modyfikatorami, także z premią z morale zapewnianą przez krwawy szał."
+  },
+  "e6aeef22-6cb1-457a-8249-0d6b31ff2814": {
+    "src": "9e03756e8906",
+    "pl": "Żywioł: ziemia"
   },
   "e6fc2375-661c-47d5-8d8c-de15f1c7ffc2": {
     "src": "f5a910dc9e50",
@@ -3439,6 +4667,10 @@
     "src": "d1fd82742a37",
     "pl": "Na 20. poziomie magiczny zwodziciel staje się legendarnym mistrzem blefu. Gdy wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}, aby rzucić {g|Encyclopedia:Spell}czar{/g} dzięki zdolności Fabrykacja czaru, {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} tego czaru rosną o 2."
   },
+  "e8acbf46-ebc4-4903-9341-94fd0ef6ccc2": {
+    "src": "92179640bcfe",
+    "pl": "Krwawy jeździec potrafi zmusić wierzchowca do największego wysiłku. {g|Encyclopedia:Speed}Szybkość{/g} każdego wierzchowca, którego dosiada, rośnie o 10 stóp."
+  },
   "e8bc682c-d547-4954-bae2-b55021ac26b3": {
     "src": "50dc465309c0",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku fiolką kwasu. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
@@ -3446,6 +4678,10 @@
   "e8f58d37-c845-4997-9382-1e17f88244da": {
     "src": "e2e37265479b",
     "pl": "Na 20. poziomie, gdy pożeracz ciał korzysta z Nieskrępowanego szału, jego {g|Encyclopedia:Size}rozmiar{/g} rośnie o jedną dodatkową kategorię, a {g|Encyclopedia:Bonus}premia{/g} z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} rośnie o +8 (łącznie do +12). Ponadto maksymalna liczba punktów esencji rośnie do 4."
+  },
+  "e8fb51e3-e8a5-4bdc-bf1a-798e68b60aa5": {
+    "src": "26fbc8dc1419",
+    "pl": "Potężniejszy magiczny krwawy szał"
   },
   "e99f255a-9668-4ed3-9fdb-06b5adf00d79": {
     "src": "46209a4a3d5f",
@@ -3455,9 +4691,21 @@
     "src": "d81bc5bff430",
     "pl": "Potężna przemiana"
   },
+  "e9e8754c-c1c5-4bc4-9c28-88ac39335b3b": {
+    "src": "ff408c22341e",
+    "pl": "Moc żmijów"
+  },
   "e9ec8e23-2961-4087-9be4-3621d6a4c8ba": {
     "src": "26b31ecf79d2",
     "pl": "Walka defensywna"
+  },
+  "e9f89085-98c9-4afe-bff0-4a2d618343ab": {
+    "src": "399b68264a43",
+    "pl": "Rodowód węża"
+  },
+  "ea102d9d-7796-4b18-9106-149268aa88f7": {
+    "src": "02e2429666e4",
+    "pl": "Na 7. poziomie furiat krwi zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 10. poziomie i co 3 następne redukcja rośnie o 1 punkt. Może zmniejszyć obrażenia do 0, ale nie poniżej."
   },
   "ea1067e7-2a03-4b43-9671-8c96dcf17f2b": {
     "src": "cd8e978fb567",
@@ -3471,6 +4719,10 @@
     "src": "6c17a859fa8c",
     "pl": "Boskie oszustwo"
   },
+  "ea55bebc-77d6-438c-a402-3ceff28465a9": {
+    "src": "037e330237f2",
+    "pl": "Dodatkowy czar: drzwi przez wymiary"
+  },
   "ea676692-793d-4be9-ad33-6684ce9afac7": {
     "src": "6d196904dcb0",
     "pl": "Raz na szał barbarzyńca {g|Encyclopedia:Dice}ponawia{/g} pierwszy nieudany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} i wybiera lepszy wynik."
@@ -3478,6 +4730,10 @@
   "ea74b612-03b1-4a35-ba3c-e4c058f9c185": {
     "src": "55404865371c",
     "pl": "Na 11. poziomie {g|Encyclopedia:Bonus}premia{/g} instynktownego wojownika podczas szału do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} rośnie do +3. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w skupiony szał rośnie do 3 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
+  "ead350f7-c74f-4466-bd7e-8ed3b6a1dec3": {
+    "src": "efa976439389",
+    "pl": "Na 11. poziomie, gdy furiat krwi wpada w krwawy szał, {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} rośnie do +3, a premia z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} także do +3. Ponadto, wpadając w krwawy szał, może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} rzucić znany {g|Encyclopedia:Spell}czar{/g} furiata krwi 2. lub niższego poziomu o zasięgu „dotyk” lub „na siebie”. Zużywa to miejsce na czar tak jak zwykłe rzucenie, więc musi mieć dostępne miejsce.\nPotężniejszy krwawy szał liczy się jako potężniejszy szał barbarzyńcy na potrzeby wymagań i zdolności {g|Encyclopedia:Feat}atutów{/g}, zdolności magicznych przedmiotów i efektów czarów."
   },
   "eaef18ba-039d-4048-8df5-1709b12223b5": {
     "src": "b2818a4118c4",
@@ -3487,9 +4743,17 @@
     "src": "19e797ae2c43",
     "pl": "Zaklinacz spokoju"
   },
+  "eb2c62b8-c5d3-4852-9b58-690e9552a1e9": {
+    "src": "533080e8af2c",
+    "pl": "W twojej krwi mieszka Czeluść. Może któregoś z twoich przodków uwiodły moce Piekła albo zawarł układ z diabłem. Tak czy inaczej, w twoim rodzie wrze jego spaczenie.\nPodczas krwawego szału piekielny ogień przenika twoją krew i wywołuje przerażające efekty.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Podstępność, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsProtectionFromGood}ochrona przed dobrem{/g} (7. poziom), {g|SpellsScorchingRay}palący promień{/g} (10. poziom), {g|SpellsFireball}kula ognia{/g} (13. poziom), {g|SpellsShout}krzyk{/g} (16. poziom)."
+  },
   "eb3ea8cd-8723-43fe-9d9d-1a436cc4eb8d": {
     "src": "35a3fa2a4eff",
     "pl": "Leczenie dolegliwości polega na zajęciu się jedną chorą lub zatrutą postacią. Wykonaj {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g}. Jeśli wynik przekroczy {g|Encyclopedia:DC}ST{/g} dolegliwości, zostaje ona usunięta. Każdą postać możesz leczyć tylko raz dziennie. Do użycia tej zdolności potrzebna jest apteczka."
+  },
+  "eb4f1d17-0336-4301-a6ad-55e9ca885dd0": {
+    "src": "1b98644c2bc2",
+    "pl": "Na 5. poziomie {g|Encyclopedia:Spell}pożeracz czarów{/g} może zużywać miejsca na czary na dodatkową dawkę {g|Encyclopedia:Healing}leczenia{/g}. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zużywa jedno niewykorzystane miejsce na czar furiata krwi i leczy {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Damage}obrażeń{/g} za każdy poziom tego miejsca."
   },
   "eb6882f8-c49c-4b0c-86e8-dd96b54cf5fc": {
     "src": "65059ed88cf4",
@@ -3507,6 +4771,10 @@
     "src": "d227b27f9d1c",
     "pl": "{g|Encyclopedia:Feat}Atut{/g} to zdolność, którą postać opanowała do perfekcji. Atuty często pozwalają omijać zasady lub ograniczenia.\nPostać zyskuje jeden atut na 1. poziomie i co dwa następne poziomy. Ludzie zyskują na 1. poziomie dodatkowy atut."
   },
+  "ec254cdb-84de-4c6b-a769-09a5375ad186": {
+    "src": "a7c184036667",
+    "pl": "Anielskie ataki"
+  },
   "ec43767f-8d02-4ac0-abe6-f35a52f5a38f": {
     "src": "cd1c94d32f83",
     "pl": "Mistyczny przypływ: poziom rzucającego i ST"
@@ -3523,6 +4791,10 @@
     "src": "ff1188acb673",
     "pl": "Mutagen: zręczność"
   },
+  "ed1fd185-aeaf-4334-bbcc-c04a41878a70": {
+    "src": "84ba2541eab2",
+    "pl": "Stożek zimna o długości 30 stóp"
+  },
   "ed4c2e1a-6d93-4f6c-a1bf-e18b73941871": {
     "src": "bd6216ee037a",
     "pl": "Pożarte ciało: nieumarły"
@@ -3530,6 +4802,10 @@
   "ed65c494-b9dc-4e10-a527-8f6d5d19ffd0": {
     "src": "c771cf32fef0",
     "pl": "Mistrz trucizn"
+  },
+  "ed946280-3eb0-4032-a751-9fa2a52da3e5": {
+    "src": "e38059cd1307",
+    "pl": "Uderzenia żywiołu: ogień"
   },
   "edbfa142-c036-436d-86eb-7753a0cc12b3": {
     "src": "8b58ec1d9fe8",
@@ -3551,9 +4827,21 @@
     "src": "4626a929ec75",
     "pl": "Pomniejszy totem duchów"
   },
+  "eec8bf04-6ea5-4293-8d7d-bd68bfc86502": {
+    "src": "4e84be8db979",
+    "pl": "Postać zielonego smoka"
+  },
+  "eee963f1-fbc7-4c64-ae57-75987c4b973b": {
+    "src": "c6b19cddc7b3",
+    "pl": "Dodatkowy czar: ciało żywiołu I (ziemia)"
+  },
   "eeeb45ad-7d87-4a17-875b-34b069ab8f35": {
     "src": "8824e1c1cbd6",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "ef8207fd-e49e-4ea7-b56c-41a007f463d7": {
+    "src": "36e67ba6438f",
+    "pl": "Na 1. poziomie moc istot baśniowych przenika twoje {g|Encyclopedia:Attack}ataki{/g}. Za każdym razem, gdy potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej będzie {g|ConditionConfusion}zdezorientowany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + połowa twojego poziomu furiata krwi + twój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. To efekt przymusu wpływający na umysł."
   },
   "ef9f3ea5-c8cc-4985-ad3f-85aa3e72c7c9": {
     "src": "5e29edf2830e",
@@ -3563,9 +4851,17 @@
     "src": "5ae68e5a5e35",
     "pl": "Septyczny dotyk"
   },
+  "efc3d971-62bd-47cd-9d4a-80dc1b570de5": {
+    "src": "d1d4f4f7b7cc",
+    "pl": "Na 1. poziomie możesz do trzech razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} nasycić swoje {g|Encyclopedia:Attack}ataki{/g} piekielnym ogniem. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} mają zdolność specjalną broni {g|EnhancementFlaming}płonąca{/g}. Na 12. poziomie możesz używać tej zdolności pięć razy dziennie, a efekt liczy się jako {g|EnhancementFlamingBurst}płonący wybuch{/g}."
+  },
   "eff28a46-88e3-4ab6-9da6-7170de663eca": {
     "src": "cc0bf5ea8c89",
     "pl": "Zwierzęca furia"
+  },
+  "f00a9f4f-601a-439f-8df7-3fc4753c5d78": {
+    "src": "81683bc03aba",
+    "pl": "Na 7. poziomie pokryta bliznami skóra wiedźmiego pomiotu staje się gruba i twarda. Otrzymuje on {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Premia rośnie o 1 na 10., 13., 16. i 19. poziomie."
   },
   "f01e8e67-de9e-4dd0-bf5b-b56334dbce82": {
     "src": "289dd444ed06",
@@ -3587,6 +4883,10 @@
     "src": "8ee5b90c8ad3",
     "pl": "Bardowie wywodzą się z różnych środowisk: bywają wśród nich byli pasterze, uliczni czarusie i im podobni. Tych, którzy uważają zwierzęta za wdzięczniejszą publiczność niż ludzi, nazywa się zwykle poskramiaczami bestii. Swoimi inspirującymi występami potrafią znacznie wzmacniać zwierzęcych sojuszników."
   },
+  "f1bb2fb2-7189-40cc-a6d5-10288e39efad": {
+    "src": "55ee7d356c56",
+    "pl": "Dodatkowy czar: rzucenie klątwy"
+  },
   "f216385c-62e2-48ff-8053-e5f2a08176b2": {
     "src": "f8c6014581b4",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione oplątującą bombą musi wykonać udany rzut obronny przeciwko ST bomby, bo inaczej zostanie {g|ConditionEntangled}oplątane{/g} i przyklejone do podłogi, jakby nie powiódł mu się rzut obronny przeciwko oplątującej sakwie. Stworzenia w zasięgu rozprysku, którym rzut się nie powiedzie, są oplątane, ale nie przyklejone. Po udanym rzucie w ogóle nie są oplątane."
@@ -3594,6 +4894,10 @@
   "f21afdcc-16ba-4de2-87f6-c069ba139941": {
     "src": "223445fed217",
     "pl": "Tajemnice grobu"
+  },
+  "f21dcfa9-224b-4d07-9824-ebd6ccac6f8a": {
+    "src": "860153952331",
+    "pl": "Moce krwawego szału płyną z samej istoty furiata krwi i często są sztywne i niezmienne, ale niektórzy sięgają do pradawnych tradycji i pierwotnej mądrości, aby wzbogacić szał o coś bardziej pierwotnego. Prymalista łączy rodowód z bardziej tradycyjnymi mocami szału."
   },
   "f2290e8c-ca52-41ef-9c3c-a0b307c6e141": {
     "src": "2bfed6f0046a",
@@ -3647,6 +4951,14 @@
     "src": "8b5d5d58cc04",
     "pl": "Znamię śmierci"
   },
+  "f48bcc43-a5c6-4891-b047-d44d2aff9110": {
+    "src": "8917114c8c4c",
+    "pl": "Krwawe odbicie"
+  },
+  "f49196a3-24da-4fb3-aee6-1edf77ab4a92": {
+    "src": "4044ace8545c",
+    "pl": "Potężniejszy krwawy szał"
+  },
   "f508ee09-ab9b-460f-9b1c-159fba4b96dd": {
     "src": "bc816ec4486f",
     "pl": "Rezerwuar magii: zwiększenie zasięgu czaru"
@@ -3667,6 +4979,10 @@
     "src": "b541742672be",
     "pl": "Potężniejszy mutagen: zręczność i kondycja"
   },
+  "f5fd91e3-53c0-4695-92ed-a60c7e1b8915": {
+    "src": "bf39c52bb3d2",
+    "pl": "Dodatkowy czar: bohaterstwo"
+  },
   "f627ccb6-daaf-4d42-a683-7a1d3cd8f0e5": {
     "src": "7d1604ef2a81",
     "pl": "Kadzidlana mgła: rozjaśniające kadzidło"
@@ -3683,6 +4999,14 @@
     "src": "cce45da002ca",
     "pl": "Dzikie skrzydła"
   },
+  "f652c513-4cdd-40f1-9827-ef158a4dd3a7": {
+    "src": "ea885902182c",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rozpłatanie, Wielka wytrwałość, Szarża byka, Zniszczenie broni, Zastraszająca siła, Potężny atak, Twardość."
+  },
+  "f6638d61-7997-4dd1-aa5b-bbc425584f80": {
+    "src": "bd7d45def99e",
+    "pl": "Pokolenia temu demon splugawił esencję twojego rodu. Choć nie ujawnia się to u wszystkich krewnych, w chwilach krwawego szału ucieleśniasz jego przerażającą obecność.\nW twoich żyłach płynie moc Otchłani, która podczas krwawego szału wywołuje potworne przemiany.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rozpłatanie, Wielka wytrwałość, Ulepszona szarża byka, Ulepszone zniszczenie broni, Zastraszająca siła, Potężny atak, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsRayOfEnfeeblement}promień osłabienia{/g} (7. poziom), {g|SpellsBullsStrength}siła byka{/g} (10. poziom), {g|SpellsRage}szał{/g} (13. poziom), {g|SpellsStoneskin}kamienna skóra{/g} (16. poziom)."
+  },
   "f673be29-5a52-44b3-b96f-30e8cf94ed4e": {
     "src": "874c4f570dad",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku wodą święconą. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
@@ -3698,6 +5022,18 @@
   "f753d367-352c-47e9-a64c-49c7a89655cf": {
     "src": "c03c7f4259fb",
     "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
+  },
+  "f7639f48-7923-48e6-9dbc-b0c4b464ef5d": {
+    "src": "70cf028c3026",
+    "pl": "Krew pożeracza czarów pozwala mu powoli wracać do zdrowia. Na 2. poziomie podczas krwawego szału zyskuje {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 1. Na 7. poziomie i co 3 następne rośnie ono o 1 (maksymalnie do szybkiego leczenia 6 na 19. poziomie)."
+  },
+  "f7ec0913-08cc-4318-b0ff-5652b64a0083": {
+    "src": "9d868169aea0",
+    "pl": "Stożek ognia o długości 30 stóp"
+  },
+  "f84740ad-55ea-4b79-ad32-b43b2402e944": {
+    "src": "462a05d14556",
+    "pl": "Zionięcie czerwonego smoka"
   },
   "f85e32b9-71bc-43a3-a83a-593f40f99c49": {
     "src": "93579a3a89d6",
@@ -3747,6 +5083,18 @@
     "src": "25160b5aa024",
     "pl": "Mniejsza cecha: trwała {g|SpellsProtectionFromEvil}ochrona przed złem{/g}, {g|SpellsProtectionFromGood}dobrem{/g}, {g|SpellsProtectionFromLaw}prawem{/g} lub {g|SpellsProtectionFromChaos}chaosem{/g}, zależnie od {g|Encyclopedia:Alignment}charakteru{/g} pożartego przybysza (dobry, zły, chaotyczny lub praworządny). {g|Encyclopedia:Bonus}Premie{/g} rosną o 1 co 6 poziomów pożeracza ciał.\nWiększa cecha: {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równa 11 + poziom pożeracza ciał.\nZdolność specjalna: {g|FlesheaterHolySmite}święte ugodzenie{/g}, {g|SpellsUnholyBlight}bluźniercza zaraza{/g}, {g|SpellsChaosHammer}młot chaosu{/g} lub {g|FlesheaterOrdersWrath}gniew porządku{/g}, zależnie od charakteru pożartego przybysza. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} {g|Encyclopedia:Spell}czaru{/g} jest równy poziomowi pożeracza ciał, a jego {g|Encyclopedia:Damage}obrażenia{/g} są ograniczone odpowiednio do {g|Encyclopedia:Dice}10k8{/g} i 20k6."
   },
+  "fa8206d3-0dc2-4cb6-9cd9-36095d0918f2": {
+    "src": "ff29bdf1bbb6",
+    "pl": "Dar śmierci"
+  },
+  "fa9d044b-79cc-4105-b01e-f58a63f2ebf2": {
+    "src": "2d2a9152b162",
+    "pl": "Na 16. poziomie możesz trzy razy dziennie rzucić {g|SpellsBestowCurse}rzucenie klątwy{/g} jako {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g}."
+  },
+  "fb142484-ab87-4a18-af3d-448aa1ea8ec9": {
+    "src": "23363dfb71f2",
+    "pl": "Otchłanny krwawy szał"
+  },
   "fb254456-53c3-4d2c-8104-09d7b6bd4729": {
     "src": "08aedd1f0621",
     "pl": "Arkanista może wypuścić ogłuszający podmuch dźwięku. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje {g|Encyclopedia:Energy_Damage}obrażenia od dźwięku{/g} równe {g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od dźwięku za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę."
@@ -3758,6 +5106,10 @@
   "fbc16c9f-f3dd-4cb8-82af-bb471738ae70": {
     "src": "ebbdbfec3626",
     "pl": "Wiwisekcjonista bada ciała, aby lepiej zrozumieć ich działanie. W odróżnieniu od chirurga nie chodzi mu o leczenie, lecz o eksperymenty i wiedzę, które większość ludzi uznałaby za złe."
+  },
+  "fbeb7cc1-c523-4823-9094-3afaf4b7f253": {
+    "src": "2ccfe7e802eb",
+    "pl": "Na 16. poziomie raz na krwawy szał możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zmienić się w hydrę. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na podcięcie i pięć ataków ugryzieniem ({g|Encyclopedia:Dice}1k8{/g}). Trucizna z Wężowego kła działa także na ugryzienia w postaci hydry."
   },
   "fc24b9f8-88a7-4403-b651-4e1c6f096053": {
     "src": "c903ba55ad0a",
@@ -3791,6 +5143,10 @@
     "src": "9971ef8f2213",
     "pl": "Ciało alchemika goi się z zadziwiającą szybkością. Zyskuje on {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5."
   },
+  "fde30cc1-6189-4a8a-bac3-9b39216f605c": {
+    "src": "38452c74ea63",
+    "pl": "Dodatkowy czar: palący promień (kwas)"
+  },
   "fe491e53-7924-48fa-b05e-31865ebd908d": {
     "src": "af4f42f58161",
     "pl": "Podczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Rośnie ona o 1 co cztery poziomy barbarzyńcy. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
@@ -3798,6 +5154,10 @@
   "fe501c24-e394-4315-98ed-e1b523c7c23e": {
     "src": "185b29a50ea7",
     "pl": "Od 3. poziomu mistyczny figlarz może przyjąć specjalną postawę, w której improwizuje ataki z zaskoczenia bez względu na czujność celów. Może ją utrzymywać przez jedną {g|Encyclopedia:Combat_Round}rundę{/g} dziennie i przez jedną więcej co dwa poziomy powyżej 3., maksymalnie przez 4 rundy na 9. poziomie. Cel improwizowanych ataków z zaskoczenia traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko tym {g|Encyclopedia:Attack}atakom{/g}. Zdolności można użyć przeciwko każdemu celowi, ale stworzenia, na które nie działają {g|Encyclopedia:Critical}trafienia krytyczne{/g}, nie otrzymują dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} (choć i tak tracą premię ze Zręczności do KP przeciwko temu atakowi)."
+  },
+  "ff12894c-a1af-4829-917d-03c5276f5abd": {
+    "src": "84ba2541eab2",
+    "pl": "Stożek zimna o długości 30 stóp"
   },
   "ff160021-1cd6-47f2-b779-5370c6041c11": {
     "src": "317e2c182049",
@@ -3818,6 +5178,14 @@
   "ff697b79-a35b-4eea-b772-a443f2394f96": {
     "src": "13e90c0097d6",
     "pl": "Pomniejszy totem czarta"
+  },
+  "ffcd48a9-dcfa-4080-937c-a2886eac9b0a": {
+    "src": "13d99e17c92d",
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Niezłomność, Unik, Wytrzymałość, Zastraszająca siła, Żelazna wola, Twardość."
+  },
+  "ffd968df-92a9-4d86-98d1-c7b6d68d54d8": {
+    "src": "a829427af0d1",
+    "pl": "Postać złotego smoka"
   },
   "ffe674b5-d277-4b0a-b3e1-e6be7fd3a3aa": {
     "src": "cd9c28b69823",
