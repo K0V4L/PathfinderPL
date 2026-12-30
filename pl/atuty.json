@@ -1,0 +1,658 @@
+{
+  "008f666f-2c69-402b-9712-ef3ef11cf001": {
+    "src": "600124c05cf6",
+    "pl": "Twój repertuar sztuczek arkanisty się powiększa. Zyskujesz jedną dodatkową sztuczkę arkanisty. Musisz spełniać jej wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "016b59e1-8c65-4d31-8c77-662eaaf480bf": {
+    "src": "9747992a30d0",
+    "pl": "Zyskujesz parę skrzydeł, które zapewniają {g|Encyclopedia:Bonus}premię{/g} +3 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} oraz niewrażliwość na efekty naziemne, takie jak trudny teren."
+  },
+  "02d4e603-47ab-40ed-97dd-e9e6d7625ca9": {
+    "src": "2558beae6aec",
+    "pl": "Dzięki atutowi Szybki strzał {g|Encyclopedia:Threatened_Area}zagrażasz{/g} o 5 stóp dalej. Ponadto gdy trafisz {g|Encyclopedia:Attack_Of_Opportunity}atakiem okazyjnym{/g} wykonanym bronią dystansową, zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} i premię +2 do {g|Encyclopedia:Dice}rzutów{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g} tym {g|Encyclopedia:Attack}atakiem{/g}. Premie te rosną do +4, gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} wynosi +16, oraz do +6, gdy wynosi +20."
+  },
+  "063c74e3-ee81-457e-83b6-3efa79ae5678": {
+    "src": "5a668eca64e2",
+    "pl": "Zyskujesz +3 {g|Encyclopedia:HP}punkty wytrzymałości{/g}. Za każdą {g|Encyclopedia:Hit_Dice}kość wytrzymałości{/g} powyżej 3 zyskujesz dodatkowo +1 punkt wytrzymałości. Jeśli masz więcej niż 3 kości wytrzymałości, zyskujesz +1 punkt za każdym razem, gdy otrzymujesz nową kość wytrzymałości (na przykład przy awansie na kolejny poziom)."
+  },
+  "07b4d362-2db6-40dd-841e-6483a5ec7944": {
+    "src": "495dcb91e4a1",
+    "pl": "Twój magiczny rezerwuar rośnie o 3. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać kilka razy. Jego efekty się sumują."
+  },
+  "08027b34-0d8f-4738-8277-0fcdb5c77a98": {
+    "src": "65e108aa46b2",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Trickery}Złodziejstwo{/g} i {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g}. Jeśli masz co najmniej 10 rang w jednej z nich, premia do tej umiejętności rośnie do +4."
+  },
+  "0bbeff73-a744-420e-b677-06004f2a78a4": {
+    "src": "781245686ee9",
+    "pl": "Zyskujesz rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko wszelkim efektom wywołującym {g|ConditionNauseated}mdłości{/g} lub {g|ConditionSickened}zamroczenie{/g} oraz przeciwko wszystkim truciznom."
+  },
+  "0c24e718-b23b-434c-987d-ec4a0e13acd6": {
+    "src": "f2487e2851d2",
+    "pl": "Twoje {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} ignorują wszystko poza całkowitym {g|Encyclopedia:Concealment}ukryciem{/g} i osłoną.\nKorzyść: Twoje ataki dystansowe ignorują szansę chybienia, jaką daje celowi ukrycie inne niż całkowite. Całkowite ukrycie zapewnia normalne korzyści przeciwko twoim atakom dystansowym."
+  },
+  "0e3cd7a2-ace7-4b47-9cfc-db762bd5017f": {
+    "src": "bee7428484dd",
+    "pl": "Zabicie wroga demoralizuje pozostałych przeciwników w pobliżu.\nKorzyść: Gdy zredukujesz {g|Encyclopedia:HP}punkty wytrzymałości{/g} wroga do 0 lub mniej, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp. Nie działa to na wrogów, którzy nie widzą zarówno ciebie, jak i pokonanego przeciwnika."
+  },
+  "1131d8d2-9e5a-4f4b-975b-4a6842d04570": {
+    "src": "6d9e0498aac7",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie zbroi paskowej rośnie o 1."
+  },
+  "130ae03e-845c-48f2-884c-477301995b5f": {
+    "src": "5678858014ea",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie ćwiekowanej skórzni rośnie o 1."
+  },
+  "14b5c109-1b62-4450-aa0a-4d5422e6e80d": {
+    "src": "220c1e51217b",
+    "pl": "Podczas walki defensywnej otrzymujesz {g|Encyclopedia:Penalty}karę{/g} tylko –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}.\nGdy stracisz {g|Encyclopedia:Bonus}premię{/g} z uniku zapewnianą przez Skrzydło żurawia, ponieważ atak chybił o 4 lub mniej, wróg prowokuje {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
+  "1778a324-a351-421e-ae92-b46c95635171": {
+    "src": "d7216fe1f5a1",
+    "pl": "Możesz przekazywać energię dwa dodatkowe razy dziennie."
+  },
+  "179f6172-7da5-4990-98bf-834321cdca38": {
+    "src": "5ebfa64754ca",
+    "pl": "Możesz wykonać pojedynczy {g|Encyclopedia:Attack}atak{/g} zadający niewiarygodne {g|Encyclopedia:Damage}obrażenia{/g}.\nKorzyść: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać jeden atak z najwyższą {g|Encyclopedia:BAB}bazową premią do ataku{/g}, który zadaje dodatkowe obrażenia. {g|Encyclopedia:Dice}Rzuć{/g} kośćmi obrażeń broni cztery razy i zsumuj wyniki, zanim dodasz {g|Encyclopedia:Bonus}premie{/g} z {g|Encyclopedia:Strength}Siły{/g}, właściwości broni (na przykład ognistej), obrażeń zależnych od precyzji i inne premie do obrażeń. Te dodatkowe kości nie są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}, ale dodaje się je do sumy."
+  },
+  "18a662b6-a54d-467c-902b-d0b453a5bd43": {
+    "src": "5936517acf02",
+    "pl": "Gdy trzymasz broń dystansową, {g|Encyclopedia:Threatened_Area}zagrażasz obszarowi{/g} w zasięgu walki wręcz. Możesz wykonywać tą bronią {g|Encyclopedia:Attack_Of_Opportunity}ataki okazyjne{/g}. {g|Encyclopedia:RangedAttack}Atak dystansowy{/g} wykonany jako atak okazyjny sam nie prowokuje ataków okazyjnych."
+  },
+  "19ac750e-84ce-40ea-a4cb-f64f78830ecf": {
+    "src": "50df07b4eceb",
+    "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć co najmniej jedną wolną rękę. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy normalnie trafiłby cię {g|Encyclopedia:Attack}atak{/g} bronią dystansową, możesz go odbić i nie otrzymać od niego {g|Encyclopedia:Damage}obrażeń{/g}. Musisz być świadom{mf|y|a} ataku i nie możesz być w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}. Próba odbicia {g|Encyclopedia:RangedAttack}ataku dystansowego{/g} nie liczy się jako {g|Encyclopedia:CA_Types}akcja{/g}."
+  },
+  "1b00fc6b-9110-4df5-8722-286cc605ba4c": {
+    "src": "2a78149bb366",
+    "pl": "Postacie z tym {g|Encyclopedia:Feat}atutem{/g} rzucają {g|Encyclopedia:Spell}czary{/g} cienia z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} wyższym o 2."
+  },
+  "1b1eef3e-5f1b-403b-82d2-72e55c99c3be": {
+    "src": "36a156ac6aa1",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonego przez ciebie ciężkiego pancerza rośnie o 1."
+  },
+  "1e05546a-24cd-4193-9ae9-a135421d7377": {
+    "src": "a8d9b7000e4b",
+    "pl": "Trudne warunki i długi wysiłek nie męczą cię łatwo.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Athletics}Atletyki{/g} i premię +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g} przeciwko {g|ConditionFatigued}zmęczeniu{/g} i {g|ConditionExhausted}wyczerpaniu{/g}.\nMożesz spać w lekkim lub średnim pancerzu bez ryzyka zmęczenia."
+  },
+  "1f498c5e-89a2-4351-9635-ac03d1cf7b64": {
+    "src": "c20512a201ef",
+    "pl": "Masz rasową {g|Encyclopedia:Trait}cechę{/g} elfów, elfią magię, która zapewnia rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} na pokonanie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}. Ponadto otrzymujesz rasową premię +2 do testów {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} przy rozpoznawaniu właściwości magicznych przedmiotów."
+  },
+  "1f7a5390-251b-4e57-9e8b-191c93b3c67a": {
+    "src": "75be53793758",
+    "pl": "Trzy razy dziennie możesz pić krew {g|Encyclopedia:Injury_Death}nieprzytomnych{/g}, {g|Encyclopedia:Helpless}bezbronnych{/g}, śpiących lub {g|ConditionParalyzed}sparaliżowanych{/g} żywych stworzeń. Możesz też pić krew ze zwłok żywych stworzeń. Za każdym razem zyskujesz 5 {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} plus 5 za każde trzy posiadane {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g} oraz {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}. Efekty trwają 1 godzinę."
+  },
+  "1fa42f0e-c662-4626-a2a5-8df722151a4b": {
+    "src": "25b70e82264f",
+    "pl": "Szybki refleks pozwala ci błyskawicznie reagować na zagrożenie. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}."
+  },
+  "21dfe307-f8cc-45e1-bbbb-d908162454a9": {
+    "src": "b87658636892",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje {g|ConditionStaggered}zachwiany{/g} na {g|Encyclopedia:Dice}1k4{/g}+1 {g|Encyclopedia:Combat_Round}rund{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} skraca ten czas do 1 rundy. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g}. Efekty tego {g|Encyclopedia:Feat}atutu{/g} się nie sumują. Dodatkowe trafienia wydłużają czas trwania.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "26ad2a94-8998-4e4f-b820-d278997ebd61": {
+    "src": "8a70043f9eaa",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} i {g|Encyclopedia:Trickery}Złodziejstwo{/g}. Jeśli masz co najmniej 10 rang w jednej z nich, premia do tej umiejętności rośnie do +4."
+  },
+  "2e77f13e-12b9-4e2c-b0d7-e7e8ac8a02f4": {
+    "src": "ccea89e042c1",
+    "pl": "Jeśli twój {g|Encyclopedia:MeleeAttack}atak wręcz{/g} zredukuje {g|Encyclopedia:HP}punkty wytrzymałości{/g} celu do 0 lub mniej, po tym {g|Encyclopedia:Attack}ataku{/g} możesz wykonać kolejny atak wręcz z najwyższą {g|Encyclopedia:BAB}bazową premią do ataku{/g} przeciwko innemu przeciwnikowi w {g|Encyclopedia:Reach}zasięgu{/g}. Dzięki temu {g|Encyclopedia:Feat}atutowi{/g} możesz wykonać tylko jeden dodatkowy atak na {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "2f899e62-2c00-436c-bffe-9fe505daa5b0": {
+    "src": "8d69d2cd1ba7",
+    "pl": "Możesz używać pieśni szału przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie."
+  },
+  "2f8a9421-fd23-4fb5-956b-d086f59373bd": {
+    "src": "cb4eec5bd897",
+    "pl": "Jeśli uda ci się rozproszyć trwający efekt magiczny na przeciwniku, otrzymuje on {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim {g|Encyclopedia:Spell}czarom{/g} na jedną {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "31059668-72d8-4977-b66c-7cab84feb0d6": {
+    "src": "3b7fda3aebc7",
+    "pl": "Łączy cię wyjątkowo bliska więź ze zwierzęcym towarzyszem.\nZdolności zwierzęcego towarzysza oblicza się tak, jakby poziom twojej klasy był wyższy o 4, przy czym efektywny poziom nie może przekroczyć twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g}."
+  },
+  "31b0dbde-80f3-478e-8d31-8751f605f771": {
+    "src": "042339d67080",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z używanej przez ciebie tarczy rośnie o 1."
+  },
+  "32445684-599f-4e9f-ba42-90e84c76e769": {
+    "src": "3d9c2737f1cd",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} i {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli masz co najmniej 10 rang w jednej z nich, premia do tej umiejętności rośnie do +4."
+  },
+  "32b17d2a-a716-48d1-ab65-28e26b37e0ec": {
+    "src": "cbb2b1349757",
+    "pl": "Gdy używasz Rozpłatania, otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} do swojej następnej tury."
+  },
+  "3427c811-06dc-4ab2-a046-5318e4b9aab3": {
+    "src": "f998ec6bdb4d",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli masz w niej co najmniej 10 rang, premia rośnie do +4."
+  },
+  "3a80404c-0d7b-489f-9597-4121c2f3b3a1": {
+    "src": "4b0947a86a1a",
+    "pl": "Potrafisz utrzymywać mniejszą formę aspektu dłużej niż inni.\nDodaj {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Wisdom}Roztropności{/g} (minimum 1) do liczby minut dziennie, przez które możesz przyjmować mniejszą formę dzięki zdolności aspektu zmiennokształtnego."
+  },
+  "3ab43615-ee20-4ad3-acee-c060ed28580e": {
+    "src": "848fb2ae7c5b",
+    "pl": "Mistrzowskie władanie tarczą pozwala ci walczyć nią bez przeszkód.\nKorzyść: Nie otrzymujesz żadnych {g|Encyclopedia:Penalty}kar{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} tarczą, gdy trzymasz też inną broń. Dodajesz {g|Encyclopedia:Bonus}premię{/g} z usprawnienia tarczy do rzutów na atak i {g|Encyclopedia:Damage}obrażenia{/g} tarczą, jakby była to premia z usprawnienia broni."
+  },
+  "3b8db52b-2b01-4368-8241-f4f3408e9036": {
+    "src": "a46705c35a63",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonego przez ciebie napierśnika rośnie o 1."
+  },
+  "3c2d8355-88fe-430b-9656-9b4bb83a32a2": {
+    "src": "350647f6939b",
+    "pl": "Gdy używasz {g|Encyclopedia:Feat}atutu{/g} Krwiopijca, zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i premię +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Athletics}Atletyki{/g}. Premia ta trwa liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą połowie twoich {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g}."
+  },
+  "3d03da8d-0277-40dd-8b44-8eb596944ff1": {
+    "src": "889648e50b6c",
+    "pl": "Efektowny styl i płynne ruchy szermiercze pozwalają ci pokonywać wrogów zwinnością zamiast brutalną siłą.\nKorzyści: Wybierz jeden rodzaj lekkiej lub {g|Encyclopedia:Light_Weapon}jednoręcznej{/g} broni {g|Encyclopedia:Damage_Type}kłutej{/g} (na przykład rapier). Gdy trzymasz wybraną broń w jednej ręce, możesz dodawać do jej {g|Encyclopedia:Damage}obrażeń{/g} modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}. Nie otrzymujesz tej korzyści, gdy walczysz dwiema broniami, używasz gradu ciosów lub masz zajętą drugą rękę. W drugiej ręce możesz jednak nosić puklerz."
+  },
+  "3d83b592-faa6-485a-b05b-55f2a76c7ada": {
+    "src": "47a8c6f916ad",
+    "pl": "Dzięki długim ćwiczeniom potrafisz wykorzystać specjalny talent. Zyskujesz jeden dodatkowy talent pogromcy. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "3ecbb197-260c-4481-8f7d-894ab102b4f8": {
+    "src": "4fe0c9199ce4",
+    "pl": "Otrzymujesz rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i efektom ze szkoły Iluzji oraz premię +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g}."
+  },
+  "42243ce3-cc5b-4f1d-b34f-4b12d9b91d22": {
+    "src": "dcd6a1937295",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}."
+  },
+  "43a28c14-6822-45e4-a311-3c1593aa517e": {
+    "src": "cff274c82fdf",
+    "pl": "{g|Encyclopedia:Healing}Leczy{/g} cię zarówno przekazywana energia pozytywna, która leczy żywe stworzenia, jak i przekazywana energia negatywna, która leczy nieumarłych, ale obie przywracają tylko połowę normalnej wartości. Nadal otrzymujesz {g|Encyclopedia:Damage}obrażenia{/g} od energii pozytywnej używanej przeciwko nieumarłym, na przykład z przekazywania energii i nakładania rąk."
+  },
+  "4424f3bc-11f8-4782-8051-632a7c0c947b": {
+    "src": "a384da666126",
+    "pl": "Twoja tężyzna fizyczna onieśmiela innych.\nKorzyść: Do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} (przy zastraszaniu) dodajesz modyfikator z {g|Encyclopedia:Strength}Siły{/g} oprócz modyfikatora z {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "467191e4-d193-424d-abeb-13f643e05512": {
+    "src": "1a88a2232e58",
+    "pl": "Liczysz się jako osoba uzbrojona, nawet gdy walczysz {g|Encyclopedia:UnarmedAttack}bez broni{/g}: możesz wykonywać {g|Encyclopedia:Attack}ataki{/g} bez broni zadające {g|Encyclopedia:Dice}1k3{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} (przy {g|Encyclopedia:Size}średnim{/g} rozmiarze; 1k2 przy małym)."
+  },
+  "469ad44c-f0fc-47ca-8464-6abd2a25c8c6": {
+    "src": "953e8e7b2e2f",
+    "pl": "Podczas walki defensywnej otrzymujesz {g|Encyclopedia:Penalty}karę{/g} tylko –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}. Gdy używasz tego stylu i walczysz defensywnie, zyskujesz dodatkową {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}."
+  },
+  "46c11f27-fad0-40a9-bde4-6703c9c22c9d": {
+    "src": "b3ee638e9f46",
+    "pl": "Możesz używać stygmatów przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie."
+  },
+  "4ce66560-4764-493c-84a2-423d95399fab": {
+    "src": "1d21fc64b91d",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo."
+  },
+  "4e926302-ba33-47af-a3f9-8827ebaf62dd": {
+    "src": "c9e76227e074",
+    "pl": "Wybierz jeden ze specjalnych {g|Encyclopedia:Attack}ataków{/g} stworzenia. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko wybranemu atakowi specjalnemu rośnie o 2."
+  },
+  "532692ed-6b36-4e85-b002-ddfea7f2e984": {
+    "src": "cf1277740f2f",
+    "pl": "Możesz przyjąć {g|Encyclopedia:Penalty}karę{/g} –1 do wszystkich rzutów na {g|Encyclopedia:RangedAttack}atak dystansowy{/g}, aby zyskać {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich dystansowych {g|Encyclopedia:Damage}rzutów na obrażenia{/g}.\nGdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} osiągnie +4, a potem co każde kolejne +4, kara rośnie o –1, a premia do obrażeń o +2. O użyciu tego {g|Encyclopedia:Feat}atutu{/g} musisz zdecydować przed wykonaniem {g|Encyclopedia:Attack}rzutu na atak{/g}, a jego efekty trwają do twojej następnej tury. Dodatkowe obrażenia nie dotyczą {g|Encyclopedia:TouchAttack}ataków dotykowych{/g} ani efektów, które nie zadają obrażeń {g|Encyclopedia:HP}punktom wytrzymałości{/g}."
+  },
+  "54d8cf6d-a35e-4ff2-a2ee-f357ca29b555": {
+    "src": "39440aecf8af",
+    "pl": "Gdy walczysz dwiema broniami, broń w drugiej ręce uderza z większą mocą.\nKorzyść: Dodajesz {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Strength}Siły{/g} do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią trzymaną w drugiej ręce.\nNormalnie: Do rzutów na obrażenia bronią trzymaną w drugiej ręce dodajesz tylko połowę modyfikatora z Siły."
+  },
+  "552d796f-9fe2-4786-adc2-6bf5a0b7d880": {
+    "src": "23e4ab4471d6",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie skórzni rośnie o 1."
+  },
+  "57ca714c-1e75-4fa3-b55c-b571728449d7": {
+    "src": "cbf9c7a14011",
+    "pl": "Możesz używać występu barda przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie."
+  },
+  "5b0d8db6-7395-47d5-a564-6ef12cc5601b": {
+    "src": "1f1e44038054",
+    "pl": "Zyskujesz jeden dodatkowy punkt {g|Encyclopedia:Skills}umiejętności{/g} na poziom."
+  },
+  "5d4a2c6f-beb5-4923-b4dc-7ffa46299d49": {
+    "src": "7c48345c5bf1",
+    "pl": "Twoje {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} łączą się w płynną kombinację i trafiają w miejsca osłabione poprzednim uderzeniem.\nKorzyść: Gdy używasz pełnego {g|Encyclopedia:Attack}ataku{/g} lub gradu ciosów, aby wykonać kilka ataków bez broni przeciwko jednemu przeciwnikowi, zsumuj {g|Encyclopedia:Damage}obrażenia{/g} ze wszystkich trafień, zanim zastosujesz {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Ta zdolność działa tylko z ciosami bez broni, bez względu na inne posiadane zdolności."
+  },
+  "5fe038e0-45e7-42c5-8a42-ac4fbf042239": {
+    "src": "f78d607bbeea",
+    "pl": "Gdy walczysz {g|Encyclopedia:Light_Weapon}lekką bronią{/g}, elfim zakrzywionym ostrzem, estokiem lub rapierem przeznaczonym dla twojej kategorii {g|Encyclopedia:Size}rozmiaru{/g}, możesz używać w {g|Encyclopedia:Attack}rzutach na atak{/g} modyfikatora ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}."
+  },
+  "62e25c7e-b86a-46cd-bc17-b97297eb0a19": {
+    "src": "46bf260fa62b",
+    "pl": "Doskonale bronisz się przed wszelkimi {g|Encyclopedia:Combat_Maneuvers}manewrami bojowymi{/g}.\nKorzyść: Przy obliczaniu {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} traktujesz całkowitą liczbę swoich {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g} jako {g|Encyclopedia:BAB}bazową premię do ataku{/g}."
+  },
+  "6321ce8e-3ae3-41bf-809a-98e551ee3869": {
+    "src": "062f6311125e",
+    "pl": "Rany zadane twoimi {g|Encyclopedia:UnarmedAttack}ciosami bez broni{/g} krwawią, co dodaje ci sił.\nMożesz w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (zastraszanie){/g}, aby zdemoralizować przeciwnika. Gdy używasz Stylu dzika i rozrywasz ciało przeciwnika, wywołujesz krwawienie zadające {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Krwawienie wywołane podczas używania Stylu dzika trwa nawet po zmianie stylu."
+  },
+  "6c686cda-1a41-47f9-ba2d-a03f280d5781": {
+    "src": "1f6e67b841e8",
+    "pl": "Twoje drugorzędne {g|Encyclopedia:Attack}ataki{/g} {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} (w tym ataki uznawane za drugorzędne wskutek działania furii zmiennokształtnego) otrzymują {g|Encyclopedia:Penalty}karę{/g} tylko –2 zamiast –5."
+  },
+  "6e07db2a-3758-48fb-80f7-384cf5434371": {
+    "src": "3b184a42b85e",
+    "pl": "Raz dziennie możesz uznać, że w następnym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} wypadło 20."
+  },
+  "72d5a94e-8ee5-4ea9-b215-d53d4fdd74f4": {
+    "src": "c00a41277572",
+    "pl": "Możesz wykonać pojedynczy {g|Encyclopedia:Attack}atak{/g} zadający bardzo duże {g|Encyclopedia:Damage}obrażenia{/g}.\nKorzyść: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać jeden atak z najwyższą {g|Encyclopedia:BAB}bazową premią do ataku{/g}, który zadaje dodatkowe obrażenia. {g|Encyclopedia:Dice}Rzuć{/g} kośćmi obrażeń broni trzy razy i zsumuj wyniki, zanim dodasz {g|Encyclopedia:Bonus}premie{/g} z {g|Encyclopedia:Strength}Siły{/g}, właściwości broni (na przykład ognistej), obrażeń zależnych od precyzji i inne premie do obrażeń. Te dodatkowe kości nie są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}, ale dodaje się je do sumy."
+  },
+  "73dd1e33-3388-4b14-a85d-3ebcd86fef1e": {
+    "src": "86bb283ad99f",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią {g|Encyclopedia:Damage_Type}sieczną lub kłutą{/g}, przeciwnik oprócz obrażeń z tego trafienia otrzymuje w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od krwawienia. Krwawienie można zatrzymać dowolnym magicznym {g|Encyclopedia:Healing}leczeniem{/g}. Efekty tego {g|Encyclopedia:Feat}atutu{/g} się sumują.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "744e0c75-1f4c-4b7a-8d41-def3ceb3e4e4": {
+    "src": "6c9e4246eaf6",
+    "pl": "{g|Encyclopedia:Attack}Ataki{/g} bronią wybraną w atucie Skupienie na broni ignorują do 10 punktów {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
+  },
+  "7575e955-aa11-43a7-8a54-7600816554de": {
+    "src": "65712c504205",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje {g|ConditionFatigued}zmęczony{/g}. Ten {g|Encyclopedia:Feat}atut{/g} nie ma dodatkowego wpływu na {g|ConditionExhausted}wyczerpane{/g} ani zmęczone stworzenia.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "7826a5b5-04ee-414c-9b87-0f266e4ea1ac": {
+    "src": "40515a790c2a",
+    "pl": "Pozwala warzyć podczas {g|Encyclopedia:Rest}obozowania{/g} mikstury z {g|Encyclopedia:Spell}czarami{/g} do 3. poziomu."
+  },
+  "789f715c-ff9c-47f7-895e-4d20fc876982": {
+    "src": "4fdb7f9e6bd5",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} od twojego ataku z zaskoczenia rosną o {g|Encyclopedia:Dice}1k6{/g}.\nLiczba kości ataku z zaskoczenia nie może przekroczyć połowy twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} (zaokrąglonej w górę)."
+  },
+  "79453f58-c22f-414c-bf1a-c4f9f3ae60fe": {
+    "src": "88d5f47991dc",
+    "pl": "Wybierz jedną opcję zaawansowanego treningu broni i zastosuj ją do grup broni wojownika wybranych dzięki właściwości klasowej treningu broni."
+  },
+  "798bc93e-144b-4c93-8238-8bfcbc550c4a": {
+    "src": "4c170de435a9",
+    "pl": "Wiesz, jak rzucać {g|Encyclopedia:Spell}czary{/g} w pancerzu.\nKorzyść: {g|Encyclopedia:Spell_Fail_Chance}Ryzyko niepowodzenia czarów wtajemniczeń{/g} wynikające z noszonego pancerza maleje o 10% dla wszystkich rzucanych przez ciebie czarów."
+  },
+  "79ae885b-51a1-4f8c-8ee6-d174e3f20cee": {
+    "src": "a17155603717",
+    "pl": "Twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} ignorują szansę chybienia wynikającą z {g|Encyclopedia:Concealment}ukrycia{/g} innego niż całkowite. Przy całkowitym ukryciu nadal możesz {g|Encyclopedia:Dice}przerzucić{/g} rzut na szansę chybienia. Jeśli uda ci się namierzyć niewidzialnego lub ukrytego napastnika w promieniu 30 stóp, nie otrzymuje on żadnych korzyści związanych z trafianiem cię {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}. Oznacza to, że nie tracisz premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, a napastnik nie dostaje zwykłej {g|Encyclopedia:Bonus}premii{/g} +2 za bycie {g|ConditionInvisible}niewidzialnym{/g}."
+  },
+  "7a93a852-9525-4f8a-af30-ebfab1da5682": {
+    "src": "9a01901f74da",
+    "pl": "Możesz rzucić cztery dodatkowe bomby dziennie."
+  },
+  "7b9fcb92-3a0b-4ff7-874e-d6b72276045c": {
+    "src": "16e34db8cd57",
+    "pl": "Odkrywasz sekret nowej arkany magusa. Zyskujesz jedną dodatkową arkanę magusa. Musisz spełniać jej wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "7d59426f-29b0-446a-b94d-409efa7fef8d": {
+    "src": "a2ae60f6e842",
+    "pl": "Twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} ignorują szansę chybienia wynikającą z {g|Encyclopedia:Concealment}ukrycia{/g} innego niż całkowite, a przeciwników z całkowitym ukryciem traktujesz tak, jakby mieli zwykłe ukrycie (20% szansy chybienia zamiast 50%). Nadal możesz normalnie {g|Encyclopedia:Dice}przerzucić{/g} rzut na szansę chybienia.\nJeśli uda ci się namierzyć niewidzialnego lub ukrytego napastnika, nie otrzymuje on żadnych korzyści związanych z trafianiem cię {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}, bez względu na odległość. Oznacza to, że nie tracisz premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, a napastnik nie dostaje zwykłej {g|Encyclopedia:Bonus}premii{/g} +2 za bycie {g|ConditionInvisible}niewidzialnym{/g}."
+  },
+  "84407102-ed9e-4c0f-b706-dd455cb4e1be": {
+    "src": "28c77be69799",
+    "pl": "Po potężnym ciosie bronią wykorzystujesz okazję i uderzasz tarczą.\nKorzyść: Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią do walki wręcz, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Attack}atak{/g} tarczą w ten sam cel z tą samą {g|Encyclopedia:Bonus}premią{/g}."
+  },
+  "854209f6-0c0f-4ebd-8652-7f60f4d00a0d": {
+    "src": "3cdc7b54ae62",
+    "pl": "Sprawnie odbijasz ciosy tarczą.\nKorzyść: {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z używanej przez ciebie tarczy rośnie o 1. Ta premia sumuje się z premią z atutu Skupienie na tarczy."
+  },
+  "85a4e216-6c84-42b1-8a0c-e98f4385dd1c": {
+    "src": "7ebe6aeb5440",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje {g|ConditionSickened}zamroczony{/g} na 1 minutę. Efekty tego {g|Encyclopedia:Feat}atutu{/g} się nie sumują. Dodatkowe trafienia wydłużają czas trwania efektu.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "8818aae3-ffda-450a-b5f5-2e6b71897596": {
+    "src": "39c8e05df410",
+    "pl": "Twoje rozrywające ciało {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} przerażają ofiary.\nDo rodzajów {g|Encyclopedia:Damage}obrażeń{/g}, które możesz zadawać ciosami bez broni, dochodzą {g|Encyclopedia:Damage_Type}obrażenia kłute{/g}. Zyskujesz też {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji (zastraszanie){/g} przy demoralizowaniu przeciwników. Gdy używasz Stylu dzika i rozrywasz ciało przeciwnika, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać test Perswazji (zastraszanie), aby go zdemoralizować."
+  },
+  "8d23d481-21d2-47d6-9187-28717c213cab": {
+    "src": "265710375c84",
+    "pl": "Poświęcając w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Swift_Action}szybką akcję{/g}, możesz nasycić broń cząstką swojej mocy. Przez 1 rundę twoja broń zadaje +1 {g|Encyclopedia:Damage}obrażeń{/g} i liczy się jako magiczna przy pokonywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Za każde pięć {g|Encyclopedia:Caster_Level}poziomów rzucającego{/g} ta {g|Encyclopedia:Bonus}premia{/g} rośnie o +1, maksymalnie do +5 na 20. poziomie."
+  },
+  "90b36006-7a7c-4531-9962-faf595ffd0b1": {
+    "src": "5e671e93f42b",
+    "pl": "Korzyść: Możesz używać nakładania rąk dwa dodatkowe razy dziennie.\nSpecjalne: Dodatkowe nakładanie rąk można wybrać kilka razy. Jego efekty się sumują."
+  },
+  "92bd249c-98b1-49dd-9c2b-da6641847a3c": {
+    "src": "5e2df4062100",
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim bombom rośnie o 2."
+  },
+  "96d5c046-fed8-4e43-8a33-152a3a50faf3": {
+    "src": "88d847e4bb75",
+    "pl": "Gdy uzyskasz przeciwko wrogowi {g|Encyclopedia:Critical}trafienie krytyczne{/g}, cel natychmiast zostaje {g|ConditionExhausted}wyczerpany{/g}. Ten {g|Encyclopedia:Feat}atut{/g} nie działa na wyczerpane stworzenia.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz atut Mistrzostwo krytyków."
+  },
+  "97e0dd2a-2fa6-4129-a18a-ce6a6e4ede34": {
+    "src": "f76cd8a3017e",
+    "pl": "Dokonujesz nowego odkrycia alchemicznego. Zyskujesz jedno dodatkowe odkrycie. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "98004af9-ccbf-40d1-ac3d-cba66689c9c5": {
+    "src": "acf1f627e294",
+    "pl": "Gdy wykonujesz pełny {g|Encyclopedia:Attack}atak{/g} łukiem, w pierwszym ataku wypuszczasz dwie strzały. Jeśli atak trafi, trafiają obie. {g|Encyclopedia:Damage}Obrażenia{/g} zależne od precyzji (na przykład z ataku z zaskoczenia) i obrażenia z {g|Encyclopedia:Critical}trafienia krytycznego{/g} stosuje się w tym ataku tylko raz. {g|Encyclopedia:Bonus}Premie{/g} do obrażeń wynikające z użycia łuku refleksyjnego przy wysokiej {g|Encyclopedia:Strength}Sile{/g} dotyczą każdej strzały, podobnie jak inne premie do obrażeń, na przykład premia łowcy przeciwko ulubionemu wrogowi. {g|Encyclopedia:Damage_Reduction}Redukcja obrażeń{/g} i odporności działają osobno na każdą strzałę."
+  },
+  "9d0bfff5-2403-4719-9132-d9664320a07a": {
+    "src": "103bdd5dd85d",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać pojedynczy {g|Encyclopedia:Attack}atak{/g} z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} przeciwko wrogowi w {g|Encyclopedia:Reach}zasięgu{/g}. Jeśli trafisz, zadajesz normalne {g|Encyclopedia:Damage}obrażenia{/g} i możesz wykonać dodatkowy atak (z pełną bazową premią do ataku) przeciwko wrogowi, który stoi obok poprzedniego i także jest w zasięgu. Dopóki trafiasz, możesz atakować kolejnych wrogów stojących obok poprzedniego, jeśli są w twoim zasięgu. W ramach tej akcji nie możesz zaatakować tego samego wroga więcej niż raz.\nGdy używasz tego {g|Encyclopedia:Feat}atutu{/g}, otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} do swojej następnej tury."
+  },
+  "9d9bd273-6c51-4142-91f3-e520bede8483": {
+    "src": "4bb381b252a1",
+    "pl": "Każde stworzenie sprowadzone przez ciebie {g|Encyclopedia:Spell}czarem{/g} przywołania zyskuje na czas działania tego czaru {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "9dcf2080-3d54-4c10-8f18-9832dadf1bdb": {
+    "src": "907445182efe",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g}. Stan, który pozbawia cię premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do KP, pozbawia cię także korzyści z tego {g|Encyclopedia:Feat}atutu{/g}."
+  },
+  "9e4933b5-d2d7-444e-83b8-fac492d4e346": {
+    "src": "7e059c901928",
+    "pl": "Możesz dźgać wrogów mieczem lub inną bronią {g|Encyclopedia:Damage_Type}sieczną{/g}.\nKorzyść: Wybierz jeden rodzaj lekkiej lub {g|Encyclopedia:Light_Weapon}jednoręcznej{/g} broni siecznej (na przykład długi miecz). Gdy trzymasz wybraną broń w jednej ręce, możesz traktować ją jako jednoręczną broń kłutą do walki wręcz na potrzeby wszystkich {g|Encyclopedia:Feat}atutów{/g} i zdolności klasowych, które takiej broni wymagają (na przykład precyzyjnego ciosu duelisty), a do jej {g|Encyclopedia:Damage}obrażeń{/g} możesz dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}. Broń musi być odpowiednia dla twojego {g|Encyclopedia:Size}rozmiaru{/g}.\nNie otrzymujesz tej korzyści, gdy walczysz dwiema broniami, używasz gradu ciosów lub masz zajętą drugą rękę."
+  },
+  "a0ea323b-029e-401b-bd39-2a5d1435fc5c": {
+    "src": "d939af2d08f3",
+    "pl": "Twoje nakładanie rąk zyskuje dodatkowe miłosierdzie. Wybierz jedno dodatkowe miłosierdzie, którego wymagania spełniasz. Gdy nakładaniem rąk {g|Encyclopedia:Healing}leczysz{/g} {g|Encyclopedia:Damage}obrażenia{/g} jednego celu, otrzymuje on także efekty tego miłosierdzia. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "a31e47a1-341c-4d30-80f0-aa06eab3ec6d": {
+    "src": "a56cf937e9ca",
+    "pl": "Twoje ostre zęby i paznokcie rozdzierają wrogów.\nTwoje {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} mogą zadawać {g|Encyclopedia:Damage_Type}obrażenia obuchowe i cięte{/g}. Gdy używasz tego stylu, raz na {g|Encyclopedia:Combat_Round}rundę{/g} po trafieniu jednego wroga co najmniej dwoma ciosami bez broni możesz rozedrzeć jego ciało. {g|Encyclopedia:Attack}Atak{/g} zadaje wtedy dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów obrażeń."
+  },
+  "a3b68f78-7ed4-44e8-8766-f26a8be62057": {
+    "src": "2ea82098361e",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g} i {g|Encyclopedia:Stealth}Skradanie się{/g}. Jeśli masz co najmniej 10 rang w jednej z nich, premia do tej umiejętności rośnie do +4."
+  },
+  "a4bd15af-c962-4715-9d05-698c128b42de": {
+    "src": "e4de993240a9",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje trwale {g|ConditionBlind}oślepiony{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmienia ten efekt w {g|ConditionDazzled}olśnienie{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g}. Ten {g|Encyclopedia:Feat}atut{/g} nie działa na stworzenia, które nie polegają na wzroku, ani na stworzenia, które mają więcej niż dwoje oczu. Ślepotę można wyleczyć {g|SpellsHeal}uzdrowieniem{/g}, {g|SpellsRemoveBlindness}usunięciem ślepoty{/g} lub podobną zdolnością.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "a5c87d6c-410f-4c1e-b959-68b755fdccb3": {
+    "src": "c3515ba9aedf",
+    "pl": "Możesz strzelać lub rzucać bronią dystansową w przeciwnika zajętego walką wręcz bez standardowej {g|Encyclopedia:Penalty}kary{/g} –4 do {g|Encyclopedia:Attack}rzutu na atak{/g}."
+  },
+  "a68368e8-70c5-4115-b3e1-701fc93f3f79": {
+    "src": "a7143d9ef91e",
+    "pl": "Zyskujesz drugi {g|Encyclopedia:Attack}atak{/g} bronią w drugiej ręce, ale z {g|Encyclopedia:Penalty}karą{/g} –5."
+  },
+  "aa6f4447-1b1e-4962-abb2-8c0452cac124": {
+    "src": "1917d27adae1",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać pojedynczy {g|Encyclopedia:Attack}atak{/g} z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} przeciwko wrogowi w {g|Encyclopedia:Reach}zasięgu{/g}. Jeśli trafisz, zadajesz normalne {g|Encyclopedia:Damage}obrażenia{/g} i możesz wykonać dodatkowy atak (z pełną bazową premią do ataku) przeciwko wrogowi, który stoi obok pierwszego i także jest w zasięgu. Dzięki temu {g|Encyclopedia:Feat}atutowi{/g} możesz wykonać tylko jeden dodatkowy atak na {g|Encyclopedia:Combat_Round}rundę{/g}, chyba że masz też atut Wielkie rozpłatanie. Gdy używasz tego atutu, otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} do swojej następnej tury."
+  },
+  "aab3ebd4-9c62-41b6-afa3-9892a846460b": {
+    "src": "3f4e84b8d18f",
+    "pl": "Twoja {g|Encyclopedia:Skills}biegłość{/g} w ulubionej broni potrafi przerazić wrogów.\nKorzyść: Gdy trzymasz broń wybraną w atucie Skupienie na broni, możesz w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} wykonać oszałamiający pokaz sprawności. Wykonaj {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp, którzy widzą twój pokaz."
+  },
+  "ac47105f-7964-47f5-bde2-c799cee6fe06": {
+    "src": "c1ecbf132522",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}obrażenia{/g} bronią dystansową na odległość do 30 stóp."
+  },
+  "af0e3a4d-d311-48fd-b7a6-47439fb7afcf": {
+    "src": "a4ab993a879f",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonego przez ciebie lekkiego pancerza rośnie o 1."
+  },
+  "af7b74a2-e4f5-423e-8d0d-721f21f2287b": {
+    "src": "d07a9f53df90",
+    "pl": "Podczas walki defensywnej twoja {g|Encyclopedia:Bonus}premia{/g} z uniku do {g|Encyclopedia:Armor_Class}KP{/g} rośnie o 2."
+  },
+  "af83669e-46d4-4b66-b6c9-256ab93738f0": {
+    "src": "ca8aa8f09080",
+    "pl": "Efekty twojego występu barda trwają nawet po jego zakończeniu.\nKorzyść: {g|Encyclopedia:Bonus}Premie{/g} i {g|Encyclopedia:Penalty}kary{/g} wynikające z występu barda utrzymują się przez 2 {g|Encyclopedia:Combat_Round}rundy{/g} po jego zakończeniu. Aby efekt trwał, nadal muszą być spełnione inne wymagania, takie jak zasięg lub szczególne warunki. Jeśli w tym czasie rozpoczniesz nowy występ barda, efekty poprzedniego natychmiast ustają."
+  },
+  "b06b386c-092f-4e01-bf24-00727fdfe963": {
+    "src": "4aa12c95e985",
+    "pl": "Wykorzystujesz pęd, aby się skupić i obudzić wewnętrzną bestię.\nRaz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy przemieścisz się o co najmniej 10 stóp lub zaszarżujesz, możesz użyć dzikiego kształtu w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}."
+  },
+  "b1f628f3-54a4-4f5d-91ca-354fb2aed39e": {
+    "src": "3cac2315f12a",
+    "pl": "Twoja pula magii rośnie o 2.\nTen {g|Encyclopedia:Feat}atut{/g} można wybrać kilka razy. Jego efekty się sumują: każdy wybór zwiększa pulę magii."
+  },
+  "b2b0f416-784e-42b9-8815-1b7d77309b76": {
+    "src": "fdf551f5ef79",
+    "pl": "Pozwala tworzyć zwoje podczas {g|Encyclopedia:Rest}obozowania{/g}."
+  },
+  "b4ee38e4-e312-4f61-b9e8-a12cfb27cd8d": {
+    "src": "17da69f6a268",
+    "pl": "Korzyść: Zmniejszają się {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} za walkę dwiema broniami. Kara dla głównej ręki maleje o 2, a dla drugiej o 6.\nNormalnie: Jeśli trzymasz w drugiej ręce drugą broń, możesz wykonać nią jeden dodatkowy atak na {g|Encyclopedia:Combat_Round}rundę{/g}. Walcząc w ten sposób, otrzymujesz karę –6 do zwykłych ataków główną ręką i karę –10 do ataku drugą ręką. Jeśli broń w drugiej ręce jest lekka, obie kary maleją o 2. {g|Encyclopedia:UnarmedAttack}Cios bez broni{/g} zawsze liczy się jako lekki."
+  },
+  "b4f77210-8506-405e-9a4f-685764b84911": {
+    "src": "f557f66cf65b",
+    "pl": "Z łatwością poruszasz się w wirze niebezpiecznej walki.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} przeciwko {g|Encyclopedia:Attack_Of_Opportunity}atakom okazyjnym{/g} wywołanym opuszczaniem {g|Encyclopedia:Threatened_Area}zagrożonego obszaru{/g} lub poruszaniem się w nim. Stan, który pozbawia cię premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do Klasy Pancerza, pozbawia cię także premii z uniku.\nW przeciwieństwie do większości rodzajów premii premie z uniku sumują się ze sobą."
+  },
+  "b561da91-6530-4b28-8657-856fa806f80d": {
+    "src": "5b3c041e6c8f",
+    "pl": "Wyjątkowo dobrze opierasz się magii.\nKorzyść: Otrzymujesz rasową {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g}. Zastępuje ona zwykłą premię z rasowej {g|Encyclopedia:Trait}cechy{/g} krasnoludów Krzepkość.\nNormalnie: Krasnoludy otrzymują rasową premię +2 do rzutów obronnych przeciwko czarom i zdolnościom czaropodobnym."
+  },
+  "b5a899a0-1f49-4ae4-9985-f7043d76da7f": {
+    "src": "0494e9eb06a4",
+    "pl": "Masz mistrzowsko opanowane rzucanie {g|Encyclopedia:Spell}czarów{/g} w pancerzu.\nKorzyść: {g|Encyclopedia:Spell_Fail_Chance}Ryzyko niepowodzenia czarów wtajemniczeń{/g} wynikające z noszonego pancerza maleje o 20% dla wszystkich rzucanych przez ciebie czarów. Ta premia zastępuje premię z atutu Trening magii w pancerzu i nie sumuje się z nią."
+  },
+  "beb14fd8-17e4-4a93-8c6e-88fcb65a217c": {
+    "src": "3961a537b06b",
+    "pl": "Twoja odporność na {g|Encyclopedia:Spell}czary{/g} ze szkoły Zauroczenia jeszcze rośnie: zyskujesz dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko nim.\nPonadto {g|Encyclopedia:DC}ST{/g} rzucanych przez ciebie czarów zauroczenia rośnie o 1."
+  },
+  "bef773f2-b11b-47e5-88f9-8699472bf641": {
+    "src": "555493c39d64",
+    "pl": "Możesz przyjąć {g|Encyclopedia:Penalty}karę{/g} –1 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} i {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}, aby zyskać {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} osiągnie +4, a potem co każde kolejne +4, kara rośnie o –1, a premia z uniku o +1. Tego {g|Encyclopedia:Feat}atutu{/g} możesz użyć tylko wtedy, gdy deklarujesz {g|Encyclopedia:Attack}atak{/g} lub pełny atak bronią do walki wręcz. Efekty atutu trwają do twojej następnej tury."
+  },
+  "bf6458dc-9efc-4879-8149-f0fff6f83d5e": {
+    "src": "149d216cc2e8",
+    "pl": "Gdy przekazujesz energię pozytywną, aby {g|Encyclopedia:Healing}leczyć{/g} żywych, lub energię negatywną, aby leczyć nieumarłych, nie działasz na wrogów. Gdy przekazujesz energię pozytywną, aby zadawać {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym, lub energię negatywną, aby ranić żywych, nie działasz na sojuszników."
+  },
+  "c279352e-addf-4e84-9337-60649b792553": {
+    "src": "9b1039ea064a",
+    "pl": "Możesz wykonać w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} liczbę dodatkowych {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g} równą twojej {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g}. Dzięki temu {g|Encyclopedia:Feat}atutowi{/g} możesz też wykonywać ataki okazyjne, gdy jesteś w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}."
+  },
+  "c30aa6ae-26ba-4815-8762-0dc9b80d5a4a": {
+    "src": "29893d230901",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie zbroi łuskowej rośnie o 1."
+  },
+  "c3748a62-c00e-480d-8e2d-2d3ea3dee494": {
+    "src": "1d0b5dacdb66",
+    "pl": "W walce wręcz za każdym razem, gdy chybisz z powodu {g|Encyclopedia:Concealment}ukrycia{/g}, możesz raz {g|Encyclopedia:Dice}przerzucić{/g} rzut na szansę chybienia, aby sprawdzić, czy jednak trafiasz.\nNiewidzialny napastnik nie otrzymuje żadnych korzyści związanych z trafianiem cię wręcz. Oznacza to, że nie tracisz premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, a napastnik nie dostaje zwykłej {g|Encyclopedia:Bonus}premii{/g} +2 za bycie {g|ConditionInvisible}niewidzialnym{/g}. Premie niewidzialnego napastnika nadal jednak działają przy {g|Encyclopedia:RangedAttack}atakach dystansowych{/g}. Zyskujesz też niewrażliwość na ataki wzrokowe."
+  },
+  "c3af632b-b3a7-4c59-92e0-d2056be4e5aa": {
+    "src": "170272129cc5",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} przebijają {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} znacznie łatwiej niż czary innych.\nZyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego) na pokonanie odporności stworzenia na czary. Ta premia sumuje się z premią z atutu Przebicie odporności na czary."
+  },
+  "c405d2bc-dc82-40e7-b68b-8985601f56c1": {
+    "src": "4430cb30fa8c",
+    "pl": "Potrafisz {g|Encyclopedia:Spell}rzucać czary{/g}, nawet gdy ktoś ci {g|Encyclopedia:Threatened_Area}zagraża{/g} lub cię rozprasza.\nZyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu czaru lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}."
+  },
+  "c4c13324-06ad-4960-871d-19b288a117cc": {
+    "src": "68700db7fb7e",
+    "pl": "Raz za razem uderzasz w to samo miejsce, zadając coraz większe {g|Encyclopedia:Damage}obrażenia{/g}.\nKorzyść: Gdy wykonujesz pełny {g|Encyclopedia:Attack}atak{/g}, każde kolejne trafienie tego samego przeciwnika zadaje dodatkowe obrażenia równe liczbie poprzednich kolejnych trafień w tej turze. Obrażenia te są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
+  },
+  "c604ec7b-4ef9-456e-8b18-18610e1345d6": {
+    "src": "a5380090c4d3",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie kolczugi rośnie o 1."
+  },
+  "c664eee5-783f-4ce5-9172-34118feec836": {
+    "src": "ec7384bb813c",
+    "pl": "Możesz rzucać {g|Encyclopedia:Spell}czary{/g} podczas używania dzikiego kształtu. Zwykłe komponenty werbalne i somatyczne czaru zastępujesz rozmaitymi dźwiękami i gestami."
+  },
+  "c73ac51d-c789-4f75-b775-92e58f69085b": {
+    "src": "e4fafd83ff85",
+    "pl": "Potrafisz używać szybkości zamiast brutalnej siły podczas wykonywania {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}.\nKorzyść: Przy ustalaniu {g|Encyclopedia:CMB}premii do manewrów bojowych{/g} dodajesz do {g|Encyclopedia:BAB}bazowej premii do ataku{/g} i {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Size}rozmiaru{/g} premię ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast premii z {g|Encyclopedia:Strength}Siły{/g}.\nNormalnie: Przy ustalaniu premii do manewrów bojowych dodajesz do bazowej premii do ataku i premii z rozmiaru premię z Siły."
+  },
+  "caa23bf7-a98a-44d7-9714-62b6ef6e4b89": {
+    "src": "e5d2a424fdab",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonego przez ciebie średniego pancerza rośnie o 1."
+  },
+  "cb31a473-c67d-43a0-8879-1c3032e3bb79": {
+    "src": "0628c32e2e8b",
+    "pl": "Możesz wykonać atak ugryzieniem, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} plus twój modyfikator z {g|Encyclopedia:Strength}Siły{/g}. Masz biegłość w tym ataku i możesz stosować do niego {g|Encyclopedia:Feat}atuty{/g} oraz efekty dotyczące {g|Encyclopedia:NaturalAttack}ataków naturalnych{/g}. Jeśli ugryzienie jest częścią pełnego ataku, liczy się jako atak drugorzędny: wykonujesz je z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} –5 i dodajesz do obrażeń połowę modyfikatora z Siły."
+  },
+  "cba144ff-8a01-4783-828b-0cb91c6431b5": {
+    "src": "0b50ff323b20",
+    "pl": "Potrafisz szybko odstraszyć innych swoim kunsztem bojowym.\nKorzyść: Gdy trzymasz broń wybraną w atucie Skupienie na broni, możesz użyć Olśniewającego pokazu w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} z {g|Encyclopedia:Penalty}karą{/g} –5 do {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu, w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} z karą –10 lub w ramach {g|Encyclopedia:Swift_Action}szybkiej akcji{/g} z karą –20."
+  },
+  "cc25f63e-83e1-4ce7-81a3-6b92d9b5196e": {
+    "src": "518b4b1258a5",
+    "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} przywołania, który sprowadza więcej niż jedno stworzenie, liczba przywołanych stworzeń rośnie o jedno."
+  },
+  "cca9533b-3f02-472a-8b9b-d37fb42dada6": {
+    "src": "16c563793096",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} przebijają {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} łatwiej niż czary innych.\nZyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego) na pokonanie odporności stworzenia na czary."
+  },
+  "cd7627d7-43bf-4e38-8a94-290c82da78a3": {
+    "src": "94b18d8689f9",
+    "pl": "Gdy powiedzie ci się {g|Encyclopedia:Check}test{/g} rozproszenia wymierzonego w przeciwnika, musi on wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + 1/2 {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} + modyfikator atrybutu odpowiedzialnego za rzucanie czarów), w przeciwnym razie zostaje {g|ConditionStunned}ogłuszony{/g} do początku twojej następnej tury. Udany rzut oznacza, że przeciwnik jest zamiast tego {g|ConditionSickened}zamroczony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "ce52bc09-e305-4fb7-9964-0e3caf4a1fc1": {
+    "src": "3fb075affdbd",
+    "pl": "Dokonujesz nowego odkrycia medycznego. Zyskujesz jedno dodatkowe odkrycie. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "d5855a1c-9762-45e4-8220-566f8f30c8a4": {
+    "src": "d1b73a551fd9",
+    "pl": "Poznajesz tajniki nowego uroku. Zyskujesz jeden dodatkowy urok szamana. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "d5a03ee8-d4a4-4aa0-b2b0-f2fe249f5015": {
+    "src": "463e3844b81c",
+    "pl": "Możesz używać dzikiego kształtu w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}."
+  },
+  "d6f409ed-280f-40f9-b8c7-5d5a9af79f56": {
+    "src": "6366d41a584b",
+    "pl": "Twoja szarża kończy się potężnym ciosem.\nKorzyść: Możesz zaszarżować i na końcu szarży, w ramach tej samej akcji, wykonać pełny {g|Encyclopedia:Attack}atak{/g} lub grad ciosów. Okładającej szarży możesz użyć w ten sposób tylko wtedy, gdy wszystkie twoje ataki spełniają warunki Stylu okładania przeciwko jednemu celowi."
+  },
+  "d81d0356-961d-4e4f-b4a2-886dc5e154af": {
+    "src": "9fbb5e78c0f9",
+    "pl": "Wykonujesz pojedynczy {g|Encyclopedia:Attack}atak{/g} zadający znacznie większe {g|Encyclopedia:Damage}obrażenia{/g} niż zwykle.\nKorzyść: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać jeden atak z najwyższą {g|Encyclopedia:BAB}bazową premią do ataku{/g}, który zadaje dodatkowe obrażenia. {g|Encyclopedia:Dice}Rzuć{/g} kośćmi obrażeń broni dwa razy i zsumuj wyniki, zanim dodasz {g|Encyclopedia:Bonus}premie{/g} z {g|Encyclopedia:Strength}Siły{/g}, właściwości broni (na przykład ognistej), obrażeń zależnych od precyzji i inne premie do obrażeń. Te dodatkowe kości nie są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}, ale dodaje się je do sumy."
+  },
+  "d9cc5ea5-9408-41e9-ac8b-3835cce6b934": {
+    "src": "7bc21b7aff13",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}."
+  },
+  "dac50a0d-c555-4a6e-89d4-076849819e14": {
+    "src": "dec8ff852257",
+    "pl": "Smoczy dziedzic potrafi przerazić wrogów.\nKorzyść: Możesz w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wykonać oszałamiający pokaz sprawności. Wykonaj {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp, którzy widzą twój pokaz."
+  },
+  "dc0617a6-db78-417d-a042-2e035147bbe0": {
+    "src": "61fbda0de3f2",
+    "pl": "Dzięki wyjątkowo twardej skórze zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "dc38ad2f-2d3c-45b9-aea1-a1424c786242": {
+    "src": "fdcbd10515a2",
+    "pl": "Zyskujesz trzeci {g|Encyclopedia:Attack}atak{/g} bronią w drugiej ręce, ale z {g|Encyclopedia:Penalty}karą{/g} –10."
+  },
+  "ddb46001-ee50-4cef-98f6-da74f518143e": {
+    "src": "bece4d482a41",
+    "pl": "Korzyść: Możesz pozostawać w szale przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie.\nSpecjalne: Dodatkowy szał można wybrać kilka razy. Jego efekty się sumują."
+  },
+  "df6772a2-7e74-4495-b370-0b7155b37d56": {
+    "src": "a8cc1d9d9c45",
+    "pl": "{g|Encyclopedia:DC}ST{/g} defensywnego rzucania {g|Encyclopedia:Spell}czarów{/g} rośnie o +4 dla wszystkich wrogów w promieniu 10 stóp od ciebie."
+  },
+  "dfdaf9f9-414a-4064-9e56-5de83054502a": {
+    "src": "62652999bfdb",
+    "pl": "Dobra znajomość określonego rodzaju pancerza sprawia, że zapewnia ci on lepszą ochronę.\nKorzyść: Wybierz jeden rodzaj pancerza. {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z wybranego pancerza rośnie o 1."
+  },
+  "dfe23fa3-f87f-45dc-bd94-6abdaa3a9f80": {
+    "src": "d24118403ff9",
+    "pl": "Można wybrać maksymalnie 3 razy."
+  },
+  "e1012a8a-64d2-48c4-bdfe-863663dd6868": {
+    "src": "3e2a0415dbab",
+    "pl": "Możesz używać inkwizytorskiej zdolności {g|EnhancementBane}zguby{/g} broni przez 3 dodatkowe {g|Encyclopedia:Combat_Round}rundy{/g} dziennie."
+  },
+  "e10b3140-a347-4fb1-aa66-f9386c09c897": {
+    "src": "3421e8544edb",
+    "pl": "Ludzie z tym {g|Encyclopedia:Feat}atutem{/g} zyskują rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł. Premia rośnie do +4, jeśli efekt wywołuje także strach."
+  },
+  "e1383fcb-30a7-49a8-b593-e2492fae2c0c": {
+    "src": "8ef57ebecd88",
+    "pl": "Korzyść: Możesz pozostawać w krwawym szale przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie.\nSpecjalne: Dodatkowy krwawy szał można wybrać kilka razy. Jego efekty się sumują."
+  },
+  "e2361a0d-bb5c-404f-88ac-de3b6fac27e1": {
+    "src": "741ed2750297",
+    "pl": "Na 10. poziomie wiedźma o duszy jędzy zyskuje Skupienie na krytykach jako dodatkowy {g|Encyclopedia:Feat}atut{/g}, ale może stosować jego korzyści tylko do ataków pazurami. Raz dziennie może wybrać jeden atut, który wymaga Skupienia na krytykach, i zastosować jego korzyści do ataków pazurami. Nie liczy się to jako spełnienie wymagań przy zwykłym wybieraniu atutów."
+  },
+  "e29a0d96-7d0d-4ee8-a853-deca1dba037d": {
+    "src": "cf5f18ab8f4e",
+    "pl": "{g|Encyclopedia:Attack}Ataki{/g} bronią wybraną w atucie Skupienie na broni ignorują do 5 punktów {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
+  },
+  "e3768984-2f44-4e37-bbac-82e051eab22a": {
+    "src": "7eec5a004e47",
+    "pl": "Znasz sztukę zadawania bólu. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z okoliczności do {g|Encyclopedia:Attack}rzutów na atak{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g}."
+  },
+  "e3a98661-ddd0-4ca5-82c8-33d0e1bd30d5": {
+    "src": "f4a29f7fc924",
+    "pl": "Niektóre elfie rody mają tak długą tradycję wydawania na świat czarodziejów (i innych osób {g|Encyclopedia:Spell}rzucających czary{/g} wtajemniczeń), że wychowują dzieci w przekonaniu, iż każde z nich zostanie potężnym magiem i nie będzie potrzebowało przyziemnych zdolności, takich jak władanie bronią. Elfy z tą rasową {g|Encyclopedia:Trait}cechą{/g} zyskują rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy defensywnym rzucaniu czarów oraz premię +1 do testów {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} na pokonanie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}."
+  },
+  "e599597f-e10f-4d22-8de7-5945fb5b9624": {
+    "src": "cdf33f5e1427",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 z okoliczności do {g|Encyclopedia:Attack}rzutów na atak{/g} miotaną bronią rozpryskową."
+  },
+  "e68538f8-5e79-46f1-b5dc-f2f96fa3a5be": {
+    "src": "3e3c3e462766",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}, jeśli zaczynasz walkę z mieczem pojedynkowym. Dopóki trzymasz w jednej ręce tylko pojedynczy miecz pojedynkowy (bez tarczy i bez broni w drugiej ręce), zyskujesz premię +2 z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}.\nChociaż miecz pojedynkowy zadaje {g|Encyclopedia:Damage_Type}obrażenia cięte{/g}, przy ustalaniu efektów broni używanej przez duelistę traktujesz go także jako broń kłutą."
+  },
+  "e7a74bbb-3746-4900-82b1-7a7f9d73e8fb": {
+    "src": "b46fbbb7f919",
+    "pl": "Dzięki ciągłym ćwiczeniom znasz specjalną sztuczkę. Zyskujesz jeden dodatkowy talent łotrzyka. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
+  },
+  "e8318703-7e08-42cc-9414-c593657aeca1": {
+    "src": "fe69740d2180",
+    "pl": "Gdy używasz Stylu okładania, aby skierować cały pełny {g|Encyclopedia:Attack}atak{/g} lub grad ciosów w jeden cel, i trafisz przynajmniej jednym z ataków, w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonujesz {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Combat_Maneuvers}manewru bojowego{/g} podcięcia."
+  },
+  "e88d6d97-269a-40d3-a9d6-8eb03f648568": {
+    "src": "1fc28a831295",
+    "pl": "Dzięki atutowi Szybki strzał {g|Encyclopedia:Threatened_Area}zagrażasz{/g} o 5 stóp dalej."
+  },
+  "e8b21040-f293-464a-bb14-9c4482a1dc02": {
+    "src": "ceb1dfbe66d2",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}."
+  },
+  "e8fde603-047a-43e7-874f-d88d1714d30d": {
+    "src": "2ff5ff1ddb57",
+    "pl": "Gdy walczysz defensywnie i masz co najmniej jedną wolną rękę, zyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g}. Jeśli atak wręcz chybi o 4 lub mniej, tracisz tę premię do początku swojej następnej tury."
+  },
+  "e96e16bd-6059-44cd-9e18-dc17f94130af": {
+    "src": "7c230cb8b9a6",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie zbroi z surowej skóry rośnie o 1."
+  },
+  "ea68ae08-913f-441d-9e78-238fc7ce9b63": {
+    "src": "7b0ea9145875",
+    "pl": "Wyjątkowo trudno cię zabić. Gdy twoje punkty wytrzymałości spadną poniżej 0, ale nie zginiesz, możesz walczyć jeszcze przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}, jakby cię obezwładniono. Jeśli do końca twojej następnej tury liczba twoich {g|Encyclopedia:HP}punktów wytrzymałości{/g} nie wzrośnie powyżej 0, natychmiast {g|Encyclopedia:Injury_Death}tracisz przytomność{/g}."
+  },
+  "eac51b7a-0505-4f50-97ba-2d77b2b285bf": {
+    "src": "2e0275230e59",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}obrażenia{/g} bronią dystansową na odległość do 30 stóp.\nTa zdolność zmusza cię do podejścia na odległość 30 stóp od atakowanego wroga, aby na pewno działały premie z {g|Encyclopedia:Feat}atutu{/g} Bliski strzał."
+  },
+  "eb06dbd9-1bc0-48e2-871f-246ffb5c751c": {
+    "src": "f5802248b2ee",
+    "pl": "Możesz użyć Kończącego rozpłatania dowolną liczbę razy na {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "eb588be2-40a8-4c9f-800d-8745328059bc": {
+    "src": "947352adc813",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g} i premię +2 do testów {g|Encyclopedia:Concentration}koncentracji{/g}."
+  },
+  "ebd54d4b-65f1-499d-ad07-ae4e75ddc73a": {
+    "src": "157108227933",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie półpłytówki rośnie o 1."
+  },
+  "ec6caf02-7d2d-4f42-9e30-7d40622440b1": {
+    "src": "2348715a6285",
+    "pl": "Poświęcasz chwilę na staranne wycelowanie, dzięki czemu wszystkie strzały trafiają niemal w to samo miejsce.\nKorzyść: Gdy w ramach pełnego {g|Encyclopedia:Attack}ataku{/g} wykonujesz kilka {g|Encyclopedia:RangedAttack}ataków bronią dystansową{/g} przeciwko temu samemu przeciwnikowi, zsumuj {g|Encyclopedia:Damage}obrażenia{/g} ze wszystkich trafień, zanim zastosujesz jego {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}."
+  },
+  "ec8c51e8-eccb-4716-b54a-4ed6e2aff7c5": {
+    "src": "65cde03da5b8",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać pojedynczy {g|Encyclopedia:Attack}atak{/g} z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} przeciwko wrogowi w {g|Encyclopedia:Reach}zasięgu{/g}. Jeśli trafisz, zadajesz normalne {g|Encyclopedia:Damage}obrażenia{/g} i możesz wykonać dodatkowy atak (z pełną bazową premią do ataku) przeciwko wrogowi, który stoi obok pierwszego i także jest w zasięgu. Dzięki temu {g|Encyclopedia:Feat}atutowi{/g} możesz wykonać tylko jeden dodatkowy atak na {g|Encyclopedia:Combat_Round}rundę{/g}. Gdy używasz tego atutu, otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} do swojej następnej tury."
+  },
+  "ef3206b0-0976-447e-8efd-df983f2e006d": {
+    "src": "f699bf3be018",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie zbroi płytowej rośnie o 1."
+  },
+  "ef86c215-3577-4959-9e97-24d08d63961e": {
+    "src": "c6a988ac7c0d",
+    "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć lekką, ciężką lub wieżową tarczę. Dodajesz {g|Encyclopedia:Bonus}premię{/g} z tarczy do {g|Encyclopedia:Touch_AC}KP przeciwko atakom dotykowym{/g}. Nie wlicza się do niej premia z usprawnienia magicznej tarczy."
+  },
+  "f3f388e7-e8d3-4808-a7e1-f0a667b5a04e": {
+    "src": "c47f59d6f45f",
+    "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć tarczę. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy normalnie trafiłby cię {g|Encyclopedia:Attack}atak{/g} bronią dystansową (z wyjątkiem efektów {g|Encyclopedia:Spell}czarów{/g}, {g|Encyclopedia:NaturalAttack}ataków naturalnych{/g} i ogromnej broni dystansowej), możesz go odbić i nie otrzymać {g|Encyclopedia:Damage}obrażeń{/g}, tak jakby działał atut Odbijanie strzał. Musisz być świadom{mf|y|a} ataku i nie możesz być w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}."
+  },
+  "f74b5853-9584-419c-834d-c2639994ae55": {
+    "src": "ae709162d3eb",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie koszulki kolczej rośnie o 1."
+  },
+  "fad65fa7-5d41-4c85-9328-6ecf0dbbac29": {
+    "src": "ecba99623d8b",
+    "pl": "Gdy zadasz przeciwnikowi {g|Encyclopedia:Damage}obrażenia{/g} Potężnym atakiem, możesz od razu w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby spróbować go zdemoralizować."
+  },
+  "fafebb1e-de72-4003-b4b7-6a9cfb1937e6": {
+    "src": "301de1871eb6",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie przeszywanicy rośnie o 1."
+  },
+  "fc71d22c-7393-4bb3-8034-f99692ca1210": {
+    "src": "2a3a1ecf2f7c",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, oprócz zadanych {g|Encyclopedia:Damage}obrażeń{/g} możesz zastosować efekty dwóch krytycznych {g|Encyclopedia:Feat}atutów{/g}.\nNormalnie: Do danego trafienia krytycznego oprócz zadanych obrażeń możesz zastosować efekt tylko jednego krytycznego atutu."
+  },
+  "ff5997f8-9b04-48bd-a27d-485e25ac8693": {
+    "src": "ebe9917ee277",
+    "pl": "Twoja pula ki rośnie o 2. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać kilka razy. Jego efekty się sumują."
+  }
+}

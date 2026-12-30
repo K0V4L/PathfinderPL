@@ -49,5 +49,19 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Worldwound | Rana Świata |
 | Corruption | spaczenie |
 | Trickster / Azata / Aeon / Lich | Figlarz / Azata / Eon / Licz |
+| Flanking / flanked | oskrzydlanie / oskrzydlony |
+| Flat-footed | nieprzygotowany |
+| Stunned / staggered / dazzled | ogłuszony / zachwiany / olśniony |
+| Alchemist / Arcanist / Kineticist | alchemik / arkanista / kinetyk |
+| Cavalier / Fighter / Slayer | kawalerzysta / wojownik / pogromca |
+| Bloodrager / Barbarian | furiat krwi / barbarzyńca |
+| Ranger / Hunter | łowca / myśliwy |
+| Shifter / Warpriest | zmiennokształtny / kapłan wojenny |
+| Sorcerer / Wizard | zaklinacz / czarodziej |
+| Tiefling / Halfling / Half-orc | diabelstwo / niziołek / półork |
+| Mongrel | mieszaniec |
+| Hex / Rage / Bloodrage | urok / szał / krwawy szał |
+| Mass / Communal (czary) | zbiorowo / wspólnie |
+| Wardstone / Knight Commander | Kamień Strażniczy / Rycerz Dowódca |
 
 W komunikatach interfejsu unikaj form zależnych od płci gracza. W dialogach używaj `{mf|męska|żeńska}`.

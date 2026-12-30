@@ -1,0 +1,1118 @@
+{
+  "01d09808-e8e1-4224-8b63-a9baaaafc8de": {
+    "src": "fe09b222f572",
+    "pl": "Zaklinacze mogą rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} 0. poziomu. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać wielokrotnie."
+  },
+  "01fd67a3-6145-4d62-af78-df6fee7c7e18": {
+    "src": "7f09e0a2b53b",
+    "pl": "Czarodzieje uniwersaliści przygotowują się na wszelkie niebezpieczeństwa, a specjaliści badają szkoły magii, dzięki czemu są wyjątkowo biegli w wybranej dziedzinie. Niezależnie od specjalizacji wszyscy czarodzieje są mistrzami niemożliwego i potrafią pomóc sojusznikom pokonać każde niebezpieczeństwo."
+  },
+  "027f79c1-51d5-4ca3-939a-0f584137fa6d": {
+    "src": "53c2da84483d",
+    "pl": "Odpowiedz na prośbę potężnej istoty i obroń czasoprzestrzeń przed nieuchronnym upadkiem. Użyj niezrównanych mitycznych mocy w walce z naprawdę niezwyciężonymi przeciwnikami. Zaimportuj postać z głównej kampanii tuż sprzed jej największego triumfu — zwycięstwa nad Raną Świata — lub stwórz nową."
+  },
+  "0313eac3-3aeb-4ba6-a517-6e36f8791b68": {
+    "src": "74fbd4f12845",
+    "pl": "Raz dziennie kawalerzysta może rzucić wrogowi wyzwanie. W ramach {g|Encyclopedia:Swift_Action}szybkiej akcji{/g} wybiera jeden widoczny cel. {g|Encyclopedia:MeleeAttack}Ataki wręcz{/g} kawalerzysty zadają dodatkowe {g|Encyclopedia:Damage}obrażenia{/g}, gdy te {g|Encyclopedia:Attack}ataki{/g} są wymierzone w cel wyzwania. Dodatkowe obrażenia są równe poziomowi kawalerzysty. Na 1. poziomie można użyć tej zdolności raz dziennie, a co trzy poziomy powyżej 1. o jeden raz więcej, maksymalnie siedem razy dziennie na 19. poziomie.\nWyzwanie wymaga dużego skupienia. Kawalerzysta otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, z wyjątkiem ataków wykonywanych przez cel wyzwania.\nWyzwanie trwa, dopóki cel nie zginie, nie {g|Encyclopedia:Injury_Death}straci przytomności{/g} lub walka się nie skończy. Każde wyzwanie ma też dodatkowy efekt podany w opisie zakonu kawalerzysty."
+  },
+  "0588cc92-1e0e-4b8b-82d8-97f9cfbe960d": {
+    "src": "69fc11dc635c",
+    "pl": "Na 11. poziomie kawalerzysta uczy się niszczycielskich {g|Encyclopedia:Attack}ataków{/g} podczas szarży w siodle. Podwaja się {g|Encyclopedia:Critical}zakres trafień krytycznych{/g} każdej broni używanej podczas szarży w siodle. Nie sumuje się to z innymi efektami zwiększającymi zakres trafień krytycznych. Ponadto po udanym ataku z szarży kawalerzysta może za darmo wykonać {g|Encyclopedia:Combat_Maneuvers}manewry bojowe{/g} szarży byka i podcięcia. Te darmowe manewry nie prowokują {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}."
+  },
+  "05f79515-5f44-45f5-8bcc-32a6b70a4e5d": {
+    "src": "37e07eda9a00",
+    "pl": "Kliknij prawym przyciskiem wynik rzutu w dzienniku walki, aby zobaczyć, skąd się wziął."
+  },
+  "089067d3-6e6c-47de-b37c-19fa4d38b66f": {
+    "src": "d5828de1efcc",
+    "pl": "Stworzenia zdolne do regeneracji bardzo trudno zabić. Prawie wszystkie mają jednak jakiś słaby punkt. Gdy takie stworzenie otrzyma obrażenia od określonej energii, na krótko traci zdolność regeneracji."
+  },
+  "0af64e49-2e72-476a-b634-238e35ce71c1": {
+    "src": "03494b0d1f80",
+    "pl": "Kamera"
+  },
+  "0bcaa198-9090-4c08-a844-44174025cdd7": {
+    "src": "b5dd1a28d7c1",
+    "pl": "Na 1. poziomie kawalerzysta otrzymuje dodatkowy {g|Encyclopedia:Feat}atut{/g} współpracy. Musi spełniać jego wymagania. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może przekazać ten atut wszystkim sojusznikom w promieniu 30 stóp, którzy go widzą i słyszą. Sojusznicy zachowują go przez 3 {g|Encyclopedia:Combat_Round}rundy{/g} plus 1 rundę za każde dwa poziomy kawalerzysty. Nie muszą spełniać wymagań tego atutu. Na 1. poziomie można użyć tej zdolności raz dziennie, a na 5. poziomie i co 5 kolejnych poziomów o jeden raz więcej."
+  },
+  "0c90d227-4503-4810-ab7d-bc22b88b4523": {
+    "src": "9ec8d812b355",
+    "pl": "Wypicie mikstury to akcja ruchu i trwa około 3 sekund, ale w tej samej rundzie możesz jeszcze rzucić czar lub wykonać pojedynczy atak."
+  },
+  "0cff07a9-830f-4dca-98f9-09c51d427892": {
+    "src": "5db77f5b6f0a",
+    "pl": "Dzięki wielkiej zwinności postać może uniknąć nawet magicznych i niezwykłych ataków. Jeśli wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} przeciwko atakowi, który przy udanym rzucie zadaje normalnie połowę {g|Encyclopedia:Damage}obrażeń{/g}, nie otrzymuje żadnych. {g|Encyclopedia:Helpless}Bezbronna{/g} postać nie korzysta z uchylania się."
+  },
+  "0d55182b-01d1-44e1-8011-ec7ea06fd944": {
+    "src": "7c2e0207b898",
+    "pl": "Diabelstwa, zarazem mniej i bardziej niż śmiertelne, to potomstwo ludzi i czartów. Z powodu nieziemskiej krwi i pasujących do niej cech często spotykają je odrzucenie i pogarda płynące ze strachu. Większość diabelstw nigdy nie poznaje swojego czarciego przodka, bo związek, który ściągnął na nie klątwę, miał miejsce wiele pokoleń wcześniej. Skaza jest trwała i uporczywa, a przy narodzinach lub później objawia się jako potężny, choć często niechciany dar. Mimo czarciego wyglądu i piekielnego pochodzenia diabelstwa mają ludzką zdolność wybierania własnego losu. Wiele godzi się z mrocznym dziedzictwem i staje po stronie czartów, ale inne odrzucają mroczne skłonności. Choć moc krwi wzywa niemal każde diabelstwo do furii, zniszczenia i gniewu, nawet dziecko sukkuba może zostać świętym, a wnuk czarta z czeluści niespodziewanym bohaterem."
+  },
+  "0d763b50-eac2-4bb8-8efc-36d64cde5038": {
+    "src": "e220010e901f",
+    "pl": "Niektórzy wrogowie na ziemiach Rany Świata są odporni, a nawet niewrażliwi na pewne rodzaje obrażeń. Miej pod ręką zapasową broń i czary."
+  },
+  "0e2eee2a-97f3-42d1-97cb-037b13dfff9f": {
+    "src": "5d5b7a16f965",
+    "pl": "Na 5. poziomie sztandar kawalerzysty staje się natchnieniem dla sojuszników i towarzyszy. Dopóki sztandar jest dobrze widoczny, wszyscy sojusznicy w promieniu 60 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko strachowi i premię +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} w ramach szarży. Na 10. poziomie i co pięć kolejnych poziomów premie te rosną o +1."
+  },
+  "0e3a34ed-473f-4306-bdb3-9c37d4ebe9ef": {
+    "src": "da81cbfaea62",
+    "pl": "„Przestań obwiniać siły kosmiczne o własną nieudolność. To nie strona dobra jest słaba, tylko ty”.\n- Regill Derenge"
+  },
+  "11be51d6-7cb1-400f-8776-06e90d6cffc1": {
+    "src": "5e75e225bd0f",
+    "pl": "Łowca może nawiązać specjalną więź ze zwierzęcym towarzyszem albo z drużyną. W pierwszym przypadku wybiera na towarzysza jedno z dostępnych zwierząt, które może nosić ladry i rozwija się wraz z właścicielem. W drugim może przekazywać członkom drużyny część swojej {g|Encyclopedia:Bonus}premii{/g} przeciwko ulubionemu wrogowi."
+  },
+  "11f211e0-a625-4391-944c-057480ae62b0": {
+    "src": "97443b49597a",
+    "pl": "Pogromcy, wprawni w tropieniu celów, to urodzeni łowcy, którzy żyją dla pościgu i kończącego go śmiertelnego ciosu. Większość czasu poświęcają na szlifowanie władania bronią, poznawanie zwyczajów i anatomii wrogów oraz ćwiczenie manewrów bojowych."
+  },
+  "13283ee6-cd33-4684-94b8-98479ccd4fcb": {
+    "src": "7b8795334adb",
+    "pl": "„Prowadzę przykładem, nie ostrzem”.\n- Kodeks paladynów Shelyn"
+  },
+  "138c51e4-1ec9-429b-ab6d-bc4a8645812e": {
+    "src": "3acfc78b0cc5",
+    "pl": "Elfy od dawna przyciągają zazdrosne spojrzenia innych ras. Długie życie, magiczne zdolności i wrodzony wdzięk budzą u sąsiadów podziw lub gorzką zawiść. Żadna z ich cech nie urzeka jednak ludzi tak jak uroda. Odkąd obie rasy się poznały, ludzie widzą w elfach wzór fizycznej doskonałości i wyidealizowaną wersję samych siebie. Z kolei wiele elfów, mimo stosunkowo barbarzyńskich obyczajów ludzi, uważa ich za atrakcyjnych: pociąga je pasja i gwałtowność, z jaką młodsza rasa przeżywa swoje krótkie życie. Czasem to wzajemne zauroczenie prowadzi do romansu. Takie związki trwają zwykle krótko, nawet jak na ludzką miarę, ale często rodzą się z nich półelfy, potomkowie dwóch kultur, którzy nie dziedziczą żadnej z nich. Półelfy mogą mieć dzieci ze sobą, ale nawet takie półelfy „czystej krwi” zwykle są obce zarówno dla ludzi, jak i dla elfów.\nPółelfy są wyższe od ludzi, ale niższe od elfów. Po elfich przodkach dziedziczą smukłą budowę i ładne rysy, a kolor skóry po ludzkich. Zachowują elfie spiczaste uszy, ale bardziej zaokrąglone i mniej wydatne. Ludzkie w kształcie oczy mają zwykle egzotyczne barwy, od bursztynu i fioletu po szmaragdową zieleń i głęboki błękit."
+  },
+  "141fc6e0-2700-4feb-b446-3bde2d173922": {
+    "src": "7cd2814efd1e",
+    "pl": "Łotrzykowie i niektóre inne klasy mogą zadawać dodatkowe obrażenia atakiem z zaskoczenia."
+  },
+  "146f17ab-0b0f-43d5-b62d-eecdcb193049": {
+    "src": "9c6239f93fb2",
+    "pl": "Od 2. poziomu wojownik zyskuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} przeciwko strachowi. Premia ta rośnie o +1 co cztery poziomy powyżej 2."
+  },
+  "149052f9-9c14-48c0-9d40-f4a4896be889": {
+    "src": "5cad60b2385b",
+    "pl": "Dziedzictwo aniołów i innych nadprzyrodzonych przodków może ujawnić się u dalekich potomków, dlatego dziecko aasimar może urodzić się w rodzinie dwojga zwykłych ludzi."
+  },
+  "169c574c-fdc0-4d43-9dec-60f583d46543": {
+    "src": "49ba63e89af6",
+    "pl": "Ruch"
+  },
+  "195a6537-e694-43e8-b005-83aab4f11e60": {
+    "src": "17208e0d0062",
+    "pl": "Szybka akcja nie zajmuje czasu, ale w ciągu rundy możesz wykonać tylko jedną. Akcji darmowych nie ogranicza ani czas, ani liczba użyć."
+  },
+  "19ad4a6a-7659-4385-822a-a635f57bad4c": {
+    "src": "23bf098162b8",
+    "pl": "Barbarzyńcy walczą wręcz i wpadają w szał, aby zadawać wrogom ogromne obrażenia. Poruszają się szybko i mają dużo zdrowia, ale noszą słabe pancerze. Wraz z rozwojem barbarzyńcy uodparniają się na niektóre przewagi taktyczne wrogów."
+  },
+  "19d9d2ad-bf2d-40c4-ba77-34accc34ab23": {
+    "src": "15b51c76590e",
+    "pl": "Postaci nie można już {g|Encyclopedia:Flanking}oskrzydlać{/g}.\nTa obrona uniemożliwia innemu łotrzykowi atak z zaskoczenia przez oskrzydlenie, chyba że napastnik ma co najmniej cztery poziomy łotrzyka więcej niż cel."
+  },
+  "1a75ee8f-679e-483c-8bee-fa7d4323bb44": {
+    "src": "a24aba750f8a",
+    "pl": "Te aktywowane zdolności dają inkwizytorowi wybrane moce. W przeciwieństwie do wielu innych efektów działają do końca walki. Inkwizytor może na przykład co turę {g|Encyclopedia:Healing}leczyć{/g} niewielką ilość {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "1ac6414c-c69c-4b9a-a924-38afb0ddb88f": {
+    "src": "5cf31d1a56d5",
+    "pl": "Główną rolą łotrzyka w drużynie jest zadawanie wrogom potwornych obrażeń w walce wręcz. Nie ma dużo zdrowia, ale dzięki wysokiej Zręczności trudno go trafić. Łotrzyk zna też wiele przydatnych umiejętności, od kłamania po otwieranie zamków i rozbrajanie pułapek."
+  },
+  "1c15f235-72c2-4c60-b52d-4fda468d1051": {
+    "src": "49b7508adc0d",
+    "pl": "Podczas gdy przyszły Rycerz Dowódca toczy historyczną bitwę o Kamień Strażniczy i cały świat, zwykli ludzie na płonących ulicach Kenabres robią wszystko, by przetrwać. W tej dodatkowej kampanii dla postaci niskiego poziomu zobaczysz wojnę oczami mieszkańców miasta i udowodnisz, że nie trzeba być mitycznym czempionem, aby zostać bohaterem. Wyprowadź małą grupę mieszczan z niewoli do bezpiecznego schronienia. Kogo ocalisz? Kogo poświęcisz? I jakie ponure sekrety Rany Świata umknęły bohaterom głównej kampanii?"
+  },
+  "1c706171-55ef-4928-a7ad-8af923187ac2": {
+    "src": "a063bc2a33a7",
+    "pl": "Żadna klasa nie potrzebuje wszystkich wysokich atrybutów. Musisz wybrać, na co postawić, a co poświęcić."
+  },
+  "1d6df1a5-e78a-45db-a8e2-18c46c385d39": {
+    "src": "e32e27d86049",
+    "pl": "Po każdym {g|Encyclopedia:Rest}odpoczynku{/g} kapłan przygotowuje ograniczoną liczbę {g|Encyclopedia:Spell}czarów{/g}. Może poświęcić przygotowany czar, aby rzucić czar leczenia ran lub zadawania ran, zależnie od rodzaju energii, którą przekazuje."
+  },
+  "1dc99b9c-3a5a-4c28-be00-e90637db1b42": {
+    "src": "8ef4bf5de808",
+    "pl": "Demony zniszczyły Sarkoris, ale ostatni z jego ludu są gotowi walczyć. Poznaj Ulbriga Oleska, sarkoriańskiego zmiennokształtnego, który potrafi zamieniać się w potężnego gryfa. Zbadaj nowy region, walcz z nowymi wrogami... A może nawet znajdź nową miłość!"
+  },
+  "2137a06b-406f-4db1-8230-0e5c841f09bb": {
+    "src": "c1eae83cab69",
+    "pl": "„Jeśli stracę miecz, stracę narzędzie. Jeśli zdradzę serce, umrę”.\n- Kodeks paladynów Iomedae"
+  },
+  "22c73f29-776c-4500-895d-66e60d5d81b7": {
+    "src": "d57ce1abc740",
+    "pl": "Niektóre choroby, trucizny i czary mogą uszkadzać atrybuty postaci. Takie obrażenia leczy pomniejsze przywrócenie i podobne czary. Obozowanie także leczy atrybuty, w tempie 1 punktu na odpoczynek."
+  },
+  "24333922-3e93-4731-b9e1-ac5955ffbb5f": {
+    "src": "d6542ef1dff5",
+    "pl": "Strzeż się sukkuba: potrafi zmusić członków drużyny do walki przeciwko tobie!"
+  },
+  "24bd5aec-8086-4de6-8b18-f563f5a2989a": {
+    "src": "2b010601b803",
+    "pl": "Nieunikniony nadmiar"
+  },
+  "25fd05db-6edb-402e-9726-8a441eb7ec7e": {
+    "src": "34c68199224a",
+    "pl": "Krasnoludy to lud niewzruszony i surowy, który osiadł w miastach wykutych w sercach gór i z zaciętą determinacją odpiera napaści dzikich ras, takich jak orki i gobliny. Bardziej niż jakakolwiek inna rasa zyskały opinię ponurych i pozbawionych humoru rzemieślników ziemi. Można powiedzieć, że mroczne usposobienie wielu krasnoludów ukształtowała historia: mieszkają w wysokich górach i niebezpiecznych podziemnych krainach, w ciągłej wojnie z olbrzymami, goblinami i innymi okropnościami.\nKrasnoludy są niskie i krępe, o jakąś stopę niższe od większości ludzi, a szerokie, zwarte ciała nadają im masywny wygląd. Mężczyźni i kobiety szczycą się długością włosów, a mężczyźni często ozdabiają brody rozmaitymi klamrami i misternymi warkoczami. Gładko ogolony krasnolud to pewny znak szaleństwa lub czegoś gorszego: nikt, kto zna tę rasę, nie ufa krasnoludowi bez brody."
+  },
+  "2a841e34-0abf-49e6-a960-239eaa2e0eff": {
+    "src": "ed52726a46fe",
+    "pl": "W niektórych podziemiach można znaleźć święte relikwie, które zmniejszą wpływ spaczenia Otchłani na drużynę."
+  },
+  "2a842e14-f061-49f9-a3cc-469781cc1ad1": {
+    "src": "ff7bdd55729f",
+    "pl": "Wojownicy świetnie radzą sobie z fizycznym ranieniem wrogów. Mają do dyspozycji ogromny wybór zdolności, które czynią z nich mistrzów walki wręcz lub zabójczych strzelców. Doskonale posługują się też pancerzami i tarczami, dzięki czemu mogą niezawodnie chronić sojuszników. Nie potrafią jednak używać magii, a słaba wola naraża ich na wrogie czary."
+  },
+  "2bac4ea6-a23a-494d-974f-0f499e8972c4": {
+    "src": "4d099df62250",
+    "pl": "Pogromca ma biegłość we wszystkich rodzajach broni prostej i {g|Encyclopedia:Weapon_Proficiency}żołnierskiej{/g}, w lekkim i średnim pancerzu oraz w tarczach (z wyjątkiem wieżowych)."
+  },
+  "2bb3f011-381a-4afa-9863-8edf36063a7a": {
+    "src": "684e83ec4539",
+    "pl": "Gdy masz wątpliwości, zapisz grę."
+  },
+  "2d81d9f0-0cb2-46f8-a8d3-2ee73166d68f": {
+    "src": "027cf3bf5629",
+    "pl": "Obracanie kamery pozwala zobaczyć więcej szczegółów lokacji. Naciśnij [{bind|CameraRotateLeft}] i [{bind|CameraRotateRight}] albo przytrzymaj środkowy przycisk myszy."
+  },
+  "2db63769-73a5-4166-a084-c419820fe179": {
+    "src": "07607d609f9a",
+    "pl": "Oświetlenie"
+  },
+  "2e08adf8-a7bb-429c-aa7c-584b39c2a62b": {
+    "src": "4960e25f1e69",
+    "pl": "Dziękujemy za wsparcie naszego projektu!"
+  },
+  "2ec842c7-b50b-4b73-86e2-626b4a0d460b": {
+    "src": "ba9672f21ca8",
+    "pl": "Jeśli tylko jedna z twoich postaci widzi niewidzialnego wroga, reszcie drużyny nie pomoże to w trafianiu. Użyj czaru takiego jak błyszczący pył, aby wróg stał się widoczny dla wszystkich."
+  },
+  "2f6a8e03-452c-45c2-b994-aba9d4b9c8f9": {
+    "src": "dfa9efb9a0cb",
+    "pl": "Myśliwi to wojownicy z dziczy, których łączy bliska więź z zaufanymi zwierzęcymi towarzyszami. Ich taktyka opiera się na walce u boku zwierzęcia, z którym tworzą groźny duet. Potrafią rzucać wiele czarów natury oraz przejmować zdolności i cechy bestii, a magią wzmacniają zarówno siebie, jak i zwierzęcych towarzyszy."
+  },
+  "30c15cbf-3462-49b6-bfd5-6b3579457e0a": {
+    "src": "04ccf4c07ff0",
+    "pl": "Czytaj notatki znalezione w podziemiach. Mogą zawierać cenne wskazówki."
+  },
+  "31f81bf0-742a-4d90-b5f7-853d08abe65f": {
+    "src": "f31440d667b3",
+    "pl": "Inicjatywa określa, jak szybko postać reaguje na zagrożenia i wyzwania. Postacie z niską inicjatywą dołączają do walki jako ostatnie."
+  },
+  "321e489c-6982-4f73-8466-8f07c2e5183d": {
+    "src": "ac2207a11a1f",
+    "pl": "Nie chomikuj przedmiotów jednorazowych, takich jak mikstury, różdżki i zwoje! Bardzo pomagają w walce, a u handlarzy zawsze możesz kupić nowe."
+  },
+  "33e45c4d-8deb-45b9-a649-ae4ee66cd2e0": {
+    "src": "af71a8183ea8",
+    "pl": "Reputacji alchemika nie poprawia zapał (niektórzy powiedzieliby: niebezpieczna lekkomyślność), z jakim udoskonala on magiczne ekstrakty i wytwory podobne do mikstur, nasycając je magią czerpaną z własnej aury i eksperymentując na własnym ciele. Nie pomaga też jego niemal radosna pasja do budowania bomb oraz odkrywania dziwnych nowych trucizn i sposobów ich użycia. Cechy te sprawiają, że dla większości cywilizowanych organizacji i uczelni alchemik jest obciążeniem i zagrożeniem, ale w większości drużyn poszukiwaczy przygód odnajduje się całkiem dobrze."
+  },
+  "34864416-50f4-4eed-8c38-158cc38e6084": {
+    "src": "4c294eaa2af3",
+    "pl": "Azata to buntownik walczący o wolność i dobro. Działa instynktownie i ufa spontanicznym decyzjom. Łatwo zaprzyjaźnia się z tymi, którzy nie pasują do równych szeregów oficjalnej krucjaty, i nie wydaje rozkazów, lecz inspiruje sojuszników do walki."
+  },
+  "37011eb1-9670-4dfa-b08d-6e6c32cbe2ed": {
+    "src": "8dff9b1076b2",
+    "pl": "Od czasu do czasu wędrowne armie demonów atakują twoich żołnierzy, forty, a nawet stolicę. Niszcz je jak najszybciej."
+  },
+  "38102b04-d4d7-4d40-96ee-ea3327719bdc": {
+    "src": "15df1de482cf",
+    "pl": "Wojownicy najlepiej wykorzystują pancerz. Wraz z rozwojem zmniejszają się {g|Encyclopedia:Penalty}kary{/g} za jego noszenie."
+  },
+  "38ea1d09-1ce4-413e-bd10-4808f2afadbb": {
+    "src": "a9e2727996d9",
+    "pl": "Szamani rzucają czary objawień i mają dostęp do najsilniejszych z nich. Szaman jest bardzo wszechstronny i pozwala dopasować rozwój do ulubionego stylu gry. W zależności od wybranej specjalizacji może masakrować wrogów, wspierać i leczyć sojuszników albo kontrolować i osłabiać przeciwników. Gra szamanem jest jednak dość trudna i nie jest polecana nowym graczom."
+  },
+  "3a6986c1-f90d-4bca-9db6-323d698415fd": {
+    "src": "6ac8858e21a4",
+    "pl": "Niektóre skrzynie są zamknięte. W niektórych czekają pułapki. A niektóre wcale nie są skrzyniami."
+  },
+  "3bae77e7-2ee0-4308-9140-4817ebf231f7": {
+    "src": "be176b0015c4",
+    "pl": "Mapa"
+  },
+  "3bb2f43d-d845-4f7b-ab0e-c54d54b8b563": {
+    "src": "f970ebf7312a",
+    "pl": "Kliknij dwukrotnie portret postaci, aby ustawić na niej kamerę."
+  },
+  "3c2c8288-e836-43b6-b97e-0e2f727cbc4b": {
+    "src": "525f541d24e7",
+    "pl": "Kliknij prawym przyciskiem czar lub zdolność na pasku akcji, aby włączyć automatyczne użycie w walce. Postać będzie ich używać zamiast zwykłego ataku."
+  },
+  "3c8dd2b9-4567-4a72-9476-8a817b9d84d9": {
+    "src": "33c150ffb942",
+    "pl": "Przytrzymanie {bind|Unpause} włącza tryb taktyczny, który spowalnia upływ czasu w walce i pozwala dokładniej kierować drużyną."
+  },
+  "3cc179e0-4d59-4a34-a628-deb9902aa73b": {
+    "src": "68a28fd1999e",
+    "pl": "Niektórych pułapek nie da się rozbroić bezpośrednio. Idź wzdłuż linii, aby znaleźć miejsce, w którym przyda się złodziejski fach."
+  },
+  "3e2e5b73-73f8-4ec6-846f-1014fe08da84": {
+    "src": "8ac78dd505b1",
+    "pl": "W chaosie bitwy paladyni są dla sojuszników jak drogowskaz. Są śmiertelnymi wrogami zła, ale potrafią też wzmacniać dobre dusze, które wspierają ich krucjaty. Dzięki magii i umiejętnościom bojowym dobrze nadają się do obrony innych i dodawania poległym sił do dalszej walki."
+  },
+  "3e7af657-28c9-4cec-bb56-bd3ac19ed192": {
+    "src": "9801bd2cfff8",
+    "pl": "Zaklinacze mają biegłość we wszystkich rodzajach {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g}. Nie mają biegłości w żadnym pancerzu ani tarczy. Pancerz krępuje gesty zaklinacza, przez co jego {g|Encyclopedia:Spell}czary{/g} z komponentami somatycznymi mogą się nie udać."
+  },
+  "3efc403f-8689-48a6-926b-26dff48c6322": {
+    "src": "d55e901b2dc9",
+    "pl": "Klasa zmiennokształtnego pozwala grać postacią, która zmienia postać i jest bardziej nastawiona na walkę niż rzucający czary druid. Z każdym nowym poziomem moce zmiennokształtnego rosną w nowy, zaskakujący sposób, tworząc postać, która świetnie radzi sobie w walce, eksploracji i skradaniu się."
+  },
+  "3f0df7c5-2950-44ad-887b-35b204569041": {
+    "src": "48a8db0a1997",
+    "pl": "Większość czarów rzuca się w ramach akcji standardowej: trwa to 3 sekundy i można to zrobić raz na rundę. Niektóre potężne czary wymagają jednak całej rundy (6 sekund), a nawet kilku rund."
+  },
+  "3f340a61-2cbe-4d61-b6d6-59d84057518f": {
+    "src": "52272f4dd210",
+    "pl": "Czarodzieje mogą rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} 0. poziomu. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać wielokrotnie."
+  },
+  "40cbe8b7-8ad3-4ecc-8ee9-d922c120fe14": {
+    "src": "21fec91ff9d3",
+    "pl": "Aby usunąć stan „U wrót śmierci”, odpocznij w bezpiecznym miejscu."
+  },
+  "40ebe811-2995-4e9b-b76c-21b4bd972b88": {
+    "src": "27e9c0381e95",
+    "pl": "Czarodzieje i niektóre inne klasy mogą uzupełniać księgi czarów, kopiując do nich czary ze zwojów. Kliknij zwój prawym przyciskiem, aby skopiować czar."
+  },
+  "412b492b-1973-488c-8be8-44e95383f515": {
+    "src": "fabff25ee69e",
+    "pl": "Alchemicy to uczeni władający magią, ale zamiast rzucać {g|Encyclopedia:Spell}czary{/g}, przygotowują je w postaci specjalnego rodzaju mikstur — ekstraktów. Większość ekstraktów zapewnia jakieś wzmocnienie. Z czasem alchemik może nauczyć się dzielić ekstraktami z sojusznikami."
+  },
+  "42727939-7a49-4278-b8f6-27224a2dfedc": {
+    "src": "21df504aa7fc",
+    "pl": "Kapłani mają biegłość we wszystkich rodzajach {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g}, w lekkim i średnim pancerzu oraz w tarczach (z wyjątkiem wieżowych). Mają też biegłość w ulubionej broni swojego bóstwa."
+  },
+  "45a375ba-8781-4756-8aa9-1d7338b4c08f": {
+    "src": "1bde1eb36308",
+    "pl": "Mnisi to mistrzowie sztuk walki, śmiertelnie groźni w zwarciu. Walczą gołymi rękami lub specjalną bronią mnichów. Mnich musi mieć praworządny charakter, inaczej nie będzie mógł się rozwijać."
+  },
+  "47605902-7085-422e-9919-058c77a5081e": {
+    "src": "d73e39518628",
+    "pl": "„Wszystkie szczeliny w obrębie Rany działają jak jeden system. Są w pewnym sensie jedną istotą albo pędami z jednego korzenia. Oznacza to, że nie da się ich zamykać osobno”.\n- Nieznany uczony"
+  },
+  "476f8ebd-2a77-462e-946b-33f5d5fd63bb": {
+    "src": "78151f1c396d",
+    "pl": "Czarodzieje to potężni użytkownicy czarów wtajemniczeń. Znają mnóstwo różnych czarów, dzięki czemu przydają się w wielu sytuacjach. Mogą niszczyć lub osłabiać wrogów albo wzmacniać sojuszników. Ta wszechstronność ma jednak wadę: czarodziej nie może rzucić zbyt wielu czarów dziennie."
+  },
+  "49610458-f366-4dcb-a885-b076a7cb79a5": {
+    "src": "a58ecf0bedb2",
+    "pl": "Dla Figlarza nic nie jest wyryte w kamieniu, bo każdy kamień można roztrzaskać, jeśli ma się dość mocy. Każdą zmianą i każdym psikusem Figlarz burzy zwyczajne pojmowanie rzeczywistości, często po prostu dla zabawy."
+  },
+  "4a54aef7-32d3-4830-8363-deb1b5a7fb75": {
+    "src": "d81a844343ac",
+    "pl": "Gnomy wywodzą się z tajemniczej krainy istot baśniowych, gdzie kolory są jaskrawsze, dzicz dziksza, a emocje bardziej pierwotne. Dawno temu nieznane siły wygnały stamtąd pradawne gnomy i zmusiły je do szukania schronienia w tym świecie. Mimo to gnomy nigdy całkiem nie porzuciły baśniowych korzeni ani nie przystosowały się do kultury śmiertelników. Dlatego inne rasy powszechnie uważają je za obce i dziwne.\nGnomy to jedna z najmniejszych popularnych ras, mają zwykle nieco ponad 3 stopy wzrostu. Ich włosy przybierają żywe barwy: ognistą pomarańcz jesiennych liści, soczystą zieleń wiosennego lasu lub głębokie czerwienie i fiolety kwitnących dzikich kwiatów. Także kolor skóry waha się od ziemistych brązów po kwiatowe róże i często ma niewiele wspólnego z dziedzicznością. Gnomy mają bardzo zmienne rysy twarzy, a wiele z nich ma zbyt duże usta i oczy, co zależnie od osoby bywa niepokojące albo olśniewające."
+  },
+  "4c16e8ee-e420-462b-85a5-a3cddda8d6f3": {
+    "src": "71387fa60023",
+    "pl": "Androidy pod wieloma względami wyglądają z zewnątrz tak samo jak ludzie, a ktoś niewtajemniczony może mieć kłopot z ich odróżnieniem. W odpowiednim świetle ich obcą naturę zdradza jednak metaliczny połysk oczu i podobne do tatuaży biologiczne obwody, które pokrywają skórę. Ich ciała są całkowicie sztuczne, ale z materiałów, które naśladują elastyczność, kształt i gęstość ludzkiego ciała i kości. Organy tak dobrze odtwarzają ludzkie, że obcą fizjologię można odgadnąć tylko po budowie i materiałach: zamiast krwi i szpiku działają w nich połyskliwe oleje i polimerowe stopy. Androidy mają mniej więcej ludzkie rozmiary, średnio 6 stóp wzrostu i 200 funtów wagi.\nSzamani Kellidów opowiadają o wielkich kuźniach, w których androidy „rodzą się” z metalowych łon i zostają odcięte od naelektryzowanych pępowin. Nawet same androidy nie mogą tego potwierdzić ani obalić, bo większość z nich wychodzi z ruin Numerii nago i nie pamięta niczego sprzed pierwszego kroku w wielki, nieznany świat. Ich złożona budowa nie przypomina żadnej rasy znanej w układzie słonecznym Golarionu, dlatego wielu podejrzewa, że androidy (i obcy statek kosmiczny, na którym rozbiły się na Golarionie) pochodzą z odległego układu gwiezdnego, a nawet z innej galaktyki.\nOd golemów i innych bezmyślnych konstruktów różni je to, że są żywymi istotami i mają dusze. Androidy nie żyją też wiecznie, choć jeśli nie spotka ich przemoc lub tragedia, ich ciała nigdy nie niszczeją. Po mniej więcej stu latach cybernetyczny umysł androida sam się wyłącza i uruchamia ponownie. Ciało stoi wtedy puste przez kilka tygodni: stara dusza odchodzi po ostateczną nagrodę w Wielkie Zaświaty, a świeża, nowa odnajduje drogę do powłoki."
+  },
+  "4c621018-1d28-4411-b1d8-16988eec758d": {
+    "src": "d455d8cad6a0",
+    "pl": "Nie lekceważ czarów kontrolujących. Runda, którą wróg spędza na śmiechu, to runda, w której nie próbuje cię zabić."
+  },
+  "4c9ff4ce-2d05-47c3-aa38-e00b9a852031": {
+    "src": "e8405fca8066",
+    "pl": "„Kultyści Baphometa nie mają najmniejszego pojęcia, kim Baphomet naprawdę jest, nie mówiąc już o głębszej znajomości jego ideologii czy filozofii”.\n- Encyklopedia Golarionnica"
+  },
+  "4ed703ab-8eb6-4aa6-8762-6cf05e1846ae": {
+    "src": "1203c9d583ce",
+    "pl": "Podczas gry spotkasz przyjaznych kapłanów, którzy za opłatą uleczą lub wskrzeszą twoich towarzyszy."
+  },
+  "50038037-626e-480a-aa32-2163e6485c21": {
+    "src": "2f132330f08b",
+    "pl": "Możesz automatycznie rozwijać swoją postać i towarzyszy według gotowych schematów. Wystarczy wybrać gotowy schemat podczas tworzenia postaci i w menu awansu. Uwaga: po każdej zmianie w gotowym schemacie automatyczny awans przestanie być dostępny."
+  },
+  "5017b07c-d46e-45d6-b229-bba7d18b90ec": {
+    "src": "3e8dc0fb910c",
+    "pl": "Gdy walczysz z wrogiem o potężnych atakach żywiołów, używaj czaru odporności na energię."
+  },
+  "504f7c7b-2ed1-493f-9554-b1edb351c7dd": {
+    "src": "6d459b46b7fd",
+    "pl": "Latające stworzenia ignorują podczas ruchu przeszkody i inne jednostki. Muszą jednak kończyć turę na wolnym polu."
+  },
+  "50d9bfbc-61a9-4f41-9199-9e79832d16e3": {
+    "src": "2fe9feb2f6bc",
+    "pl": "Dystansowym atakiem z zaskoczenia możesz razić oskrzydlonych wrogów."
+  },
+  "510797eb-5298-467b-9438-047fdde2f3da": {
+    "src": "13cd1457d790",
+    "pl": "Walcząc z demonami, twoja armia może zdobywać potężne przedmioty i relikty, które bardzo przydadzą się drużynie."
+  },
+  "516d6bf0-b026-4985-b48e-3c869732a268": {
+    "src": "9e5a8866da07",
+    "pl": "Twoi zwierzęcy towarzysze mogą nosić ekwipunek. Część z niego pasuje też na postacie, a część, na przykład ladry, powstała specjalnie dla zwierząt."
+  },
+  "5218f7e9-3c30-4eb8-b6a6-9f3ec1c7a2b2": {
+    "src": "8ec2e542cfaf",
+    "pl": "Ślepotę można wyleczyć zwojem usunięcia ślepoty. W podobny sposób da się usunąć większość szkodliwych stanów."
+  },
+  "54440293-a8e3-4769-a0d7-2fe810292496": {
+    "src": "a30df94469d6",
+    "pl": "Jeśli masz za duże obciążenie (i nie jesteś na mapie losowego spotkania), możesz zostawić część przedmiotów i wrócić po nie później."
+  },
+  "54da0480-d475-465e-82a7-8ca51bdd240c": {
+    "src": "43b7c75d56f0",
+    "pl": "Dziennik"
+  },
+  "55a24ab6-c33a-464b-9e88-e5b972ff0e40": {
+    "src": "05f533f8870f",
+    "pl": "Dobry odpoczynek usuwa zmęczenie i wyczerpanie."
+  },
+  "56a26618-0ab2-472c-acdf-c2ed82045771": {
+    "src": "19b858fb4576",
+    "pl": "Skarb Nocnych Wysp"
+  },
+  "5775e987-5875-4e59-bbdc-aed4940dfeb0": {
+    "src": "680b10ecce3e",
+    "pl": "Półorkom przypada w udziale to, co najgorsze z obu światów. Nie są w pełni akceptowane, ale cywilizowane społeczności cenią je zwykle za sprawność bojową. Najczęściej muszą dorosnąć szybko i w trudzie, ciągle walcząc o bezpieczeństwo lub o swoje imię. Mimo strachu, nieufności i pogardy, które je otaczają, półorki wciąż zaskakują krytyków wielkimi czynami i niespodziewaną mądrością, choć czasem łatwiej po prostu rozbić kilka czaszek.\nPółorki obu płci mają od 6 do 7 stóp wzrostu, potężną budowę i zielonkawą lub szarawą skórę. Kły często wyrastają im tak długie, że wystają z ust, i wraz z ciężkimi brwiami i lekko spiczastymi uszami nadają im osławiony zwierzęcy wygląd. Półorki bywają imponujące, ale mało kto nazwałby je pięknymi."
+  },
+  "58033f6c-ee99-4755-9ce0-98ad9db10c94": {
+    "src": "869e05acf7f6",
+    "pl": "Skoro anioł może upaść, to czy demon może się wznieść?"
+  },
+  "5a09bceb-eb35-4898-b320-7053cc971b74": {
+    "src": "ec71d8056398",
+    "pl": "Duże stworzenia zajmują na polu bitwy armii 4 pola. Możesz blokować nimi ruch wrogich jednostek."
+  },
+  "5a7cdc85-b560-46e1-98a6-ab1bf5275885": {
+    "src": "3cb0de06d9ab",
+    "pl": "Kawalerzyści mają biegłość we wszystkich rodzajach broni prostej i {g|Encyclopedia:Weapon_Proficiency}żołnierskiej{/g}, we wszystkich rodzajach pancerza (ciężkim, lekkim i średnim) oraz w tarczach (z wyjątkiem wieżowych)."
+  },
+  "5a971d65-248c-48b3-b612-9b909f6c8899": {
+    "src": "ed27f80d67b3",
+    "pl": "Wojownik zyskuje dwa razy więcej {g|Encyclopedia:Feat}atutów{/g} niż inne klasy. Część z nich wiąże się bezpośrednio ze zdolnościami bojowymi. Wojownik ma też dostęp do wyjątkowych atutów, które zwiększają {g|Encyclopedia:Damage}obrażenia{/g} i szansę trafienia."
+  },
+  "5aff59da-0e83-416f-91a1-41b4ff10b1f4": {
+    "src": "231a5760aebc",
+    "pl": "W zależności od wybranej ścieżki mitycznej twoja armia zyska dostęp do innych jednostek i rytuałów."
+  },
+  "5b0bc6e0-f5cd-4e60-97e2-7236092e2531": {
+    "src": "b2b620d3097e",
+    "pl": "Barbarzyńcy doskonale radzą sobie w walce. Mają dość sprawności i hartu, by mierzyć się z wrogami na pozór znacznie silniejszymi. Szał daje im śmiałość i odwagę większą niż u większości innych wojowników, dlatego z furią rzucają się do boju i niszczą każdego, kto stanie im na drodze."
+  },
+  "5b47dffc-d55b-4079-9b2c-92ec89fbdb38": {
+    "src": "9386acea5260",
+    "pl": "Anioł to potężny czempion dobra, który daje krzyżowcom świetlany przykład i razi demony mieczem świętego płomienia. Ci, którzy walczą u jego boku, mogą być pewni, że otrzymają ochronę, leczenie, a w razie przedwczesnej śmierci nawet wskrzeszenie."
+  },
+  "5bf77251-d111-4537-9db6-8fb0e6696d05": {
+    "src": "a24f89fb7eb3",
+    "pl": "Klasa Pancerza"
+  },
+  "5d8e7181-8597-4d11-8d9c-846a8065c4a9": {
+    "src": "c522c5eb7156",
+    "pl": "Po osiągnięciu 10. poziomu postać może wybrać jeden z zaawansowanych talentów łotrzyka zamiast zwykłego."
+  },
+  "601270a5-93f9-459c-ac09-647afda928f0": {
+    "src": "4fc26c475b0e",
+    "pl": "Skald to połączenie wściekłego wojownika i wspierającego sojusznika. Zwykle walczy wręcz, zna ograniczoną liczbę czarów, potrafi leczyć i wzmacniać członków drużyny. Jego pieśni budzą w towarzyszach bojowy szał i wzmacniają tych, którzy walczą bronią."
+  },
+  "6064c5d3-f5c2-4740-b065-59749777d76a": {
+    "src": "4dabfc404c4f",
+    "pl": "Na 6. poziomie i co sześć kolejnych poziomów kawalerzysta zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} oprócz tych, które daje zwykły rozwój. Można go wybrać tylko spośród atutów bojowych. Kawalerzysta musi spełniać wymagania tych dodatkowych atutów."
+  },
+  "6397c75c-b211-4c26-be2d-7a888918827f": {
+    "src": "9a2347fdb817",
+    "pl": "Na 3. poziomie kawalerzysta uczy się celniejszych {g|Encyclopedia:Attack}ataków{/g} podczas szarży w siodle. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} podczas takiej szarży (zamiast zwykłej +2). Ponadto po szarży w siodle nie otrzymuje {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "639dc54f-d60f-4129-9d7b-34e212083413": {
+    "src": "e2786b6993b1",
+    "pl": "Aasimarowie to ludzie, w których żyłach płynie sporo krwi niebian lub innych dobrych przybyszów. Nie zawsze są życzliwi, ale skłaniają się raczej ku dobroci niż złu. Dziedzictwo aasimara może pozostawać w uśpieniu przez pokolenia i nagle ujawnić się w dziecku dwojga na pozór zwykłych ludzi. Większość społeczności uznaje narodziny aasimara za dobry omen, ale trzeba przyznać, że niektórzy aasimarowie wykorzystują reputację swojego rodu i brutalnie zawodzą oczekiwania innych, dopuszczając się przerażającego okrucieństwa lub skrajnej podłości.\nAasimarowie wyglądają w większości jak ludzie, a ich niezwykłe dziedzictwo zdradzają tylko drobne cechy: włosy lśniące jak metal, nietypowy kolor oczu lub skóry albo inne nieziemskie oznaki piękna."
+  },
+  "63a5e4a9-a80d-43ff-b947-e4060325ce9d": {
+    "src": "4aff90b8c6cc",
+    "pl": "Metamagia to przydatne narzędzie, które wzmacnia ulubione czary. Czary z metamagią wymagają jednak wyższego poziomu rzucającego niż zwykłe. Zanim spróbujesz ich użyć, upewnij się, że postać ma dostateczny poziom."
+  },
+  "6475b1f0-b107-4a65-9315-6401e5edbe93": {
+    "src": "42c9d79c2cf5",
+    "pl": "Długowieczne elfy są dziećmi natury. Pod wieloma względami przypominają z wierzchu istoty baśniowe, a jednak się od nich różnią. Elfy cenią prywatność i tradycję. Powoli zawierają przyjaźnie, zarówno osobiste, jak i między narodami, ale gdy uznają obcego za towarzysza, takie przymierze może trwać pokolenia. Są osobliwie przywiązane do otoczenia, być może z powodu niezwykle długiego życia, a może z jakiejś głębszej, bardziej mistycznej przyczyny. Elfy, które długo mieszkają w jednym miejscu, fizycznie się do niego upodabniają, a najłatwiej to zauważyć po ich barwach. Z kolei elfy żyjące wśród krótkowiecznych ras często nabierają wypaczonego poglądu na śmiertelność i stają się ponure, bo patrzą, jak na ich oczach starzeją się i umierają kolejne pokolenia towarzyszy.\nElfy są zwykle wyższe od ludzi, ale mają smukłą, kruchą budowę, którą podkreślają długie, spiczaste uszy. Ich oczy są szerokie i migdałowe, z dużymi źrenicami o żywych barwach. Elfie stroje często nawiązują do piękna natury, ale elfy z miast lubią ubierać się według najnowszej mody."
+  },
+  "64bce211-a221-423f-98bd-c002d56166dc": {
+    "src": "8c7740f11557",
+    "pl": "Wielu wojowników dąży do doskonałości i cały czas szlifuje sztukę walki, inni zaś z równym zapałem poświęcają się jakiejś sprawie. Tacy wojownicy, zwani kawalerzystami, ślubują służyć swojemu celowi ponad wszystko inne. Kawalerzyści potrafią walczyć z grzbietu wierzchowca i często szarżują przez pole bitwy z symbolem swojego zakonu na długim, powiewającym sztandarze. Prawdziwa moc kawalerzysty płynie z wiary w ideały, składanych przysiąg i rzucanych wyzwań."
+  },
+  "64c11766-4b6b-4f36-ba57-85c8ec608d2f": {
+    "src": "aa4b517ecf11",
+    "pl": "Od 3. poziomu wojownik uczy się zwinniej poruszać w pancerzu. Gdy nosi pancerz, {g|Encyclopedia:Armor_Check_Penalty}kara do testów{/g} maleje o 1 (minimalnie do 0), a {g|Encyclopedia:Max_Dex_Bonus}maksymalna premia ze Zręczności{/g} dozwolona przez pancerz rośnie o 1. Co cztery kolejne poziomy (na 7., 11. i 15.) te {g|Encyclopedia:Bonus}premie{/g} rosną o +1, aż do zmniejszenia {g|Encyclopedia:Penalty}kary{/g} do testów o 4 i zwiększenia maksymalnej premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} o +4.\nPonadto wojownik może poruszać się z normalną {g|Encyclopedia:Speed}szybkością{/g} w średnim pancerzu. Od 7. poziomu może też poruszać się z normalną szybkością w ciężkim pancerzu."
+  },
+  "65250228-b603-4fbe-a0d9-b59f4fe96263": {
+    "src": "b164f6e47cbe",
+    "pl": "Do odpoczynku nie potrzebujesz racji żywnościowych ani zapasów obozowych."
+  },
+  "65976eed-9b0e-4607-847a-24b221f60fcc": {
+    "src": "594b46aa5274",
+    "pl": "„Marnowanie czasu na cokolwiek, co nie sprawia przyjemności, powinno być zakazane”.\n- Daeran Arendae"
+  },
+  "6717dd1f-2299-4d57-a737-f8509aa6d582": {
+    "src": "05863ec2c378",
+    "pl": "Odpoczynek"
+  },
+  "673d65ec-2862-4744-826f-9040b9c3687a": {
+    "src": "7d69d3c8963d",
+    "pl": "Wszystkie aktywne efekty działające na twoją armię widać na mapie świata w lewym górnym rogu ekranu."
+  },
+  "675bbc28-d8e2-40f1-b7dc-4d711bd083da": {
+    "src": "e6d457c8e05b",
+    "pl": "Aby zobaczyć poprzednie kwestie bieżącego dialogu, przewiń okno dialogowe w górę."
+  },
+  "685c4353-0a5b-4722-aa74-039a3e956808": {
+    "src": "e8e61f1d628f",
+    "pl": "Walka w czasie rzeczywistym: runda walki trwa 6 sekund. Postać może w niej wykonać akcje różnych rodzajów. Większość z nich, na przykład akcje standardowe i akcje ruchu, trwa około 3 sekund, a szybkie i darmowe akcje nie zajmują czasu."
+  },
+  "689616c4-2999-4f4b-abae-a7d02f380e69": {
+    "src": "b810a6482f77",
+    "pl": "Niewidzialność bywa w walce niezwykle przydatna, ale uważaj: wielu wrogów potrafi widzieć niewidzialne."
+  },
+  "698110ec-27ee-49f2-bca9-dde8983fbbde": {
+    "src": "2e8347f2ddcf",
+    "pl": "Kulty groźnych, mrocznych bóstw, takich jak Lamashtu, Urgathoa i władcy demonów, są zakazane w wielu krajach Golarionu. Kościołowi Asmodeusa udało się jednak współistnieć z wyznawcami dobrych bóstw."
+  },
+  "6a60c03b-250a-4bb2-ba95-77e79707c26e": {
+    "src": "0bfc1f9e5297",
+    "pl": "Walka w Pathfinderze potrafi być bardzo wymagająca. Jeśli jest dla ciebie za trudna, rozważ zmianę poziomu trudności.\nUstawienia trudności możesz w każdej chwili dopasować w menu opcji."
+  },
+  "6bc7e1a8-0a09-448d-b78e-9c1f81227991": {
+    "src": "66b7163d71df",
+    "pl": "Kapłani potrafią bronić honoru swoich bóstw w boju i często okazują się wytrwałymi, sprawnymi wojownikami. Ich prawdziwa siła polega jednak na czerpaniu z mocy bóstwa, aby zwiększać sprawność bojową własną i sojuszników, nękać wrogów boską magią lub leczyć potrzebujących towarzyszy. Ponieważ na ich moce wpływa wiara, wszyscy kapłani muszą skupić swój kult na boskim źródle."
+  },
+  "6c9ab3d4-3315-42bc-a462-11dd78b53c64": {
+    "src": "956780a2374d",
+    "pl": "Wyznawcy Pharasmy gardzą wszelką ingerencją w pośmiertny los duszy, z wyjątkiem zmartwychwstania. Tworzenie nieumarłych to w ich oczach największe świętokradztwo."
+  },
+  "6d8714a1-fb22-4a1f-91d3-8d8716fbf63a": {
+    "src": "80de0ab96dbd",
+    "pl": "Kawalerzyście służy lojalny i niezawodny wierzchowiec, który niesie go do boju. Działa jak zwierzęcy towarzysz druida, przy czym poziom kawalerzysty liczy się jako efektywny poziom druida. Musi to być stworzenie, na którym kawalerzysta potrafi jeździć i które nadaje się na wierzchowca."
+  },
+  "6dcbe43e-0998-4aa9-8ccc-544ac5c5a085": {
+    "src": "7f2465ac7cef",
+    "pl": "Ekwipunek"
+  },
+  "6f58cf47-7062-43d7-b7ff-9c5d226383fa": {
+    "src": "d8822aaef858",
+    "pl": "Złoty smok to potężna, niemal wszechmocna istota, której moce przewyższają wszystkie inne. Złoty smok jest ucieleśnieniem dobra, nadziei i odkupienia."
+  },
+  "7007d3b4-383d-4f75-b596-aeb9cbaef5ef": {
+    "src": "fb4b5d96440e",
+    "pl": "Demony, daimony i diabły to trzy różne rodzaje istot, a każda z nich jest zła i niebezpieczna na swój sposób."
+  },
+  "70219c7c-68c9-4391-a601-e578e08ad6a1": {
+    "src": "0f4f0bcfcfcd",
+    "pl": "Premie tego samego rodzaju zwykle się nie sumują. Jeśli na przykład masz dwie premie z usprawnienia do Zręczności, zadziała tylko jedna z nich (wyższa)."
+  },
+  "71075ce6-b3c6-4bba-aa96-e269ad512a25": {
+    "src": "451e0e5f2d71",
+    "pl": "Generałowie wzmacniają swoje armie i używają zdolności specjalnych, takich jak czary."
+  },
+  "713fb22c-957b-43a3-b1f6-f4117b2cef73": {
+    "src": "feec1df38804",
+    "pl": "Gdy postać walczy wręcz bronią jednoręczną trzymaną w obu rękach, dodaje do rzutów na obrażenia półtorej premii z Siły."
+  },
+  "71cfd93a-b85b-4c2c-8b3a-c645b2b661d8": {
+    "src": "eb7048052b6b",
+    "pl": "Każdy kawalerzysta wybiera zakon, do którego dołącza. Zakon pozwala mu rzucać wrogom wyzwania i zyskiwać nad nimi przewagę. Każdy zakon zapewnia wyzwaniu inne korzyści, a z czasem daje kawalerzyście dodatkowe zdolności."
+  },
+  "71e9bf20-7477-4ab6-be26-2ae8a7d09e53": {
+    "src": "9b37e15e7f61",
+    "pl": "Jeśli nie powiedzie ci się test Złodziejstwa przy otwieraniu skrzyni, spróbuj inną postacią lub wróć na wyższym poziomie."
+  },
+  "71fd344e-2f6e-45fd-ba83-eef61b86a5ff": {
+    "src": "9137b5a9bb0d",
+    "pl": "Tryb turowy"
+  },
+  "729e22df-9312-479f-92f4-95ad25840167": {
+    "src": "178188dc7926",
+    "pl": "Zużywając wytrych, możesz otrzymać znaczną premię do testu Złodziejstwa przy otwieraniu zamka."
+  },
+  "72be77c2-1c54-463c-9d6d-a8320a1aa5c3": {
+    "src": "453b35c2c7b7",
+    "pl": "Oready to ludzie, których wśród przodków dotknęła istota żywiołu ziemi, często dżin szajtan. Niewzruszone i zadumane, niełatwo dają się poruszyć, ale gdy już ruszą do działania, niemal nie da się ich zatrzymać. Z powodu zamiłowania do samotności dla większości świata pozostają zagadką. Ci, którzy odnajdą oready w ich odosobnionych górskich kryjówkach, przekonują się jednak, że są one ciche, niezawodne i opiekuńcze wobec przyjaciół."
+  },
+  "731022c5-3193-44a7-b523-6e5f008a6442": {
+    "src": "aa1d2abb7b24",
+    "pl": "Każdy kapłan wybiera bóstwo i w zależności od jego {g|Encyclopedia:Alignment}charakteru{/g} zyskuje zdolność przekazywania energii pozytywnej lub negatywnej. Przekazana energia {g|Encyclopedia:Healing}leczy{/g} lub {g|Encyclopedia:Damage}rani{/g} wszystkie stworzenia wokół kapłana. Jej efekt zależy od tego, czy cele są żywe, czy nieumarłe."
+  },
+  "734d163d-4348-4cb2-ac07-9777e4e368e4": {
+    "src": "a4280864f466",
+    "pl": "Przez popioły"
+  },
+  "7395ec71-69b7-4477-9d38-6c76fcff8df8": {
+    "src": "a8aef8782f73",
+    "pl": "Niektórzy druidzi trzymają się na skraju bitwy i pozwalają walczyć towarzyszom oraz przywołanym stworzeniom, a sami nękają wrogów mocami natury. Inni zamieniają się w śmiercionośne bestie i dziko rzucają się w wir walki. Druidzi czczą uosobienia żywiołów, sił przyrody lub samą naturę. Zwykle oznacza to oddanie bóstwu natury, ale równie często czczą nieokreślone duchy, zwierzęcych półbogów, a nawet konkretne, budzące podziw cuda przyrody."
+  },
+  "74529612-f72c-427d-ab16-56ba4a2455b7": {
+    "src": "89f887cabf96",
+    "pl": "Paladyn, który przestaje być {g|Encyclopedia:Alignment}praworządny dobry{/g}, traci wszystkie {g|Encyclopedia:Spell}czary{/g} paladyna i właściwości klasowe. Nie może też zdobywać kolejnych poziomów paladyna, dopóki nie przywróci dawnego charakteru."
+  },
+  "745a6cf0-c956-4f2c-8de9-ea2e544adea8": {
+    "src": "b420ab297139",
+    "pl": "Furiaci krwi to berserkerzy, którzy poddają się szałowi, aby zwiększyć swoją siłę w walce wręcz. Mogą używać podstawowego zestawu czarów wtajemniczeń, głównie do wzmacniania siebie. Wraz z rozwojem furiat krwi uodparnia się na niektóre przewagi taktyczne wrogów."
+  },
+  "7532b1db-7e90-4d5f-81b5-84d020c78f1b": {
+    "src": "d84fa9b3f615",
+    "pl": "Nie ignoruj próśb towarzyszy. Pomóż im, a oni pomogą tobie."
+  },
+  "755767c2-7bcb-4a2d-aa32-b3622429c287": {
+    "src": "a0b23639b98c",
+    "pl": "Wojownicy doskonale walczą: pokonują wrogów, kontrolują przebieg bitwy i potrafią wyjść z niej cało. Rodzaje broni i metody walki dają im wiele różnych taktyk, a pod względem czystej sprawności bojowej mało kto może im dorównać."
+  },
+  "7737fbb7-8c1d-4e28-a7e8-90a718921583": {
+    "src": "06965a5def27",
+    "pl": "Morale pokazuje, jak chętnie walczy twoja armia. Dodatnie morale zwiększa napływ żołnierzy i zasobów, a ujemne go zmniejsza."
+  },
+  "7778f71a-95f4-487f-8704-c185d1809234": {
+    "src": "839e7c035334",
+    "pl": "Łupy"
+  },
+  "78641d32-4424-41fb-a352-1d9b7f9d5146": {
+    "src": "827e7f134521",
+    "pl": "Przed odpoczynkiem upewnij się, że czarujący nie mają wolnych miejsc na czary, inaczej się zmarnują."
+  },
+  "78ad8e9d-c9fc-4a7d-a2da-9411c8956010": {
+    "src": "ca598c6ea661",
+    "pl": "W każdej lokacji jest wiele ukrytych obiektów, od łupów po całe tajne przejścia. Postać z wysoką Percepcją bardzo pomoże drużynie."
+  },
+  "78c69b66-ed8a-422f-81ab-e7249dcea9e0": {
+    "src": "c1e84739e3ca",
+    "pl": "Do walki dwiema broniami używaj lekkiej broni, bo daje mniejsze kary."
+  },
+  "790d2843-4744-4eed-a279-98018e9c978b": {
+    "src": "4686f40057d5",
+    "pl": "Użyj [Ctrl], aby odczepić czar obszarowy od celu. Jeśli ta opcja jest już włączona, [Ctrl] przyczepia czar obszarowy do celu."
+  },
+  "79222729-bf25-459d-ad3f-e64c337b0a8b": {
+    "src": "49fcf2c78b50",
+    "pl": "Walka"
+  },
+  "7a076397-e2b7-4455-86aa-08468d048694": {
+    "src": "17aeb999a3a0",
+    "pl": "Jeśli chcesz nosić więcej trofeów, zainwestuj w sakwę bez dna lub daj jednemu z bohaterów zwierzęcego towarzysza."
+  },
+  "7ba43156-5992-4f1f-9761-8c85572c1f6f": {
+    "src": "932207fa31e4",
+    "pl": "Jedni zdobywają moc dzięki nauce, inni dzięki oddaniu lub krwi, a wiedźma czerpie ją z obcowania z nieznanym. Zwykle budzi strach i niezrozumienie, a jej magia pochodzi z paktu zawartego z nieziemską potęgą. Porozumiewając się z tym źródłem za pośrednictwem chowańca, wiedźma zyskuje nie tylko mnóstwo czarów, ale też wiele dziwnych zdolności zwanych urokami. Gdy jej moc rośnie, może poznać źródło swojej magii, ale niektóre wiedźmy żyją w błogiej nieświadomości. Inne wręcz boją się tego źródła: tego, czym może być i jakie ma prawdziwe zamiary.\nWiele wiedźm żyje samotnie na skraju cywilizacji, ale niektóre mieszkają wśród ludzi, otwarcie lub w ukryciu. Różnorodne czary pozwalają im pełnić wiele ról, od wieszczki po uzdrowicielkę, a uroki dają zdolności przydatne w walce. Niektóre wiedźmy podróżują, szukając większej wiedzy i lepszego zrozumienia tajemniczych mocy, które nimi kierują."
+  },
+  "7c1d0d00-694a-41be-a918-da6920015480": {
+    "src": "d59afca206ee",
+    "pl": "Bogowie działają przez wielu wysłanników, ale chyba żaden nie jest tak tajemniczy jak wyrocznie. Te boskie naczynia otrzymują moc bez własnego wyboru: opatrzność wyznacza je, by władały siłami, których same w pełni nie rozumieją. Kapłani czerpią magię z oddania bóstwu, a wyrocznie z wielu źródeł, mianowicie od patronów, którzy wspierają ich ideały. Zamiast czcić jedno źródło, zwykle otaczają szacunkiem wszystkich bogów podzielających ich przekonania. Jedni widzą w mocach wyroczni dar, inni klątwę, która zmienia życie wybrańca w nieprzewidziany sposób."
+  },
+  "7d045124-7c5a-4537-914c-19a22b53666a": {
+    "src": "91d1bfb9a424",
+    "pl": "Skaldowie to poeci, historycy i strażnicy wiedzy, którzy darem krasomówstwa i pieśni wprawiają sojuszników w bojowy szał. Łączą gwałtowny charakter z pozorem ogłady, uwieczniają heroiczne bitwy i czyny wielkich przywódców, a opowiadając je na nowo, ubarwiają, aby zdobywać w boju coraz krwawsze zwycięstwa. Poezja skalda jest subtelna i często ma wiele nakładających się znaczeń, a podobny talent pozwala mu naśladować magię innych czarujących."
+  },
+  "7ee23bbe-83aa-45f0-aa1f-428f699d9564": {
+    "src": "607b0ceafd87",
+    "pl": "Kinetyk to jedna z najtrudniejszych klas do opanowania. Kinetycy są mistrzami żywiołów i potrafią tworzyć żywiołowe wybuchy niemal bez ograniczeń. Mogą one siać spustoszenie wśród wrogów."
+  },
+  "7fcd303e-8bce-4cc8-9434-90c4e3b0082d": {
+    "src": "4edf48af7a54",
+    "pl": "Cel czaru możesz wskazać, klikając portret postaci."
+  },
+  "81a08a24-60af-4a75-876b-57632f3e9ea2": {
+    "src": "a45661786204",
+    "pl": "Gdy spotkasz wroga z bardzo wysoką KP, spróbuj ją obejść. Użyj czarów i zdolności, które obniżają KP celu lub ignorują jej część, na przykład wymagających ataku dotykowego."
+  },
+  "81d1b77c-6dac-490d-9fd1-25692eb3b88b": {
+    "src": "c694df234dbd",
+    "pl": "Na mapie świata możesz odprawiać specjalne magiczne rytuały, które dają przewagę na polu bitwy i w gospodarce. Korzystaj z nich mądrze!"
+  },
+  "82301a9d-7ba3-4f0b-b884-bb9c88b17ac5": {
+    "src": "f0ff58089e81",
+    "pl": "Kapłani wojenni posługują się zarówno bronią białą, jak i ogromnym wyborem świętych czarów. Są skuteczni w ataku i w obronie, potrafią leczyć i wzmacniać sojuszników, a przekazując energię, leczą lub ranią wiele celów naraz."
+  },
+  "828f818b-4623-49c4-b690-a32a5b710f71": {
+    "src": "14dad2c6ceec",
+    "pl": "Oskrzydlaj wrogów, aby zadawać największe obrażenia. Stworzenie jest oskrzydlone, gdy atakują je jednocześnie co najmniej dwie postacie."
+  },
+  "838107fe-a47e-43b5-b94d-abb463701ad0": {
+    "src": "f1921f927cd8",
+    "pl": "Mityczna moc wyniesienia żywiołu jest bezcenna dla czarujących: ich czary wybranego żywiołu ignorują wszelkie odporności i niewrażliwości celu."
+  },
+  "875198fc-796b-412f-b06e-b8e1abcd8927": {
+    "src": "81f39eb58b3b",
+    "pl": "W siodle"
+  },
+  "87c4e575-9a78-42de-ada6-3b876c299960": {
+    "src": "7675c296cd81",
+    "pl": "Wyrocznie potężnie władają czarami i mają dostęp do najpotężniejszej magii objawień. Skutecznie leczą i wzmacniają sojuszników albo niszczą wrogów. Znają ograniczoną liczbę czarów i poznają nowe tylko przy awansie na kolejny poziom. Są przez to mniej elastyczne, ale mogą rzucić więcej czarów, zanim będą musiały odpocząć."
+  },
+  "8c1d3e19-063b-4c76-9ea7-6c015ee17a57": {
+    "src": "d53f9d13c848",
+    "pl": "Odpowiedzi w dialogach możesz wybierać klawiszami numerycznymi."
+  },
+  "8c813a9f-0955-4bc5-bcac-225465c97890": {
+    "src": "e0976236d2ee",
+    "pl": "Na 19. poziomie wojownik zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/—, gdy nosi pancerz lub używa tarczy."
+  },
+  "8e623319-82f7-474f-b7bc-8070c41175a8": {
+    "src": "0b7b5200d5f4",
+    "pl": "Zaklinacze często rzucają wybrane, ulubione czary, co czyni z nich potężnych magów bitewnych. Oswajając się z określonym i stale rosnącym zestawem czarów, nierzadko odkrywają nowe, wszechstronne zastosowania magii, które inni mogliby przeoczyć. Rodowody dają im też dodatkowe zdolności, dzięki czemu żadni dwaj zaklinacze nie są do siebie całkiem podobni."
+  },
+  "8eb151ef-a2ed-4740-976e-83eac8d97c73": {
+    "src": "09f3a9ae47ba",
+    "pl": "Nie przebywaj na pustkowiach zbyt długo bez przerwy. Co jakiś czas wracaj w bezpieczne miejsca, bo spaczenie Otchłani może cię osłabić, a nawet zabić."
+  },
+  "8fa6d6eb-6d6c-4ee9-aec9-7ad29177a0d9": {
+    "src": "ad081181b2a0",
+    "pl": "Wojownik ma biegłość we wszystkich rodzajach broni prostej i {g|Encyclopedia:Weapon_Proficiency}żołnierskiej{/g}, we wszystkich pancerzach (ciężkim, lekkim i średnim) oraz w tarczach (także wieżowych)."
+  },
+  "8fd35157-1bea-4d6d-9324-c0d344946cc9": {
+    "src": "507ee8b8842c",
+    "pl": "Mimo potwornego wyglądu mieszańcy są na ogół pracowici i spokojni. Mogą mieć potomstwo z każdym humanoidem, a dziwne mieszanie krwi daje coraz odporniejsze krzyżówki. Nie ma dwóch takich samych mieszańców. Jeden może mieć twarz w połowie hobgoblina, a w połowie jaszczuroludzia, jedną stopę podobną do ludzkiej i jedno rozszczepione kopyto, a jego siostra elfie uszy, krasnoludzką brodę, orcze kły i szponiaste dłonie. Każdy ma zwykle cechy co najmniej sześciu różnych ras. Ta dziwna mieszanka skazuje mieszańców na życie na skraju świata, bo unikają ich wszyscy, którzy boją się ich wypaczonego wyglądu. Brani przez wszystkich za wrogów, wolą, żeby zostawić ich w spokoju."
+  },
+  "90f7b800-254c-4ef8-8fe6-bb3b280f0d20": {
+    "src": "33b0f80720b5",
+    "pl": "Ataki dystansowe bronią lub czarami przeciwko celowi zajętemu walką wręcz mają dotkliwą karę –4. Dlatego usuwający ją atut Precyzyjny strzał jest bardzo ważny zarówno dla łuczników, jak i dla czarujących."
+  },
+  "91f361cc-c94c-464d-83ba-6d6d5b9c12fd": {
+    "src": "06dc413e2c0e",
+    "pl": "Droga do zostania legendą jest długa i trudna, ale na jej końcu osiągniesz szczyt możliwości śmiertelnika.\nWszystkie twoje {g|Encyclopedia:Ability_Scores}atrybuty{/g} wzrosną o 4. Maksymalny poziom wyniesie 40 (nadal możesz zdobyć tylko 20 poziomów w jednej klasie), a liczba {g|Encyclopedia:XP}PD{/g} potrzebna do awansu znacznie się zmniejszy."
+  },
+  "9308448e-d341-4885-89c8-65327bbd0d5b": {
+    "src": "f16c31cfbe32",
+    "pl": "Gdy łotrzyk trafi atakiem z zaskoczenia, może też zadać specjalną ranę, która wywołuje u wroga negatywny efekt. Istnieje wiele rodzajów takich efektów, a łotrzyk może wybrać, który z nich nałoży."
+  },
+  "93f48aaf-904f-4b23-b39e-6214ea115058": {
+    "src": "07599040f0de",
+    "pl": "Czasem warto uciec i wrócić później. Ziemie Rany Świata są niebezpieczne nawet dla doświadczonych krzyżowców!"
+  },
+  "94189a48-5d25-4f05-a2d3-1e5537315eb9": {
+    "src": "d70084a3ac5b",
+    "pl": "Inkwizytorzy zwykle przenoszą się z miejsca na miejsce, ścigają wrogów i badają nowe zagrożenia. Dlatego często podróżują z innymi, choćby po to, by ukryć swoją obecność. Gdy tylko mogą, współpracują z wyznawcami swojej wiary, ale nawet tacy sojusznicy nie są poza podejrzeniem."
+  },
+  "94b4b286-7b5b-4565-8700-60311939cb9b": {
+    "src": "79a55853ce3f",
+    "pl": "Zniszczenie filakterium nie zabija licza od razu, ale jest konieczne, aby go pokonać."
+  },
+  "95eb9ff1-fab7-417b-aad4-85b97d25f144": {
+    "src": "03494b0d1f80",
+    "pl": "Kamera"
+  },
+  "9642d56b-4a0d-48b5-921f-6bb18fac808b": {
+    "src": "16e6f88f9cc2",
+    "pl": "Broń dystansowa zwykle nie zużywa amunicji. Możesz jednak znaleźć magiczne kołczany, które pozwalają wykonać z dowolnego łuku lub kuszy ograniczoną liczbę specjalnych ataków."
+  },
+  "9816cf65-126e-4dca-a9bd-5d6033c2b208": {
+    "src": "497f6c17f499",
+    "pl": "Magus rzuca czary wtajemniczeń i walczy z bronią w jednej ręce i czarem w drugiej. Dzięki ogromnemu wyborowi czarów ofensywnych i obronnych atakuje bardzo skutecznie. Gra tą klasą wymaga jednak dużej uwagi i dokładnego sterowania."
+  },
+  "9c7dd2ab-80a7-4fe9-ae32-20a38354cc3f": {
+    "src": "28664356e8b4",
+    "pl": "Magusi spędzają większość czasu na podróżach po świecie i poznają wszelkie sekrety walki i magii, jakie uda im się znaleźć. Mogą miesiącami uczyć się nowego stylu szermierki od mistrza, a jednocześnie wieczorami ślęczeć w miejscowej bibliotece nad księgami starożytnej wiedzy. Większość z nich interesuje się wszystkim po trochu i zbiera wszystko, co może pomóc w dążeniu do doskonałości."
+  },
+  "9d4cb167-8607-4b83-be09-49b990e89113": {
+    "src": "91911acc7937",
+    "pl": "„Śmiertelnicy zawsze kłamią. Jeśli śmiertelniczka milczy, to znaczy, że okłamuje właśnie samą siebie”.\n- Przysłowie sukkubów"
+  },
+  "9dbb83de-e544-48d3-8b61-e0c93d67b748": {
+    "src": "ec289169af9e",
+    "pl": "Kawalerzysta to wojownik ze zwierzęcym towarzyszem — wiernym wierzchowcem, na którym może ruszyć do boju. Świetnie walczy wręcz, a przy tym potrafi wzmacniać sojuszników."
+  },
+  "9dfda5ee-38c2-46ba-b2d1-38239c42feb5": {
+    "src": "625a761ffaf2",
+    "pl": "Czary leczące są zabójcze dla nieumarłych i na odwrót: zadawanie ran i podobne czary leczą nieumarłych, a szkodzą żywym."
+  },
+  "9e883fdd-9c46-4fa9-bc77-4e0fd6730b3c": {
+    "src": "0400e31896cb",
+    "pl": "Leczenie jednostki podczas walki może wskrzesić poległych żołnierzy, ale całkowicie zniszczonej jednostki nie da się wyleczyć."
+  },
+  "9e96810e-69d4-477d-bb6b-de1119766364": {
+    "src": "f92c51651725",
+    "pl": "Podczas ponownego oglądania przerywnika możesz pominąć kwestię, naciskając [{bind|SkipBark}]. Aby pominąć cały przerywnik, naciśnij [{bind|SkipCutscene}]."
+  },
+  "9f81d42b-8d73-4e6a-9e16-1c4630563a75": {
+    "src": "0b99660d3095",
+    "pl": "Możesz spróbować dosiąść zwierzęcia co najmniej o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} większego od ciebie (lub z niego zsiąść, jeśli już siedzisz w siodle): dużego, jeśli masz średni rozmiar, lub średniego, jeśli masz mały. To {g|Encyclopedia:Move_Action}akcja ruchu{/g}.\nGdy szarżujesz w siodle, zadajesz podwójne {g|Encyclopedia:Damage}obrażenia{/g} krótką włócznią, włócznią lub długą włócznią."
+  },
+  "a3d0537e-2b42-47ce-b8ec-026d7a7dd99a": {
+    "src": "c33f65a230ad",
+    "pl": "Przed trudnymi starciami pamiętaj o wzmocnieniu drużyny przedmiotami, czarami lub zdolnościami."
+  },
+  "a5608deb-fbbc-426e-826d-18431dc47776": {
+    "src": "4286d2a505ac",
+    "pl": "Fetchlingi, potomkowie ludzi uwięzionych na Planie Cienia, to istoty splecione z ciemności i światła. Kontakt z tym dziwnym planem i jego mieszkańcami przez wiele pokoleń uczynił z nich rasę odrębną od ludzkości. Fetchlingi przyznają się do swojego pochodzenia, ale fizycznie i kulturowo niewiele przypominają przodków z Planu Materialnego i często obrażają się za porównywanie do ludzi. Niektórych drażni też sama nazwa fetchling, bo nadali ją ludzie, którzy widzieli w nich tylko dostawców rzadkich materiałów z Planu Cienia. Większość woli być nazywana kayal: to słowo zapożyczone z języka aklo znaczy mniej więcej „ludzie cienia” lub „mieszkańcy zmierzchu”. Nasycone esencją Planu Cienia i obdarzone ludzką krwią zmieszaną z krwią jego mieszkańców, fetchlingi wykształciły cechy i zdolności pasujące do posępnego, bezbarwnego krajobrazu rodzimego planu. Większość uważa Plan Cienia za dom, ale często handluje z istotami z Planu Materialnego. Niektóre zakładają nawet enklawy na Planie Materialnym, aby zawierać przymierza i wytyczać szlaki handlowe tam, gdzie granica między planami jest mniej wyraźna. Takie fetchlingi często są kupcami, pośrednikami i przewodnikami ras po obu stronach granicy."
+  },
+  "a5a5938f-871d-4503-9c85-79b9bc78528f": {
+    "src": "14ba228adbf2",
+    "pl": "Myśliwi walczą ramię w ramię ze zwierzęcymi towarzyszami. Posługują się bronią do walki wręcz i dystansową oraz czarami objawień, którymi wzmacniają siebie i towarzyszy."
+  },
+  "a6ad4798-3584-40b9-9c07-5134659c7435": {
+    "src": "4e041328aaf2",
+    "pl": "Dhampiry, na wpół żywe dzieci wampirów zrodzone przez ludzkie kobiety, są owocem grozy i tragedii. Okoliczności poczęcia dhampira często budzą pytania, ale mało kto je rozumie, bo niewiele śmiertelnych matek przeżywa poród. Te, które przeżyją, często porzucają potworne dzieci i nie chcą o tym mówić. Jedni przypuszczają, że dhampiry rodzą się ze związków śmiertelnych kobiet z wampirami, inni twierdzą, że powstają, gdy wampir ugryzie ciężarną. Najgorliwsi uczeni podważają nawet uznawanie dhampirów za odrębną rasę i widzą w nich ludzi dotkniętych bluźnierczą przypadłością. Hipotezę tę wspiera fakt, że dhampiry najwyraźniej nie potrafią się rozmnażać: ich potomstwo to zawsze ludzie (zwykle zaklinacze o rodowodzie nieumarłych)."
+  },
+  "a7139c2e-992c-4774-87af-3d5933ccc4e4": {
+    "src": "8f9429e8e029",
+    "pl": "Użyj przycisku badania, aby zobaczyć szczegółowe informacje o wrogach. Więcej dowiesz się dzięki udanym testom Wiedzy i Znawstwa, zależnie od rodzaju wroga."
+  },
+  "a7cb58ca-1c28-4e7c-9baa-4de8d5ba6bd3": {
+    "src": "f12104ab3cd2",
+    "pl": "Paladyni walczą ze złem na pierwszej linii. Świetnie radzą sobie z niszczeniem wyjątkowo potężnych złych stworzeń. Z czasem zyskują dostęp do niewielkiej liczby podstawowych czarów objawień, głównie leczących i wzmacniających ich samych oraz sojuszników. Paladyn musi mieć charakter praworządny dobry, inaczej straci większość swoich mocy."
+  },
+  "a897b0d6-2836-451a-b420-81a6d527d632": {
+    "src": "a6dfba041afb",
+    "pl": "Mnisi potrafią pokonać nawet najbardziej zniechęcające niebezpieczeństwa, uderzać tam, gdzie nikt się tego nie spodziewa, i wykorzystywać słabości wrogów. Szybcy i sprawni w walce, z łatwością poruszają się po każdym polu bitwy i pomagają sojusznikom tam, gdzie są najbardziej potrzebni."
+  },
+  "ae8dded5-8f47-400a-98ce-559e2ba6b51e": {
+    "src": "c577e043bd2f",
+    "pl": "Gdy armia demonów dotrze do fortu, zaczyna oblężenie. Jeśli fort padnie, wszystkie jego budynki zostaną zniszczone, a jego poziom spadnie do posterunku. Obniży to też morale armii."
+  },
+  "b336fb7b-21d0-49b1-abcc-c12ff8de12bf": {
+    "src": "671666ffadfb",
+    "pl": "Łotrzyk ma biegłość we wszystkich rodzajach {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g} oraz w rapierze, krótkim mieczu i krótkim łuku. Ma biegłość w lekkim pancerzu, ale nie w tarczach."
+  },
+  "b444b0f1-dcc5-4ea8-9785-0a4c73a25630": {
+    "src": "21d05e1954df",
+    "pl": "Między trybem czasu rzeczywistego a turowym możesz przełączać się w każdej chwili, nawet w środku walki."
+  },
+  "b4a2b262-b690-471b-9182-8e26dc6a97ea": {
+    "src": "4021d17274c7",
+    "pl": "Czas wreszcie zdecydować, co zrobić z Raną Świata."
+  },
+  "b4c2c51e-4b9c-4dc1-84eb-3ace6f17b4b6": {
+    "src": "56804457d8c0",
+    "pl": "Na 12. poziomie, gdy kawalerzysta rzuca wyzwanie, cel musi zwracać uwagę na zagrożenie z jego strony. Dopóki cel znajduje się w {g|Encyclopedia:Threatened_Area}obszarze zagrożonym{/g} przez kawalerzystę, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} wszystkich poza kawalerzystą."
+  },
+  "b5197583-417a-4797-a868-6fc6d259dff0": {
+    "src": "54e8e4ae4a74",
+    "pl": "Naciśnij [{bind|HighlightObjects}], aby podświetlić obiekty, z którymi można wejść w interakcję."
+  },
+  "b5fc5a6b-5812-4ee4-841b-4e5968264322": {
+    "src": "096bed3212b7",
+    "pl": "Każdy krzyżowiec ma własne powody do walki. Jedni walczą dla chwały, inni z chciwości, jeszcze inni na złość. A ty o co walczysz?"
+  },
+  "b698e8e1-98fe-40b7-84e1-451b0bdb3f00": {
+    "src": "8a6582b74915",
+    "pl": "Na 20. poziomie {g|Encyclopedia:Attack}atak{/g} z szarży w siodle zadaje podwójne {g|Encyclopedia:Damage}obrażenia{/g} (potrójne przy użyciu krótkiej włóczni, włóczni lub długiej włóczni albo atutu Żarliwa szarża, a poczwórne przy obu naraz). Ponadto jeśli kawalerzysta potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g} atakiem z szarży w siodle, cel zostaje {g|ConditionStunned}ogłuszony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. {g|Encyclopedia:Saving_Throw}Rzut obronny na Wolę{/g} zmienia ten efekt w {g|ConditionStaggered}zachwianie{/g} na 1k4 rundy. {g|Encyclopedia:DC}ST{/g} wynosi 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} kawalerzysty."
+  },
+  "b6ca9dea-c859-4c45-9ca0-dde2482da927": {
+    "src": "2bf62c4d37df",
+    "pl": "Na 14. poziomie sztandar kawalerzysty wzywa sojuszników do boju. Wszyscy sojusznicy w promieniu 60 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i efektom zauroczenia i przymusu."
+  },
+  "b729de01-ae10-4b39-9c2b-0545b32b87d7": {
+    "src": "6e67c8865648",
+    "pl": "Obciążenie spowalnia i czyni z ciebie łatwy cel. Zabieraj tylko to, czego potrzebujesz."
+  },
+  "b7fb642e-b306-462c-a2a3-ee640f048d0e": {
+    "src": "f22b6ce01dbf",
+    "pl": "Twoje postacie nie mogą spać w średnim ani ciężkim pancerzu. Dlatego ataki na obóz są wyjątkowo niebezpieczne."
+  },
+  "b9379ca5-05d5-4430-aa65-19c44f78cd6c": {
+    "src": "2be60f4cfb36",
+    "pl": "Łowcy to zręczni harcownicy, którzy w zwarciu i na dystans potrafią sprawnie wpadać w wir walki i z niego wychodzić. Ich zdolności pozwalają zadawać poważne rany określonym rodzajom wrogów, ale ich umiejętności przydają się przeciwko wszystkim przeciwnikom."
+  },
+  "b9ed6ad7-9326-4299-871b-deef985c7fee": {
+    "src": "ac98298cd001",
+    "pl": "Bardowie sprawnie dezorientują i zwodzą wrogów, a sojuszników zagrzewają do coraz śmielszych czynów. Dobrze władają bronią i magią, ale ich prawdziwa siła leży poza walką wręcz, gdzie mogą wspierać towarzyszy i osłabiać wrogów bez obawy, że ktoś przerwie im występ."
+  },
+  "ba45ca23-930f-40c8-8ca6-80184c70b027": {
+    "src": "58ff3f0f6aae",
+    "pl": "Eon jest ucieleśnieniem prawa i porządku i potrafi naprawiać nieprawidłowości w tkance czasu i samej rzeczywistości. Nic nie umknie jego badawczemu spojrzeniu i bezstronnemu osądowi."
+  },
+  "ba9bdea3-246c-4c43-9a99-1738833367f0": {
+    "src": "072c24702c2c",
+    "pl": "Niektórzy bohaterowie rozmawiają z bogami lub obcują z nieziemskimi muzami, a szamani jednoczą się z duchami świata i energiami obecnymi w każdej żywej istocie. Czerpią z ich mocy, aby kształtować świat i poszerzać wpływy swoich duchowych patronów. Szamanów łączą silne więzy z duchami natury. Zawierają potężne przymierza z wybranymi duchami, a gdy ich moc rośnie, uczą się w potrzebie wzywać także inne."
+  },
+  "bae545f9-e2a0-4229-af60-cdffbd25744d": {
+    "src": "bc78c443016e",
+    "pl": "Kapłani wojenni potrafią wzywać moc bogów w postaci błogosławieństw i czarów, łącząc magię objawień z umiejętnościami bojowymi. Są niewzruszonymi bastionami wiary, głoszą dobrą nowinę, gdy okładają wrogów aż do uległości, i nigdy nie unikają wyzwań rzucanych ich wierze. Kapłani bywają subtelni i osiągają cele dyplomacją, ale kapłani wojenni nie wahają się użyć przemocy, gdy wymaga tego sytuacja. W wielu religiach stanowią trzon sił zbrojnych kościoła: odzyskują utracone relikwie, ratują pojmanych duchownych i bronią zasad wiary przed wszelkimi wyzwaniami."
+  },
+  "bd2d1935-11b0-48e3-a03a-36ceb2f7d1d8": {
+    "src": "63ad9deeae4e",
+    "pl": "Dla większości ludzi mieszańcy to tylko miejska legenda. Uchodzą za potomków uczestników Pierwszej Krucjaty, gdy krzyżowcy mieli jeszcze niewielkie doświadczenie z wyjątkowymi zagrożeniami Rany Świata. Według opowieści wielu z nich nieświadomie wystawiło się wtedy na działanie złowrogich energii i koszmarnego promieniowania. W kolejnych latach zatrważająco wiele dzieci krzyżowców rodziło się z ohydnymi deformacjami. Wielu tych nieszczęsnych niewiniątek zabili nadgorliwi inkwizytorzy, a nawet inni krzyżowcy, ale część rodziców uciekła pod ziemię, by wychować dzieci z dala od nietolerancji.\nNiezależnie od tego, czy ta historia jest prawdziwa, mieszańcy istnieją naprawdę i zamieszkują rozległe katakumby i jaskinie pod miastami. Mimo potwornego wyglądu są na ogół pracowici i spokojni. Nie ma dwóch takich samych mieszańców: każdy ma zwykle cechy co najmniej sześciu różnych stworzeń. Ta dziwna mieszanka skazuje ich na życie z dala od społeczeństwa, bo unikają ich wszyscy, którzy boją się ich wypaczonego wyglądu. Brani przez wszystkich za wrogów, wolą, żeby zostawić ich w spokoju. Liczebność mieszańców ogranicza tragicznie krótkie życie: rzadko dożywają ponad 35 lat."
+  },
+  "bd51e5dc-5a51-4ea8-baf0-afc9c11b5f37": {
+    "src": "04c427e4af14",
+    "pl": "„Jest tylko jeden rój i nie może być innego. Kto nie stanie się częścią roju, stanie się jego pokarmem”.\n- Deskari"
+  },
+  "bd5cd979-998c-4c14-9655-8cf0c7a85745": {
+    "src": "55d2b38eae81",
+    "pl": "Demon to ucieleśnienie furii. Wystarczy lekkie pchnięcie, by stracił panowanie nad sobą i stał się siłą, której boją się zarówno wrogowie, jak i przyjaciele. To od Demona zależy, czy pozwoli wewnętrznej bestii przejąć kontrolę, czy będzie z nią walczyć, zakuje ją w łańcuchy i zmusi do posłuszeństwa."
+  },
+  "bd908172-bfe9-45a2-8156-38e698096a95": {
+    "src": "a2f7394d4a76",
+    "pl": "Łotrzykowie doskonale poruszają się niezauważone i zaskakują wrogów, a otwartej walki zwykle unikają. Różnorodne umiejętności i zdolności czynią z nich bardzo wszechstronne postacie, a poszczególni łotrzykowie mogą się bardzo różnić specjalizacją. Większość świetnie pokonuje jednak wszelkie przeszkody: otwiera drzwi, rozbraja pułapki, przechytrza magiczne zagrożenia i nabiera tępych przeciwników."
+  },
+  "bdb0c126-36aa-4d32-aeea-c7404f3861e9": {
+    "src": "efb19420a9fe",
+    "pl": "Generałowie, tak jak bohaterowie, mają różne klasy. Mogą specjalizować się w walce wręcz, rzucaniu czarów albo w pułapkach i machinach oblężniczych."
+  },
+  "be1103b7-8f14-4b07-b058-1a8608a6fa4f": {
+    "src": "f24a5108c44b",
+    "pl": "Niezależnie od tego, czy szybuje na wietrze jako sokół, czy czai się na cuchnącym bagnie, zmiennokształtny jest prawdziwym władcą dziczy. Jako oddany obrońca druidzkich kręgów i zaciekły drapieżnik potrafi przybierać formy natury, a nawet łączyć je z niszczycielskim skutkiem i nieokiełznaną dzikością. Zmiennokształtni chronią druidzkie kręgi i mszczą krzywdy natury, ale ich magia różni się od magii druidów. Zamiast wzywać czary świata przyrody lub zawierać przymierza ze zwierzętami, kierują nadprzyrodzone moce do wewnątrz, aby zapanować nad własną postacią. Ich zdolność przemiany jest tak różnorodna jak cuda dziczy, ale zawsze przynajmniej częściowo wyrasta ze świata natury. Zmiennokształtnym można zostać na wiele sposobów. Większość szkolą druidzkie kręgi, a ich moce uwalniają rytuały inicjacji. Niektórzy odkrywają jednak ten dar samoistnie, jakby sekret przemiany krył się w ich krwi."
+  },
+  "bf9fe445-3df3-49c9-9c80-6342ef0ea511": {
+    "src": "899f4a04cdee",
+    "pl": "Wojownik może wybrać grupę broni i zyskać {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Damage}obrażeń{/g} i szansy trafienia, gdy się nią posługuje. Wraz z rozwojem może wybierać kolejne grupy broni lub zyskiwać nowe, wyjątkowe moce."
+  },
+  "bff82ed8-efbe-4cee-906c-a775f143b0c5": {
+    "src": "fe44e5d6fa9f",
+    "pl": "Postać, która nie zaczęła jeszcze działać w walce lub nie widzi dobrze przeciwnika, jest nieprzygotowana i nie może normalnie reagować na sytuację. Traci wtedy premię ze Zręczności do KP i obrony przed manewrami bojowymi (OMB) i nie wykonuje ataków okazyjnych."
+  },
+  "c029974a-1269-424a-a155-1fe6b30e422e": {
+    "src": "68161a56e373",
+    "pl": "Każde bóstwo daje dostęp do kilku domen mocy. Kapłan wybiera dwie z nich. Domeny zapewniają mu dodatkowe {g|Encyclopedia:Spell}czary{/g} i zdolności i mogą poważnie wpłynąć na jego specjalizację."
+  },
+  "c09feea9-0599-46fe-9918-8b4b0c443e0b": {
+    "src": "2c648b23ef1a",
+    "pl": "Inkwizytorzy są narzędziem zemsty swoich bóstw. Znają wiele czarów objawień, których używają głównie do wzmacniania siebie, i walczą ulubioną bronią swojego bóstwa. W zależności od specjalizacji inkwizytor może być zabójczy w walce wręcz lub na dystans."
+  },
+  "c1c00fac-b54d-428c-9542-ab73ea74f2f1": {
+    "src": "4cd548f3cc29",
+    "pl": "Atak"
+  },
+  "c1d4b662-77b6-4b59-8205-92ec29a5d28b": {
+    "src": "cddd3d8fc913",
+    "pl": "Kitsune, czyli lisi lud, to zmiennokształtne istoty znane z zamiłowania do psot i sztuki. Mają dwie postacie: atrakcyjnego, smukłego człowieka o wyrazistych oczach oraz prawdziwą, człekokształtnego lisa. Mimo niepohamowanej skłonności do oszustwa kitsune cenią lojalność i są wiernymi towarzyszami. Uwielbiają sztukę, zwłaszcza zagadki i opowieści, i żyją w rodowych klanach, czerpiąc mądrość zarówno od żywych, jak i od duchów."
+  },
+  "c382dd31-cc75-4c1c-8044-5e1c1a39be9f": {
+    "src": "3eadb1e6a661",
+    "pl": "Masz kłopot z czarującymi lub łucznikami? Spróbuj podstawowej zdolności Szarża."
+  },
+  "c8c3fd37-eae5-4702-9ea0-2ca5a67c7fe9": {
+    "src": "1cb4e62eef57",
+    "pl": "Łowcy potrafią skutecznie tępić określone rodzaje wrogów. Zależnie od wybranego stylu walki mogą zostać mistrzami dowolnego rodzaju broni. Dzięki wyjątkowym zdolnościom należą do najlepszych wojowników walczących dwiema broniami."
+  },
+  "c90b8fc7-ffac-41a1-92be-20a21b6e2dce": {
+    "src": "12bde898b2e9",
+    "pl": "Gobliny to rasa brzydkich stworzeń, których niszczycielska i żarłoczna natura budzi niemal powszechną pogardę. Słabe i tchórzliwe, często padają ofiarą manipulacji lub niewoli silniejszych istot, które potrzebują niszczycielskich żołnierzy na stracenie. Gobliny, które muszą radzić sobie same, żyją na obrzeżach społeczeństwa i żywią się odpadkami oraz słabszymi członkami bardziej cywilizowanych ras. Większość innych ras uważa je za zjadliwe pasożyty, których nie da się wytępić.\nGobliny mają ledwie trzy stopy wzrostu, a ich chude, humanoidalne ciało ginie pod szeroką, niezgrabną głową. Najchętniej mieszkają w jaskiniach, w wielkich i gęstych zaroślach ostów i jeżyn albo w budynkach wzniesionych i porzuconych przez innych."
+  },
+  "c91aefde-a548-41e0-a34b-714dd96b67e1": {
+    "src": "3016539813b7",
+    "pl": "Obóz"
+  },
+  "cab775a6-edbe-4f11-88fa-d958cfabfac8": {
+    "src": "cc2eb557f43b",
+    "pl": "Na 1. poziomie i na każdym parzystym poziomie wojownik zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} oprócz tych, które daje zwykły rozwój (oznacza to, że zyskuje atut na każdym poziomie). Można go wybrać tylko spośród atutów bojowych, czasem zwanych też „dodatkowymi atutami wojownika”."
+  },
+  "ccac1c26-e498-4bf5-b860-ee08fb7e085a": {
+    "src": "02c3ffa65ea5",
+    "pl": "„Bogowie nie mogą nikomu pomóc. Są tacy sami jak my, śmiertelnicy: głupiutcy, wystraszeni i zagubieni. Nikt cię nie ocali. Nikt oprócz ciebie”.\n- Ember"
+  },
+  "cd21308e-269a-4da3-8a17-99b987c8e9ef": {
+    "src": "46b695c2d1eb",
+    "pl": "Licz, najwyższy władca nieumarłych, to istota, która przekroczyła ciasne granice życia. Potężny ponad wszelkie wyobrażenie, potrafi tworzyć niezliczone hordy nieumarłych, aby przebudować świat według własnej wizji."
+  },
+  "cd422f78-a5b7-420d-bf7a-e4fa62f76594": {
+    "src": "589383cb24de",
+    "pl": "Na 1. poziomie zaklinacz zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Za każdym razem może wybrać atut metamagii, Skupienie na szkole magii lub dowolny inny atut dla osób {g|Encyclopedia:Spell}rzucających czary{/g}. Zaklinacz musi spełniać wszystkie wymagania dodatkowego atutu, w tym minimalny {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
+  },
+  "cda84569-457c-4aae-bf1a-f7e824465ed0": {
+    "src": "39a01973de5c",
+    "pl": "„Brak odpowiedzi to także odpowiedź”.\n- Autor nieznany"
+  },
+  "ce357f9e-572b-41b4-9ba1-f656dbff53d1": {
+    "src": "4926d04491b9",
+    "pl": "Czarami dotykowymi i dystansowymi czarami dotykowymi można wykonać atak z zaskoczenia, jeśli cel jest oskrzydlony lub nieprzygotowany."
+  },
+  "cec8ec77-9614-4351-a06d-7f18087ff35e": {
+    "src": "10e865ea4bce",
+    "pl": "Druidzi są strażnikami równowagi, natury i żywiołów. Mają dostęp do najpotężniejszej magii objawień, która płynie z ich więzi ze światem przyrody. W walce druidzi potrafią wzmacniać sojuszników i zwierzęcych towarzyszy, przywoływać do pomocy stworzenia albo kontrolować i osłabiać wrogów."
+  },
+  "cfbe3dbb-8995-48d0-a36c-8e09f8f588b4": {
+    "src": "5ccf0bb02193",
+    "pl": "Kapłani mogą rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}modlitewek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} 0. poziomu. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać wielokrotnie."
+  },
+  "d21244d2-f18a-470b-8b52-fd26d9103b5f": {
+    "src": "33e71cd5aa14",
+    "pl": "Nie trzeba być mityczną istotą, przybyszem z zaświatów ani wybrańcem bóstwa, żeby zostać bohaterem. Ta ścieżka bywa wyczerpująca i pełna pokus, ale śmiertelnik, który przejdzie ją do końca, zdobywa prawo, by nazywać się prawdziwą Legendą."
+  },
+  "d2ecf1e3-bc81-47dd-9950-fa68546260e6": {
+    "src": "9f6032369baa",
+    "pl": "Na mapie świata drużyna może przemknąć obok armii demonów, ale nie obok fortów zajętych przez demony."
+  },
+  "d3019347-0f8f-4198-88ca-76e3bd2d243b": {
+    "src": "4da5851946da",
+    "pl": "Każdy zaklinacz pochodzi od istoty obdarzonej wrodzoną magią, takiej jak smok, istota baśniowa lub diabeł. Rodowód zapewnia mu pewną liczbę dostępnych {g|Encyclopedia:Spell}czarów{/g} oraz wyjątkowe {g|Encyclopedia:Feat}atuty{/g} i zdolności i pomaga wzmocnić wybraną specjalizację."
+  },
+  "d3f66bb9-336c-40d7-8071-efea9465210e": {
+    "src": "05e3bc145b1f",
+    "pl": "Kapłani poświęcają życie służbie bogom. Mają dostęp do najpotężniejszych czarów objawień. Główną rolą kapłana jest leczenie i wzmacnianie sojuszników. W zależności od specjalizacji niektórzy kapłani dobrze radzą sobie także z osłabianiem wrogów lub rażeniem ich w imię wiary."
+  },
+  "d4047895-bc1b-4f24-9a3a-3200a1714c92": {
+    "src": "0c874f581a45",
+    "pl": "Obrażenia"
+  },
+  "d450dbdd-d4aa-499b-b1a4-c2f0e8c7e046": {
+    "src": "ad6cf2c877c8",
+    "pl": "Arkaniści to specjaliści od magii wtajemniczeń. Stosują wiele różnych czarów, dzięki czemu przydają się w rozmaitych sytuacjach. Po odpoczynku wybierają ograniczoną liczbę czarów, których mogą używać danego dnia. Arkaniści potrafią też wzmacniać swoje czary."
+  },
+  "d5b9f999-3233-4aa7-a701-0a3b2a2e0f12": {
+    "src": "5c9e493760ce",
+    "pl": "Wyspy rozrzucone po mrocznym oceanie Otchłani kryją niezliczone skarby i niewypowiedziane okropności. Możesz je badać z Rycerzem Dowódcą albo stworzyć nową drużynę bohaterów i wysłać ją na wyprawę w tym samodzielnym trybie rogue-lite. A jeśli skarb Nocnych Wysp nie wpadnie ci w ręce za pierwszym razem, nie poddawaj się: dokonania poległej załogi mogą pomóc tym, którzy przyjdą po niej."
+  },
+  "d77bb260-5152-4f58-adc3-ef488d3b854b": {
+    "src": "94ff09a8f1bb",
+    "pl": "Przy okazji zwiększ Intelekt zwierzęcego towarzysza do 3, inaczej nie będzie miał dostępu do niektórych atutów."
+  },
+  "d78567b6-d99d-4957-930f-1f5c6b77958a": {
+    "src": "488c7852d5ed",
+    "pl": "Pochodnie mogą zadawać obrażenia od ognia na obszarze. Roje nienawidzą pochodni!"
+  },
+  "d941db03-8a0e-47ca-9817-eb34834d9865": {
+    "src": "f0a739570f12",
+    "pl": "Jedni czarujący poszukują sekretów magii i mocy czynienia niemożliwego możliwym. Inni rodzą się z magią we krwi i władają niewiarygodnymi siłami równie łatwo, jak oddychają. Jeszcze inni próbują połączyć naukę uczonych z naturalną potęgą urodzonych magów. To właśnie arkaniści: starają się odkryć tajemnicze prawa magii, a dzięki woli i wiedzy naginają jej siły do swoich zachcianek. Kształtują magiczny świat i majstrują przy nim, a żadna magia nie oprze się ich kontroli."
+  },
+  "d98a082c-8b7a-48d9-9299-ccdd288fd6e9": {
+    "src": "5fff0b85e412",
+    "pl": "Jeśli w podziemiach jest za ciemno, rzuć na towarzysza czar światła lub wyjmij pochodnie."
+  },
+  "d9d4326f-a9a7-4d89-8768-6b10bbd6413f": {
+    "src": "71cc2b3b3890",
+    "pl": "Redukcja obrażeń"
+  },
+  "da3fc98f-788a-4ad7-bd59-7201b22134c2": {
+    "src": "27355cf4af57",
+    "pl": "Alchemik to nietypowa klasa, która korzysta z ogromnego arsenału własnoręcznie robionych mikstur, ekstraktów, eliksirów, a nawet bomb. Bomby działają na odległość i na obszar — to główna broń alchemika. Zna on wiele czarów wtajemniczeń, ale zamiast rzucać je normalnie, przygotowuje je w postaci ekstraktów."
+  },
+  "dbc6cef6-7926-4e94-a8f3-5752e60b575a": {
+    "src": "76c8fc4dfe2d",
+    "pl": "Niziołki są z natury pełne optymizmu i radości, mają niesamowite szczęście i nieodpartą żądzę wędrówek, a niski wzrost nadrabiają brawurą i ciekawością. Bywają zarazem podekscytowane i wyluzowane, lubią zachowywać spokój i wypatrywać okazji i nie są tak skłonne do gwałtownych wybuchów emocji jak niektóre bardziej porywcze rasy. Nawet w obliczu katastrofy niziołek prawie nigdy nie traci poczucia humoru. Niziołki to niepoprawni oportuniści. Nie potrafią siłą obronić się przed trudami świata, więc wiedzą, kiedy ugiąć się z wiatrem, a kiedy się ukryć. Ciekawość często jednak bierze górę nad rozsądkiem, co prowadzi do złych decyzji i ledwie udanych ucieczek. Ciekawość każe im podróżować, szukać nowych miejsc i wrażeń, ale niziołki są też mocno przywiązane do domu i często wydają ponad stan, aby żyć w większej wygodzie.\nNiziołki dorastają do skromnych 3 stóp wzrostu. Wolą chodzić boso, więc podeszwy ich stóp są szorstkie i stwardniałe. Wierzch szerokich, opalonych stóp grzeją kępki gęstych, kręconych włosów. Skóra ma zwykle ciepły, migdałowy odcień, a włosy jasnobrązowy. Uszy niziołków są spiczaste, ale proporcjonalnie niewiele większe niż u ludzi."
+  },
+  "dcb84d30-3838-4ff4-ab54-0ee16ada4847": {
+    "src": "755c88282c3f",
+    "pl": "Pogromcy potrafią walczyć zarówno wręcz, jak i na dystans. Ich główną rolą jest zadawanie wrogom dużych obrażeń. Mają jednak dość słabą obronę."
+  },
+  "dd5b1b7d-3559-47f3-adf7-366329a8c360": {
+    "src": "f663b4eaa9e0",
+    "pl": "Dołącz do walki przeciwko Ranie Świata, epickiej wojny między Golarionem a Otchłanią, która trwa od ponad stu lat. Do tej pory armie krzyżowców z trudem powstrzymywały przeważające siły wroga, ale to nie potrwa długo — władcy demonów szykują decydujący cios. Musisz okiełznać mityczne moce, stanąć na czele Piątej Krucjaty i poprowadzić ją przeciwko demonicznym hordom."
+  },
+  "dd5ed1bb-265d-442a-803c-2328554340a0": {
+    "src": "a5fb2b84744b",
+    "pl": "Naciśnij {bind|Hold}, aby postacie utrzymały pozycję. Nadal będą atakować wrogów bronią dystansową i czarami."
+  },
+  "ddc907bb-5206-4e48-b54a-05cc0b846c72": {
+    "src": "dd2f19394c84",
+    "pl": "Ludzie mają niezwykły zapał oraz wielką zdolność przetrwania i ekspansji, dlatego są obecnie dominującą rasą świata. Ich imperia i narody są rozległe, a obywatele zdobywają w nich imię siłą ramion i potęgą czarów. Ludzkość najlepiej opisują burzliwość i różnorodność: jej kultury obejmują zarówno dzikie, lecz honorowe plemiona, jak i dekadenckie, czczące diabły rody szlacheckie w najbardziej kosmopolitycznych miastach. Ciekawość i ambicja często wygrywają u ludzi z upodobaniem do osiadłego życia. Wielu opuszcza dom, aby odkrywać niezliczone zapomniane zakątki świata lub prowadzić potężne armie na podbój sąsiadów, po prostu dlatego, że mogą.\nWygląd ludzi jest tak różnorodny jak klimaty świata. Od ciemnoskórych plemion z południowych kontynentów po bladych, barbarzyńskich najeźdźców z północy, ludzie mają najrozmaitsze kolory skóry, sylwetki i rysy twarzy. Na ogół im bliżej równika mieszkają, tym ciemniejsza jest ich skóra."
+  },
+  "de190c12-a13c-4537-a070-dc8f4186a42e": {
+    "src": "cbcc0611afb5",
+    "pl": "Diabeł, wysłannik Piekła obdarzony mocą prawa i zła, siłą i niezłomną wolą podporządkowuje sobie wszystko, co można sobie wyobrazić."
+  },
+  "df7e85cd-5be1-4240-a4d6-2f84219a9835": {
+    "src": "75505ad1c2e3",
+    "pl": "Wiedźmy to potężne użytkowniczki czarów wtajemniczeń, które mogą rzucać najsilniejsze z nich. Szczególnie dobrze kontrolują i osłabiają wrogów, zarówno czarami, jak i wyjątkowymi magicznymi zdolnościami zwanymi urokami. Potrafią też leczyć i wzmacniać sojuszników, choć mniej skutecznie niż niektóre inne klasy. To trudna klasa dla początkujących."
+  },
+  "dfa5ef2c-8d88-4a4b-9c5a-ef1e2575b270": {
+    "src": "0fe58f676107",
+    "pl": "Nie ufaj wszystkiemu, co usłyszysz. Oszustwo to ulubiona broń demonów, i nie tylko ich..."
+  },
+  "e044f4ad-f6ca-4d03-a427-9ba0cb75b5ce": {
+    "src": "dfa82f21b3f3",
+    "pl": "Drużyna"
+  },
+  "e0cd8617-6120-4215-8111-8b40da1d57c5": {
+    "src": "68f455378bfd",
+    "pl": "Bezbronnego wroga (na przykład śpiącego lub sparaliżowanego) od szybkiej śmierci dzieli jeden cios łaski."
+  },
+  "e16d576b-743d-4866-808c-e7055dead3d0": {
+    "src": "f4582e46218d",
+    "pl": "Na 9. poziomie kawalerzysta otrzymuje kolejny dodatkowy {g|Encyclopedia:Feat}atut{/g} współpracy. Musi spełniać jego wymagania. Użycie zdolności taktyka jest {g|Encyclopedia:Swift_Action}szybką akcją{/g}."
+  },
+  "e17cd6bd-75e4-4450-a339-5e69bc478b79": {
+    "src": "3ac5c5cfd55a",
+    "pl": "Co tydzień do krucjaty chcą dołączyć nowi żołnierze i najemnicy. Aby wcielić ich do armii, musisz ich zwerbować."
+  },
+  "e1f853a8-ca81-415d-bc7f-7949947110db": {
+    "src": "b0336bf1b46e",
+    "pl": "„Jest coś poza wojną. Gdzieś tam istnieje zwyczajny świat. Miejsce, gdzie krew nie plami ziemi”.\n- Sosiel Vaenic"
+  },
+  "e20784ec-8723-4994-b21a-1e73e1c02466": {
+    "src": "f5628f29f222",
+    "pl": "„Przecież o to walczymy, prawda? O wesela, zabawę i śmiech? Nawet na przeklętych ziemiach Rany Świata, nawet po stu latach wojny”.\n- Seelah"
+  },
+  "e27e0d04-5508-44aa-80a5-a7183f1050e7": {
+    "src": "5cbaae814341",
+    "pl": "Te zdolności modyfikują wybuchy. Istnieją dwa rodzaje infuzji: substancje i formy. Substancje dodają wybuchom różne efekty, na przykład możliwość podpalenia celu. Formy zmieniają sam wybuch, na przykład jego zasięg lub obszar działania."
+  },
+  "e3959feb-2e01-4ffd-bcbd-ddef2f6af85d": {
+    "src": "e66f4cd406ed",
+    "pl": "Walka w czasie rzeczywistym: postacie i wrogowie dołączają do walki w kolejności wyznaczonej rzutami na inicjatywę. Każdy z nich ma własny licznik, który odmierza rundy walki. Wyświetlanie liczników możesz włączyć w ustawieniach walki, w części z informacjami o drużynie."
+  },
+  "e6958c6d-4f49-41c7-8f9d-ec1d7d1b8361": {
+    "src": "0cc67dbe87c4",
+    "pl": "Sukkuby, czasem zwane demonami żądzy, to rodzaj demonów płci żeńskiej, osławionych kuszeniem śmiertelnych dusz oraz sianiem nieszczęścia i zniszczenia przez uwodzicielskie manipulacje. W naturalnej postaci sukkub przypomina niewiarygodnie piękną i powabną kobietę. Mimo urody ma kilka wyraźnie demonicznych cech, między innymi parę dużych nietoperzych skrzydeł wyrastających z ramion i wijący się ogon. Sukkuby powstają z dusz wyjątkowo lubieżnych i zachłannych złych śmiertelników."
+  },
+  "e719b91d-aa1e-4c66-aa3b-b39c4e8832f3": {
+    "src": "5bdc4394dfe5",
+    "pl": "Chcesz, żeby historia Piątej Krucjaty potoczyła się inaczej? Sięgnij po oryginalną kampanię do stołowej gry fabularnej Pathfinder, zaproś znajomych i rozegrajcie ją po swojemu!"
+  },
+  "e78ae7aa-a0cd-4d42-be4d-c67adfd20de4": {
+    "src": "04aa2a6fd788",
+    "pl": "Postać wybiera towarzysza z listy dostępnych zwierząt. Zwierzęcy towarzysz może nosić ladry i wraz z rozwojem zyskuje nowe zdolności."
+  },
+  "e8e4b36c-baf8-483b-b8b9-61f6f37b8a80": {
+    "src": "87a7add12141",
+    "pl": "Bard to jedna z najlepszych klas wspierających w grze, władająca wieloma czarami wtajemniczeń. Oprócz wzmacniania sojuszników potrafi ich leczyć, a wrogów kontrolować i osłabiać. Bardowie znają się na wielu umiejętnościach, takich jak rozbrajanie pułapek, a szczególnie dobrze wypadają w testach Znawstwa i Wiedzy."
+  },
+  "eae054ba-aa54-4f14-83f3-f21c31251c19": {
+    "src": "e2cdb1c94e2a",
+    "pl": "Wszystkie demony mają odporność na niektóre rodzaje obrażeń od energii."
+  },
+  "eb5cdc1a-26c7-4f74-ac2d-8d1fe42ad9f6": {
+    "src": "0521e3620be2",
+    "pl": "Niektóre czary i zdolności mają „trwałe” efekty (na przykład trwałą ślepotę). Nie znaczy to, że nie da się ich usunąć ani wyleczyć, tylko że nie mają określonego czasu trwania."
+  },
+  "ecff1cae-7f69-446c-baca-64193dcf200c": {
+    "src": "6d960f0bc3f1",
+    "pl": "Na 3. poziomie łotrzyk zyskuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przy unikaniu pułapek i premię +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} pułapek. Premie te rosną o 1 co 3 poziomy łotrzyka (maksymalnie do +6 na 18. poziomie)."
+  },
+  "ee1cc170-0e4e-4f13-8276-077f21b704be": {
+    "src": "c3f8940a8f19",
+    "pl": "Pogromca może używać {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Stealth}Skradanie się{/g}, aby ukryć się w każdym ze swoich ulubionych terenów, nawet jeśli teren nie zapewnia osłony ani {g|Encyclopedia:Concealment}ukrycia{/g}."
+  },
+  "ef496709-b77d-48ea-ae74-2f266b44162e": {
+    "src": "1d8a3d0d95a9",
+    "pl": "Prawdziwe smoki mogą żyć tysiąc lat lub dłużej i z każdym rokiem stają się potężniejsze. Z reguły im starszy smok, tym groźniejszy."
+  },
+  "f2ccb7a5-4a46-4d48-9784-46aa4f2af965": {
+    "src": "e4fa1b125def",
+    "pl": "Czasem po prostu nie da się ocalić wszystkich."
+  },
+  "f2e72c85-2ae9-423d-bcba-acf4a65c7d22": {
+    "src": "7ed045b1e829",
+    "pl": "Nieprzygotowanie"
+  },
+  "f3549acb-31dd-46ba-b2ad-88536f0bf15f": {
+    "src": "f8aa82b42d07",
+    "pl": "Handlarz"
+  },
+  "f3be1c77-591f-4af3-a787-714b9ff5ca00": {
+    "src": "3644136615b7",
+    "pl": "Ta zdolność działa jak uchylanie się: przy udanym {g|Encyclopedia:Saving_Throw}rzucie obronnym na Refleks{/g} przeciwko atakowi postać nadal nie otrzymuje {g|Encyclopedia:Damage}obrażeń{/g}, ale teraz przy nieudanym rzucie otrzymuje tylko połowę. {g|Encyclopedia:Helpless}Bezbronna{/g} postać nie korzysta z ulepszonego uchylania się."
+  },
+  "f8e29685-f522-4144-b625-e9c4d3c4cf2a": {
+    "src": "2fc5018e81fd",
+    "pl": "Dobrą taktyką jest wysłanie do walki najpierw postaci z najwyższą Klasą Pancerza (KP). Dzięki temu wrogowie skupią ataki na najlepiej opancerzonym towarzyszu."
+  },
+  "f93ec29f-dbf9-4249-94ed-0430d9b141b2": {
+    "src": "7a63eadc5ec0",
+    "pl": "Jeśli postać ciągle chybia, spróbuj wyłączyć zdolności bojowe, takie jak Potężny atak lub walka defensywna, albo użyć efektów z premią do rzutów na atak."
+  },
+  "f94f4ce8-3dba-42fb-8b21-f41c687b9652": {
+    "src": "8a4dab7e4339",
+    "pl": "Błędne ogniki są dobrze chronione przed magicznymi atakami. Można je jednak trafić magicznym pociskiem."
+  },
+  "f95ef84b-0f3a-4d2d-81da-f7c52c3b3aef": {
+    "src": "a3a9b19d8c95",
+    "pl": "Zaklinacze to potężni użytkownicy czarów wtajemniczeń, bardzo skuteczni w walce. W przeciwieństwie do innych czarujących znają ograniczony zestaw czarów, przez co są mniej elastyczni w różnych sytuacjach. Mogą jednak rzucić więcej czarów, zanim będą musieli odpocząć."
+  },
+  "fae1bbd3-2177-447a-a890-80b437698875": {
+    "src": "ff153911cb5a",
+    "pl": "Demon, który pokonał swoją złą naturę, to zjawisko tak rzadkie, że większość ludzi w ogóle nie wierzy w jego istnienie. Droga wzniesienia jest długa i ciernista: zanim demon naprawdę osiągnie cnotę, spędza wiele lat na duchowych poszukiwaniach i pokucie, między dobrem a złem, w każdej chwili ryzykując powrót w otchłań grzechu. Wznoszący się demon traci większość demonicznych mocy. Pomaga mu to walczyć z pokusą powrotu do dawnego życia, ale naraża go na zemstę innych demonów, które brzydzą się samą myślą o buncie przeciwko złu."
+  },
+  "fafb9502-35c2-48f5-9646-3086ed292130": {
+    "src": "dbe4f02e04b3",
+    "pl": "Postać zyskuje dodatkowe {g|Encyclopedia:Feat}atuty{/g} dowodzenia, które wzmacniają walczących ramię w ramię sojuszników mających te same atuty, i zapewnia ich efekty wszystkim członkom drużyny."
+  },
+  "fd9d12a7-9e1e-4d6f-9c87-5d8c1457366b": {
+    "src": "c1ab9f877b8d",
+    "pl": "Zgłaszanie błędów"
+  },
+  "fdc47e13-37d4-4b9c-a8cc-f9b97f398639": {
+    "src": "9f274d5f6f26",
+    "pl": "Wielu zaciekłych wojowników potrafi czerpać z głębokich pokładów tłumionego gniewu, ale w furiatach krwi wrze wrodzona moc. W ich żyłach, podobnie jak u zaklinaczy, płynie magia. Zaklinacze używają jej do rzucania czarów, a furiaci krwi wchodzą w odmienny stan, w którym ujawnia się ich rodowód, a echa dziwnego pochodzenia uderzają z niszczycielską siłą. W tym stanie potrafią instynktownie rzucać niektóre czary wtajemniczeń. Magia furiata krwi jest równie szybka, gwałtowna i na pozór niepowstrzymana jak jego siła fizyczna."
+  },
+  "fe110fe7-560a-4493-8bb4-b12a04df6c67": {
+    "src": "301a13efe74b",
+    "pl": "Jeśli jakieś starcie okaże się zbyt trudne, zmień poziom trudności walki w menu opcji. To samo dotyczy zarządzania krucjatą. Możesz nawet włączyć tryb automatyczny, jeśli wolisz skupić się na przygodach."
+  },
+  "fe3248ce-993d-4a50-8596-d8943dc4d617": {
+    "src": "6ad39c1dcbf4",
+    "pl": "Atuty współpracy mogą bardzo wzmocnić drużynę. Nie zapominaj o nich!"
+  },
+  "ff17f66d-e76e-40a4-8679-5a6f5d3aedb5": {
+    "src": "8de1d55e7b58",
+    "pl": "Na siodło"
+  }
+}
