@@ -68,5 +68,18 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Force damage | obrażenia od mocy |
 | Spell descriptor | deskryptor |
 | Wardstone / Knight Commander | Kamień Strażniczy / Rycerz Dowódca |
+| First World / Eldest | Pierwszy Świat / Najstarsi |
+| Boneyard / Great Beyond | Kościsko / Wielkie Zaświaty |
+| Demon lord / Ascended | demoniczny władca / Wyniesieni |
+| Starstone / Test of the Starstone | Gwiezdny Kamień / Próba Gwiezdnego Kamienia |
+| Inner Sea / River Kingdoms | Morze Wewnętrzne / Rzeczne Królestwa |
+| Age of Lost Omens | Epoka Zaginionych Wróżb |
+| Ivory Labyrinth / Ivory Sanctum | Labirynt z Kości Słoniowej / Sanktuarium z Kości Słoniowej |
+| Hellknights / Order of the Godclaw | piekielni rycerze / Zakon Boskiego Szponu |
+| Pathfinder Society / Technic League | Stowarzyszenie Tropicieli / Liga Techniki |
+| Wintersun clan | klan Zimowego Słońca |
+| Crusader | krzyżowiec |
+| Domeny: Artifice, Charm, Scalykind, Trickery, Repose, Nobility | rzemiosło, zauroczenie, łuski, podstęp, spoczynek, szlachectwo |
+| Domeny: Liberation, Community, Healing, Rune, Undead, Travel | wyzwolenie, społeczność, leczenie, runy, nieumarli, podróż |
 
 W komunikatach interfejsu unikaj form zależnych od płci gracza. W dialogach używaj `{mf|męska|żeńska}`.
