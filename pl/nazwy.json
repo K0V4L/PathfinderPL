@@ -223,6 +223,10 @@
     "src": "883177524590",
     "pl": "Skórznia"
   },
+  "046fb6a3-a999-4919-9ff5-b3188d01b241": {
+    "src": "a8de3539d845",
+    "pl": "Rzuty obronne"
+  },
   "0472893a-80d6-458b-a0d0-c31be7120805": {
     "src": "a37c4513dda9",
     "pl": "Ukrycie"
@@ -334,6 +338,10 @@
   "0677ac87-d683-422a-a0a3-13fdb5c45e5c": {
     "src": "1ff9d5dba3db",
     "pl": "Przywołanie małego żywiołaka ognia"
+  },
+  "0689079f-acee-4494-874f-7f604d55d8e6": {
+    "src": "0be142668a3e",
+    "pl": "Niewrażliwość na trucizny"
   },
   "068c7f95-5d7f-4eab-954a-4e0c2fe61492": {
     "src": "3aa438140741",
@@ -591,6 +599,10 @@
     "src": "32470b677986",
     "pl": "U wrót śmierci"
   },
+  "0ac8dffb-ecb5-4d04-a086-7c790c68ab1e": {
+    "src": "b0f0964adad6",
+    "pl": "Szybkie leczenie"
+  },
   "0ac8e3fe-b154-4883-999d-c4334b0eb14b": {
     "src": "d9a911d84c4b",
     "pl": "Ulepszone trafienie krytyczne (ubodzenie)"
@@ -614,6 +626,10 @@
   "0af14550-5372-4541-a66d-c16b8f4579f3": {
     "src": "e42fb6fe4ee7",
     "pl": "Zaklinacz"
+  },
+  "0af1d93a-cbbf-4496-a0d0-35f69c7ab491": {
+    "src": "485870572c51",
+    "pl": "Mutagen"
   },
   "0af71893-7739-4f5b-80d1-a087aa0ad28d": {
     "src": "34989892b8ad",
@@ -943,6 +959,10 @@
     "src": "e740aeda5ad4",
     "pl": "Większe skupienie na broni (ciężka buława)"
   },
+  "124d712a-0c33-4880-bbdc-1277ecd334d9": {
+    "src": "a8de3539d845",
+    "pl": "Rzuty obronne"
+  },
   "126114b4-2d7a-44ec-883e-3bf399ab9498": {
     "src": "0cefd2fb8618",
     "pl": "Oczyszczający finał — paraliż"
@@ -1074,6 +1094,10 @@
   "1461628e-6ad2-48de-a582-5ee9f28dbdaf": {
     "src": "869608639a41",
     "pl": "Wytrwałość"
+  },
+  "14664275-7dfe-4ad5-8a87-d740e33461d7": {
+    "src": "eab4e467351b",
+    "pl": "Umiejętności klasowe"
   },
   "1481267a-bc15-436e-9897-89fcaf7a36ee": {
     "src": "2245e3ab235c",
@@ -1415,6 +1439,10 @@
     "src": "56ab1fb1ce7f",
     "pl": "Zionięcie"
   },
+  "1a566c32-707a-45b1-ae24-9f9199d048fb": {
+    "src": "2893cc7f2156",
+    "pl": "Występ barda"
+  },
   "1a9449a2-c183-4388-9415-dfe5c9262ab3": {
     "src": "9a140d319b0d",
     "pl": "Toporek"
@@ -1519,6 +1547,10 @@
     "src": "b0d4f7f290b8",
     "pl": "Dodatkowy rezerwuar"
   },
+  "1d315f1b-63b0-418a-b4ec-10b913ea7bad": {
+    "src": "dc88186e188f",
+    "pl": "Odporność na trucizny"
+  },
   "1d3ba5db-e11e-4eaa-809e-757706f78a83": {
     "src": "2b6f372536ce",
     "pl": "Zguba broni"
@@ -1590,6 +1622,10 @@
   "1e7dfa80-1f5e-42a4-bb1e-43999aa7668a": {
     "src": "08cdd5e0676f",
     "pl": "Implozja"
+  },
+  "1ea658e2-1376-4c9e-a637-c2cc83e228b2": {
+    "src": "d075ae4f7da5",
+    "pl": "Dziki mutagen"
   },
   "1eb6d80d-2086-4ce7-aa68-dad0810f38a4": {
     "src": "2175bf48f17e",
@@ -2279,6 +2315,10 @@
     "src": "199e60bb991b",
     "pl": "Topór bojowy"
   },
+  "2d26f2be-0d55-4bc9-a590-20df34fc4056": {
+    "src": "fb5859eac68e",
+    "pl": "Wzmocniona mikstura"
+  },
   "2d2f922e-6273-44d3-8fe0-571a2f72e015": {
     "src": "d67c38c12772",
     "pl": "Skupienie na broni (maczuga)"
@@ -2338,6 +2378,10 @@
   "2e87f662-c4e7-45fe-a6dc-6b3d4733dfe0": {
     "src": "497e634e1621",
     "pl": "Polimorfia (lampart)"
+  },
+  "2e9e3138-cac4-4e21-b792-590a9590e808": {
+    "src": "e4d3895c11f7",
+    "pl": "Dusząca bomba"
   },
   "2ec60db4-9851-4500-9dc1-0da39d22fb01": {
     "src": "110049cc8ca8",
@@ -3723,6 +3767,10 @@
     "src": "9e6415dc6bd2",
     "pl": "Zaraza: gorączka rechotu"
   },
+  "4b822ca4-cfbb-4451-8f96-801245969f52": {
+    "src": "35570825bfc2",
+    "pl": "Ślepowidzenie"
+  },
   "4b846395-a9f5-4f7e-9c84-10c022790148": {
     "src": "32e356666dfc",
     "pl": "Zasłona energii pozytywnej (szybka akcja)"
@@ -3766,6 +3814,10 @@
   "4c67df85-917c-4ccd-980c-667bef5c0528": {
     "src": "5d21b6ea404a",
     "pl": "Ciało żywiołu II (powietrze)"
+  },
+  "4c71cae7-1b41-4e80-b6d0-769f5fa7d3c5": {
+    "src": "e4d3895c11f7",
+    "pl": "Dusząca bomba"
   },
   "4c969acc-ae5f-4efd-bad2-a8bb90ec9713": {
     "src": "8b803f75a133",
@@ -4146,6 +4198,10 @@
   "54a8bef5-617b-409c-9dde-466fae29450e": {
     "src": "3bba0d77b07c",
     "pl": "Smocza postać I (mosiężny)"
+  },
+  "54af1ffb-95f9-49bf-a42f-fd7276232355": {
+    "src": "e7d44675262d",
+    "pl": "Kwasowa bomba"
   },
   "54c7e8e7-0d14-4ac2-9457-6eef24198f6c": {
     "src": "bf04b08a2a99",
@@ -5190,6 +5246,10 @@
   "6a9277fd-38b9-4fbd-9f44-176c5badb3bf": {
     "src": "3ba02cd2a876",
     "pl": "Macka"
+  },
+  "6a92e9c2-035f-47b5-b0b2-cc970234013d": {
+    "src": "1ef3a55aa519",
+    "pl": "Refleks zmniejsza o połowę"
   },
   "6a9d1923-0bc1-42a1-b603-4259b12498da": {
     "src": "c8fff05fd62d",
@@ -6335,6 +6395,10 @@
     "src": "58f788360ff0",
     "pl": "Krąg śmierci"
   },
+  "825660c5-5487-454b-8c23-0b77b1ef8760": {
+    "src": "0b4660887a1d",
+    "pl": "Nowe przepisy"
+  },
   "8261a207-b175-442c-9563-26d34113a8a2": {
     "src": "2709e0612ad1",
     "pl": "Ulepszony błyskawiczny refleks"
@@ -7418,6 +7482,10 @@
   "98feae86-2c71-4252-a419-f2726159eec3": {
     "src": "169822db9640",
     "pl": "Bluźnierstwo"
+  },
+  "990b5a6a-1d8a-4078-a21d-f811ed89d530": {
+    "src": "c6df400ff6ed",
+    "pl": "Wydłużona mikstura"
   },
   "993530ea-06bd-4c1c-8a01-1b310838c03e": {
     "src": "c12322957524",
@@ -9271,6 +9339,10 @@
     "src": "347ba042a8bd",
     "pl": "Smoczy oddech (złoty)"
   },
+  "c12b1f51-bdca-4da0-87e8-621240666672": {
+    "src": "c109cbafdfd4",
+    "pl": "Paraliż"
+  },
   "c178bfd7-ba76-4f13-8aaf-2258d6e0bcd8": {
     "src": "e7b21e7105e2",
     "pl": "Większa klątwa idiotyzmu"
@@ -9791,6 +9863,10 @@
     "src": "4a2330053fc9",
     "pl": "1 godzina/poziom"
   },
+  "ccae5edb-c94b-4144-9397-1b1f762a0b19": {
+    "src": "b0f0964adad6",
+    "pl": "Szybkie leczenie"
+  },
   "ccc0dce7-795c-4822-9b50-71fa475bf3c2": {
     "src": "d004ff3c3b43",
     "pl": "Rozproszenie magii"
@@ -10022,6 +10098,10 @@
   "d26cf390-a7f7-4ac5-9ef2-46108f0e860b": {
     "src": "a563bf5808f6",
     "pl": "Skupienie na tarczy"
+  },
+  "d299e81a-b92d-4001-8444-2dc9f12317dc": {
+    "src": "eab4e467351b",
+    "pl": "Umiejętności klasowe"
   },
   "d2ad59cf-fcf6-4b84-969e-9170fa7a3310": {
     "src": "138a1b195b6e",
@@ -10507,6 +10587,10 @@
     "src": "e8f498a8b5f5",
     "pl": "Mistrzostwo broni"
   },
+  "db1abc4b-403c-40cc-822f-56094db3e5e6": {
+    "src": "2fe622e696c0",
+    "pl": "Trafienia krytyczne"
+  },
   "db2c9339-8082-429e-b54d-c899b133cc24": {
     "src": "50b5527b2227",
     "pl": "Znajomość krasnoludzkiej broni"
@@ -10750,6 +10834,10 @@
   "e0d5f0fc-424a-4b6e-8bd0-34394935177e": {
     "src": "051a0cbc634c",
     "pl": "Przekazywanie energii pozytywnej"
+  },
+  "e0d6c87b-8ee0-46d1-9065-3dfd7e9e26ca": {
+    "src": "9f58ab400f01",
+    "pl": "Identyfikowanie przedmiotów"
   },
   "e0f9fbf1-8b96-4f0b-88c8-dd6d689d2dd1": {
     "src": "13d2cf9f0d9f",
@@ -11403,6 +11491,10 @@
     "src": "ddfc8996b5fa",
     "pl": "Powiększenie osoby"
   },
+  "ef973c77-cf99-4881-8420-eb0b742d4cc1": {
+    "src": "be4094d17f30",
+    "pl": "Oślepiająca bomba"
+  },
   "efa4b7c1-d963-4600-8425-8d9fb124b72a": {
     "src": "95726a924b58",
     "pl": "Falchion"
@@ -11570,6 +11662,10 @@
   "f3624241-dc56-4c89-ae12-6196d4ebaf5a": {
     "src": "5a0009478568",
     "pl": "Kolumna ognia"
+  },
+  "f3879be3-1431-4ae5-8015-059a8934cf8c": {
+    "src": "f80787d70973",
+    "pl": "Zasłona cienia"
   },
   "f3988fae-7c61-4cea-bb66-c080fe8e9953": {
     "src": "939606476ce4",

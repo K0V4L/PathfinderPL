@@ -1,0 +1,1330 @@
+{
+  "000a497f-c0c4-48d4-833a-15ea1328545e": {
+    "src": "6611bf19125d",
+    "pl": "Bomby to specjalny rodzaj {g|Encyclopedia:RangedAttack}ataków dystansowych{/g}, które najczęściej trafiają cały obszar. Ignorują niektóre {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} celu, więc łatwiej nimi trafić niż zwykłymi {g|Encyclopedia:Attack}atakami{/g} bronią. Bomby mogą wywoływać rozmaite efekty: od {g|Encyclopedia:Damage}obrażeń{/g} przez {g|ConditionBlind}ślepotę{/g} po rozpraszanie magii."
+  },
+  "0095cc24-2eb7-4bdf-af0a-84af7d7b9446": {
+    "src": "ab562798cd09",
+    "pl": "Prąd dzikiej magii"
+  },
+  "00b019b2-9a9e-4917-8e65-c08a3fabce96": {
+    "src": "0edec33a3267",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "00d20a7f-2893-4459-9e66-a6ee0765ab6c": {
+    "src": "87c9eab35ce6",
+    "pl": "Alchemik zyskuje zdolność szybkiego {g|Encyclopedia:Healing}leczenia{/g} ran. Raz na {g|Encyclopedia:Combat_Round}rundę{/g} w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} może wyleczyć 5 {g|Encyclopedia:HP}punktów wytrzymałości{/g}, jakby miał {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g}. Dziennie może w ten sposób wyleczyć 5 punktów wytrzymałości za każde 2 poziomy alchemika."
+  },
+  "0477a41c-58fc-4c47-9e99-ce3956e9a2c6": {
+    "src": "aee2a0bb7fea",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "0588ef49-54ac-4c71-8598-c46c97b63516": {
+    "src": "6ee5ccab64d8",
+    "pl": "Bomba zionięcia"
+  },
+  "05b39c04-c896-4344-90cc-c725f8598c90": {
+    "src": "670b88b0e1bc",
+    "pl": "Przeklęta bomba: klątwa słabości"
+  },
+  "067551eb-6a43-426f-a50a-d137f565a727": {
+    "src": "e709b06fe0f1",
+    "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "06877007-8f0d-4f0d-ae75-f662b480270a": {
+    "src": "738620fcf8be",
+    "pl": "Stworzenie bezpośrednio trafione oplątującą bombą musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciwko {g|Encyclopedia:DC}ST{/g} bomby, bo inaczej zostanie {g|ConditionEntangled}oplątane{/g} i przyklejone do podłogi, jakby nie powiódł mu się rzut obronny przeciwko oplątującej sakwie. Stworzenia w zasięgu rozprysku, którym rzut się nie powiedzie, są oplątane, ale nie przyklejone. Po udanym rzucie w ogóle nie są oplątane."
+  },
+  "06b7498d-ce9a-4c40-b54e-42d44fea1b08": {
+    "src": "676c5883e379",
+    "pl": "Na 10. poziomie preparator dodaje {g|SpellsSummonNaturesAllyV}przywołanie sojusznika natury V{/g} do księgi formuł jako ekstrakt 4. poziomu."
+  },
+  "08403de9-c152-40f8-8bf2-b42c1e686dc1": {
+    "src": "37b5a0e6ef2c",
+    "pl": "Kadzidlana mgła: pokrzepiające kadzidło"
+  },
+  "091ef6ec-c901-4079-ba16-af056499f9d1": {
+    "src": "86462a7fb3f1",
+    "pl": "Chirurg"
+  },
+  "093893c3-94c6-4891-9cc4-22b578d56ce1": {
+    "src": "6fcb7e27ea78",
+    "pl": "Oślepiające bomby"
+  },
+  "0a209088-3330-4ab6-9702-e16b3419d6f4": {
+    "src": "a283d4a2299f",
+    "pl": "Potężniejszy mutagen: siła i kondycja"
+  },
+  "0abfd3fd-1257-4024-b70d-b816a795b530": {
+    "src": "5e00f5fa05bd",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "0ae41413-078f-4c1b-abef-ace26568fb6a": {
+    "src": "c39d78a01e8f",
+    "pl": "Na 20. poziomie alchemik dokonuje wielkiego odkrycia. Dla wielu alchemików obietnica takiego odkrycia jest głównym celem eksperymentów i ciężkiej pracy."
+  },
+  "0b3d860c-a581-4839-b66d-9d0377a89f80": {
+    "src": "2fdebb3a8b74",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od mocy). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione wybuchową bombą staje w płomieniach i otrzymuje 1k6 obrażeń od ognia w każdej turze. Na koniec każdej tury wykonuje rzut obronny na Refleks, aby ugasić płomienie."
+  },
+  "0bb5c17a-ff16-4466-8145-60a636dd8428": {
+    "src": "77f39062d1ed",
+    "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "0d30a6bd-9d3d-4069-b929-3702a8db8751": {
+    "src": "2e9b9d8db69a",
+    "pl": "Kadzidlana mgła: ulepszone kadzidło"
+  },
+  "0fb2d4a7-7d48-4650-9889-8e4491c9af7d": {
+    "src": "a1e09f28f6fd",
+    "pl": "Metamorfowie porzucają tradycyjną alchemię i skupiają się na chemii wewnętrznej oraz przekształcaniu żywych form."
+  },
+  "105af86f-a84b-46d0-9488-402ae852d8d5": {
+    "src": "b0f0964adad6",
+    "pl": "Szybkie leczenie"
+  },
+  "1072c83d-e0b0-4f31-ad61-6f21f5678a0e": {
+    "src": "e22e09c886c7",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "1103a3db-7be7-4c71-a26a-43b815e4336c": {
+    "src": "b238901a2191",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 ze szczęścia do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektowi zniekształcenia anomalii. Jest też 33% szans, że zniekształcenie nie wystąpi."
+  },
+  "11eef8cd-5412-4e5c-b85a-114fa9f5cf92": {
+    "src": "cc9da00861ea",
+    "pl": "Potężniejszy kognatogen: inteligencja i charyzma"
+  },
+  "123e24d0-c733-49d5-9409-7f9b818c305c": {
+    "src": "c0ace2c3bfbd",
+    "pl": "Na 5. poziomie preparator dodaje {g|SpellsSummonNaturesAllyII}przywołanie sojusznika natury II{/g} do księgi formuł jako ekstrakt 2. poziomu."
+  },
+  "12c32241-2c70-41de-bf70-be26ffb3a6f6": {
+    "src": "cd76ef824793",
+    "pl": "Dzięki temu odkryciu alchemik może używać ekstraktów nie tylko na sobie, lecz także na innych. Pod względem celów i zasięgu wszystkie jego ekstrakty działają dokładnie tak jak {g|Encyclopedia:Spell}czary{/g} o tych samych nazwach."
+  },
+  "132bebab-0575-4d6a-81c3-3c8a2686566e": {
+    "src": "1ccd3028f9e6",
+    "pl": "Alchemiczna broń: fiolka kwasu"
+  },
+  "157bc7ff-1013-4175-858c-529516082672": {
+    "src": "ade3e4adcc51",
+    "pl": "Kadzidlana mgła: toksyczne kadzidło"
+  },
+  "159473ad-9c07-4a99-9de9-63f321349b4d": {
+    "src": "76058571ce44",
+    "pl": "Bomba rozpraszająca"
+  },
+  "15eecb6f-73b7-46e7-a423-c6a4ba8b7cab": {
+    "src": "c932b277145f",
+    "pl": "Kognatogen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +6 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} umysłowego ({g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}) i premię alchemiczną +4 do drugiego. Dopóki kognatogen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do obu powiązanych atrybutów fizycznych, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z nich."
+  },
+  "16e26e88-9c37-45f7-9912-f9058859b857": {
+    "src": "e59a076b516b",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa idiotyzmu.\nKlątwa idiotyzmu: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do Inteligencji, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "174d2ffd-640a-49a0-b53c-94984d4e4a52": {
+    "src": "31e918ee1a8a",
+    "pl": "Sojusznik w butelce IV"
+  },
+  "179a6303-0d1e-4adc-aaee-41f9aa83a54c": {
+    "src": "4d09c330b1ac",
+    "pl": "Ta moc zapewnia następujące korzyści zależnie od rangi:\n1.: {g|Encyclopedia:Bonus}premia{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektowi zniekształcenia anomalii\n2.: premia +2 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +2 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Alignment}chaotycznym{/g} wrogom\n3.: {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} 25, premia +2 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +2 do KP przeciwko chaotycznym wrogom\n4.: odporność na czary 25, premia +4 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +2 do KP przeciwko chaotycznym wrogom\n5.: odporność na czary 25, premia +4 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +4 do KP przeciwko chaotycznym wrogom\n6.: odporność na czary 35, premia +4 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +4 do KP przeciwko chaotycznym wrogom\n7.: odporność na czary 35, premia +6 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +4 do KP przeciwko chaotycznym wrogom\n8.: odporność na czary 35, premia +6 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +6 do KP przeciwko chaotycznym wrogom\n9.: odporność na czary 40, premia +6 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +6 do KP przeciwko chaotycznym wrogom\n10.: odporność na czary 40, premia +8 do rzutów obronnych przeciwko efektowi zniekształcenia anomalii i premia +6 do KP przeciwko chaotycznym wrogom"
+  },
+  "17addc2d-912e-4984-bd63-067a8e72206a": {
+    "src": "3abf94254d79",
+    "pl": "Sojusznik w butelce III"
+  },
+  "18581bfe-a75c-4f3f-8e78-eaadf6bbf3df": {
+    "src": "96646b0ea8db",
+    "pl": "Ciało alchemika jest przesiąknięte trucizną. Każde stworzenie, które go ugryzie, musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie mieć {g|ConditionNauseated}mdłości{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
+  "188aeed3-685c-40b2-a8b7-9b3fd14483a4": {
+    "src": "0fcd661e1538",
+    "pl": "Kadzidlana mgła: potężniejsze święte kadzidło"
+  },
+  "18f825d6-7e16-45b9-b994-f7dec67c7602": {
+    "src": "bb076bd19c01",
+    "pl": "Emiter dzikiej magii"
+  },
+  "1a34c2a3-d6e2-4886-ac74-34b54b18bfb5": {
+    "src": "164021617733",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "1c0429a1-d7f1-4e1a-8621-90cb6a4acfb7": {
+    "src": "c9c266ec0ea8",
+    "pl": "Kognatogen"
+  },
+  "1c303a0a-9b9a-4a05-8b4d-f659fce378e6": {
+    "src": "d28e31602637",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione {g|ConditionBlind}oślepiającą{/g} bombą jest oślepione przez 1 minutę, chyba że powiedzie mu się rzut obronny na Wytrwałość. Stworzenia w zasięgu rozprysku, którym nie powiedzie się rzut obronny przeciwko bombie, są {g|ConditionDazzled}olśnione{/g} przez 1 minutę."
+  },
+  "1c785039-aa29-4e55-a3b4-b3b558575468": {
+    "src": "31fad6ae8b6c",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k4 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k4+4 punktów obrażeń od mocy, rozprysk zada 6 punktów obrażeń od mocy). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione bombą mocy zostaje {g|ConditionProne}powalone{/g}, chyba że powiedzie mu się rzut obronny na Refleks."
+  },
+  "1ce2ec3f-41b6-4cad-bf51-efffe3b5d8ad": {
+    "src": "9f6443c0719a",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} profanacyjną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nIlekroć wróg potwierdzi przeciwko tobie {g|Encyclopedia:Critical}trafienie krytyczne{/g}, zostawia na twoim ciele bliznę. Każda blizna zapewnia premię +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} 2/—. Gdy walczysz i zachowujesz przytomność, blizny nieustannie krwawią i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} każda z nich zadaje ci {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. Możesz mieć najwyżej 10 blizn naraz.\nKażde {g|Encyclopedia:Healing}leczenie{/g} działa na ciebie o połowę słabiej. Ilekroć twoje {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadną poniżej połowy maksimum, otrzymujesz na 2 rundy premię profanacyjną +4 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g} oraz {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie).\nIlekroć zadziała na ciebie efekt przymusu, zauroczenia lub strachu albo efekt, który miałby wywołać {g|ConditionStaggered}zachwianie{/g} lub {g|ConditionConfusion}dezorientację{/g}, otrzymujesz obrażenia równe obrażeniom twojej broni, a efekt natychmiast się kończy.\nOtrzymujesz premię profanacyjną +2 do rzutów na {g|Encyclopedia:Attack}atak{/g} i obrażenia wykonywanych korbaczami."
+  },
+  "1ea84866-1e6c-4c86-a909-efb5cb17c655": {
+    "src": "a32303b2a502",
+    "pl": "Kognatogen: roztropność"
+  },
+  "20530651-0d00-44ca-a75a-ba8340389dbc": {
+    "src": "4d03e3878b06",
+    "pl": "Każda mikstura wypita przez alchemika działa z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym jego {g|Encyclopedia:Class_Level}poziomowi klasowemu{/g}."
+  },
+  "215f7d31-1f2d-4dd5-ac58-870f482a2647": {
+    "src": "260dd5b96137",
+    "pl": "Potężniejszy mutagen: kondycja i zręczność"
+  },
+  "21dfd39d-86fa-49cd-8c6b-d23579af0db0": {
+    "src": "93f958207f16",
+    "pl": "Kadzidlarz"
+  },
+  "230dd4f8-2895-44b8-8e73-1007a20d6c91": {
+    "src": "f80787d70973",
+    "pl": "Zasłona cienia"
+  },
+  "23375456-ba3a-444c-8a87-f6db16538469": {
+    "src": "e3d24b1b3350",
+    "pl": "Grenadier"
+  },
+  "2338b3ed-95af-4c47-961d-de969186ef80": {
+    "src": "dfdbc2ba81b6",
+    "pl": "Święta bomba"
+  },
+  "23624301-2f4f-4368-af47-3df328573b94": {
+    "src": "7645d739b936",
+    "pl": "Potężniejszy mutagen: zręczność i siła"
+  },
+  "23c1171e-b768-4744-9157-55e0c0f1f4d8": {
+    "src": "fbb6ac6c8f96",
+    "pl": "Przymierze chaosu"
+  },
+  "24ef9ad4-26bc-4267-bb42-7147e5c30797": {
+    "src": "dce54b450e9e",
+    "pl": "Tajemnicza choroba"
+  },
+  "253f88a5-5a9a-49a1-8e8f-8589cf75857e": {
+    "src": "3dc848055aaa",
+    "pl": "Rozgrzany średni pancerz"
+  },
+  "25e2ca2b-b4bb-476b-a6f6-e0c8bb0c2b6d": {
+    "src": "6c74583af8aa",
+    "pl": "Wielki kognatogen: roztropność i inteligencja"
+  },
+  "263842a8-8d89-4199-be53-d4beaa41a797": {
+    "src": "3136682bc6bf",
+    "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły."
+  },
+  "2698463b-9205-436d-b144-ddb06f5fa8d9": {
+    "src": "5f18561d81d4",
+    "pl": "Potężniejszy kognatogen: roztropność i charyzma"
+  },
+  "26b9289b-bbe3-4058-9a74-485429a97d0c": {
+    "src": "ebeec9779f85",
+    "pl": "Preparator to alchemik, który trzyma w butelkach zakonserwowane okazy i uwalnia je, aby pomagały mu w walce."
+  },
+  "271de5de-d650-4d51-880a-8fc4ef2e0d15": {
+    "src": "a876a98ab3ea",
+    "pl": "Na 14. poziomie preparator dodaje {g|SpellsSummonNaturesAllyVII}przywołanie sojusznika natury VII{/g} do księgi formuł jako ekstrakt 5. poziomu."
+  },
+  "272d5f02-960c-4676-8746-7e4400a1f580": {
+    "src": "1267982f5a9b",
+    "pl": "Pogromca anomalii"
+  },
+  "27cf76c2-2590-48c2-b517-fcf8aab6d86e": {
+    "src": "88370e6543be",
+    "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
+  },
+  "28e53d36-f97b-4d83-98ca-ce352f9b39b5": {
+    "src": "6d22134e0952",
+    "pl": "Zwiększona szybkość"
+  },
+  "292bfdc3-1066-492d-ab98-350c219010db": {
+    "src": "55a6a158b02a",
+    "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
+  },
+  "2e47d3a1-eda5-4b93-a3a9-baf5473a2e3a": {
+    "src": "6d4b5b645ef3",
+    "pl": "Sojusznik w butelce II"
+  },
+  "30685a6b-2ded-4915-8550-11cbe591e956": {
+    "src": "62d9c02e437c",
+    "pl": "Na 5. poziomie reanimator dodaje pomniejsze {g|SpellsAnimateDead}ożywienie zmarłych{/g} do księgi formuł jako ekstrakt 2. poziomu.\nPonadto każdy ożywiony przez niego nieumarły otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} na czas działania {g|Encyclopedia:Spell}czaru{/g}, który go ożywił."
+  },
+  "31727698-0166-474d-bb31-32bdeeec1d4d": {
+    "src": "dc769551f2aa",
+    "pl": "Pierwotny strach"
+  },
+  "31f6c2d6-5d8d-4ff4-b371-701df2996d39": {
+    "src": "c1d65935ed96",
+    "pl": "Ta dziwna choroba ma wyraźnie magiczne pochodzenie, więc zapewne tylko magia zdoła ją zwalczyć."
+  },
+  "3266f659-488d-4b9d-aacf-bbd8d64ec689": {
+    "src": "2f56117d3e1b",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa wyniszczenia.\nKlątwa wyniszczenia: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, rzutów obronnych oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
+  "330d909b-21c6-4346-b0cc-72feb2a7e296": {
+    "src": "9cb883e5e51f",
+    "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nToksyczne kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "342a9eb1-7d1f-4d6b-9ff0-ab93dfa37fa7": {
+    "src": "03e36e293a06",
+    "pl": "Adaptacyjna fizjologia"
+  },
+  "3483871d-bc0e-42f3-8149-72087f4a80ce": {
+    "src": "29ad837897ec",
+    "pl": "Pożeracz zwłok"
+  },
+  "34f2d1e2-52cf-41ab-b075-f1a3709bdb7e": {
+    "src": "c49dd0dedf9a",
+    "pl": "Kognatogen: inteligencja"
+  },
+  "35206764-2071-4ede-af37-03bf24a48e7b": {
+    "src": "1c9c9aeba32b",
+    "pl": "Wrząca woda"
+  },
+  "368f92b9-b9f2-4453-81f0-b03508f195e1": {
+    "src": "3567821f5748",
+    "pl": "Mutagen: kondycja"
+  },
+  "372c8300-7f52-470c-bc77-2a5260a48d0f": {
+    "src": "d93699c9f477",
+    "pl": "Precyzyjna bomba"
+  },
+  "373a28c9-9ad8-4cad-a1e5-7155546a647e": {
+    "src": "f305da9e5053",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "3740fc00-212c-4e5b-a85b-234d13fc81f7": {
+    "src": "1d7142331a15",
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2.\nWszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
+  },
+  "37753156-a7db-426c-859b-09e8ae8066ba": {
+    "src": "cae873fdde71",
+    "pl": "Reanimator"
+  },
+  "37c40ca1-6ccc-4006-b002-333bb1a9dda3": {
+    "src": "a80753d87caf",
+    "pl": "Wielki mutagen: siła i kondycja"
+  },
+  "37f9b90c-c607-4172-a77d-357687b7b36e": {
+    "src": "233249fa0275",
+    "pl": "Wielki kognatogen: charyzma i inteligencja"
+  },
+  "386678b1-4a49-4bc2-9396-be0bb7ace511": {
+    "src": "c903ba55ad0a",
+    "pl": "Wielki mutagen: kondycja i siła"
+  },
+  "3969749c-e59d-42ff-b5cb-78d9bb78f6c6": {
+    "src": "1a72e91b4193",
+    "pl": "Alchemicy potrafią posługiwać się każdą {g|Encyclopedia:Weapon_Proficiency}bronią prostą{/g} i bombami. Potrafią też nosić lekkie pancerze, ale nie używać tarcz."
+  },
+  "397a572a-ebcd-4b18-932c-c3c858fc3d82": {
+    "src": "a21f7ff85c4f",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "3a729151-584f-4553-86a5-86cf618a25d8": {
+    "src": "4ef1f2f6c190",
+    "pl": "Niektórzy alchemicy skupiają się na badaniu różnych kadzideł, które pomagają im i ich sojusznikom w walce z siłami zła."
+  },
+  "3b89d8b5-34a7-475e-8d02-edecb3bb55ec": {
+    "src": "1c15f5bd593c",
+    "pl": "Wielki mutagen: zręczność i siła"
+  },
+  "3c538474-1403-499e-a74c-c40120b92ea5": {
+    "src": "73ab90cf8b10",
+    "pl": "Przeklęta bomba"
+  },
+  "3d74d54a-fdbf-4b2d-b7a1-b5368780fdc1": {
+    "src": "5a04ba60f1ec",
+    "pl": "Na 2. poziomie preparator dodaje {g|SpellsSummonNaturesAllyI}przywołanie sojusznika natury I{/g} do księgi formuł jako ekstrakt 1. poziomu."
+  },
+  "3f884724-73a4-42a3-a0c1-5f424f1a3fdc": {
+    "src": "d91676d35b23",
+    "pl": "Reanimator to alchemik, który odkrył, jak tchnąć w zwłoki pozory życia."
+  },
+  "3ff69656-6386-4711-8231-e75c96e091d8": {
+    "src": "4b548d6c767d",
+    "pl": "Pierwsze wspomnienia"
+  },
+  "4041cbfd-8d03-4061-887f-8b8ddfda5bc7": {
+    "src": "b8ea6a6ef9b4",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "4140b3f0-f8ba-4918-a92f-06c0507c6744": {
+    "src": "e397d1c6c428",
+    "pl": "Uwolnienie energii"
+  },
+  "4189a3b9-151b-43a5-b50d-580c0faac159": {
+    "src": "4a28f41b9a46",
+    "pl": "Pole dzikiej magii"
+  },
+  "419f9af9-a6e6-4ff6-93a5-4bd4cee5b56c": {
+    "src": "39d90793f2d8",
+    "pl": "Na 3. poziomie metamorf zyskuje 25% szans na zanegowanie {g|Encyclopedia:Critical}trafień krytycznych{/g} i {g|Encyclopedia:Damage}obrażeń{/g} z precyzji, podobnie jak dzięki odkryciu Ochrona organów. Szansa ta rośnie do 50% na 6. poziomie i do 75% na 18. poziomie."
+  },
+  "42a95c86-ed08-4fff-bc42-c60849e9042a": {
+    "src": "167751cccc11",
+    "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 15 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
+  },
+  "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
+    "src": "a8c0f062feb6",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "446c5125-809e-4652-8084-7f44d4b5ab9f": {
+    "src": "2e0ca7ea8d0b",
+    "pl": "Wielki mutagen"
+  },
+  "455c1bbf-cbd4-45f1-b654-8ec70f0dfd59": {
+    "src": "7948d9b44375",
+    "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nNeutralizujące kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "45ea28ff-a061-4773-b434-5643a6a13cc2": {
+    "src": "aa4816b7dd22",
+    "pl": "Błogosławieństwo Zon-Kuthona"
+  },
+  "46955b32-ac10-4f02-9fe7-bd13443276c8": {
+    "src": "94dd83501e20",
+    "pl": "Bomba mocy"
+  },
+  "478ade58-bca8-425c-9ba1-0c482ed71b3f": {
+    "src": "300f354796bc",
+    "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Zręczności."
+  },
+  "47febb4d-6f99-4f91-b5ad-690a8f3cef63": {
+    "src": "09b08ed71048",
+    "pl": "Pod wpływem dzikiego mutagenu alchemikowi wyrastają nietoperze skrzydła, które zapewniają mu {g|Encyclopedia:Bonus}premię{/g} +3 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} i niewrażliwość na trudny teren."
+  },
+  "49c33851-bd58-4556-bf51-7aec530509d8": {
+    "src": "b137e38de00a",
+    "pl": "Szybkie bomby"
+  },
+  "49d388dc-0491-4722-b1f4-bb502ed8098e": {
+    "src": "f089469569a4",
+    "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Kondycji."
+  },
+  "4a8093a8-aeb9-4a36-8ee8-08ac4f0da808": {
+    "src": "a0e8190dbf26",
+    "pl": "Kadzidlana mgła: neutralizujące kadzidło"
+  },
+  "4ad006b6-8e00-4f41-b09a-4f6f3d43144c": {
+    "src": "f49693e28d91",
+    "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku ogniem alchemicznym. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
+  },
+  "4ae02fdd-8c13-4a5f-af11-96082b7bde08": {
+    "src": "e9176910c050",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "4cc373f6-11e2-4e35-8442-7b12ec03491c": {
+    "src": "a19c66fe4bfc",
+    "pl": "Przebudzony intelekt"
+  },
+  "4cddb0e8-1e10-4659-8a3e-ec5095bcb0cc": {
+    "src": "fb5859eac68e",
+    "pl": "Wzmocniona mikstura"
+  },
+  "4df0cbe9-5e9b-4fd2-ae25-680b3d2c148b": {
+    "src": "7e33cc0a442c",
+    "pl": "Zamiast przygotowywać i rzucać bombę, alchemik może wypić jej składniki, zmieszać je w swoim ciele i w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wyrzucić z siebie jako zionięcie. Ma ono kształt stożka o długości 15 stóp i takie samo {g|Encyclopedia:DC}ST{/g} jak bomba. Każde stworzenie w stożku otrzymuje {g|Encyclopedia:Damage}obrażenia{/g} jak po bezpośrednim trafieniu bombą, ale udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} (ST = 10 + 1/2 poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}) zmniejsza je o połowę. W odróżnieniu od zwykłego rzucania bomb przygotowanie, wypicie i wyrzucenie bomby zionięcia nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
+  "4e0e2380-c6eb-4764-9b8e-a3e143881cec": {
+    "src": "c9b9c5d4360b",
+    "pl": "Stworzenia spoza Planu Cienia wystawione na działanie zasłony cienia otrzymują w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii negatywnej{/g}. Jest to efekt strachu wpływający na umysł.\nŚwiatło Rozpraszacza Ciemności chroni przed tymi {g|Encyclopedia:Damage}obrażeniami{/g}."
+  },
+  "4f585505-95af-492b-8996-83f0440a4e3b": {
+    "src": "8ee80dda3f9a",
+    "pl": "1k4 rundy"
+  },
+  "50b3c30c-8834-450e-be00-aeef5e12dade": {
+    "src": "8458399290d8",
+    "pl": "Potężniejszy kognatogen"
+  },
+  "50c2ef6d-815e-47c7-ace2-2ae13301cd77": {
+    "src": "e7314082f9be",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "52298fdb-b72c-4f45-9749-af87847ec887": {
+    "src": "5bc4df8efafc",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "5282a3ec-7bff-423c-a650-69c0e1818866": {
+    "src": "33faae47ffde",
+    "pl": "Żywe tornado"
+  },
+  "52dba4af-211b-499f-8961-6c4bb7ef7689": {
+    "src": "98716d8856f9",
+    "pl": "Sojusznik otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią.\nUlepszone kadzidło można wybrać do 2 razy. Efekty się kumulują."
+  },
+  "5300ef70-fd1f-4299-a0b6-1f04232425ff": {
+    "src": "702dff204afa",
+    "pl": "Kogo ogarnia pierwotny strach, ten traci niewrażliwość na {g|Encyclopedia:Spell}czary{/g} i stany wpływające na umysł."
+  },
+  "54644f1f-eff3-43ab-af28-0b7cd6e249d3": {
+    "src": "5d6cba183951",
+    "pl": "Przeklęta bomba: klątwa wątłego ciała"
+  },
+  "54f3c13e-b33c-4b44-80a3-f146994bf988": {
+    "src": "212ba423eb98",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa wątłego ciała.\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "55f91f86-24d7-4877-913e-9f4c05b2a255": {
+    "src": "066bc8cf0ad2",
+    "pl": "Gniew Bezbarwnego Władcy"
+  },
+  "5687a9ee-94f7-4ed2-b6c3-0a7d180150b4": {
+    "src": "ee5cab5311f8",
+    "pl": "Wielki kognatogen"
+  },
+  "569b3a27-82e6-482c-8c1d-d0f1a33194a7": {
+    "src": "ecaea4f31c98",
+    "pl": "Mdlące ciało"
+  },
+  "577abad3-a110-4ea4-a97e-2d929226b17a": {
+    "src": "673030dafa02",
+    "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "58fd36b9-6735-41bf-8bed-9d0f5cb60811": {
+    "src": "d913ce2b28ce",
+    "pl": "Obszar kadzidlanej mgły wokół kadzidlarza rośnie do 30 stóp."
+  },
+  "59bdc792-b8af-4016-8055-2b8529edf28e": {
+    "src": "5c82e5f1aeff",
+    "pl": "Trwały mutagen"
+  },
+  "59ee4c5b-dceb-4070-a1b2-21a26b56e133": {
+    "src": "a04233a73fa0",
+    "pl": "Płynna lawa"
+  },
+  "5a37bbdd-720f-4874-ba24-144e1cea4b5a": {
+    "src": "2c8a343683ea",
+    "pl": "Ilekroć alchemik wypije mutagen, zyskuje dwa ataki pazurami i ugryzienie. To ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} alchemika. Pazury zadają {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4, jeśli alchemik jest mały), a ugryzienie 1k8 (1k6, jeśli jest mały). Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu."
+  },
+  "5a80f6aa-fa8e-44cf-bb62-f4871ccd40a6": {
+    "src": "6e2836c1c6bf",
+    "pl": "Bomby alchemika mają teraz promień rozprysku 10 stóp zamiast 5 stóp.\nStworzenie bezpośrednio trafione wybuchową bombą staje w płomieniach i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}, dopóki ogień nie zostanie ugaszony."
+  },
+  "5ab3cb5c-fffe-476b-8677-029197e2bed8": {
+    "src": "83fa2a9aaaf5",
+    "pl": "Przeklęta bomba: klątwa idiotyzmu"
+  },
+  "5c7164b3-cf0f-4b8e-a216-ea2220e12c3c": {
+    "src": "57b3acab8dbf",
+    "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 20 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}3k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
+  },
+  "5e44c775-fc57-45c2-9195-f79ee996b2fa": {
+    "src": "2ffa9175aa1d",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}boskich obrażeń{/g} dobra i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\n{g|Encyclopedia:Alignment}Złe{/g} stworzenie bezpośrednio trafione świętą bombą musi wykonać udany rzut obronny na Wytrwałość, bo inaczej będzie {g|ConditionStaggered}zachwiane{/g} w swojej następnej turze. Neutralnym stworzeniom święte bomby zadają połowę obrażeń i nie wywołują zachwiania. Nie działają na stworzenia o dobrym charakterze."
+  },
+  "605708c7-3bda-4af7-9b8d-a72c74735bd8": {
+    "src": "e451507c2a8d",
+    "pl": "Alchemik zyskuje zdolność tworzenia kognatogenu, czyli podobnej do mutagenu mieszanki, która wzmacnia jeden {g|Encyclopedia:Ability_Scores}atrybut{/g} umysłowy kosztem atrybutu fizycznego. Jeśli kognatogen wzmacnia {g|Encyclopedia:Intelligence}Inteligencję{/g}, nakłada {g|Encyclopedia:Penalty}karę{/g} na {g|Encyclopedia:Strength}Siłę{/g}. Jeśli wzmacnia {g|Encyclopedia:Wisdom}Roztropność{/g}, nakłada karę na {g|Encyclopedia:Dexterity}Zręczność{/g}. Jeśli wzmacnia {g|Encyclopedia:Charisma}Charyzmę{/g}, nakłada karę na {g|Encyclopedia:Constitution}Kondycję{/g}. Poza tym działa dokładnie jak mutagen (także pod względem {g|Encyclopedia:Bonus}premii{/g} z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}). Zawsze, gdy alchemik miałby przygotować mutagen, może zamiast niego przygotować kognatogen. Wszystkie ograniczenia mutagenów dotyczą też kognatogenów, jakby były tą samą substancją: alchemik może mieć naraz tylko jeden mutagen lub kognatogen, kognatogen oddany komuś innemu traci moc, a wypity przez kogoś, kto nie jest alchemikiem, szkodzi. Po zakończeniu efektu alchemik otrzymuje 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} atrybutu, na który kognatogen nałożył karę. Odkrycie Infuzja mutagenu i zdolność klasowa Trwały mutagen dotyczą też kognatogenów."
+  },
+  "6315ebab-be54-4b81-b769-b3edf94d31db": {
+    "src": "b3d65eb2cc62",
+    "pl": "Na 2. poziomie alchemik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Na 5. poziomie premia rośnie do +4, a na 8. do +6. Na 10. poziomie alchemik zyskuje całkowitą niewrażliwość na trucizny."
+  },
+  "6446a840-83f2-4e50-a3e7-145fff143525": {
+    "src": "b5397c4994e1",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "6450b77b-bf8d-44a5-abe1-73f17164f3c6": {
+    "src": "5f18561d81d4",
+    "pl": "Potężniejszy kognatogen: roztropność i charyzma"
+  },
+  "65241775-f6f3-498d-9577-97180dcfc75b": {
+    "src": "a80753d87caf",
+    "pl": "Wielki mutagen: siła i kondycja"
+  },
+  "65ec6ef1-65f3-40e5-adc3-83f7a62bb551": {
+    "src": "b0561bf9c5d9",
+    "pl": "Boskie rytuały pozwalają ci szybciej poruszać się po mapie świata."
+  },
+  "66442cc1-9343-431c-924b-946a87f67f98": {
+    "src": "4ea4c0baf704",
+    "pl": "Niestabilny generator"
+  },
+  "67dcfa04-5696-48e0-a4e3-28ad6f486bf6": {
+    "src": "13381ccd4451",
+    "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "680164ae-1368-4364-8820-7d44c4debf93": {
+    "src": "260dd5b96137",
+    "pl": "Potężniejszy mutagen: kondycja i zręczność"
+  },
+  "686c58e1-1b5c-46f7-bf3f-1c55f2c8f6fc": {
+    "src": "6675105fe211",
+    "pl": "Podłoga to lawa! W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} zadaje wszystkim, którzy na niej stoją, {g|Encyclopedia:Dice}20k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} ({g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} o {g|Encyclopedia:DC}ST{/g} 40 zmniejsza je o połowę)."
+  },
+  "68c5f956-20ab-44c0-bc50-0372ec71a564": {
+    "src": "0179dad14573",
+    "pl": "Bezpośrednie trafienie kwasową bombą alchemika zadaje {g|Encyclopedia:Dice}3k6{/g}+5 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}. Rozprysk bomby alchemika zawsze zadaje 8 obrażeń. {g|Encyclopedia:DC}ST{/g} tego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wynosi 17.\nStworzenie bezpośrednio trafione kwasową bombą otrzymuje 1 {g|Encyclopedia:Combat_Round}rundę{/g} później dodatkowe 1k6 punktów obrażeń od kwasu."
+  },
+  "68e3b8a2-13cf-4075-8569-992fc610a698": {
+    "src": "9bf048f2bcb1",
+    "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +8 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} ({g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} lub {g|Encyclopedia:Constitution}Kondycji{/g}), premię alchemiczną +6 do drugiego atrybutu fizycznego i premię alchemiczną +4 do trzeciego. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "697c90b1-cdc5-4b7e-88e4-0d4085c0773a": {
+    "src": "dc3a17a2447e",
+    "pl": "Nieustanny kontakt z dziwnymi chemikaliami poszerzył umysł alchemika. Jego {g|Encyclopedia:Intelligence}Inteligencja{/g} na stałe rośnie o 2 punkty."
+  },
+  "69f5aae8-b23b-4d12-889b-8634418ca5bf": {
+    "src": "0e5748014ed2",
+    "pl": "Ukierunkowany wybuch"
+  },
+  "6a575f01-7d19-4c71-810c-8fc2363d7ed5": {
+    "src": "6c74583af8aa",
+    "pl": "Wielki kognatogen: roztropność i inteligencja"
+  },
+  "6a59dd7f-b21b-45a8-8e94-6c82f31ac051": {
+    "src": "f0a18999f4ae",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "6bc6fb38-b654-4e2c-bb4c-1b1262a844e0": {
+    "src": "24e04b30de91",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "6c4a401e-4d74-48ab-9189-2cb758eff73b": {
+    "src": "a985a8d87db5",
+    "pl": "Na 15. poziomie reanimator dodaje {g|SpellsCreateGreaterUndead}stworzenie potężniejszego nieumarłego{/g} do księgi formuł jako ekstrakt 5. poziomu.\nPonadto każdy ożywiony przez niego nieumarły może wykonać jeden dodatkowy {g|Encyclopedia:Attack}atak{/g} w {g|Encyclopedia:Combat_Round}rundzie{/g}."
+  },
+  "6d0407db-016f-4d9a-b338-199f8f8860da": {
+    "src": "f36335b5c0c0",
+    "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nRozjaśniające kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "6d4d83ed-589a-426c-8fcc-7d3fa7fe1573": {
+    "src": "4271ef1b2a7a",
+    "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} za każde {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} bomby, {g|Encyclopedia:Saving_Throw}rzut obronny{/g} co rundę"
+  },
+  "6dd2dfc1-eca7-4ab3-9cb1-f15389c78dfe": {
+    "src": "e7d44675262d",
+    "pl": "Kwasowa bomba"
+  },
+  "6ea5d91b-ba34-4029-860b-07121b9fba2f": {
+    "src": "16f8578d5f91",
+    "pl": "Rozgrzany ciężki pancerz"
+  },
+  "717513b8-5711-4a9f-a523-24cca2a82793": {
+    "src": "c9ca41c685f0",
+    "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu.\nPokrzepiające kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "718b5560-5c5e-4cc4-9708-416cd70d17bf": {
+    "src": "82b524e25e93",
+    "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, na przykład fiolką kwasu lub ogniem alchemicznym. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
+  },
+  "7304d567-6995-4e09-9067-21e615ee54e0": {
+    "src": "00e1a8bfecb2",
+    "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nNiepokojącą mgłę można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "73db3a70-b9ce-49ec-be70-e8e63f6546cd": {
+    "src": "35587e06323c",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "7421e906-6850-460d-8ebf-80431906ffe2": {
+    "src": "e805a68f4b4c",
+    "pl": "Wielki mutagen: kondycja i zręczność"
+  },
+  "746d5cc7-c389-4fbb-ba2d-eb73b9a7e336": {
+    "src": "c49dd0dedf9a",
+    "pl": "Kognatogen: inteligencja"
+  },
+  "756390e0-a712-4956-8f69-763cc7293d6b": {
+    "src": "7eef05f2db7f",
+    "pl": "Władza nad śmiercią"
+  },
+  "7765f26a-a41e-40a6-be74-d156eb466570": {
+    "src": "e23b4ad2f529",
+    "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +6 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} fizycznego ({g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} lub {g|Encyclopedia:Constitution}Kondycji{/g}) i premię alchemiczną +4 do drugiego. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do obu powiązanych atrybutów umysłowych."
+  },
+  "77b70711-b88f-400d-b6fa-2eab63367c3a": {
+    "src": "4bff6c4bd243",
+    "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} to stworzenie może pożreć zwłoki, aby wpaść w szał i otrzymać {g|Encyclopedia:Damage_Reduction}RO{/g} 5/{g|Encyclopedia:Alignment}dobro{/g}."
+  },
+  "77c8aaa1-7290-43ef-a253-4d6c95598f60": {
+    "src": "d301c609a7c2",
+    "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
+  },
+  "7812ab27-ff2c-4473-b3bf-f44090384ff7": {
+    "src": "e5f64011f76d",
+    "pl": "Bomba rzucona przez alchemika nie wpływa na jego sojuszników."
+  },
+  "7ac520a9-8f72-402a-a658-5603b8c6b997": {
+    "src": "799d6296831d",
+    "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "7c4a3706-c2bf-43fd-aa66-e34350ffeccf": {
+    "src": "263803e9eed8",
+    "pl": "Kadzidlarz może od 1. poziomu tworzyć wokół siebie kadzidlaną mgłę na obszarze 15 stóp, aby zwiększyć zdolności bojowe sojuszników (i swoje). Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Zdolność aktywuje się w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} i trwa dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 3 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "7c64b176-dcdd-4f6f-b96c-396f5393a32d": {
+    "src": "5d8a1fccd8c4",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od mocy{/g}. Bomby mocy zadają {g|Encyclopedia:Dice}1k4{/g} punktów obrażeń od mocy i dodatkowe 1k4 na każdym nieparzystym poziomie zamiast 1k6.\nStworzenie bezpośrednio trafione bombą mocy zostaje {g|ConditionProne}powalone{/g}, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}."
+  },
+  "7c81d133-c3a9-42d0-8015-049f2833422e": {
+    "src": "13a358853e22",
+    "pl": "Każda ranga tej mocy zapewnia {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
+  },
+  "7d020707-d508-4714-8469-60babf9aee38": {
+    "src": "9965739e1dff",
+    "pl": "Na 2. poziomie i co 2 następne poziomy (do 18.) wiwisekcjonista dokonuje niewiarygodnego odkrycia medycznego. {g|Encyclopedia:DC}ST{/g} każdego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wymaganego przez odkrycie to 10 + 1/2 poziomu wiwisekcjonisty + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "7d48345f-88ce-44e9-a820-d91d197c7952": {
+    "src": "541cfb75fcc8",
+    "pl": "Sojusznik otrzymuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie)."
+  },
+  "7d7bf96a-de8c-4f09-afc3-50729f3f06ea": {
+    "src": "2843cd0f6e2c",
+    "pl": "Mumifikacja"
+  },
+  "7e287592-ba5d-4be6-8af4-df1c76cc99cc": {
+    "src": "a81955409a0b",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "7e2ec7ff-44a4-483d-9993-af5a1f73c067": {
+    "src": "917d13c818ad",
+    "pl": "Wielki kognatogen: inteligencja i roztropność"
+  },
+  "7ec2bc38-315d-46c8-8865-ce903d0db1a4": {
+    "src": "96fc6eae5e1e",
+    "pl": "Sojusznik w butelce VI"
+  },
+  "7f907a1e-5030-4348-93cb-8f09f6e88ce5": {
+    "src": "c5a185c07828",
+    "pl": "Wielki mutagen: siła i zręczność"
+  },
+  "80a41758-880f-4390-8378-6fd6633548f4": {
+    "src": "a32303b2a502",
+    "pl": "Kognatogen: roztropność"
+  },
+  "80e27b02-de37-4970-89a9-d7eaeda89059": {
+    "src": "e709b06fe0f1",
+    "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "8243870b-c011-42f5-839c-45fa074c0029": {
+    "src": "cc42d2f46939",
+    "pl": "Alchemiczne zamroczenie"
+  },
+  "8343b94e-fbbf-44af-a79b-ba5680f826f9": {
+    "src": "93e0178b20cb",
+    "pl": "Na 6. poziomie grenadier może zdetonować bombę tak, aby rozprysnęła się w stożku o długości 30 stóp zamiast w promieniu. Stożek zaczyna się przy alchemiku i rozchodzi w wybranym kierunku. Każde stworzenie w stożku otrzymuje {g|Encyclopedia:Damage}obrażenia{/g} jak po bezpośrednim trafieniu bombą, ale udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + 1/2 poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}) zmniejsza je o połowę."
+  },
+  "838ef192-9102-4611-b216-5f952b9b840a": {
+    "src": "9ec3c041c16b",
+    "pl": "Wybuchowe bomby"
+  },
+  "84851a5d-86ec-4ed8-8ee1-64e7c6ad75fa": {
+    "src": "53e378e4d8d5",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od kwasu{/g}.\nStworzenie bezpośrednio trafione kwasową bombą otrzymuje 1 {g|Encyclopedia:Combat_Round}rundę{/g} później dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń od kwasu."
+  },
+  "852d83b8-4c0f-4595-b4ba-c2e1068dbb75": {
+    "src": "c31f2238e1c3",
+    "pl": "Mroźna bomba"
+  },
+  "8582477d-68e6-418a-b9c2-4849a07ca4a9": {
+    "src": "7645d739b936",
+    "pl": "Potężniejszy mutagen: zręczność i siła"
+  },
+  "85bfcc89-0352-4490-bfdd-206a81c529fe": {
+    "src": "80ae28c8c6ee",
+    "pl": "Wszyscy alchemicy otrzymują na 1. poziomie dodatkowy {g|Encyclopedia:Feat}atut{/g} Rzucanie czymkolwiek. Alchemik dodaje modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g} do {g|Encyclopedia:Damage}obrażeń{/g} zadawanych bronią rozpryskową, także do obrażeń od rozprysku."
+  },
+  "876e944a-c500-4475-b2b4-c99611076bfc": {
+    "src": "33d023443fe8",
+    "pl": "Mutagen: siła"
+  },
+  "87a7723d-d7fe-4a49-b5d8-cb35015bbcca": {
+    "src": "1a4c581c8481",
+    "pl": "Na 18. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIX}przywołanie sojusznika natury IX{/g} do księgi formuł jako ekstrakt 6. poziomu."
+  },
+  "87febf53-5044-465a-9abc-148844f80e5f": {
+    "src": "722175538fc0",
+    "pl": "Grenadierzy uczą się korzystać ze swoich talentów w wirze walki, nawet gdy nie są pod wpływem mutagenów. Poznają sposoby łączenia ataków bronią z alchemiczną magią i rezygnują z biegłości w truciznach, aby lepiej posługiwać się bombami lub łączyć alchemiczne przedmioty ze sztuką walki. Niezwykłym skutkiem ubocznym ich wprawy w szybkim używaniu bomb i alchemicznych przedmiotów jest to, że potrafią też szybko i bezpiecznie pić mikstury, eliksiry i mutageny, nie narażając się przy tym na niebezpieczeństwo."
+  },
+  "89e97e72-985d-408a-a540-205931b5db88": {
+    "src": "8ba1e4a13aff",
+    "pl": "Ulepszona reanimacja"
+  },
+  "8c3de933-6185-4121-892f-2a766fed39ae": {
+    "src": "1cafbc72f73a",
+    "pl": "Alchemiczna broń"
+  },
+  "8c5c4e36-c49a-4f7b-b323-28e05f208c3c": {
+    "src": "d075ae4f7da5",
+    "pl": "Dziki mutagen"
+  },
+  "8d53e0bb-6b80-4b4f-bbd5-2dddce028c72": {
+    "src": "b827cef36557",
+    "pl": "To specjalny rodzaj mikstury, która wzmacnia jedne zdolności alchemika kosztem osłabienia innych. Mutageny pozwalają mu wyspecjalizować się w określonym stylu walki, na przykład w ataku, obronie lub walce na dystans."
+  },
+  "8ddcad55-ed16-4c66-bbac-9dfff4b94737": {
+    "src": "6dd858a8bb6c",
+    "pl": "Każdy nieumarły i każdy {g|Encyclopedia:Alignment}zły{/g} przybysz, który wejdzie w kadzidlaną mgłę, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie mieć alchemiczne {g|ConditionNauseated}mdłości{/g} i zostanie alchemicznie {g|ConditionSickened}zamroczony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Po udanym rzucie jest tylko alchemicznie zamroczony na 1k4 rundy. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "8e0e4c17-b537-49e3-ac4d-fd1c2e0f4fe2": {
+    "src": "7aa1ae423766",
+    "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
+  },
+  "90f9ee35-9ff3-4bfc-b39f-9b1f777c18d4": {
+    "src": "3567821f5748",
+    "pl": "Mutagen: kondycja"
+  },
+  "923428b6-1f10-43cf-8550-c422abc06f01": {
+    "src": "89f2e9cbf55e",
+    "pl": "Kadzidlana mgła: gęsta mgła"
+  },
+  "9727d1bd-995e-4ca7-b405-855b7db469a9": {
+    "src": "c080252494ff",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "982a04b2-c8d7-41e0-a54a-c9dfdcee21bb": {
+    "src": "50e62b4f4c8b",
+    "pl": "Alchemiczna broń: ogień alchemiczny"
+  },
+  "9af39fb6-c529-4323-91b0-434d142f6aa2": {
+    "src": "485870572c51",
+    "pl": "Mutagen"
+  },
+  "9b0420fa-8be8-4f64-a118-a3ad0ef6ec85": {
+    "src": "e9f0c3dd50d3",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}boskie obrażenia{/g} {g|Encyclopedia:Alignment}dobra{/g}. Złe stworzenie bezpośrednio trafione świętą bombą musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie {g|ConditionStaggered}zachwiane{/g} w swojej następnej turze. Neutralnym stworzeniom święte bomby zadają połowę obrażeń i nie wywołują zachwiania. Nie działają na stworzenia o dobrym charakterze."
+  },
+  "9b4d195c-3a40-479d-a87e-af09eeeb303d": {
+    "src": "2dd4e6b11cd3",
+    "pl": "Kadzidło"
+  },
+  "9c133640-3f42-472c-9621-08ef0f90af12": {
+    "src": "e8c9a8a2c78b",
+    "pl": "Potężniejszy mutagen: kondycja i siła"
+  },
+  "9c3dee9d-5577-43fa-8e96-ef1657d0d338": {
+    "src": "0be142668a3e",
+    "pl": "Niewrażliwość na trucizny"
+  },
+  "9e1e3cf0-63dd-4190-b761-00291e11dca6": {
+    "src": "834ceefaa000",
+    "pl": "Ta właściwość zapewnia następujące korzyści zależnie od rangi:\n1.: {g|Encyclopedia:Bonus}premia{/g} +5 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko {g|Encyclopedia:Alignment}praworządnym{/g} wrogom\n2.: premia +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i premia +5 do rzutów na obrażenia przeciwko praworządnym wrogom\n3.: efekt średniej fortyfikacji; premia +2 do rzutów na atak i premia +5 do rzutów na obrażenia przeciwko praworządnym wrogom\n4.: efekt średniej fortyfikacji; premia +2 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n5.: efekt średniej fortyfikacji; premia +4 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n6.: ulepszony efekt średniej fortyfikacji (60%); premia +4 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n7.: ulepszony efekt średniej fortyfikacji (60%); premia +4 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n8.: ulepszony efekt średniej fortyfikacji (60%); premia +6 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n9.: efekt ciężkiej fortyfikacji; premia +6 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n10.: efekt ciężkiej fortyfikacji; premia +6 do rzutów na atak i premia +20 do rzutów na obrażenia przeciwko praworządnym wrogom"
+  },
+  "9e4b9014-572b-46a2-94bf-299a8b0aa187": {
+    "src": "188e9ecc1af4",
+    "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +8 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "9fe35876-3812-4d28-a223-7a3213e89e1a": {
+    "src": "a283d4a2299f",
+    "pl": "Potężniejszy mutagen: siła i kondycja"
+  },
+  "a0c8197a-58d6-401d-8f14-7e077f2c1dd5": {
+    "src": "0d4356d40ab4",
+    "pl": "Wielki kognatogen: charyzma i roztropność"
+  },
+  "a13b5ca3-9d29-4823-b30a-7be32eef12c1": {
+    "src": "3021d70ed42c",
+    "pl": "Metamorf zyskuje zdolność przybierania innej postaci. Efekt trwa 1 godzinę na poziom alchemika lub do powrotu do dawnej postaci. Zmiana postaci (w dowolną stronę) to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Po każdej zmianie metamorf jest {g|ConditionFatigued}zmęczony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}.\nMetamorf może używać tej zdolności dwa razy dziennie na 4. poziomie i raz więcej co 2 następne poziomy alchemika, łącznie do dziesięciu razy na 20. poziomie.\nZdolność działa jak {g|SpellsBeastShapeI}kształt bestii I{/g} na 4. poziomie, {g|SpellsBeastShapeII}kształt bestii II{/g} na 9., {g|SpellsBeastShapeIII}kształt bestii III{/g} na 11., {g|SpellsBeastShapeIV}kształt bestii IV{/g} lub {g|SpellsDragonkindI}smocza postać I{/g} na 13. i {g|SpellsDragonkindII}smocza postać II{/g} na 15. poziomie.\nTa zdolność zastępuje alchemię (w tym bomby, ekstrakty i mutagen) oraz Rzucanie czymkolwiek."
+  },
+  "a18ca1d9-038e-4dbb-a70b-2419f83db00f": {
+    "src": "4125fc860424",
+    "pl": "Nienaturalne gorąco"
+  },
+  "a198b480-16a9-4a51-9ba9-415ac370871a": {
+    "src": "1025bbcb3669",
+    "pl": "Bomba rzucona przez alchemika nie wpływa na sojuszników."
+  },
+  "a25f5c00-bc5b-4da5-9b5c-4b0d73e00eec": {
+    "src": "88370e6543be",
+    "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
+  },
+  "a2a23ced-1fdd-4be2-8364-7972ee2ebdb7": {
+    "src": "4f5fb547bdc7",
+    "pl": "Alchemik uczy się chronić swoje najważniejsze organy, co zmniejsza ryzyko śmiertelnej rany. Gdy otrzymuje {g|Encyclopedia:Critical}trafienie krytyczne{/g} lub atak z zaskoczenia, jest 25% szans, że zostanie on zanegowany, a {g|Encyclopedia:Damage}obrażenia{/g} będą zwykłe.\nEfekt nie kumuluje się z podobnymi zdolnościami, które negują trafienia krytyczne i ataki z zaskoczenia (na przykład z pancerzem z fortyfikacją). Alchemik może wybrać to odkrycie do trzech razy. Efekty się kumulują i zwiększają szansę do 50%, a potem do 75%."
+  },
+  "a2e6715b-d7a9-44bc-81e8-4094bd306ee4": {
+    "src": "233249fa0275",
+    "pl": "Wielki kognatogen: charyzma i inteligencja"
+  },
+  "a30a802b-29c5-43f0-82a6-cfb7cc3405e0": {
+    "src": "0d4356d40ab4",
+    "pl": "Wielki kognatogen: charyzma i roztropność"
+  },
+  "a3499b3b-6f0e-43a7-990c-d5dca4d4f7bd": {
+    "src": "33d023443fe8",
+    "pl": "Mutagen: siła"
+  },
+  "a3778670-524c-4991-9df9-ce4998cca574": {
+    "src": "593bce4f1832",
+    "pl": "Sojusznik w butelce I"
+  },
+  "a3f7164a-e991-4819-8603-52684b11532e": {
+    "src": "2299325a04bb",
+    "pl": "Wielki kognatogen: roztropność i charyzma"
+  },
+  "a50099a8-c011-4b5c-8895-d952637dfd77": {
+    "src": "a93c0b1b76c6",
+    "pl": "Na 10. poziomie bomby grenadiera wybuchają ze szczególnie obezwładniającą siłą. Ilekroć grenadier uzyska bombą {g|Encyclopedia:Critical}trafienie krytyczne{/g}, bezpośrednio trafione stworzenie jest {g|ConditionStaggered}zachwiane{/g} przez {g|Encyclopedia:Dice}1k4{/g}+1 {g|Encyclopedia:Combat_Round}rund{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} jest równy ST rzutu na Refleks przeciwko {g|Encyclopedia:Damage}obrażeniom{/g} od rozprysku bomby) skraca ten czas do 1 rundy."
+  },
+  "a5ab7686-5c0c-4789-9429-2d55d2b9a698": {
+    "src": "c5a185c07828",
+    "pl": "Wielki mutagen: siła i zręczność"
+  },
+  "a605b412-35bb-40e8-ac7c-1c11419dea54": {
+    "src": "94f0d1d60744",
+    "pl": "Wulkaniczny prąd"
+  },
+  "a61b974a-0664-418f-a814-adf8a69cfddd": {
+    "src": "cdea3a9cad30",
+    "pl": "Dzięki temu odkryciu alchemik może tworzyć bomby tak szybko, że w jednej {g|Encyclopedia:Combat_Round}rundzie{/g} rzuca więcej niż jedną. Jeśli jego {g|Encyclopedia:BAB}bazowa premia do ataku{/g} zapewnia mu dodatkowe {g|Encyclopedia:Attack}ataki{/g}, w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} może przygotować i rzucić dodatkowe bomby. Działa to tak jak pełny {g|Encyclopedia:RangedAttack}atak bronią dystansową{/g}."
+  },
+  "a685e995-5b10-4bd1-b25a-d01db7490b41": {
+    "src": "ef5df491dc21",
+    "pl": "Na 10. poziomie chirurg dodaje {g|SpellsBreathOfLife}tchnienie życia{/g} do księgi formuł jako ekstrakt 4. poziomu. Zdolność Lecznicza infuzja działa też na ten ekstrakt."
+  },
+  "a7c64f4b-9c1d-4d20-b4a9-937694c75c13": {
+    "src": "e87479c879db",
+    "pl": "Wielki kognatogen: inteligencja i charyzma"
+  },
+  "a8b27239-84f1-4e17-9601-0d47e593dc0d": {
+    "src": "0ce28bccc66e",
+    "pl": "Anemia"
+  },
+  "a8dfac76-1113-41e5-a314-2f2c31a85366": {
+    "src": "ed55bec3f98c",
+    "pl": "Elektryczna bomba"
+  },
+  "a8ee195c-af94-478f-adf6-98ec17da3b36": {
+    "src": "9a0e1e8b5d88",
+    "pl": "Preparator"
+  },
+  "ab05b886-9194-495a-9797-bd72d1b80f26": {
+    "src": "6745c99a2d1a",
+    "pl": "Lecznicza infuzja"
+  },
+  "ac1135b9-2bfe-44e3-a16a-9e4b85443970": {
+    "src": "1c15f5bd593c",
+    "pl": "Wielki mutagen: zręczność i siła"
+  },
+  "ac57f7f1-e18c-44ea-8b76-2952bc52c948": {
+    "src": "ccd2f4330e86",
+    "pl": "Bomba alchemika"
+  },
+  "ad74828b-5fcc-4ab6-84d3-e8c4b85e605a": {
+    "src": "0c343960e40d",
+    "pl": "Na 2. poziomie i co 2 następne alchemik dokonuje niewiarygodnego odkrycia alchemicznego, a na 20. poziomie jeszcze jednego dodatkowego. O ile nie zaznaczono inaczej, nie może wybrać tego samego odkrycia więcej niż raz. Niektóre odkrycia wymagają spełnienia warunków, na przykład wcześniejszego dokonania innych. Do jednej bomby można zastosować tylko jedno takie odkrycie. {g|Encyclopedia:DC}ST{/g} każdego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wymaganego przez odkrycie to 10 + 1/2 poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "ad86900f-9daf-41d7-9a72-5d4838d7d704": {
+    "src": "035bf3483af6",
+    "pl": "Oplątujące bomby"
+  },
+  "ae461d9f-eed0-4f13-bd28-152699889776": {
+    "src": "ccfebce59122",
+    "pl": "Każda mikstura wypita przez alchemika działa dwa razy dłużej, jakby wpływał na nią {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureExtendSpell}Wydłużenie czaru{/g}."
+  },
+  "ae56edf1-865f-42de-bfc2-989c7cd26e87": {
+    "src": "15c1757ec348",
+    "pl": "Na 10. poziomie alchemik zyskuje całkowitą niewrażliwość na trucizny."
+  },
+  "aeaa8d6b-cf2c-4c6b-a37b-0e86c102023a": {
+    "src": "e02a57d9736f",
+    "pl": "Każdy nieumarły i każdy {g|Encyclopedia:Alignment}zły{/g} przybysz, który wejdzie w kadzidlaną mgłę, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zostanie alchemicznie {g|ConditionSickened}zamroczony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "af1e6760-027b-4f23-a3a6-9a10572bf240": {
+    "src": "0c6f8bd3e691",
+    "pl": "Metamorf dodaje {g|Encyclopedia:Stealth}Skradanie się{/g} do swoich {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
+  },
+  "afa8f7ef-6c48-434b-ad27-aa1d4b057b63": {
+    "src": "be4094d17f30",
+    "pl": "Oślepiająca bomba"
+  },
+  "b020c1da-d99d-4727-8666-f60b9e2fe2ab": {
+    "src": "5fb413118822",
+    "pl": "Prawdziwy mutagen"
+  },
+  "b057d230-ac08-4c76-9101-d3d3a5a7fd06": {
+    "src": "17a95df810ea",
+    "pl": "Oprócz magicznych ekstraktów alchemicy potrafią szybko mieszać lotne substancje i nasycać je własną magią, aby tworzyć potężne bomby, którymi ciskają we wrogów. Alchemik może dziennie użyć tylu bomb, ile wynosi suma jego {g|Encyclopedia:Class_Level}poziomu klasowego{/g} i modyfikatora Inteligencji.\nBomby mają zasięg 30 stóp i używają specjalnego {g|Encyclopedia:Attack}ataku{/g} Rzut bronią rozpryskową. Liczą się jako broń, więc można je wybierać w {g|Encyclopedia:Feat}atutach{/g} takich jak Bliski strzał i Skupienie na broni. Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6. Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji."
+  },
+  "b0bba726-5ed5-4305-a165-d6b42af39e60": {
+    "src": "d301c609a7c2",
+    "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
+  },
+  "b187fe2d-d8fe-47fa-addf-218042740629": {
+    "src": "8e62b1b9d3fd",
+    "pl": "Alchemik opanował sztukę konserwowania ciała i zastosował tę wiedzę na sobie, zmieniając się w istotę podobną do nieumarłego. Jego typ się nie zmienia, ale zyskuje {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno, {g|ConditionParalyzed}paraliż{/g} i sen."
+  },
+  "b20a286a-62c3-4061-bdb1-5808393551b0": {
+    "src": "368d55f761bb",
+    "pl": "Przeklęta bomba: klątwa wyniszczenia"
+  },
+  "b2a8a830-c9a6-4262-9ab5-828cbcc57fdb": {
+    "src": "e4d3895c11f7",
+    "pl": "Dusząca bomba"
+  },
+  "b3758cb1-6c0d-4793-af65-d2e102692ba1": {
+    "src": "b541742672be",
+    "pl": "Potężniejszy mutagen: zręczność i kondycja"
+  },
+  "b3ff2e0c-cf9a-4877-b138-e200a47af740": {
+    "src": "b4fec2f8b2e2",
+    "pl": "Potężniejszy kognatogen: charyzma i roztropność"
+  },
+  "b48541c7-c307-439d-b418-03ec98dad962": {
+    "src": "6d198db56633",
+    "pl": "Blizny dla Zon-Kuthona"
+  },
+  "b55517e8-f224-484b-a3ec-1bb8610e4803": {
+    "src": "dc88186e188f",
+    "pl": "Odporność na trucizny"
+  },
+  "b64f2414-3928-4a9d-9dc8-b03b5583518d": {
+    "src": "e87479c879db",
+    "pl": "Wielki kognatogen: inteligencja i charyzma"
+  },
+  "b74f6e3b-6989-44a4-8ba2-494f07004db3": {
+    "src": "ddf3f17e52b4",
+    "pl": "Odkrycie medyczne"
+  },
+  "b79c030e-4e84-4e0f-b63c-3f0138424464": {
+    "src": "584fab6a609f",
+    "pl": "Sojusznik w butelce V"
+  },
+  "b92c5f0c-663d-4126-8cd0-d8a6ef7005fd": {
+    "src": "917d13c818ad",
+    "pl": "Wielki kognatogen: inteligencja i roztropność"
+  },
+  "b93da52b-1ecd-49f7-b659-d8c8eab2eb9f": {
+    "src": "99ca6c3f765b",
+    "pl": "Kadzidlana mgła: większy zasięg"
+  },
+  "ba375093-02ef-4367-870f-54f02aaad4e3": {
+    "src": "3008848a8b08",
+    "pl": "Bomby mocy"
+  },
+  "bb7f24cc-6de3-4195-95ad-26d1ca9ae958": {
+    "src": "163694ba2713",
+    "pl": "Na 8. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} do księgi formuł jako ekstrakt 3. poziomu."
+  },
+  "bdb6ecd0-1c78-4a88-9a4b-49b444051345": {
+    "src": "a5ebaf4b6a39",
+    "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Prawa magii są tu osobliwe. Ilekroć stworzenie rzuca {g|Encyclopedia:Spell}czar{/g}, używa {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} lub aktywuje magiczny przedmiot, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} zależy od poziomu wyzwania wyspy). Po nieudanym teście czar przepada, ale zamiast niego na ten sam cel zostaje rzucony inny, losowy. Jeśli w chwili nieudanego testu na rzucającego działa czar {g|SpellsProtectionFromChaos}ochrona przed chaosem{/g}, czar zostaje rzucony normalnie, ale ochrona przed chaosem zostaje rozproszona."
+  },
+  "bf26eab4-15b0-47c9-b125-fa84f014ca52": {
+    "src": "8549400100ee",
+    "pl": "Niestabilny wybuch energii z uszkodzonego emitera dzikiej magii zadaje pobliskim stworzeniom {g|Encyclopedia:Dice}3k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę."
+  },
+  "bfae6ba7-c583-41f6-9d81-fe629275410a": {
+    "src": "2299325a04bb",
+    "pl": "Wielki kognatogen: roztropność i charyzma"
+  },
+  "bfd49287-5f3b-48b3-9492-ccdeca348597": {
+    "src": "78f0c14456e4",
+    "pl": "Kadzidlana mgła"
+  },
+  "c00e16a3-4758-45ae-96d0-45a43a78085b": {
+    "src": "cce987e0cf20",
+    "pl": "Kognatogen: charyzma"
+  },
+  "c0abc639-974b-45ca-971b-a466e86dd1fd": {
+    "src": "33b47bdf5b27",
+    "pl": "Kognatogen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +8 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} umysłowego ({g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}), premię alchemiczną +6 do drugiego i premię alchemiczną +4 do trzeciego. Dopóki kognatogen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego atrybutu fizycznego."
+  },
+  "c2af6d0a-5b19-4fa5-b75d-796a158bdd81": {
+    "src": "6b7da20711a2",
+    "pl": "Przymierze prawa"
+  },
+  "c420fe5e-1eb9-401c-ac71-2cd33afc5b42": {
+    "src": "be235e93bc91",
+    "pl": "Ilekroć właściciel tych wspomnień otrzyma {g|Encyclopedia:Critical}trafienie krytyczne{/g}, zyskuje niewrażliwość na trafienia krytyczne na następne 2 {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
+  "c57c939e-9374-49d5-846b-a5f707f3ce88": {
+    "src": "cce987e0cf20",
+    "pl": "Kognatogen: charyzma"
+  },
+  "c7d65551-b01b-48e7-a749-4e892fb2e260": {
+    "src": "cc9da00861ea",
+    "pl": "Potężniejszy kognatogen: inteligencja i charyzma"
+  },
+  "c84ae869-7bd5-41b2-b518-5047a8a84dfe": {
+    "src": "0ffe36dc43f5",
+    "pl": "Ochrona organów"
+  },
+  "c9d5f6e8-0fad-4df1-8c23-273c05c5232c": {
+    "src": "9e9530d71103",
+    "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "cb43c776-8f96-449e-8182-914cb635c3a1": {
+    "src": "e7b4e7956166",
+    "pl": "Na 2. poziomie ekstrakty chirurga {g|SpellsRemoveDisease}usunięcie choroby{/g}, {g|SpellsRemoveBlindness}usunięcie ślepoty{/g}, {g|SpellsNeutralizePoison}neutralizacja trucizny{/g} i {g|Encyclopedia:Spell}czary{/g} {g|Encyclopedia:Healing}leczące{/g} automatycznie działają jak infuzje, więc może używać ich nie tylko na sobie, lecz także na innych."
+  },
+  "cb63914f-e16f-4931-981e-1b678fbf70f4": {
+    "src": "e8c9a8a2c78b",
+    "pl": "Potężniejszy mutagen: kondycja i siła"
+  },
+  "cb9545b8-277b-4dda-b76a-d39bfa9722b9": {
+    "src": "07350316ae0c",
+    "pl": "Na 11. poziomie reanimator dodaje {g|SpellsCreateUndead}stworzenie nieumarłego{/g} do księgi formuł jako ekstrakt 4. poziomu.\nPonadto każdy ożywiony przez niego nieumarły otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} na czas działania {g|Encyclopedia:Spell}czaru{/g}, który go ożywił."
+  },
+  "cba09e3c-382f-417d-8870-af59a9ba1286": {
+    "src": "e805a68f4b4c",
+    "pl": "Wielki mutagen: kondycja i zręczność"
+  },
+  "cd384017-7eac-4e06-b94b-d29b5b0395ec": {
+    "src": "3abd7f73dae3",
+    "pl": "Stworzenie, które wejdzie we wrzącą wodę, otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
+  },
+  "cdd34265-aa12-4e0c-90a2-9eaee77c801d": {
+    "src": "47be93b1f13c",
+    "pl": "Chirurg to alchemik, który zgłębia anatomię i wykorzystuje tę wiedzę, aby leczyć."
+  },
+  "cddf7943-7d2c-48bf-915d-adf06ceb8a8c": {
+    "src": "c836dc88ff1a",
+    "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "cf37604d-94af-4611-a1f3-a392938abb22": {
+    "src": "38a1594bfe2f",
+    "pl": "Potężniejsza reanimacja"
+  },
+  "cf5b7afc-72f8-4f5a-b11d-c3abcf2eb943": {
+    "src": "122e23f31c78",
+    "pl": "Płonące powietrze"
+  },
+  "d18babf5-6ae5-4fbd-805d-d27b0d99ae6f": {
+    "src": "5f2afea0d111",
+    "pl": "Święte bomby"
+  },
+  "d19a9a25-2689-4b19-b66c-f9ddcab3af11": {
+    "src": "db01af80bac8",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g}.\nStworzenie bezpośrednio trafione mroźną bombą jest {g|ConditionStaggered}zachwiane{/g} przez jedną {g|Encyclopedia:Combat_Round}rundę{/g}, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}."
+  },
+  "d23d1ad7-089c-4a2c-a247-806beb7fbd95": {
+    "src": "25666de43c91",
+    "pl": "Ten generator magicznych fal wygląda na niestabilny. Uszkodzenie go uwolni energię, która dosięgnie wszystkich w pobliżu."
+  },
+  "d4122468-ee15-4260-8e8c-ac170ea9c8ae": {
+    "src": "eab4e467351b",
+    "pl": "Umiejętności klasowe"
+  },
+  "d61f641a-0194-425e-a921-a4239842dd3b": {
+    "src": "297da0d4c889",
+    "pl": "Zmiennokształtny"
+  },
+  "d65fc3e4-ebe9-4a24-aab0-a5c2d7cd8278": {
+    "src": "6a1ec42936d5",
+    "pl": "Ilekroć reanimator zabije wroga, otrzymuje do końca walki {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią.\nNa 5. poziomie i co 6 następnych poziomów premia rośnie o 1, maksymalnie do +4 na 17. poziomie.\nBomby reanimatora zadają obrażenia o jedną kategorię kości mniejsze niż zwykle."
+  },
+  "d7bced8d-8e6a-4a87-a5af-1acd2917430d": {
+    "src": "92d7721abdfe",
+    "pl": "Wybuchowa bomba"
+  },
+  "d84a0b20-9d1b-4b84-b3b5-d38f6477cb08": {
+    "src": "8f7e4eb54179",
+    "pl": "Magia Planu Cienia"
+  },
+  "d979f807-3dfc-4bff-9e4b-4fb903924b1d": {
+    "src": "86ce070a4d93",
+    "pl": "Ilekroć to stworzenie trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} zależy od poziomu wyzwania wyspy), bo inaczej zachoruje na anemię."
+  },
+  "da7c6b62-b6fb-4807-ba99-5369f24cdb30": {
+    "src": "ff1188acb673",
+    "pl": "Mutagen: zręczność"
+  },
+  "db3b9265-ffef-4d9f-89c9-05054a255cee": {
+    "src": "67bec27ff55e",
+    "pl": "Kadzidlana mgła: niepokojąca mgła"
+  },
+  "dba24a81-3704-49f6-9dee-e13f8a4a7277": {
+    "src": "4c06b2bfc120",
+    "pl": "Metamorf"
+  },
+  "dcb8e527-5018-4aab-8549-18358559eea0": {
+    "src": "6ee5ccab64d8",
+    "pl": "Bomba zionięcia"
+  },
+  "dcd86726-0681-4c5a-a101-e1ea61fc3248": {
+    "src": "cd8a835aa2ab",
+    "pl": "Kadzidlana mgła: święte kadzidło"
+  },
+  "dd14835d-d988-4cfd-aa39-881570a44d02": {
+    "src": "51fa04e16d0a",
+    "pl": "Kadzidlarz uczy się alchemicznych sztuczek zwanych kadzidłami, które zapewniają moce sojusznikom lub osłabiają wrogów. Na 3. poziomie poznaje jedno kadzidło, a następne na 6., 9., 12., 15. i 18. poziomie. Nie może wybrać tego samego kadzidła więcej niż raz, chyba że zaznaczono inaczej."
+  },
+  "ddbf515f-e255-44e9-92c6-75c66537333f": {
+    "src": "d8b55f8cbbad",
+    "pl": "Kogo dosięgnie gniew Bezbarwnego Władcy, ten traci całą {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} i niewrażliwość na {g|Encyclopedia:Spell}czary{/g} (także Unieważnienie magii), a przy wszystkich {g|Encyclopedia:Saving_Throw}rzutach obronnych{/g} musi {g|Encyclopedia:Dice}rzucać{/g} dwa razy i wybrać gorszy wynik."
+  },
+  "df1d574c-014b-485b-b928-e1b8e69bf1e6": {
+    "src": "83a1d5e34701",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "df35455b-e805-4112-88ab-7ef23c9a6aea": {
+    "src": "361ccc174e7e",
+    "pl": "Przymierze równowagi"
+  },
+  "dfd7af6e-cc0d-4393-8e80-364832e563c7": {
+    "src": "e2e46f1acfd8",
+    "pl": "Tworząc bombę, alchemik może wybrać, że przeniesie ona jedną z czterech potężnych klątw. Stworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej zadziała na nie jedna z poniższych klątw:\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nKlątwa słabości: cel otrzymuje karę –6 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nKlątwa idiotyzmu: cel otrzymuje karę –6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nKlątwa wyniszczenia: cel otrzymuje karę –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, rzutów obronnych oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
+  "e0435f9f-22dc-4436-a5fa-7fc2d0492eef": {
+    "src": "e5f2246174b7",
+    "pl": "Oplątująca bomba"
+  },
+  "e11e3c2e-489e-4528-9a9e-daa08662c17c": {
+    "src": "34161a900cc8",
+    "pl": "Prosta reanimacja"
+  },
+  "e12271a8-76ea-48f2-9efa-809d0791bcac": {
+    "src": "1ef3a55aa519",
+    "pl": "Refleks zmniejsza o połowę"
+  },
+  "e14025eb-4a18-47ee-8ec8-2ff9c6635859": {
+    "src": "2efddac61173",
+    "pl": "Tworząc bombę, alchemik może wybrać, że wybuchnie ona bardzo jasno.\nStworzenie bezpośrednio trafione {g|ConditionBlind}oślepiającą{/g} bombą jest oślepione przez 1 minutę, chyba że powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}. Stworzenia w zasięgu rozprysku, którym nie powiedzie się rzut obronny przeciwko bombie, są {g|ConditionDazzled}olśnione{/g} przez 1 minutę."
+  },
+  "e1d400cc-df17-4d74-a402-9f5f0d4381c0": {
+    "src": "6bb2b746747d",
+    "pl": "Ta postać jest w polu dzikiej magii. To rzadkie zjawisko, które radykalnie zmienia prawa magii. Ilekroć stworzenie rzuca {g|Encyclopedia:Spell}czar{/g}, używa {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} lub aktywuje magiczny przedmiot, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. Po nieudanym teście czar przepada, ale zamiast niego na ten sam cel zostaje rzucony inny, losowy."
+  },
+  "e266501d-9dd7-41ab-b47c-cc4f5b0b7277": {
+    "src": "5f05cd554fee",
+    "pl": "Na stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
+  },
+  "e3e641f4-32fd-42ba-9c24-1bfdabfb191c": {
+    "src": "4ecff50c45cf",
+    "pl": "Na 14. poziomie efekty mutagenu trwają 1 godzinę na poziom."
+  },
+  "e43cee30-8200-4043-9312-421abca4e0af": {
+    "src": "432005545f6b",
+    "pl": "Bomby rozpraszające"
+  },
+  "e45ec73a-667e-4ae9-a430-e6e01a14122e": {
+    "src": "744433967d6f",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} cienia działają tak, jakby ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} był o 2 wyższy, i są o 10% bardziej rzeczywiste.\nAby rzucić czar, który używa światła lub ognia albo je tworzy, trzeba wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 20 + poziom czaru). Jeśli się nie powiedzie, czar nie działa, ale i tak przepada jako przygotowany czar lub miejsce na czar. Jeśli się powiedzie, czar działa normalnie."
+  },
+  "e5461dda-4f0b-4a53-8b1e-4ecb5c8dbadc": {
+    "src": "fcbcc194bfda",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa słabości.\nKlątwa słabości: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "e5f88021-44a7-4930-a704-60c597b3e4e6": {
+    "src": "d14fc54465ee",
+    "pl": "Wielkie odkrycie"
+  },
+  "e6aa1b6f-5c21-484b-adb4-1e1e18c350bf": {
+    "src": "c03c7f4259fb",
+    "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
+  },
+  "e7deb8dd-11cf-453b-819d-aace6cd33ea9": {
+    "src": "13381ccd4451",
+    "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "e8bc682c-d547-4954-bae2-b55021ac26b3": {
+    "src": "50dc465309c0",
+    "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku fiolką kwasu. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
+  },
+  "ea27846b-ba7e-47be-980f-429a52ac3a19": {
+    "src": "8212ff8c491a",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "ece2f829-9e8e-4bcf-97d1-eddfe91815d1": {
+    "src": "ff1188acb673",
+    "pl": "Mutagen: zręczność"
+  },
+  "ede4837c-e7e6-476e-8a9c-fc0812b2624d": {
+    "src": "c76521c4531e",
+    "pl": "Badanie zwłok"
+  },
+  "eeeb45ad-7d87-4a17-875b-34b069ab8f35": {
+    "src": "8824e1c1cbd6",
+    "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "efa5886d-4bd2-42fd-96cd-caf7f1e2ae01": {
+    "src": "5ae68e5a5e35",
+    "pl": "Septyczny dotyk"
+  },
+  "f182a722-4070-4aca-a8cf-2b9e678836ac": {
+    "src": "a7fc05c54870",
+    "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "f216385c-62e2-48ff-8053-e5f2a08176b2": {
+    "src": "f8c6014581b4",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione oplątującą bombą musi wykonać udany rzut obronny przeciwko ST bomby, bo inaczej zostanie {g|ConditionEntangled}oplątane{/g} i przyklejone do podłogi, jakby nie powiódł mu się rzut obronny przeciwko oplątującej sakwie. Stworzenia w zasięgu rozprysku, którym rzut się nie powiedzie, są oplątane, ale nie przyklejone. Po udanym rzucie w ogóle nie są oplątane."
+  },
+  "f32feba9-f747-4cfa-96e6-2c2a94f43647": {
+    "src": "c674074b9841",
+    "pl": "Ilekroć stworzenie, które nie ma {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}), rzuca {g|Encyclopedia:Spell}czar{/g}, otrzymuje {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} (ich liczba zależy od poziomu wyzwania wyspy)."
+  },
+  "f3b03ddd-a9ce-45a2-a5cf-e4ccbdddfd91": {
+    "src": "c85722167383",
+    "pl": "Alchemiczne mdłości"
+  },
+  "f5580f6c-d911-4749-9dbb-cc88084ae1b2": {
+    "src": "3e75bb981f6b",
+    "pl": "Na 1. poziomie alchemik odkrywa, jak stworzyć mutagen, który zwiększa jego sprawność fizyczną kosztem osobowości.\nWypicie mutagenu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}. Alchemik staje się potężniejszy i bardziej zwierzęcy, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię alchemiczną +4 do wybranego {g|Encyclopedia:Ability_Scores}atrybutu{/g} na 10 minut na poziom alchemika. Ponadto dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do jednego z atrybutów umysłowych. Jeśli mutagen wzmacnia {g|Encyclopedia:Strength}Siłę{/g}, nakłada karę na {g|Encyclopedia:Intelligence}Inteligencję{/g}. Jeśli wzmacnia {g|Encyclopedia:Dexterity}Zręczność{/g}, nakłada karę na {g|Encyclopedia:Wisdom}Roztropność{/g}. Jeśli wzmacnia {g|Encyclopedia:Constitution}Kondycję{/g}, nakłada karę na {g|Encyclopedia:Charisma}Charyzmę{/g}.\nEfekty mutagenów się nie kumulują. Gdy alchemik wypije mutagen, efekty poprzedniego natychmiast się kończą."
+  },
+  "f5cf804a-2159-4658-8490-8247752bb5da": {
+    "src": "b4fec2f8b2e2",
+    "pl": "Potężniejszy kognatogen: charyzma i roztropność"
+  },
+  "f5f104ce-6710-4b70-8581-143c3a92e086": {
+    "src": "b541742672be",
+    "pl": "Potężniejszy mutagen: zręczność i kondycja"
+  },
+  "f627ccb6-daaf-4d42-a683-7a1d3cd8f0e5": {
+    "src": "7d1604ef2a81",
+    "pl": "Kadzidlana mgła: rozjaśniające kadzidło"
+  },
+  "f64a5cc3-0274-4ea4-aa36-3628d1811731": {
+    "src": "cce45da002ca",
+    "pl": "Dzikie skrzydła"
+  },
+  "f673be29-5a52-44b3-b96f-30e8cf94ed4e": {
+    "src": "874c4f570dad",
+    "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku wodą święconą. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
+  },
+  "f72a7765-611b-4df2-8f50-9efd6f672a88": {
+    "src": "e7f155099622",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od elektryczności{/g}.\nStworzenie bezpośrednio trafione elektryczną bombą jest {g|ConditionDazzled}olśnione{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
+  "f753d367-352c-47e9-a64c-49c7a89655cf": {
+    "src": "c03c7f4259fb",
+    "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
+  },
+  "f94a06d9-a993-4b78-87c8-241020e7508f": {
+    "src": "d2db01d9e74b",
+    "pl": "Zachwianie wybuchem"
+  },
+  "f98465ae-17e5-432c-b504-db7ee8763abc": {
+    "src": "c6df400ff6ed",
+    "pl": "Wydłużona mikstura"
+  },
+  "f9f9657b-4cb9-4054-b666-aef0315349d1": {
+    "src": "ff4c835cf97e",
+    "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji."
+  },
+  "fb2d22f7-83d2-421e-be00-b62cab65c9f8": {
+    "src": "dc230badc3e3",
+    "pl": "Potężniejszy mutagen"
+  },
+  "fbc16c9f-f3dd-4cb8-82af-bb471738ae70": {
+    "src": "ebbdbfec3626",
+    "pl": "Wiwisekcjonista bada ciała, aby lepiej zrozumieć ich działanie. W odróżnieniu od chirurga nie chodzi mu o leczenie, lecz o eksperymenty i wiedzę, które większość ludzi uznałaby za złe."
+  },
+  "fc24b9f8-88a7-4403-b651-4e1c6f096053": {
+    "src": "c903ba55ad0a",
+    "pl": "Wielki mutagen: kondycja i siła"
+  },
+  "fc517f26-ea40-4a83-9580-8534a9daea43": {
+    "src": "55a6a158b02a",
+    "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
+  },
+  "fdd74b50-595f-4a9b-ab89-542d4b71e957": {
+    "src": "9971ef8f2213",
+    "pl": "Ciało alchemika goi się z zadziwiającą szybkością. Zyskuje on {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5."
+  },
+  "ff160021-1cd6-47f2-b779-5370c6041c11": {
+    "src": "317e2c182049",
+    "pl": "Alchemiczna broń: woda święcona"
+  },
+  "ff55afca-d7a0-4035-9ee6-8ca569dcdc27": {
+    "src": "461f4cbf3734",
+    "pl": "Tworząc bombę, alchemik może wybrać, że zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, rozproszy ona efekty magiczne.\nNa stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
+  }
+}
