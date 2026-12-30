@@ -19,6 +19,10 @@
     "src": "689785f6dee7",
     "pl": "Niewrażliwość na zimno"
   },
+  "004632cd-2026-40ee-8053-ac54bf729118": {
+    "src": "094ed39852f4",
+    "pl": "Metakineza: maksymalizacja"
+  },
   "004a8a08-5886-4e0f-bcb4-150b32470f63": {
     "src": "3f4cf0b7e376",
     "pl": "W Lekkomyślnej postawie barbarzyńca przekazuje jej {g|Encyclopedia:Bonus}premię{/g} i {g|Encyclopedia:Penalty}karę{/g} wszystkim chętnym sojusznikom w promieniu 30 stóp. Aby wybrać tę moc szału, musi mieć moc szału Lekkomyślna postawa."
@@ -67,6 +71,10 @@
     "src": "d85adef4a7a9",
     "pl": "Masz teraz postać powłóczącego kopca. Masz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i odporność na elektryczność 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g} oraz zdolności: krępujące pnącza i trucizna."
   },
+  "00f74c70-77bc-4896-b65b-ccf0c409bcba": {
+    "src": "6b30feff7df2",
+    "pl": "Mistrz wiedzy zbiera i strzeże sekretów. Często ma obsesję na punkcie słowa pisanego, a zagadkowa i tajemna wiedza jest jego największą miłością. Trzyma się zasady, że wiedza to potęga. Często porzuca dobra materialne i osobistą chwałę dla rzadkich i niezwykłych informacji, a te niekończące się poszukiwania zbliżają go do nieosiągalnego celu: doskonałości przez poznanie. Odrzuca to, co uważa za jałową pozę i ulotne przyjemności krótkowzrocznych bliźnich, i wierzy, że jedynym celem wartym zachodu jest zdobycie potęgi intelektu. W końcu majątek się rozchodzi, namiętności gasną, a siłę ciała ogranicza wiek. Umysł może zaś rozwijać się bez końca."
+  },
   "0100a459-01a3-402d-b63f-317698889c98": {
     "src": "707236f00c31",
     "pl": "Domena zwierząt"
@@ -83,6 +91,10 @@
     "src": "7da0a04467fb",
     "pl": "Twój dotyk leczy rany, a obecność buduje jedność i wzmacnia więzi.\nKojący dotyk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć stworzenia, aby wyleczyć mu {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy poziom w klasie zapewniającej tę domenę. Dotyk usuwa też stany {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionSickened}zamroczenie{/g} (ale nie działa na poważniejsze stany). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nStrzeżone ognisko: Na 8. poziomie możesz stworzyć osłonę, która chroni wskazany obszar. Stworzenie osłony to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}. Wszystkie przyjazne stworzenia na chronionym obszarze otrzymują {g|Encyclopedia:Bonus}premię{/g} z odporności równą twojemu modyfikatorowi Roztropności do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i taką samą premię z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g}. Osłona trwa 1 godzinę za każdy poziom w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie."
   },
+  "019a1f4c-5aca-4ab2-be6b-7558d4b2393e": {
+    "src": "419edca8801f",
+    "pl": "Na 1. poziomie magus zyskuje zasób mistycznej, magicznej energii, z którego może zasilać swoje moce i wzmacniać broń. Ta pula magii ma liczbę punktów równą 1/2 jego poziomu magusa (minimum 1) + modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}. Odnawia się raz dziennie, gdy magus przygotowuje {g|Encyclopedia:Spell}czary{/g}.\nNa 1. poziomie magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby zapewnić trzymanej broni {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia na 1 minutę. Za każde cztery poziomy powyżej 1. broń otrzymuje kolejną premię +1 z usprawnienia, maksymalnie do +5 na 17. poziomie. Premie te kumulują się z posiadaną już premią broni z usprawnienia, maksymalnie do +5. Kilka użyć tej zdolności się nie kumuluje.\nOd 5. poziomu premie te można wykorzystać, aby nadać broni dowolną z następujących właściwości: {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g}, {g|EnhancementShockingBurst}porażający wybuch{/g} lub {g|EnhancementSpeed}szybka{/g}.\nDodanie właściwości zużywa część premii równą modyfikatorowi ceny podstawowej tej właściwości. Właściwości te dochodzą do tych, które broń już ma, ale takie same się nie kumulują. Jeśli broń nie jest magiczna, przed dodaniem innych właściwości trzeba nadać jej premię z usprawnienia co najmniej +1. O premiach i właściwościach decyduje się w chwili wydania punktu z puli magii i nie można ich zmienić do następnego użycia tej zdolności. Premie nie działają, jeśli bronią włada ktoś inny niż magus.\nMagus może w ten sposób wzmacniać naraz tylko jedną broń. Jeśli użyje tej zdolności ponownie, pierwsze użycie natychmiast się kończy."
+  },
   "01db47e0-19c3-48e8-89d1-c29361b63540": {
     "src": "3b54d870324d",
     "pl": "Piekielny rycerz może używać czaru {g|SpellsGreaterCommand}potężniejszy rozkaz{/g} jako {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}. {g|Encyclopedia:Character_Level}Poziom postaci{/g} liczy się jako {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
@@ -94,6 +106,10 @@
   "01e757c9-04c1-44b8-b869-282a42c1e6e1": {
     "src": "cf497970745e",
     "pl": "Domena run"
+  },
+  "01ef5dcb-60cb-4038-9330-fa867160fc6a": {
+    "src": "8388311e4b31",
+    "pl": "Magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 2 punkty z puli magii, aby do końca swojej tury wszystkie jego {g|Encyclopedia:Attack}ataki{/g} bronią do walki wręcz były rozstrzygane jako {g|Encyclopedia:TouchAttack}ataki dotykowe{/g} wręcz."
   },
   "01fb5de3-02db-406e-ad0f-2d47b1d1fb84": {
     "src": "32747f4d225b",
@@ -123,6 +139,10 @@
     "src": "9727fb9f289e",
     "pl": "Na 8. poziomie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz przywołać błyskawicę. Możesz to zrobić dziennie tyle razy, ile wynosi twój poziom w klasie zapewniającej tę domenę. Poza tym zdolność działa jak {g|SpellsCallLightning}wezwanie błyskawic{/g}."
   },
+  "02827b68-347c-4c99-ad9a-6925e39b8ff2": {
+    "src": "0ed4c1e4d7d5",
+    "pl": "Fala pływowa"
+  },
   "0290b468-830b-464d-ac8c-731e2b0c8952": {
     "src": "171c56809bd5",
     "pl": "Specjalista thassiloński: lenistwo"
@@ -134,6 +154,10 @@
   "02e886b4-e46b-4fc6-880d-882047d4f503": {
     "src": "b5e25517bb58",
     "pl": "Pomniejszy niebiański totem"
+  },
+  "02feeeee-996b-439b-b51f-ca2206edf3be": {
+    "src": "16166b727f57",
+    "pl": "Magiczny jeździec może wydać 1 punkt z puli magii i {g|Encyclopedia:Move_Action}akcję ruchu{/g}, aby przenieść siebie i wierzchowca z obecnego miejsca w dowolne inne w promieniu 30 stóp."
   },
   "0323df8c-fc43-4100-85b2-f810971c4293": {
     "src": "955e17816825",
@@ -179,6 +203,10 @@
     "src": "e5006a8cfe21",
     "pl": "Poszarpane ciało"
   },
+  "04270884-b41a-4a96-a1d1-24ff6e739457": {
+    "src": "9b326180b289",
+    "pl": "Magiczna broń: bluźniercza"
+  },
   "0460dd54-bd1e-497a-be64-e61b49843cc3": {
     "src": "88dd66827e15",
     "pl": "Od 12. poziomu fałszywa gwiazda może swoim występem osłabiać zdolności bojowe wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}, karę –1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i karę –3 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Na 17. poziomie kara do testów poziomu rzucającego rośnie do –4.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -206,6 +234,10 @@
   "04cfed03-5a15-4aa0-80a1-835bd4b3a4e3": {
     "src": "726cddd9d3d7",
     "pl": "Odporność na zimno"
+  },
+  "04e0f202-8a17-4e53-b0b4-ea771af64752": {
+    "src": "d166f9832e00",
+    "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Można go wybrać z następującej listy: Wielka wytrwałość, Ulepszona wielka wytrwałość, Wytrzymałość, Podcięcie, Większe podcięcie."
   },
   "04f4a407-45d8-4dcc-b029-d5adb2330da8": {
     "src": "c7d1778468d4",
@@ -235,6 +267,10 @@
     "src": "8cc49acaee20",
     "pl": "Zakon Lwa"
   },
+  "0601a849-4677-4227-99fd-f5cdbe9f3ba4": {
+    "src": "9e0b9a53e67c",
+    "pl": "Podmuch zimna: kinetyczne ostrze"
+  },
   "0620b044-011f-410d-ab80-b7c6bc5f025e": {
     "src": "85f75dd46224",
     "pl": "Unik z przewrotem"
@@ -242,6 +278,10 @@
   "0625e014-1d06-4506-ab36-ac5562a90f4d": {
     "src": "292bea71d04c",
     "pl": "Dodatkowy czar: ciało żywiołu I (powietrze)"
+  },
+  "06262e4e-022a-4cb8-bf57-a82997fc4aba": {
+    "src": "b9623503d4f4",
+    "pl": "Wodny całun: zwiększenie premii z pancerza"
   },
   "0633a613-4e97-4c89-9c2e-090df0096d36": {
     "src": "ea831a3d5b76",
@@ -258,6 +298,10 @@
   "067551eb-6a43-426f-a50a-d137f565a727": {
     "src": "e709b06fe0f1",
     "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "0676ff4e-8c6f-4b8a-b2f0-5013f1018eb6": {
+    "src": "e3adb8eb333c",
+    "pl": "Aksjomatyczna"
   },
   "06877007-8f0d-4f0d-ae75-f662b480270a": {
     "src": "738620fcf8be",
@@ -375,9 +419,21 @@
     "src": "efbc3e50f6b3",
     "pl": "Wypalenie"
   },
+  "0873ecea-2f7f-448b-8e32-af7b3e040ab9": {
+    "src": "ccee3de43a79",
+    "pl": "Sekret woli"
+  },
+  "08743d54-25d2-471a-bf75-33fe09aa2171": {
+    "src": "a361580d1b1a",
+    "pl": "Jako sekret mistrz wiedzy może zyskać talent łotrzyka. Nie musi spełniać wymagań tego talentu."
+  },
   "0877a824-d938-4b47-85ff-df77395508b6": {
     "src": "4e237c018bdd",
     "pl": "Broń z potężniejszą zgubą"
+  },
+  "087b4c66-3555-45d9-ae04-80283f927d30": {
+    "src": "1882d4e22f3b",
+    "pl": "Trening wojownika"
   },
   "08814441-fda6-48a6-8805-29a7ab0390ba": {
     "src": "c5da6d1df2f8",
@@ -446,6 +502,10 @@
   "09cfd3f1-7185-4945-bf4a-77c046cbf335": {
     "src": "bcc4fcc10e00",
     "pl": "Strzeżone ognisko"
+  },
+  "09e0e091-9c7a-41cf-ba38-0848ee0f9174": {
+    "src": "a5759ed1eb7b",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
   "09f53417-5c3a-426a-bc98-2c88e6b3ac9e": {
     "src": "98b70137db08",
@@ -559,6 +619,10 @@
     "src": "77f39062d1ed",
     "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}."
   },
+  "0bcd518a-e3a0-4d55-a549-744044a78736": {
+    "src": "05ff14939b3c",
+    "pl": "Podmuch błota: kinetyczne ostrze"
+  },
   "0be09a6f-14bd-485f-bc36-72a2269564ab": {
     "src": "ccd6b3a7c4ff",
     "pl": "Niszczycielski cios"
@@ -627,6 +691,10 @@
     "src": "be945c891dde",
     "pl": "Żywioł: uniwersalny\nRodzaj: infuzja substancji\nPoziom: 16\nPrzepalenie: 6\nPowiązane podmuchy: niezmienione podmuchy\nTej infuzji może używać tylko kinetyczny strzelec władający bronią dystansową.\nInfuzja działa tylko na kinetyczne podmuchy, których nie zmieniły inne infuzje.\nJeśli w promieniu 10 stóp od celu są inni wrogowie, podmuch odbija się od celu i trafia najbliższego z nich. Potem odbija się do kolejnego najbliższego wroga w promieniu 10 stóp i tak dalej, aż zabraknie nietrafionych celów lub osiągnie maksymalną liczbę dodatkowych celów (równą połowie poziomu kinetyka, zaokrąglonej w dół). Dodatkowe cele otrzymują połowę {g|Encyclopedia:Damage}obrażeń{/g} zadanych głównemu celowi."
   },
+  "0e2b6462-25c6-40af-8cef-8246743cfc34": {
+    "src": "c95a8bc0eab1",
+    "pl": "Przyspieszony szturm"
+  },
   "0e38266d-5248-4a42-94f4-dcd377f76be9": {
     "src": "fbd0be9167c3",
     "pl": "Potrafisz naprawiać przedmioty, ożywiać je i tworzyć z niczego.\nAura wydajności\nMożesz roztoczyć aurę o promieniu 30 stóp, która zapewnia sojusznikom {g|Encyclopedia:Bonus}premię{/g} +4 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wywołującym {g|ConditionFatigued}zmęczenie{/g} lub {g|ConditionExhausted}wyczerpanie{/g}. Możesz jej używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Rundy nie muszą następować po sobie.\nAura wydajności: Odporność na obrażenia\nNa 8. poziomie Aura wydajności zapewnia sojusznikom {g|Encyclopedia:Damage_Reduction}RO{/g} 1/—. RO rośnie o +1/— co trzy poziomy powyżej 8. w klasie zapewniającej tę domenę."
@@ -671,6 +739,10 @@
     "src": "fe22fd81563b",
     "pl": "Od 8. poziomu inkwizytor, który używa zdolności Osąd, wybiera dwa różne osądy zamiast jednego. Zużywa to tylko jedno użycie tej zdolności. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} może zmienić jeden z tych osądów na inny."
   },
+  "0f920b73-bddb-4410-ab4f-36450b34900d": {
+    "src": "d231c4958412",
+    "pl": "Magiczna broń (+3)"
+  },
   "0fb2d4a7-7d48-4650-9889-8e4491c9af7d": {
     "src": "a1e09f28f6fd",
     "pl": "Metamorfowie porzucają tradycyjną alchemię i skupiają się na chemii wewnętrznej oraz przekształcaniu żywych form."
@@ -702,6 +774,10 @@
   "10759fb2-a325-4194-b812-73d009f0dd66": {
     "src": "0cf00c57aa8c",
     "pl": "Furiaci krwi potrafią posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g}, nosić lekkie i średnie pancerze oraz używać tarcz (z wyjątkiem tarcz wieżowych). W lekkim lub średnim pancerzu mogą rzucać {g|Encyclopedia:Spell}czary{/g} furiata krwi bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czaru wtajemniczeń{/g}. Nie dotyczy to czarów wtajemniczeń z innych klas. Jak inne postacie rzucające czary wtajemniczeń, furiat krwi w ciężkim pancerzu lub z tarczą ryzykuje niepowodzenie czaru z komponentami somatycznymi."
+  },
+  "1080431f-2dab-4115-b39e-ad19b185ad47": {
+    "src": "326914dc7a8b",
+    "pl": "Na 7. poziomie magus zyskuje biegłość w średnich pancerzach. Może rzucać {g|Encyclopedia:Spell}czary{/g} magusa w średnim pancerzu bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czarów wtajemniczeń{/g}. Jak każdy, kto rzuca czary wtajemniczeń, nosząc ciężki pancerz lub używając tarczy, ponosi ryzyko niepowodzenia czarów."
   },
   "10821f04-2d35-4944-ae30-b39629b76cab": {
     "src": "c55b57a12b79",
@@ -786,6 +862,10 @@
   "1214412e-2b41-4415-af6e-3f1cc4938303": {
     "src": "db8f81e04caa",
     "pl": "Boski myśliwy"
+  },
+  "121ea518-5704-4166-9bbb-238cbbc9dfd0": {
+    "src": "f32986bd8070",
+    "pl": "Palące ciało: zwiększenie obrażeń od gorąca"
   },
   "122d0aa5-6339-4d26-a992-8293fa526131": {
     "src": "086a4aaafa57",
@@ -887,6 +967,10 @@
     "src": "5b280e581d30",
     "pl": "Smoczy rodowód: srebrny"
   },
+  "13a8d56d-75a8-443f-b236-0afd48ac417c": {
+    "src": "a2edf99b14a0",
+    "pl": "Magiczna broń: widmowy dotyk"
+  },
   "13c0fcc6-f66b-4eff-90bc-afb6979ea9c0": {
     "src": "4fea4eed607a",
     "pl": "Na 2. poziomie w pożeraczu ciał budzi się nieposkromiony głód, który może zaspokoić tylko esencja magicznego stworzenia. Pożarcie ciała martwego stworzenia to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}, której można użyć na każdym {g|FlesheaterDragonBuff}smoku{/g}, {g|FlesheaterFeyBuff}istocie baśniowej{/g}, {g|FlesheaterMagicalBeastBuff}magicznej bestii{/g}, {g|FlesheaterOutsiderBuff}przybyszu{/g} lub {g|FlesheaterUndeadBuff}nieumarłym{/g}, które mają ciało. Dopóki głód nie zostanie zaspokojony, pożeracz ciał otrzymuje podczas szału dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko stworzeniom, których ciałem może się nasycić, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i 20% szans, że w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} będzie {g|ConditionConfusion}zdezorientowany{/g} przez 1 rundę. Przez 24 godziny po zaspokojeniu głodu zyskuje podczas szału mniejszą {g|Encyclopedia:Trait}cechę{/g} zależną od pożartego stworzenia, a także jeden punkt esencji. Na 9. i 18. poziomie premia przeciwko stworzeniom, które może pożreć, rośnie o 1. Naraz może mieć tylko jeden punkt esencji.\n{g|Encyclopedia:DC}ST{/g} wszystkich zdolności zapewnianych przez Pożeranie ciała to 10 + połowa poziomu pożeracza ciał + jego modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}."
@@ -946,6 +1030,10 @@
   "1533529a-b972-4216-86d7-f86f48971161": {
     "src": "ff7b753aee52",
     "pl": "Mistrzostwo w siodle"
+  },
+  "153b4101-74cb-47fc-be51-73f55cdce8a8": {
+    "src": "12593033bc5d",
+    "pl": "Wiedza"
   },
   "153b51ec-7076-4798-ae00-c4c10b57da3a": {
     "src": "9d1a9b8c2a67",
@@ -1027,6 +1115,10 @@
     "src": "9b9690b2b580",
     "pl": "Zmysł taktyczny: wytrzymałość (magia)"
   },
+  "169f0e86-f7ca-456b-ab84-d957f82759ef": {
+    "src": "37aa51e27ff5",
+    "pl": "Magiczna celność"
+  },
   "169f38a8-a50e-4283-9de9-80d262c87f84": {
     "src": "6e6bd95a3dd6",
     "pl": "Potęga bogów"
@@ -1067,6 +1159,10 @@
     "src": "31e918ee1a8a",
     "pl": "Sojusznik w butelce IV"
   },
+  "174ea3c8-a769-4b28-958a-628588a55dba": {
+    "src": "f6e840db3211",
+    "pl": "Po walce możesz dowolnie odwołać efekt infuzji obszarowej. Nie możesz być w walce i musisz być w promieniu 100 stóp od efektu infuzji. Odwołanie infuzji to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
   "17890d16-1f3c-467c-b210-77e96beca6f5": {
     "src": "e3a32b05f88f",
     "pl": "Na 9. poziomie duelista otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} przy {g|Encyclopedia:Attack_Of_Opportunity}atakach okazyjnych{/g} i może wykonać jeden dodatkowy atak okazyjny."
@@ -1086,6 +1182,10 @@
   "17cd495d-2094-40a8-a172-59e832eb901e": {
     "src": "5f1ea8fa434a",
     "pl": "Tancerz płomieni"
+  },
+  "17e487fc-2a6f-43ee-a65d-daddbcb789d1": {
+    "src": "07b64ef8f57b",
+    "pl": "Kinetyk poświęca {g|Encyclopedia:Move_Action}akcję ruchu{/g}, aby zebrać energię lub materię żywiołu i zmniejszyć łączny koszt przepalenia wybranego podmuchu o 1. Potem używa wybranego podmuchu. Aby użyć tej zdolności, kinetyk musi mieć obie ręce wolne. Zdolność nigdy nie zmniejsza kosztu przepalenia podmuchu poniżej 0 punktów."
   },
   "17f65b54-fed6-4761-a4f5-969bb5c4217c": {
     "src": "d10cfee49077",
@@ -1251,9 +1351,21 @@
     "src": "aba9a9751837",
     "pl": "Przystosowanie do gorąca"
   },
+  "1acb2d44-0c96-48d6-8d03-fe99fae9d4a2": {
+    "src": "5f23fca45739",
+    "pl": "Na 6. poziomie mistrz wiedzy zyskuje zdolność rozumienia magicznych przedmiotów. Ilekroć bada magiczny przedmiot, aby określić jego właściwości, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +10 z okoliczności do {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}."
+  },
+  "1ad6f531-6861-47de-aa1f-ae865518ab44": {
+    "src": "2bb6953014ed",
+    "pl": "Magiczna broń (+2)"
+  },
   "1ae63ffd-281b-42a2-8f0f-870392ae617d": {
     "src": "0054ba0c31a5",
     "pl": "Na 7. poziomie zabójca może używać Znamienia śmierci w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
+  },
+  "1b02766d-5cec-402e-861f-30acdd80fd26": {
+    "src": "5629d11adb3f",
+    "pl": "Większa wiedza"
   },
   "1b0bceb2-eea8-47d9-bab8-2590dec91946": {
     "src": "87eec7ae8e6d",
@@ -1679,6 +1791,10 @@
     "src": "d6ed51eaf8a2",
     "pl": "Smoczy rodowód: czerwony"
   },
+  "2322b9fe-b301-4532-80c7-7707997f92b2": {
+    "src": "99e89d1fffe8",
+    "pl": "Podmuch lodu: kinetyczne ostrze"
+  },
   "23375456-ba3a-444c-8a87-f6db16538469": {
     "src": "e3d24b1b3350",
     "pl": "Grenadier"
@@ -1727,9 +1843,17 @@
     "src": "a280f1a8bca2",
     "pl": "Na 5. poziomie miejski myśliwy i jego zwierzęcy towarzysz uczą się łączyć swoją intuicję, aby przejrzeć oszustwa i manipulacje. Dopóki są w promieniu 30 stóp od siebie, obaj otrzymują do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g} {g|Encyclopedia:Bonus}premię{/g} z intuicji równą połowie poziomu myśliwego. Otrzymują też premię +2 z intuicji do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł."
   },
+  "2402aaf1-7433-4932-81f9-8ebdc86cde44": {
+    "src": "ec477fabd439",
+    "pl": "Na 2. poziomie mistrz wiedzy dodaje połowę swojego poziomu do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} Znawstwo i Wiedza."
+  },
   "24051000-c066-4afc-a53a-24e13ab3a4e8": {
     "src": "cb0b8a7e290a",
     "pl": "Żywioły: ogień lub woda\nRodzaj: użytkowy\nPrzepalenie: 0\nZyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno równą podwojonej obecnej liczbie punktów przepalenia."
+  },
+  "241c9cb4-8766-4f61-aff6-bf0fd893b16b": {
+    "src": "6fc1aa6def6c",
+    "pl": "Magiczna broń: zguba"
   },
   "243b8ccd-f536-41e2-93b2-7359e3d6679a": {
     "src": "80f97cd0ad52",
@@ -1742,6 +1866,10 @@
   "2473c865-344a-4c97-882e-02ea906abcfe": {
     "src": "e30863684892",
     "pl": "Inspirowanie heroizmu"
+  },
+  "247aa028-29fa-4003-a391-9594d9d807aa": {
+    "src": "cb48777afd02",
+    "pl": "Magus, którego łączy z wierzchowcem szczególna więź, staje się magicznym jeźdźcem. Magus i jego wierny towarzysz nie tylko zaczynają myśleć jak jedno, lecz dosłownie stają się jedną magiczną istotą. Mają wspólną pulę magii i mogą razem podróżować przez wymiary, a ich nagłe ataki znikąd wprawiają wrogów w osłupienie."
   },
   "2498836e-daca-41fc-8fcb-4244daf951db": {
     "src": "4d57f46aa6fb",
@@ -1775,6 +1903,10 @@
     "src": "3dc848055aaa",
     "pl": "Rozgrzany średni pancerz"
   },
+  "2562e1be-2438-44d3-a60f-efb758f4459c": {
+    "src": "feb046740afe",
+    "pl": "Pula magii"
+  },
   "2579e66d-5486-4a38-a9eb-0f4933934290": {
     "src": "6fa556d67cc3",
     "pl": "Wędrowny strzelec"
@@ -1798,6 +1930,10 @@
   "25c779b0-a6d4-45d3-abf7-f58ac685eddc": {
     "src": "f9b9fde19772",
     "pl": "Zakon Gwoździa"
+  },
+  "25d0d9e6-74bc-4e93-946a-aa1e39a1d9e1": {
+    "src": "56eee6a57925",
+    "pl": "Święta"
   },
   "25df484d-13c9-46ef-a594-4ca55714c037": {
     "src": "0b5806216d20",
@@ -1927,6 +2063,10 @@
     "src": "d306e2faff4d",
     "pl": "Na 9. poziomie przemieniający o brązowym futrze może obierać za cel {g|Encyclopedia:Spell}czarów{/g} przemiany inne istoty. Może zużyć 1 punkt z rezerwuaru magii, aby zmienić zasięg dowolnego czaru przemiany z osobistego na {g|Encyclopedia:TouchAttack}dotykowy{/g}."
   },
+  "28042fc8-1a1c-442e-8634-adf40ca213cc": {
+    "src": "416b21121eee",
+    "pl": "Magiczna broń: święta"
+  },
   "280524f7-7f41-4901-8c3f-b3cc70e28bc3": {
     "src": "85db7195c489",
     "pl": "Od 20. poziomu wrogowie, na których działa Oplątujące zimno, zmuszają wszystkich wrogów w promieniu 5 stóp do wykonywania w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} takiego samego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}. Po nieudanym rzucie są oni {g|ConditionEntangled}oplątani{/g}."
@@ -1991,6 +2131,10 @@
     "src": "a4593283e1a5",
     "pl": "Na 8. poziomie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz obdarzyć wszystkich sojuszników w promieniu 30 stóp szczególnym olśnieniem. Raz w ciągu następnej minuty każde objęte nim stworzenie może przed {g|Encyclopedia:Attack}rzutem na atak{/g}, {g|Encyclopedia:Check}testem{/g} {g|Encyclopedia:Ability_Scores}atrybutu{/g}, testem {g|Encyclopedia:Skills}umiejętności{/g} lub {g|Encyclopedia:Saving_Throw}rzutem obronnym{/g} zdecydować, że {g|Encyclopedia:Dice}rzuci{/g} dwa razy i wybierze lepszy wynik. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co 4 poziomy powyżej 8. w klasie zapewniającej tę domenę."
   },
+  "28f39ab8-da3c-46d7-8d62-548e882dc0df": {
+    "src": "9f4a42aefe46",
+    "pl": "Pirokinetyk dodaje do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g}."
+  },
   "290062a8-d5e0-404a-a7f7-eabc1a115404": {
     "src": "6dd55c167830",
     "pl": "Trucizna zabójcy: Zręczność"
@@ -2010,6 +2154,10 @@
   "292bfdc3-1066-492d-ab98-350c219010db": {
     "src": "55a6a158b02a",
     "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
+  },
+  "294b811e-a6a4-4585-b22a-16895cd38c49": {
+    "src": "fafd091ad473",
+    "pl": "Dzięki tej zdolności magus może rzucić {g|Encyclopedia:Spell}czar{/g} w tej samej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której {g|Encyclopedia:Attack}atakuje{/g} bronią. Nie można jej używać, gdy magus ma obie ręce zajęte."
   },
   "294eef01-30ef-4370-9f38-e806506949a6": {
     "src": "35547b0552e5",
@@ -2035,6 +2183,10 @@
     "src": "381174cf383a",
     "pl": "Niewidzialny złodziej"
   },
+  "29aa4ddb-e3fd-4aa0-88e5-f273786351b9": {
+    "src": "f47f787d06ac",
+    "pl": "Magiczna broń: porażająca"
+  },
   "29f7fcb8-ab3b-4a2c-8510-30015d157e8f": {
     "src": "795f115fd2d2",
     "pl": "Od 9. poziomu specjalista od tarczy wieżowej, który jej używa, dodaje {g|Encyclopedia:Bonus}premię{/g} z tarczy także przeciwko {g|Encyclopedia:TouchAttack}atakom dotykowym{/g}. Nie wlicza się do niej premia z usprawnienia magicznej tarczy."
@@ -2050,6 +2202,14 @@
   "2a61eea5-f3be-42e3-9c12-5b4f2af7f36c": {
     "src": "77f5d4beee0e",
     "pl": "Niektórzy arkaniści przechowują czary nie na papierze, lecz jako szeptane sekrety powierzone chowańcom."
+  },
+  "2a782dd0-e11f-4c20-88d1-7d3ef7030ad7": {
+    "src": "8d1aaaa33263",
+    "pl": "Magiczna broń: ostra"
+  },
+  "2a84b6b1-1c87-4c19-b7ea-deffabe98b5b": {
+    "src": "499345c4d13b",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
   "2a8b632a-2796-4c2d-bafc-f886a3fb0864": {
     "src": "d0a3eb187cf6",
@@ -2123,9 +2283,21 @@
     "src": "10d893499914",
     "pl": "Odkrywasz świat i znajdujesz oświecenie w prostej radości podróżowania, czy to pieszo, pojazdem, czy z pomocą magii. Twoja podstawowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp.\nZwinne stopy: W ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} możesz zwiększyć swoją zwinność na 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Przez następną rundę ignorujesz wszelki trudny teren i nie otrzymujesz {g|Encyclopedia:Penalty}kar{/g} za poruszanie się po nim. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nSkok wymiarowy: Na 8. poziomie możesz w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} teleportować się dziennie na łączną odległość do 10 stóp za każdy poziom w klasie zapewniającej tę domenę. Teleportujesz się o wielokrotność 5 stóp, a taki ruch nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsLongstrider}długi krok{/g}, {g|SpellsGrace}gracja{/g}, {g|SpellsMassFeatherStep}piórkowy krok — zbiorowo{/g}, {g|SpellsMassDimensionDoor}drzwi przez wymiary — zbiorowo{/g}, {g|SpellsBreakEnchantment}złamanie zaklęcia{/g}, {g|SpellsElementalBodyIIIAir}ciało żywiołu III (powietrze){/g}, {g|SpellsSummonGreaterAirElemental}przywołanie większego żywiołaka powietrza{/g}, {g|SpellsProtectionFromSpells}ochrona przed czarami{/g}, {g|SpellsElementalSwarmAir}rój żywiołaków (powietrze){/g}."
   },
+  "2bb8b8f9-6316-425b-b766-9acb981fe6f7": {
+    "src": "6d09cae5eae8",
+    "pl": "Hydrokinetyk może wybrać jako prosty podmuch podmuch zimna lub podmuch wody. Jeden z nich zyskuje, gdy pierwszy raz wybiera wodę. Aby zyskać drugi, musi ponownie wybrać wodę dzięki właściwości Dodatkowy żywioł."
+  },
+  "2c0acb29-bde2-489e-97c3-bcfa66369c23": {
+    "src": "f9cf6029eea3",
+    "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}."
+  },
   "2c101f31-98e5-47a6-aeb3-72933f981c9c": {
     "src": "4b2310e26896",
     "pl": "Lodowy pocisk"
+  },
+  "2c29f2a2-fef3-4acb-a29f-ae4c8c4347c2": {
+    "src": "88e6755b17d4",
+    "pl": "Podmuch naelektryzowanej wody: kinetyczne ostrze"
   },
   "2c3c1aaf-aa75-4467-9875-896efd074a1f": {
     "src": "d29999f41172",
@@ -2179,6 +2351,10 @@
     "src": "94c204b68f83",
     "pl": "Spokojne zmysły"
   },
+  "2d79612a-bb3b-4aba-8db3-b9276ea31087": {
+    "src": "dc3b1aa82587",
+    "pl": "Magiczna broń (+4)"
+  },
   "2dfacb6b-3a2e-4324-86ce-9da600a78a96": {
     "src": "74587658faf7",
     "pl": "Szarża z wyskoku"
@@ -2227,6 +2403,10 @@
     "src": "09c9864e9a8d",
     "pl": "Na 4. poziomie dziecko zimy zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 5. Na 8. poziomie i co 4 następne poziomy odporność ta rośnie o 5. Dziecko zimy staje się też niewrażliwe na {g|ConditionDazzled}olśnienie{/g}.\nZastępuje to opór wobec uroku natury."
   },
+  "2f38d5d8-038a-40ed-8ad2-63a36f240168": {
+    "src": "52fa54ff6dc8",
+    "pl": "Sekret wytrwałości"
+  },
   "2f412775-5635-4a7b-9ab6-f86dca780229": {
     "src": "c669886ca39b",
     "pl": "Na 20. poziomie przemieniający o brązowym futrze w pełni opanowuje moc przemian. Każdy rzucany przez niego {g|Encyclopedia:Spell}czar{/g} przemiany działa tak, jakby wpływał na niego {g|Encyclopedia:Feat}atut{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}, ale bez zmiany {g|Encyclopedia:Casting_Time}czasu rzucania{/g} i zużywanego miejsca. Potężna przemiana zwiększa {g|Encyclopedia:Bonus}premię{/g} o 4 zamiast o 2. Wspólna przemiana może teraz działać na chętne stworzenie w bliskim zasięgu."
@@ -2255,6 +2435,10 @@
     "src": "f705d5dcd582",
     "pl": "Okowy"
   },
+  "2fca1af9-5bd8-4773-ba98-fbc0008439df": {
+    "src": "ba00cc21f814",
+    "pl": "Magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby przewidzieć obronę przeciwnika. Do końca następnej tury magusa wrogowie tracą {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} przeciwko jego {g|Encyclopedia:Attack}atakom{/g}."
+  },
   "2fcdfac8-0cd5-438e-8465-e7a7b5eed04d": {
     "src": "1a6fa7e2a546",
     "pl": "Dotyk zła"
@@ -2267,9 +2451,17 @@
     "src": "c6a8ac279fb4",
     "pl": "Żywioły: powietrze, ogień lub woda\nRodzaj: infuzja formy\nPoziom: 1\nPrzepalenie: 1\nPowiązane podmuchy: błękitny płomień, zimno, elektryczność, ogień\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nWybierz trzymaną w ręce wykonaną broń (nie {g|Encyclopedia:UnarmedAttack}cios bez broni{/g} ani {g|Encyclopedia:NaturalAttack}atak naturalny{/g}). Jeśli to broń podwójna, wybierz ten jej koniec, który zyska korzyść. W ramach akcji {g|Encyclopedia:Attack}ataku{/g}, szarży lub pełnego ataku napełniasz wybraną broń energią swojego żywiołu i do początku swojej następnej tury dodajesz do każdego ataku nią dodatkowe {g|Encyclopedia:Damage}obrażenia{/g}. Ataki wybraną bronią w ramach tej {g|Encyclopedia:CA_Types}akcji{/g} zadają {g|Encyclopedia:Dice}1k6{/g} dodatkowych punktów obrażeń. Na 7. poziomie i co 6 następnych poziomów obrażenia te rosną o 1k6 punktów. Podmuchy błękitnego płomienia zadają dwa razy więcej dodatkowych obrażeń.\nDodatkowe obrażenia są tego samego rodzaju co obrażenia podmuchu. Ignorują one {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} i nie dodaje się do nich modyfikatorów obrażeń kinetycznego podmuchu (na przykład modyfikatora {g|Encyclopedia:Constitution}Kondycji{/g})."
   },
+  "2ff5d16d-cd18-4189-beb5-ac47aaa2add3": {
+    "src": "7f9945feae4a",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
   "30118877-1233-417d-893b-c0970f8204d5": {
     "src": "d9711f85bcd9",
     "pl": "Wybór domeny"
+  },
+  "30129d01-1b0b-410c-b81f-b78ca53d6fec": {
+    "src": "d30a38a5738b",
+    "pl": "Ilekroć magus zaklina broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby wydłużyć czas działania zaklęcia do 1 minuty na poziom magusa."
   },
   "3066fe98-162d-44f2-b1f8-c4284316af18": {
     "src": "4b0ac534dce2",
@@ -2339,6 +2531,10 @@
     "src": "16094f75b038",
     "pl": "Stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z kompetencji do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Athletics}Atletyki{/g}. Premia rośnie do +6 na 8. poziomie i +8 na 15."
   },
+  "31f0492b-3346-4833-a878-85facc9195c3": {
+    "src": "a38ba541e2c7",
+    "pl": "Jazda przez wymiary"
+  },
   "31f6c2d6-5d8d-4ff4-b371-701df2996d39": {
     "src": "c1d65935ed96",
     "pl": "Ta dziwna choroba ma wyraźnie magiczne pochodzenie, więc zapewne tylko magia zdoła ją zwalczyć."
@@ -2375,9 +2571,17 @@
     "src": "2a49910b208c",
     "pl": "Na 1. poziomie twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} liczą się jako {g|Encyclopedia:Alignment}dobra{/g} broń przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Ponadto, gdy zadajesz {g|Encyclopedia:Damage}obrażenia{/g} atakiem wręcz złemu przybyszowi, zadajesz dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń. Kumulują się one z efektami takimi jak dostrojenie broni i ze zdolnością specjalną świętej broni."
   },
+  "329fea22-95b1-4f30-9097-8768dd1ca9b7": {
+    "src": "37aa51e27ff5",
+    "pl": "Magiczna celność"
+  },
   "32a2ec55-e6c1-4c5d-938b-9985f7473255": {
     "src": "93d5a4463a14",
     "pl": "Domena wojny"
+  },
+  "32bd5dd2-3309-49bb-af27-2a19f4ed8dfa": {
+    "src": "5120baa1cdea",
+    "pl": "Ilekroć magus używa różdżki, {g|Encyclopedia:DC}ST{/g} zawartego w niej {g|Encyclopedia:Spell}czaru{/g} oblicza na podstawie swojego modyfikatora {g|Encyclopedia:Intelligence}Inteligencji{/g}, a nie minimalnego modyfikatora potrzebnego do rzucenia czaru tego poziomu."
   },
   "32c52193-a976-4375-af70-88af2464e6dc": {
     "src": "a6c7225979fd",
@@ -2394,6 +2598,10 @@
   "330d909b-21c6-4346-b0cc-72feb2a7e296": {
     "src": "9cb883e5e51f",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nToksyczne kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "3330095e-a0c9-4779-aee3-f2f2dafe3124": {
+    "src": "02724bf70e3a",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g}."
   },
   "33508096-fdcd-470f-8804-351291ce094a": {
     "src": "442698dfa1ea",
@@ -2507,6 +2715,10 @@
     "src": "f89c73621097",
     "pl": "Dodatkowy czar: dominacja nad potworem"
   },
+  "358e2ca5-e706-4497-bbc7-2da8efdabc70": {
+    "src": "3689acb6e16a",
+    "pl": "Podmuch krwi"
+  },
   "359cc502-8610-4637-b7ca-f6d637b8cd25": {
     "src": "8cbafa90885e",
     "pl": "Na 3. poziomie i co 3 następne poziomy myśliwy zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} współpracy oprócz atutów ze zwykłego rozwoju. Myśliwy musi spełniać wymagania wybranego dodatkowego atutu współpracy."
@@ -2583,6 +2795,10 @@
     "src": "390cbfd18ed4",
     "pl": "Na 5. poziomie bard staje się mistrzem wiedzy i w każdym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza lub Znawstwo, w której ma rangi, może wziąć 10. Może też z tego zrezygnować i {g|Encyclopedia:Dice}rzucić{/g} normalnie."
   },
+  "36daf399-1cfe-48d0-b8a9-83299cab956b": {
+    "src": "95377f4cafaa",
+    "pl": "Podmuch krwi: kinetyczne ostrze"
+  },
   "371177db-6bf7-41ea-974b-a88eedf88da4": {
     "src": "ad925ad2c626",
     "pl": "Domena wiedzy"
@@ -2618,6 +2834,10 @@
   "377bf0d0-7c74-4111-a0d1-d997771c84d0": {
     "src": "7918073db288",
     "pl": "Uderzenie burzy"
+  },
+  "37801d29-5f95-4002-bd7f-4b5591bad00e": {
+    "src": "421d32bcfc70",
+    "pl": "Widmowy dotyk"
   },
   "378123c2-c68d-4264-85dd-64ae5c095729": {
     "src": "330a1ca61478",
@@ -2759,6 +2979,10 @@
     "src": "0a263480a9cc",
     "pl": "Zionięcie złotego smoka"
   },
+  "3a476ac3-ab97-48f6-8434-28cc2e6add5d": {
+    "src": "5acf9bf30038",
+    "pl": "Anarchiczna"
+  },
   "3a5621c5-d30f-46a3-a84e-123ac163e481": {
     "src": "09aef5e771f5",
     "pl": "Kosa zła"
@@ -2782,6 +3006,10 @@
   "3b1672e3-d1ad-4ce1-8bec-f4a5ffd5053b": {
     "src": "68b260c17690",
     "pl": "Na 4. poziomie żywa księga może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić świętą księgę boską mocą. Zdolność ta zapewnia świętej księdze {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia. Za każde 4 poziomy inkwizytora powyżej 4. premia rośnie o 1 (maksymalnie do +5 na 20. poziomie).\nPremie te kumulują się z premiami, które księga już ma, maksymalnie do +5. Żywa księga może nadać świętej księdze dowolną z następujących specjalnych zdolności broni: {g|EnhancementBane}zguba{/g}, {g|EnhancementBrilliantEnergy}świetlista energia{/g}, {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g} i {g|EnhancementShockingBurst}porażający wybuch{/g}. Ponadto jeśli żywa księga jest {g|Encyclopedia:Alignment}chaotyczna{/g}, może dodać zdolność {g|EnhancementAnarchic}anarchiczna{/g}. Jeśli jest zła, może dodać zdolność {g|EnhancementUnholy}bluźniercza{/g}. Jeśli jest dobra, może dodać zdolność {g|EnhancementHoly}święta{/g}. Jeśli jest praworządna, może dodać zdolność {g|EnhancementAxiomatic}aksjomatyczna{/g}. Dodanie każdej z tych zdolności zużywa część premii z usprawnienia równą modyfikatorowi ceny podstawowej tej zdolności. Zanim żywa księga doda jakąkolwiek specjalną zdolność, święta księga musi mieć premię z usprawnienia co najmniej +1. Zdolności można używać dziennie przez liczbę minut równą połowie poziomu inkwizytora + modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}. Czas ten nie musi być ciągły, ale trzeba go zużywać po 1 minucie."
+  },
+  "3b3296d7-a2d2-4006-9d8f-55af6418f1ce": {
+    "src": "8e6dcd78c062",
+    "pl": "Dodatkowy atut kinetyka: powietrze"
   },
   "3b3ff85f-fcd2-4c06-96e9-7f70a523685b": {
     "src": "5e31c64529b4",
@@ -2814,6 +3042,10 @@
   "3ba64f88-2a2c-4951-a998-31e9130a23a6": {
     "src": "0f9675c9a82a",
     "pl": "Wielu wojowników uważa, że tarcza wieżowa nadaje się tylko dla oddziałów na polu bitwy, bo jest zbyt duża i nieporęczna do potyczek i walk w korytarzach podziemi. Specjaliści od tarczy wieżowej przeczą tym poglądom i używają swoich masywnych tarcz z zaskakującą wprawą i niezwykłym skutkiem. Tymi pozornie niezgrabnymi tarczami wykonują zręczne manewry, które wprawiają wrogów w osłupienie."
+  },
+  "3bd03d47-2193-425c-bf84-bdf8eb2265ef": {
+    "src": "9cd3405b218b",
+    "pl": "Na 19. poziomie magus zyskuje dostęp do poszerzonej listy {g|Encyclopedia:Spell}czarów{/g}. Uczy się 6 czarów dowolnych poziomów od 1. do 6. z listy czarodzieja i zapisuje je w swojej księdze jako czary magusa tego samego poziomu co u czarodzieja."
   },
   "3bd5acad-a09b-4e50-90f1-59dcdfa3fd66": {
     "src": "a205d86f5891",
@@ -2859,6 +3091,10 @@
     "src": "c729a7675e34",
     "pl": "Na 7. poziomie barbarzyńca zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 10. poziomie i co trzy następne poziomy barbarzyńcy (13., 16. i 19.) redukcja rośnie o 1 punkt. Może zmniejszyć obrażenia do 0, ale nie poniżej."
   },
+  "3ca91bae-6b38-49eb-a6dc-8bb4e53db6ef": {
+    "src": "e5935487c6c6",
+    "pl": "Magiczny jeździec"
+  },
   "3cab3d16-bc24-46f2-9586-438e071efd6c": {
     "src": "ff3e2a61a796",
     "pl": "Podsycanie płomieni"
@@ -2870,6 +3106,10 @@
   "3cd157df-8351-4664-8ad9-1e16efd42aab": {
     "src": "00551d9cddcb",
     "pl": "Smok: czerwony"
+  },
+  "3cd569aa-af9c-4f55-98b3-8abc393a2a6f": {
+    "src": "71ec65516ee0",
+    "pl": "Jako sekret mistrz wiedzy może zyskać dowolny {g|Encyclopedia:Feat}atut{/g} czarodzieja. Nie musi spełniać wymagań tego atutu."
   },
   "3cd5e1d4-ceb9-4313-b4c4-aeb213621bb8": {
     "src": "820a48e350d8",
@@ -2886,6 +3126,10 @@
   "3d14074a-0a3d-42ab-ae27-bda0ab082675": {
     "src": "cf6cca5d06e2",
     "pl": "Wszystkie stworzenia przywołane przez dziecko zimy zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 5. Na 10. poziomie odporność ta rośnie do 10, a stworzenia zyskują efekty {g|Encyclopedia:Spell}czaru{/g} mruganie. Na 15. poziomie odporność ta rośnie do 15, a {g|Encyclopedia:Attack}ataki{/g} stworzeń zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Dziecko zimy nie może przywoływać żywiołaków ognia."
+  },
+  "3d178e55-310b-4e7d-92f1-da1fb45589d3": {
+    "src": "722dacf5092c",
+    "pl": "Podmuch metalu: kinetyczne ostrze"
   },
   "3d2c5d82-a177-4d55-8c3e-4a7b5006f3ee": {
     "src": "fdd3ff3ff76d",
@@ -2975,6 +3219,10 @@
     "src": "3d9d30caaa6d",
     "pl": "Ochrona przed niebezpieczeństwem"
   },
+  "3f59c142-b923-4e2b-aede-d94516eb2d21": {
+    "src": "7b431b101459",
+    "pl": "Magusi potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać ponownie."
+  },
   "3f639e74-d1d4-428a-9ef7-af865837e687": {
     "src": "ab068a8c90a0",
     "pl": "To stworzenie zamarza i co turę otrzymuje {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}."
@@ -2999,6 +3247,10 @@
     "src": "3eecc4070267",
     "pl": "Druid otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}."
   },
+  "3fc98805-9d36-45ee-add4-2ba5c54e8b5a": {
+    "src": "29a0ce286573",
+    "pl": "Wodny całun: zwiększenie premii z tarczy"
+  },
   "3fd8ea34-20e4-4c43-9ec9-f708f4004bab": {
     "src": "fd1371ae5cd8",
     "pl": "Premia do atrybutu towarzysza: Inteligencja"
@@ -3010,6 +3262,10 @@
   "3ffe9685-f89c-4f92-99eb-955460840aac": {
     "src": "8f9741685f9c",
     "pl": "Okaleczający krytyk: obrażenia Siły"
+  },
+  "4017d118-dff5-4a75-91f3-fcd0f8e75339": {
+    "src": "1547cabeb9f4",
+    "pl": "Koszt przepalenia następnego użycia zdolności Kinetyczny uzdrowiciel spada do zera."
   },
   "4021fdd1-9f0f-473e-970e-bc3a1ceb0a7e": {
     "src": "a0e07cefa487",
@@ -3066,6 +3322,10 @@
   "4189a3b9-151b-43a5-b50d-580c0faac159": {
     "src": "4a28f41b9a46",
     "pl": "Pole dzikiej magii"
+  },
+  "418d0b5f-d616-439f-9c25-650c32d19d89": {
+    "src": "9f2685efd851",
+    "pl": "Magia w ciężkim pancerzu"
   },
   "419f9af9-a6e6-4ff6-93a5-4bd4cee5b56c": {
     "src": "39d90793f2d8",
@@ -3167,6 +3427,10 @@
     "src": "9079f77d9a96",
     "pl": "Od 11. poziomu za każdym razem, gdy podczas furii żywiołu {g|Encyclopedia:Attack}zaatakujesz{/g} wroga {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g}, musi on wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu druida + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}), bo inaczej będzie {g|ConditionEntangled}oplątany{/g} do następnego udanego rzutu."
   },
+  "441c2596-07b8-49bf-9a71-3d6f7667c0ab": {
+    "src": "d30a38a5738b",
+    "pl": "Ilekroć magus zaklina broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby wydłużyć czas działania zaklęcia do 1 minuty na poziom magusa."
+  },
   "442f6759-4f76-4898-93d2-a84df990cd9c": {
     "src": "ee56c1cd3c06",
     "pl": "Wiedza barda"
@@ -3195,6 +3459,10 @@
     "src": "369e4b42a6ae",
     "pl": "Ciało żywiołu: ziemia"
   },
+  "449a0268-1c05-4de2-910f-e4fdf8f04adc": {
+    "src": "ba22f7eb4960",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
   "44a3d9ea-b381-4947-b7fc-d0b105c83440": {
     "src": "8992bb8accda",
     "pl": "Odporność na kwas"
@@ -3203,6 +3471,10 @@
     "src": "7da96d722b50",
     "pl": "Aura bohaterstwa"
   },
+  "44b62bab-b2b6-4344-813e-22e6aaac220c": {
+    "src": "35456dccc593",
+    "pl": "Wzmocnienie magicznej broni"
+  },
   "44cd88d9-9227-4f49-b11e-dde5235de9a2": {
     "src": "4e79cac26095",
     "pl": "Armiger"
@@ -3210,6 +3482,10 @@
   "44e65c8b-4c95-4b36-b3d2-631991bf351e": {
     "src": "f88556c2f21c",
     "pl": "Na 3. poziomie barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko pułapkom i premię +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} pułapek. Premie te rosną o 1 co 3 następne poziomy (maksymalnie do +6 na 18. poziomie)."
+  },
+  "44ee2b24-dd8e-4d9e-9a97-1f328a9d37ec": {
+    "src": "b52fd031feb4",
+    "pl": "Umiejętności klasowe powietrza"
   },
   "44f98602-ae31-4ec5-8d3f-a7f0c5b126dd": {
     "src": "a44df2a4a1d2",
@@ -3234,6 +3510,10 @@
   "455c1bbf-cbd4-45f1-b654-8ec70f0dfd59": {
     "src": "7948d9b44375",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nNeutralizujące kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "45675d0f-d4cf-4967-822a-45cebc9f010c": {
+    "src": "742b56a45a69",
+    "pl": "Magiczna broń: płonąca"
   },
   "4569dea9-5b56-4000-812d-7de3d7491948": {
     "src": "54533e599580",
@@ -3330,6 +3610,10 @@
   "46aac196-3047-4943-aae4-1330ce0035ab": {
     "src": "2a2e4bc9f7d1",
     "pl": "Krew smoków"
+  },
+  "46b5864e-7fd2-4003-a0e8-993ed1b06dc4": {
+    "src": "f9a6a312b91f",
+    "pl": "Władca różdżek"
   },
   "46b96b2f-24da-40d6-bf84-be662e9ff01b": {
     "src": "3fbab2b44719",
@@ -3443,6 +3727,10 @@
     "src": "ffa0b3af2f0d",
     "pl": "Na 1. poziomie kinetyk krwi może zadać mękę celowi w promieniu 30 stóp, wpływając na jego krew od wewnątrz. Cel otrzymuje połowę zwykłych {g|Encyclopedia:Damage}obrażeń{/g} podmuchu kinetyka krwi, a udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} zmniejsza je do 1/4 zwykłych. Obrażenia te nie mają rodzaju i ignorują {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. To infuzja formy 1. poziomu, która kosztuje 0 punktów przepalenia i działa z podmuchami wody i krwi."
   },
+  "48d24690-c1a9-41c7-8224-cfc32cf25554": {
+    "src": "9a84f0100814",
+    "pl": "Magiczna broń: mroźna"
+  },
   "48f419ab-ebc1-4b6d-84dd-7c3fde1a4b74": {
     "src": "974c3ab8b630",
     "pl": "Rozprysk"
@@ -3535,6 +3823,10 @@
     "src": "a0e8190dbf26",
     "pl": "Kadzidlana mgła: neutralizujące kadzidło"
   },
+  "4a94bf89-a087-4159-9bf9-1dcb1523d414": {
+    "src": "b0e6191d82b0",
+    "pl": "Podmuch burzy: kinetyczne ostrze"
+  },
   "4aafb568-7f0f-4b00-9037-ec198e7e27d6": {
     "src": "9251474399a2",
     "pl": "Miejscy myśliwi pomagają strażnikom tropić i chwytać przestępców i szpiegów, znajdują zaginione dzieci i ofiary katastrof oraz chronią zwierzęta w mieście przed krzywdą. Siłę i natchnienie nadal czerpią ze świata natury i zachwycają się tym, jak rozkwita ona wszędzie, gdzie miasto jej na to pozwala."
@@ -3566,6 +3858,10 @@
   "4ae02fdd-8c13-4a5f-af11-96082b7bde08": {
     "src": "e9176910c050",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "4ae707a0-eaef-40ca-b1ce-20308632afa7": {
+    "src": "7514d11c56d5",
+    "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Można go wybrać z następującej listy: Żelazna wola, Ulepszona żelazna wola, Przekonujący, Olśniewający pokaz, Straszliwa rzeź."
   },
   "4af67f59-8bde-4277-a9eb-53352f85cfbd": {
     "src": "79ada27bf811",
@@ -3631,6 +3927,10 @@
     "src": "43bb626c8f82",
     "pl": "Okaleczające ciosy"
   },
+  "4c3c3c2e-c9af-471e-968f-09b41574ad75": {
+    "src": "391fe4a6ffc6",
+    "pl": "Ilekroć magus wzmacnia broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby nadać broni specjalną zdolność {g|EnhancementBane}zguba{/g}."
+  },
   "4c56cbf9-faee-4e39-9b06-cc507e613170": {
     "src": "076d6ecfa9c2",
     "pl": "Osąd: wytrzymałość (zło)"
@@ -3670,6 +3970,10 @@
   "4d3008bb-04d6-4f04-a37a-6673137d3dbc": {
     "src": "132b162a138e",
     "pl": "Krew zarazy"
+  },
+  "4d359ea7-0d8a-47ce-9183-faa2a6001057": {
+    "src": "391fe4a6ffc6",
+    "pl": "Ilekroć magus wzmacnia broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby nadać broni specjalną zdolność {g|EnhancementBane}zguba{/g}."
   },
   "4d4861f1-31d6-40bb-b2f4-ae7e21a4a851": {
     "src": "d87471f4819e",
@@ -3719,6 +4023,10 @@
     "src": "7e33cc0a442c",
     "pl": "Zamiast przygotowywać i rzucać bombę, alchemik może wypić jej składniki, zmieszać je w swoim ciele i w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wyrzucić z siebie jako zionięcie. Ma ono kształt stożka o długości 15 stóp i takie samo {g|Encyclopedia:DC}ST{/g} jak bomba. Każde stworzenie w stożku otrzymuje {g|Encyclopedia:Damage}obrażenia{/g} jak po bezpośrednim trafieniu bombą, ale udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} (ST = 10 + 1/2 poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}) zmniejsza je o połowę. W odróżnieniu od zwykłego rzucania bomb przygotowanie, wypicie i wyrzucenie bomby zionięcia nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   },
+  "4e0112d2-83ae-4cc7-9c55-bcbb32569120": {
+    "src": "30305a420704",
+    "pl": "Magiczna broń: lodowy wybuch"
+  },
   "4e0e2380-c6eb-4764-9b8e-a3e143881cec": {
     "src": "c9b9c5d4360b",
     "pl": "Stworzenia spoza Planu Cienia wystawione na działanie zasłony cienia otrzymują w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii negatywnej{/g}. Jest to efekt strachu wpływający na umysł.\nŚwiatło Rozpraszacza Ciemności chroni przed tymi {g|Encyclopedia:Damage}obrażeniami{/g}."
@@ -3746,6 +4054,10 @@
   "4e94551d-00b2-47c1-bfd5-ec00f0e5326b": {
     "src": "b4b157a7ae3a",
     "pl": "Parowanie: inni"
+  },
+  "4eacd292-ddc4-4d27-b5fd-2c69c2cfc6a1": {
+    "src": "e52504a5f44c",
+    "pl": "Wzmocniona magia"
   },
   "4eb0aadf-ff90-4d06-ac3e-b858da1b2fd1": {
     "src": "e867f6c278cd",
@@ -3787,6 +4099,10 @@
     "src": "8ee80dda3f9a",
     "pl": "1k4 rundy"
   },
+  "4f598bcf-3dfe-495b-8855-879b2bbbcda7": {
+    "src": "5039f0cabdb9",
+    "pl": "Mistrz wiedzy może nauczyć się {g|Encyclopedia:Spell}czaru{/g} z listy innej klasy i dodać go do listy czarów, które potrafi rzucać jedna z jego obecnych klas."
+  },
   "4f72da26-b89d-4b88-a6c3-fa0733df9758": {
     "src": "ff92cb999693",
     "pl": "Na 6. poziomie magia zielonego furiata odkrywa przed nim tajniki przywoływania sojuszników natury. Do znanych {g|Encyclopedia:Spell}czarów{/g} furiata krwi 1. poziomu dodaje {g|SpellsSummonNaturesAllyI}przywołanie sojusznika natury I{/g} jako dodatkowy czar. Na 7. poziomie dodaje {g|SpellsSummonNaturesAllyII}przywołanie sojusznika natury II{/g} jako dodatkowy czar 2. poziomu, na 10. poziomie {g|SpellsSummonNaturesAllyIII}przywołanie sojusznika natury III{/g} jako dodatkowy czar 3. poziomu, a na 13. poziomie {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} jako dodatkowy czar 4. poziomu."
@@ -3811,6 +4127,10 @@
     "src": "69db2f70a0b5",
     "pl": "Precyzyjny towarzysz"
   },
+  "4fdee392-3d64-4bff-a731-7d1bc29d767e": {
+    "src": "4f2b7b7c8ca6",
+    "pl": "Zdobywając poziomy, magus poznaje tajemne sekrety dostosowane do jego sposobu łączenia sztuki walki z magią. Na 3. poziomie zyskuje jedną arkanę magusa. Za każde trzy poziomy magusa powyżej 3. zyskuje jedną dodatkową. O ile opis arkany nie mówi inaczej, magus nie może wybrać tej samej arkany więcej niż raz."
+  },
   "4ffee113-ba8c-4e67-a9ef-0f9f1d94e98b": {
     "src": "c95d8a849aef",
     "pl": "Wizja szaleństwa"
@@ -3818,6 +4138,10 @@
   "5005ee77-50d1-48c6-9cf5-186b6cfbe12f": {
     "src": "23ada5dddf3b",
     "pl": "Na 4. poziomie zabójca zyskuje dostęp do trucizny, która zadaje {g|Encyclopedia:AbilityDamage}obrażenia{/g} {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "501c0446-7346-425a-beb4-20e720de7f80": {
+    "src": "556d54ebf493",
+    "pl": "Płonąca"
   },
   "502f3abe-7df3-4c01-a916-d671396276ad": {
     "src": "3db1af009f02",
@@ -3959,6 +4283,10 @@
     "src": "98716d8856f9",
     "pl": "Sojusznik otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią.\nUlepszone kadzidło można wybrać do 2 razy. Efekty się kumulują."
   },
+  "52dc33a6-fb16-481f-8c33-319e4f7ee6c7": {
+    "src": "68f64d1222d3",
+    "pl": "Podstawowa geokineza"
+  },
   "52e478f7-1241-4d90-b444-db818b8cc9e9": {
     "src": "9fabda399151",
     "pl": "Pierwotny druid"
@@ -3982,6 +4310,10 @@
   "5373f21f-5338-4eaa-b07f-fcabffe8e2f0": {
     "src": "7cd5b1a420f0",
     "pl": "Domena szaleństwa"
+  },
+  "53844b79-dad4-4fd3-ae01-d9bf416d48ec": {
+    "src": "fd851fd69866",
+    "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureQuickenSpell}Przyspieszenie czaru{/g}."
   },
   "538ecf3e-224a-4390-8cac-12f0e51f2b18": {
     "src": "1db5cfe44a11",
@@ -4011,6 +4343,10 @@
     "src": "5d6cba183951",
     "pl": "Przeklęta bomba: klątwa wątłego ciała"
   },
+  "546467d0-3073-4cef-a030-70fe8e1e57aa": {
+    "src": "1a084b79ebaf",
+    "pl": "Na 13. poziomie magus zyskuje biegłość w ciężkich pancerzach. Może rzucać {g|Encyclopedia:Spell}czary{/g} magusa w ciężkim pancerzu bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czarów wtajemniczeń{/g}. Jak każdy, kto rzuca czary wtajemniczeń, używając tarczy, ponosi ryzyko niepowodzenia czarów."
+  },
   "546ee933-925d-47ae-814c-395182c890c6": {
     "src": "3865b41f8aaa",
     "pl": "Premia do atrybutu towarzysza: Zręczność"
@@ -4039,6 +4375,10 @@
     "src": "1a6fa7e2a546",
     "pl": "Dotyk zła"
   },
+  "54cbf951-aac9-4a0b-b882-878f102dac81": {
+    "src": "dc3b1aa82587",
+    "pl": "Magiczna broń (+4)"
+  },
   "54cfef1d-644d-46a6-a735-fef35fcd0dd7": {
     "src": "85856091fe2c",
     "pl": "Zabójca doprowadził swój kunszt do perfekcji i potrafi zadać śmiertelny cios, zanim cel zareaguje. Zdolności Zabójstwo celu może teraz używać w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}. Dodaje też {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia, ilekroć trafi cel naznaczony Znamieniem śmierci, nawet jeśli nie ma nad nim przewagi liczebnej, a cel nie jest {g|Encyclopedia:Flat_Footed}nieprzygotowany{/g}."
@@ -4058,6 +4398,10 @@
   "551c0586-28ef-4f11-8869-b853aedbf171": {
     "src": "3730c2a8bb28",
     "pl": "Zyskujesz {g|Encyclopedia:Special_Abilities}zdolność nadprzyrodzoną{/g}, która pozwala ci wykonać {g|Encyclopedia:MeleeAttack}atak wręcz{/g} z {g|Encyclopedia:Bonus}premią{/g} z morale do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1)."
+  },
+  "551fb73e-d144-46f0-a8c2-1ec95bf6d532": {
+    "src": "eb931d7393bb",
+    "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}."
   },
   "5525ae81-055d-41e1-aaab-f683d7132429": {
     "src": "78a700485bac",
@@ -4235,6 +4579,10 @@
     "src": "952185f141c1",
     "pl": "Okaleczający krytyk: obrażenia Zręczności"
   },
+  "58f06e48-d1a0-4d0f-9e21-eb2fd532cfb5": {
+    "src": "0fd34a4962ee",
+    "pl": "Magus może dodać właściwość {g|EnhancementKeen}ostra{/g} do broni wzmocnionej z puli magii, ale zużywa to 1 punkt {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nWłaściwość ta podwaja {g|Encyclopedia:Critical}zakres zagrożenia{/g} broni. Korzyść ta nie kumuluje się z innymi efektami, które zwiększają zakres zagrożenia broni (na przykład z czarem {g|SpellsKeenEdge}ostra krawędź{/g} lub {g|Encyclopedia:Feat}atutem{/g} Ulepszone trafienie krytyczne)."
+  },
   "58fd36b9-6735-41bf-8bed-9d0f5cb60811": {
     "src": "d913ce2b28ce",
     "pl": "Obszar kadzidlanej mgły wokół kadzidlarza rośnie do 30 stóp."
@@ -4322,6 +4670,10 @@
   "5aec144a-c679-411c-8d0b-4757bb9ec9c5": {
     "src": "9c52319b6c5d",
     "pl": "Fascynacja"
+  },
+  "5b118e33-bb50-4b39-ba75-b5a1048e5aff": {
+    "src": "7e32a729b122",
+    "pl": "Sekret"
   },
   "5b122fc7-4d1b-4903-afa1-abbc9ba142f1": {
     "src": "6f9cf586fd06",
@@ -4427,6 +4779,10 @@
     "src": "598c5e7c114a",
     "pl": "Zaciekłe podcięcie"
   },
+  "5cef644a-3f64-4f0a-a0d0-6acb60a709ad": {
+    "src": "a402c4f9c6c7",
+    "pl": "Przewidujący atak"
+  },
   "5d0fda61-5c6a-4efb-b250-0ccbcff5eab1": {
     "src": "0a5f07f6edce",
     "pl": "Praca w duecie"
@@ -4494,6 +4850,10 @@
   "5e25a4fe-8453-466d-acc7-fd8f4efad74e": {
     "src": "5a9e3fc2ceb8",
     "pl": "Ulubiona zdobycz"
+  },
+  "5e3d1658-7e81-4d42-9c5b-0657411f9359": {
+    "src": "272da49bad29",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g}."
   },
   "5e44c775-fc57-45c2-9195-f79ee996b2fa": {
     "src": "2ffa9175aa1d",
@@ -4655,6 +5015,10 @@
     "src": "98cc554b567f",
     "pl": "Przerażająca dzikość"
   },
+  "61f21504-89d6-4daf-95dc-0ac43561b1d4": {
+    "src": "69b7cb43621e",
+    "pl": "Prędkość: długa"
+  },
   "620e7c0e-2daf-4568-b593-a94869dbe3da": {
     "src": "159fc75b530b",
     "pl": "Wyczuwanie drgań"
@@ -4666,6 +5030,10 @@
   "6215fd22-d8eb-44c4-a63b-853a13dc4286": {
     "src": "10bea8344bd5",
     "pl": "Domena zniszczenia"
+  },
+  "622e50b4-c4a7-487d-8eff-42ba608b37d7": {
+    "src": "a5abf0ff4d98",
+    "pl": "Kamienne ciało: zwiększenie RO"
   },
   "624a85ad-f14e-44a9-8bc7-e543edb48ae3": {
     "src": "d26b147ee16b",
@@ -4714,6 +5082,14 @@
   "639e88a6-b95c-4def-b037-fa29dd3bbf34": {
     "src": "b9413dbeab08",
     "pl": "Na 11. poziomie leśnik doskonale poznaje jeden z wybranych już ulubionych terenów. Przeciwko stworzeniom z tego terenu premia leśnika z ulubionego terenu liczy się jako {g|Encyclopedia:Bonus}premia{/g} przeciwko ulubionemu wrogowi (tak jak właściwość klasowa łowcy). Premia ta nakłada się na premie przeciwko ulubionemu wrogowi (nie kumuluje się z nimi). Znajomość każdego terenu zapewnia dodatkowe zdolności."
+  },
+  "63e2508c-61e9-402f-92a7-eda01c08bdcf": {
+    "src": "8d7aa335b28e",
+    "pl": "Porażająca"
+  },
+  "642e0bdc-6f90-4811-846f-030d77920b3f": {
+    "src": "3653ac97e483",
+    "pl": "Na 1. poziomie magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby zapewnić trzymanej broni {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia na 1 minutę. Za każde cztery poziomy powyżej 1. broń otrzymuje kolejną premię +1 z usprawnienia, maksymalnie do +5 na 17. poziomie. Premie te kumulują się z posiadaną już premią broni z usprawnienia, maksymalnie do +5. Kilka użyć tej zdolności się nie kumuluje.\nOd 5. poziomu premie te można wykorzystać, aby nadać broni dowolną z następujących właściwości: {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g}, {g|EnhancementShockingBurst}porażający wybuch{/g} lub {g|EnhancementSpeed}szybka{/g}.\nDodanie właściwości zużywa część premii równą modyfikatorowi ceny podstawowej tej właściwości. Właściwości te dochodzą do tych, które broń już ma, ale takie same się nie kumulują. Jeśli broń nie jest magiczna, przed dodaniem innych właściwości trzeba nadać jej premię z usprawnienia co najmniej +1. O premiach i właściwościach decyduje się w chwili wydania punktu z puli magii i nie można ich zmienić do następnego użycia tej zdolności. Premie nie działają, jeśli bronią włada ktoś inny niż magus.\nMagus może w ten sposób wzmacniać naraz tylko jedną broń. Jeśli użyje tej zdolności ponownie, pierwsze użycie natychmiast się kończy."
   },
   "6446a840-83f2-4e50-a3e7-145fff143525": {
     "src": "b5397c4994e1",
@@ -4767,6 +5143,10 @@
     "src": "e774eed9af25",
     "pl": "Żywioł: uniwersalny\nRodzaj: użytkowy\nPrzepalenie: 1\nOdzyskujesz {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń atrybutu{/g} jednego z {g|Encyclopedia:Ability_Scores}atrybutów{/g} fizycznych ({g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} lub {g|Encyclopedia:Constitution}Kondycji{/g}).\nUsuwa to także {g|ConditionFatigued}zmęczenie{/g}."
   },
+  "65913545-d7a0-411d-9baf-6d8df0625c65": {
+    "src": "7e8b67416c47",
+    "pl": "Podmuch ognia: kinetyczne ostrze"
+  },
   "6595a6dc-0f2b-40af-a3ea-cc08296f1987": {
     "src": "6ad56f926465",
     "pl": "Od 9. poziomu bard może swoim występem natchnąć wielkością wszystkich sojuszników w promieniu 30 stóp, co zwiększa ich zdolności bojowe. Natchnione stworzenie zyskuje 2 dodatkowe {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g} (k10), odpowiednią liczbę {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} (do tych kości dodaje się modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} celu, jeśli go ma), {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} i premię +1 z kompetencji do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}."
@@ -4798,6 +5178,14 @@
   "66442cc1-9343-431c-924b-946a87f67f98": {
     "src": "4ea4c0baf704",
     "pl": "Niestabilny generator"
+  },
+  "6650c960-b6ec-46b7-8b4f-95a77c1d19fb": {
+    "src": "6e1230129c0c",
+    "pl": "Magus może dodać właściwość {g|EnhancementBrilliantEnergy}świetlista energia{/g} do broni wzmocnionej z puli magii, ale zużywa to 4 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nBroń ze świetlistej energii ignoruje nieożywioną materię. Nie działają przeciwko niej premie do {g|Encyclopedia:Armor_Class}KP{/g} z pancerza i tarczy (także premie z usprawnienia pancerza), bo broń przenika przez pancerz. (Premie ze {g|Encyclopedia:Dexterity}Zręczności{/g}, z odbicia, z uniku, z naturalnego pancerza i inne nadal działają). Broń ze świetlistej energii nie może ranić nieumarłych, konstruktów ani przedmiotów."
+  },
+  "666e276b-c3b0-421d-84ae-44f2629bd638": {
+    "src": "2f48df8097a5",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
   "66716dea-1bb6-4efd-8776-b2a89dd500bc": {
     "src": "9264a9539621",
@@ -4838,6 +5226,10 @@
   "67140daa-571b-4e72-be9e-a63303179c52": {
     "src": "ec547d8c3722",
     "pl": "Postać srebrnego smoka"
+  },
+  "67305378-4cdd-458f-957d-6925a8b3ca32": {
+    "src": "06a316d7ed42",
+    "pl": "Magus może wydać 1 dodatkowy punkt, aby dodać właściwość {g|EnhancementBane}zguba{/g} do broni wzmocnionej z puli magii. Dla tej broni wszyscy wrogowie liczą się jako wyznaczeni.\nBroń ze zgubą świetnie sprawdza się przeciwko określonym wrogom. Przeciwko wyznaczonemu wrogowi {g|Encyclopedia:Bonus}premia{/g} broni z usprawnienia jest o +2 wyższa niż zwykle. Zadaje też takim wrogom dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
   },
   "6731d565-8829-4c4a-a9a8-4e5bf8aa2ab3": {
     "src": "bb871b6a9fae",
@@ -4894,6 +5286,10 @@
   "680d0785-2eb6-417f-a48b-59b165ed805e": {
     "src": "bf9ec228c4a9",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię alchemiczną +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "680e86bb-724d-43a5-8087-ec7f4024f038": {
+    "src": "9ec101b35dcf",
+    "pl": "Ilekroć magus wzmacnia broń z puli magii, do dostępnych opcji dochodzą specjalne zdolności {g|EnhancementBrilliantEnergy}świetlista energia{/g} i {g|EnhancementGhostTouch}widmowy dotyk{/g}."
   },
   "6823348c-679d-4ba0-8e21-1b4ac759b838": {
     "src": "329466d2646c",
@@ -5011,6 +5407,10 @@
     "src": "74f0a6dd2d04",
     "pl": "Wojownik korzysta z {g|Encyclopedia:Feat}atutu{/g} Finezja w broni z każdą bronią do walki wręcz z powiązanej grupy. Aby wybrać tę opcję, musi najpierw mieć atut Finezja w broni."
   },
+  "69bbf4c4-db48-4a24-baff-47d09945a627": {
+    "src": "e335bca612fe",
+    "pl": "Podmuch błękitnego płomienia: kinetyczne ostrze"
+  },
   "69e14770-550e-4801-93a4-d94e09ab1c13": {
     "src": "21d38f333193",
     "pl": "Żywioł: ogień\nRodzaj: infuzja formy\nPoziom: 3\nPrzepalenie: 2\nWymagania: zwiększony zasięg\nPowiązane podmuchy: błękitny płomień, ogień, magma, para\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: Refleks zmniejsza o połowę\nTwój kinetyczny podmuch wybucha z ziemi w postaci słupa w dowolnym miejscu w odległości do 50 stóp od ciebie. Słup działa na wszystkie stworzenia w walcu o promieniu 10 stóp. Podmuch energetyczny z tą infuzją zadaje każdemu celowi zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, a podmuch fizyczny połowę zwykłych obrażeń.\n{g|Encyclopedia:DC}ST{/g} rzutu obronnego zależy od {g|Encyclopedia:Dexterity}Zręczności{/g}."
@@ -5091,6 +5491,10 @@
     "src": "09aef5e771f5",
     "pl": "Kosa zła"
   },
+  "6b70227d-5281-4e9f-88d2-7f86ecb0d529": {
+    "src": "11c470364619",
+    "pl": "Infuzja skręcająca wnętrzności"
+  },
   "6b9a414f-168e-4497-857e-b457f75dee61": {
     "src": "85e92e93ca4d",
     "pl": "Od 16. poziomu inkwizytor, który używa zdolności Osąd, wybiera trzy różne osądy zamiast dwóch. Zużywa to tylko jedno użycie tej zdolności. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} może zmienić jeden z tych osądów na inny."
@@ -5099,9 +5503,17 @@
     "src": "ac0cb0edb388",
     "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy podczas szału do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} rośnie do +4. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 4 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
+  "6ba9670e-fa06-468b-8d4c-70fbd0c3eb48": {
+    "src": "064daceaee2d",
+    "pl": "Magus może dodać właściwość {g|EnhancementFlamingBurst}ognisty wybuch{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni."
+  },
   "6bc6fb38-b654-4e2c-bb4c-1b1262a844e0": {
     "src": "24e04b30de91",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "6bc86240-d9c1-4adf-aed9-00571f578230": {
+    "src": "653a774f48ec",
+    "pl": "Odwołanie infuzji"
   },
   "6bcd4164-afce-4b20-b61c-3f9a02ad1c69": {
     "src": "5f692d4f7fe0",
@@ -5130,6 +5542,10 @@
   "6c2ee053-524d-4bde-8385-b090fb74f375": {
     "src": "ee782dfc8554",
     "pl": "Na 7. poziomie kinetyk uczy się używać innego żywiołu lub lepiej poznaje własny. Może wybrać dowolny żywioł, także swój główny. Zyskuje jeden dziki talent prostego podmuchu tego żywiołu, którego jeszcze nie ma (jeśli taki istnieje). Zyskuje też wszystkie dzikie talenty podmuchów złożonych, których wymagania spełnia. Nie zyskuje obronnego dzikiego talentu dodatkowego żywiołu, chyba że wybierze go później dzięki użytkowemu dzikiemu talentowi Rozszerzona obrona.\nNa 15. poziomie kinetyk może wybrać nowy żywioł lub jeszcze lepiej poznać pierwotny. Nie może wybrać tego samego żywiołu co na 7. poziomie. Nowy dodatkowy żywioł zapewnia wszystkie opisane wyżej korzyści."
+  },
+  "6c2f4566-d032-4d65-a955-79e3425ea8cd": {
+    "src": "37aa51e27ff5",
+    "pl": "Magiczna celność"
   },
   "6c3db2b1-58ab-46e9-9bf8-e03f6ab95ecb": {
     "src": "1bb07c3800c7",
@@ -5195,6 +5611,10 @@
     "src": "81349161e54d",
     "pl": "Pożeranie czarów"
   },
+  "6d7cac93-439a-446d-8ba8-21e437e08e50": {
+    "src": "df8bfb3c6193",
+    "pl": "Magiczna broń (+5)"
+  },
   "6d915ef1-326a-41d4-a30b-65be66f2c6d1": {
     "src": "6c1fe6dc3f15",
     "pl": "Na 5. poziomie nawrócony czart otrzymuje podczas krwawego szału {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko {g|Encyclopedia:Alignment}złym{/g} stworzeniom. Premia rośnie o 1 co 5 poziomów."
@@ -5202,6 +5622,10 @@
   "6d923e33-1de8-4016-8f01-fc64eb06067b": {
     "src": "0fd172f38d2f",
     "pl": "Przerażające spojrzenie"
+  },
+  "6d9f2e36-7a49-4705-9f60-d06e4a831e93": {
+    "src": "fcfab4e1ea5e",
+    "pl": "Kontruderzenie"
   },
   "6db4d2cb-6a8c-4c61-9efa-9054f6e72b8c": {
     "src": "bd80f4d777fb",
@@ -5271,9 +5695,17 @@
     "src": "066635bba903",
     "pl": "Żywioł: powietrze\nRodzaj: użytkowy\nPoziom: 1\nPrzepalenie: 0\nMożesz stworzyć lekki wietrzyk, który wieje na stworzenie z wybranego kierunku i podąża za nim wszędzie. Wietrzyk zapewnia celowi {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko upałom, silnemu żarowi, zionięciom oraz oparom i gazom (na przykład od czarów {g|SpellsCloudkill}zabójcza chmura{/g} i {g|SpellsStinkingCloud}cuchnąca chmura{/g} oraz trucizn wziewnych). Ten dziki talent nie działa bez powietrza ani pod wodą. Możesz mieć naraz tylko jeden taki wietrzyk."
   },
+  "6f3b125a-b4d2-46f1-8803-52d1681e2f51": {
+    "src": "3722391b5e29",
+    "pl": "Magus ma pulę magicznej energii, dzięki której może wzmacniać broń, odzyskiwać zużyte {g|Encyclopedia:Spell}czary{/g} i używać innych {g|Encyclopedia:Special_Abilities}zdolności specjalnych{/g}."
+  },
   "6f472f8a-de70-46bd-9f36-a4bd81e56f0a": {
     "src": "c99bd10abd09",
     "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno, {g|ConditionParalyzed}paraliż{/g} i sen. {g|Encyclopedia:Damage_Reduction}RO{/g} z twojej zdolności Redukcja obrażeń rośnie do 8. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} nieumarłych. Zdolność działa stale, nawet poza krwawym szałem."
+  },
+  "6f60e1fb-a91a-4013-b097-b394b1f60d16": {
+    "src": "9a20178ffd56",
+    "pl": "Magiczna broń: porażający wybuch"
   },
   "6f953fd3-44b0-4c47-aaa3-e378ca018d8a": {
     "src": "0557393fad35",
@@ -5363,6 +5795,10 @@
     "src": "c9ca41c685f0",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu.\nPokrzepiające kadzidło można wybrać do 3 razy. Efekty się kumulują."
   },
+  "71892918-0b81-4312-b093-3ae23fda63da": {
+    "src": "4e33694c886e",
+    "pl": "Żywioł: krew\nRodzaj: infuzja substancji\nPoziom: 5\nPrzepalenie: 3\nPowiązane podmuchy: woda, krew\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nJeśli jego podmuch trafi (lub wrogowi nie powiedzie się rzut obronny przeciwko podmuchowi bez {g|Encyclopedia:Attack}rzutu na atak{/g}), kinetyk krwi może użyć użytkowego dzikiego talentu Kinetyczny uzdrowiciel bez kosztu przepalenia."
+  },
   "718a91c8-3da1-48af-8989-a8f3e22bdf26": {
     "src": "b1336dbab5d7",
     "pl": "Zioniesz podmuchem energii. Stworzenia na obszarze otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} za każdy poziom barbarzyńcy. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę. Efekt {g|Encyclopedia:Spell}czaru{/g} i rodzaj energii zależą od rodzaju smoka."
@@ -5386,6 +5822,14 @@
   "725933b6-b9ca-4ebb-82e6-a562b53ccc3f": {
     "src": "149338a09ee9",
     "pl": "Pożarte ciało: przybysz (chaotyczny)"
+  },
+  "7273d622-fc71-4eef-bd24-062c805bcbd2": {
+    "src": "bb9cec64ddf9",
+    "pl": "Ilekroć kinetyczny rycerz musi wykonać {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość lub Wolę{/g}, może w ramach natychmiastowej {g|Encyclopedia:CA_Types}akcji{/g} zużyć jedno użycie determinacji, aby wykonać dwa {g|Encyclopedia:Dice}rzuty{/g} i przyjąć lepszy wynik. O użyciu tej zdolności musi zdecydować przed wykonaniem rzutu obronnego."
+  },
+  "72a7921e-5d8d-4040-afd0-120b1343fa16": {
+    "src": "4a081d722514",
+    "pl": "Przepalenie umysłu"
   },
   "72c386ab-aca0-4e29-a665-2da77e3c032e": {
     "src": "59ec892ee025",
@@ -5419,6 +5863,10 @@
     "src": "d763b5f1fe5a",
     "pl": "Moc szału (instynktowny wojownik)"
   },
+  "738b2778-fffb-4323-8405-d844b40862c3": {
+    "src": "d940964e34aa",
+    "pl": "Infuzja wampiryczna"
+  },
   "73d33ba4-2a55-4b36-bedd-34976cb6905c": {
     "src": "07ba382e89df",
     "pl": "Masz teraz postać olbrzymiego żywiołaka ognia. Masz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na zimno. Masz też dwa ataki uderzeniem ({g|Encyclopedia:Dice}2k6{/g}) i zdolność Podpalenie. Nie działają na ciebie {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani ataki z zaskoczenia. Masz też {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp."
@@ -5438,6 +5886,10 @@
   "7408ab38-7915-4aa8-9c9a-be1aef1fa7de": {
     "src": "1eb4a2749866",
     "pl": "Twój dotyk odpędza ból i {g|Encyclopedia:Injury_Death}śmierć{/g}, a twoja magia {g|Encyclopedia:Healing}lecząca{/g} jest wyjątkowo silna i życiodajna.\nSkarcenie śmierci: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć żywego stworzenia i wyleczyć mu {g|Encyclopedia:Dice}1k4{/g} punktów obrażeń plus 1 za każde dwa poziomy w klasie zapewniającej tę domenę. Zdolności możesz użyć tylko na stworzeniu, które ma mniej niż 0 {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nBłogosławieństwo uzdrowiciela: Na 6. poziomie wszystkie twoje {g|Encyclopedia:Spell}czary{/g} leczące działają jak wzmocnione, przez co liczba leczonych obrażeń rośnie o połowę (+50%). Nie dotyczy to {g|Encyclopedia:Damage}obrażeń{/g}, które czar leczący zadaje nieumarłym. Efekt nie kumuluje się z metamagicznym {g|Encyclopedia:Feat}atutem{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}.\nCzary domeny: {g|SpellsRemoveSickness}usunięcie zamroczenia{/g}, {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g}, {g|SpellsCureSeriousWounds}leczenie poważnych ran{/g}, {g|SpellsNeutralizePoison}neutralizacja trucizny{/g}, {g|SpellsBreathOfLife}tchnienie życia{/g}, {g|SpellsHeal}uzdrowienie{/g}, {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}, {g|SpellsProtectionFromSpells}ochrona przed czarami{/g}, {g|SpellsMassHeal}uzdrowienie — zbiorowo{/g}."
+  },
+  "74190153-757a-47f7-909a-1f79307721df": {
+    "src": "d79c5c6e036e",
+    "pl": "Cios z czarem"
   },
   "7421e906-6850-460d-8ebf-80431906ffe2": {
     "src": "e805a68f4b4c",
@@ -5463,6 +5915,14 @@
     "src": "d93be6d8ce5b",
     "pl": "Improwizowany atak z zaskoczenia"
   },
+  "744d8a26-85b8-4c2b-91fd-554359673294": {
+    "src": "1c52e6fb3581",
+    "pl": "Dodatkowy atut kinetyka: ogień"
+  },
+  "746051f9-549d-43fb-90ff-381fe0ef9e76": {
+    "src": "df83fafa7e65",
+    "pl": "Czar druida"
+  },
   "746d5cc7-c389-4fbb-ba2d-eb73b9a7e336": {
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
@@ -5470,6 +5930,10 @@
   "746edc18-4f5a-4448-8e3a-fc6e6b53a270": {
     "src": "f8a1b1cefe5d",
     "pl": "Na 4. poziomie twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} liczą się tak, jakby miały zdolność specjalną broni Dotyk ducha."
+  },
+  "747f675a-2768-4051-ad1b-2098f827deac": {
+    "src": "925dc4d59371",
+    "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Można go wybrać z następującej listy: Szarża byka, Większa szarża byka, Ulepszona walka na ślepo, Walka na ślepo, Większa walka na ślepo."
   },
   "74a53899-2649-4739-b8da-094b58a41380": {
     "src": "4815c93adbe6",
@@ -5483,6 +5947,10 @@
     "src": "ff41ae38aa7c",
     "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) przekazuje energię pozytywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym lub {g|Encyclopedia:Healing}leczyć{/g} żywe stworzenia.\nPrzekazanie energii wywołuje falę, która leczy wszystkie żywe stworzenia lub rani wszystkich nieumarłych w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nDobry kapłan (lub neutralny kapłan dobrego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary leczące, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego lub niższego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
   },
+  "74df19f1-99bd-4538-bec8-e2e544284111": {
+    "src": "16a978ef52e2",
+    "pl": "Magus może dodać właściwość {g|EnhancementShockingBurst}porażający wybuch{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni."
+  },
   "74e086ad-57be-4e5f-8273-a5a41416a0f0": {
     "src": "f83bdd4ad7d9",
     "pl": "Ciało żywiołu: woda"
@@ -5494,6 +5962,10 @@
   "7528748f-a915-4084-8b90-97dc78d9b135": {
     "src": "05f51c86f704",
     "pl": "Dotykiem lub uśmiechem potrafisz zmylić i oszołomić wrogów, a twoje piękno i wdzięk są boskie.\nOszałamiający dotyk: Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz {g|ConditionDaze}oszołomić{/g} żywe stworzenie na 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Zdolność nie działa na stworzenia, które mają więcej {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g}, niż wynosi twój poziom w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nCzarujący uśmiech: Na 8. poziomie możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} rzucić zauroczenie osoby. {g|Encyclopedia:DC}ST{/g} to 10 + 1/2 twojego poziomu w klasie zapewniającej tę domenę + twój modyfikator Roztropności. Efekt zauroczenia osoby trwa 1 rundę. Zdolności możesz użyć dziennie tyle razy, ile wynosi twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsHypnotism}hipnotyzm{/g}, {g|SpellsHideousLaughter}upiorny śmiech{/g}, {g|SpellsDeepSlumber}głęboki sen{/g}, {g|SpellsRainbowPattern}tęczowy wzór{/g}, {g|SpellsDominatePerson}dominacja nad osobą{/g}, {g|SpellsMassEaglesSplendor}orla wspaniałość — zbiorowo{/g}, {g|SpellsInsanity}obłęd{/g}, {g|SpellsEuphoricTranquility}euforyczny spokój{/g}, {g|SpellsDominateMonster}dominacja nad potworem{/g}."
+  },
+  "75362534-ca03-43a1-86db-2ac4e349a102": {
+    "src": "4cb1cd45fbb8",
+    "pl": "Ostra"
   },
   "75410d1a-b895-427c-955b-b231c21e56f3": {
     "src": "a2260506cdf3",
@@ -5511,6 +5983,10 @@
     "src": "7eef05f2db7f",
     "pl": "Władza nad śmiercią"
   },
+  "75805e5c-d67d-4dd6-b83e-5cefb14ef78d": {
+    "src": "9f2685efd851",
+    "pl": "Magia w ciężkim pancerzu"
+  },
   "75816ba5-1135-46e6-82e5-d30161c2a55c": {
     "src": "ef0315b8ee71",
     "pl": "Zwierzęce skupienie: małpa"
@@ -5522,6 +5998,10 @@
   "75b1b4fc-b7f6-418e-8ca3-829cf1529a1d": {
     "src": "7cce466eac51",
     "pl": "Krytyczny czar"
+  },
+  "75f43f22-a9fe-4b3d-9823-a129345d4091": {
+    "src": "3127a3425530",
+    "pl": "Magus potrafi posługiwać się wszystkimi prostymi broniami i {g|Encyclopedia:Weapon_Proficiency}broniami bojowymi{/g}. Potrafi też nosić lekkie pancerze. Może rzucać {g|Encyclopedia:Spell}czary{/g} magusa w lekkim pancerzu bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czarów wtajemniczeń{/g}. Jak każdy, kto rzuca czary wtajemniczeń, nosząc średni lub ciężki pancerz albo używając tarczy, ponosi ryzyko niepowodzenia czarów. Wieloklasowy magus nadal ponosi zwykłe ryzyko niepowodzenia przy czarach wtajemniczeń z innych klas."
   },
   "760fb9e5-1f2d-4c95-a019-7e695fd24e9a": {
     "src": "2c97c9d6b42f",
@@ -5603,6 +6083,10 @@
     "src": "4bff6c4bd243",
     "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} to stworzenie może pożreć zwłoki, aby wpaść w szał i otrzymać {g|Encyclopedia:Damage_Reduction}RO{/g} 5/{g|Encyclopedia:Alignment}dobro{/g}."
   },
+  "77be0efb-90de-46f1-abd8-6aca8da83480": {
+    "src": "c95a8bc0eab1",
+    "pl": "Przyspieszony szturm"
+  },
   "77c8aaa1-7290-43ef-a253-4d6c95598f60": {
     "src": "d301c609a7c2",
     "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
@@ -5630,6 +6114,10 @@
   "785d4932-69af-4cc9-8b2c-0aec69387f68": {
     "src": "09fd7ea645cb",
     "pl": "Zachowaj moc rodowodu"
+  },
+  "7882810b-efac-4444-b521-1ee4a770b66b": {
+    "src": "fe6f4137f54d",
+    "pl": "Aerokinetyk dodaje do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g}."
   },
   "788acf7f-e6e9-4f34-bef6-7cece68e7f63": {
     "src": "da9628ab9200",
@@ -5663,6 +6151,14 @@
     "src": "82647fc2a168",
     "pl": "Biegłości inkwizytora"
   },
+  "7949d0c8-e5af-4c65-9c43-0a0aee2c1dde": {
+    "src": "95266b6960e9",
+    "pl": "Magus może dodać właściwość {g|EnhancementShocking}porażająca{/g} do broni wzmocnionej z puli magii, ale zużywa to 1 punkt {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nPorażającą broń spowija trzaskająca elektryczność, która po udanym trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Elektryczność nie rani władającego."
+  },
+  "795e885d-114c-4320-9549-2eaecb6f0ab3": {
+    "src": "9ec101b35dcf",
+    "pl": "Ilekroć magus wzmacnia broń z puli magii, do dostępnych opcji dochodzą specjalne zdolności {g|EnhancementBrilliantEnergy}świetlista energia{/g} i {g|EnhancementGhostTouch}widmowy dotyk{/g}."
+  },
   "796a07f5-f645-4ab1-a08e-a124c3e39ba1": {
     "src": "f5a21ace4105",
     "pl": "Zakon Boskiego Szponu"
@@ -5671,13 +6167,25 @@
     "src": "e44691b1b08b",
     "pl": "Niektórzy inkwizytorzy tworzą silną więź ze zwierzęcym towarzyszem. Jako budzący podziw duet polują na wszystko, co zagraża wierze, i wymierzają karę. Gdy działają jak jedno, niewielu śmie stanąć im na drodze."
   },
+  "79ac6538-4fdb-4166-82ea-a675e05c2526": {
+    "src": "1c9b3c8fbb1c",
+    "pl": "Kinetyk poświęca {g|Encyclopedia:Full_Round_Action}akcję całorundową{/g} i {g|Encyclopedia:Move_Action}akcję ruchu{/g}, aby zebrać energię lub materię żywiołu i zmniejszyć łączny koszt przepalenia wybranego podmuchu o 3. Potem używa wybranego podmuchu. Jeśli koszt przepalenia spadnie do 0 przed upływem całego czasu, kinetyk przestaje zbierać moc i od razu używa podmuchu. Aby użyć tej zdolności, kinetyk musi mieć obie ręce wolne. Zdolność nigdy nie zmniejsza kosztu przepalenia podmuchu poniżej 0 punktów."
+  },
   "79d4c03f-99f2-4411-b7bb-09cfdeaf6a3c": {
     "src": "20d67caccfed",
     "pl": "Na 4. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 5 na energię wybranego żywiołu. Na 9. poziomie rośnie ona do 10, a na 15. do 20."
   },
+  "7a010b1d-fa71-41a3-9cd8-ebf47bddf1cd": {
+    "src": "b3074ed232b8",
+    "pl": "Żywioły: krew\nRodzaj: podmuch złożony\nPoziom: —\nPrzepalenie: 2\nRodzaj podmuchu: Fizyczne\nObrażenia: {g|Encyclopedia:Damage_Type}obuchowe{/g}"
+  },
   "7a0e058a-3b04-4a40-928f-1efd8048bfe9": {
     "src": "0a6f3b220e44",
     "pl": "Twój dotyk leczy rany, a obecność buduje jedność i wzmacnia więzi.\nKojący dotyk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć stworzenia, aby wyleczyć mu {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy poziom w klasie zapewniającej tę domenę. Dotyk usuwa też stany {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionSickened}zamroczenie{/g} (ale nie działa na poważniejsze stany). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nStrzeżone ognisko: Na 8. poziomie możesz stworzyć osłonę, która chroni wskazany obszar. Stworzenie osłony to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}. Wszystkie przyjazne stworzenia na chronionym obszarze otrzymują {g|Encyclopedia:Bonus}premię{/g} z odporności równą twojemu modyfikatorowi Roztropności do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i taką samą premię z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g}. Osłona trwa 1 godzinę za każdy poziom w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsBless}błogosławieństwo{/g}, {g|SpellsCommunalProtectionFromAlignment}ochrona przed charakterem — wspólnie{/g}, {g|SpellsPrayer}modlitwa{/g}, {g|SpellsCommunalProtectionFromEnergy}ochrona przed energią — wspólnie{/g}, {g|SpellsBurstOfGlory}rozbłysk chwały{/g}, {g|SpellsCommunalStoneskin}kamienna skóra — wspólnie{/g}, {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}, {g|SpellsLegendaryProportions}legendarne rozmiary{/g}, {g|SpellsMassHeal}uzdrowienie — zbiorowo{/g}."
+  },
+  "7a216726-24bc-4e30-af68-0f9cbf380ba7": {
+    "src": "97c64c38de9c",
+    "pl": "Podmuch zamieci: kinetyczne ostrze"
   },
   "7a43899e-9e88-46db-8a59-5fb5f4d7a3d6": {
     "src": "cff54406ccc3",
@@ -5799,6 +6307,10 @@
     "src": "313f2c0d4c87",
     "pl": "Strażnik sabatu"
   },
+  "7c9ddd1c-c49d-4e89-ad9e-1de4e4a1e07c": {
+    "src": "d7aa18838578",
+    "pl": "Magus może dodać właściwość {g|EnhancementIcyBurst}lodowy wybuch{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni."
+  },
   "7ca405ce-633b-4974-93ae-c668fbca63e2": {
     "src": "33e8a122cb26",
     "pl": "Niezwykła wytrwałość"
@@ -5822,6 +6334,10 @@
   "7d0d8f8a-8107-4989-acb1-0a12ba319c72": {
     "src": "15c8e2009b19",
     "pl": "Przywołanie potwora"
+  },
+  "7d100be5-9e1a-41c1-b76e-04299b06ce4f": {
+    "src": "6a273f662126",
+    "pl": "Jako sekret mistrz wiedzy może zyskać {g|Encyclopedia:Bonus}premię{/g} +2 do jednego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
   },
   "7d1f13ba-afed-4e68-8d74-d747e7c2a809": {
     "src": "f14bedd8aa82",
@@ -5866,6 +6382,10 @@
   "7d87096b-7c3b-4c69-af20-2f81772e6751": {
     "src": "c5b908c8af17",
     "pl": "Na 10. poziomie Inspirowanie zaciekłości zapewnia wszystkim objętym nim sojusznikom efekt czaru {g|SpellsMagicFang}magiczny kieł{/g}. Ponadto wszystkie {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} liczą się jako wykonane srebrem i zimnym żelazem."
+  },
+  "7d9128b2-cd00-44be-a8d4-9d15d87da610": {
+    "src": "aedb21f735d3",
+    "pl": "Sekret łotrzyka"
   },
   "7d94d6c5-90f0-49d4-b1e9-29cac08e4fec": {
     "src": "ca078c04d2d1",
@@ -5926,6 +6446,10 @@
   "7e5189d2-c0bd-4e5c-9cf1-272fa9016c08": {
     "src": "3f4a93fa1c1f",
     "pl": "Postać czerwonego smoka"
+  },
+  "7e892945-2ee1-46f3-b8c5-5ff589c6cf7d": {
+    "src": "a7046772d695",
+    "pl": "Zbieranie mocy: średnie"
   },
   "7e911471-ddb8-47c7-9266-5277a2beb7c7": {
     "src": "e9ff9dcb6519",
@@ -6011,6 +6535,10 @@
     "src": "a0861ec77dec",
     "pl": "Pancerny olbrzym otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i {g|Encyclopedia:CMD}OMB{/g} oraz do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} tratowania. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko atakom szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
   },
+  "7ff47cc1-fcd3-4388-970e-96696284f1a2": {
+    "src": "eb14aaa2700a",
+    "pl": "Sekret refleksu"
+  },
   "8027d563-d12e-41f7-8953-1a3345a088d2": {
     "src": "ada0eeb1e320",
     "pl": "Palący żar"
@@ -6046,6 +6574,10 @@
   "80e27b02-de37-4970-89a9-d7eaeda89059": {
     "src": "e709b06fe0f1",
     "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "80f4ad77-f08a-4ef8-b30c-e7ee248ba79d": {
+    "src": "33e9ff2cf3da",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}."
   },
   "81146a0d-ce09-411a-843f-707f731c46a6": {
     "src": "8b5f627c68c4",
@@ -6243,6 +6775,10 @@
     "src": "e36c423637cf",
     "pl": "Los sprzyja archeologowi. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} może wezwać jego przychylność, która zapewnia mu {g|Encyclopedia:Bonus}premię{/g} +1 ze szczęścia do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Zdolności może używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 4 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Każdy poziom powyżej 1. zapewnia 2 dodatkowe rundy dziennie. Podtrzymywanie premii to {g|Encyclopedia:Free_Action}akcja darmowa{/g}, ale premia natychmiast znika, jeśli archeolog zginie, zostanie {g|ConditionParalyzed}sparaliżowany{/g} lub {g|ConditionStunned}ogłuszony{/g}, straci {g|Encyclopedia:Injury_Death}przytomność{/g} albo z innego powodu nie może jej podtrzymać. Na potrzeby {g|Encyclopedia:Feat}atutów{/g}, zdolności i efektów, które wpływają na występ barda, Szczęście archeologa liczy się jako występ barda i tak samo nie można go podtrzymywać razem z innymi występami. Premia rośnie do +2 na 5. poziomie, +3 na 11. poziomie i +4 na 17. poziomie."
   },
+  "85ce616f-67cc-4969-bcab-b35770356caf": {
+    "src": "335a30cb4a03",
+    "pl": "Magiczna broń: szybka"
+  },
   "85e3201a-3c3b-403e-8391-5017dd354c19": {
     "src": "36d1fb5d416f",
     "pl": "Stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} wrodzoną +2 do {g|Encyclopedia:Strength}Siły{/g}. Premia rośnie do +4 na 8. poziomie i +6 na 15."
@@ -6363,6 +6899,10 @@
     "src": "9c2e99cac3bf",
     "pl": "Premia do atrybutu towarzysza: Kondycja"
   },
+  "884152a3-029d-4c41-b47f-ccb590f26cfb": {
+    "src": "c21788967512",
+    "pl": "Magia w średnim pancerzu"
+  },
   "8849f6cf-e786-471c-a115-20a2edd02589": {
     "src": "0f1c3f73bcdc",
     "pl": "Dziki wierzchowiec"
@@ -6387,9 +6927,21 @@
     "src": "6861ffacfa61",
     "pl": "Barbarzyńca odkrywa nową zdolność działającą podczas szału. Zyskuje jedną dodatkową moc szału. Musi spełniać wszystkie jej wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać wiele razy."
   },
+  "88afb0a2-0fd2-4b65-bde0-c461de5ecc51": {
+    "src": "fbf501d22195",
+    "pl": "Czar kapłana"
+  },
+  "88ba6ac8-9d6e-4556-b9af-fad24d9f6a18": {
+    "src": "a402c4f9c6c7",
+    "pl": "Przewidujący atak"
+  },
   "88d47d8d-cd03-49b2-b64e-8906afbadf65": {
     "src": "44a172d3ba72",
     "pl": "Od 13. poziomu specjalisty od tarczy wieżowej, który jej używa, nie można {g|Encyclopedia:Flanking}oskrzydlić{/g}."
+  },
+  "88edfa71-24ee-4c5c-ae7f-d0074649e073": {
+    "src": "9ea993030524",
+    "pl": "Magiczna broń: anarchiczna"
   },
   "88eefd7a-970d-4b39-9856-e43348a1d5a2": {
     "src": "27b4a4c4ea6a",
@@ -6430,6 +6982,10 @@
   "89857951-97e9-41ca-8b1e-10e38a3fc677": {
     "src": "4d901881c17e",
     "pl": "Niektórzy myśliwi specjalizują się w polowaniu na innych ludzi u boku wiernego przyjaciela."
+  },
+  "89adea2c-c9de-4561-bbb4-a4d5e4cd19ac": {
+    "src": "27f9bb33bcbb",
+    "pl": "Infuzja wampiryczna: kinetyczny uzdrowiciel"
   },
   "89b88f25-9e0f-47cd-8e3f-5d20cb80b5d7": {
     "src": "0987ad534a56",
@@ -6482,6 +7038,10 @@
   "8acd7c52-ce13-43c1-ad2e-220d8d39f2ac": {
     "src": "71ed6b96b482",
     "pl": "Zmysł taktyczny: czystość"
+  },
+  "8afedce9-40ab-440c-a5e5-7e9390a81d72": {
+    "src": "35456dccc593",
+    "pl": "Wzmocnienie magicznej broni"
   },
   "8aff4ad5-3c2a-4f2d-a021-f1afe60c7236": {
     "src": "1eafaa75d871",
@@ -6615,6 +7175,10 @@
     "src": "b827cef36557",
     "pl": "To specjalny rodzaj mikstury, która wzmacnia jedne zdolności alchemika kosztem osłabienia innych. Mutageny pozwalają mu wyspecjalizować się w określonym stylu walki, na przykład w ataku, obronie lub walce na dystans."
   },
+  "8d6376dd-8cba-43bf-b21a-0fe1f7db6933": {
+    "src": "30de20131273",
+    "pl": "Trwałe ostrze"
+  },
   "8d80118c-bcb9-46b6-bd15-c1699296e549": {
     "src": "10a597c219cd",
     "pl": "Barbarzyńca jest niewrażliwy na stany {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionFrightened}przerażenie{/g}. Aby wybrać tę moc szału, musi mieć co najmniej 12. poziom."
@@ -6626,6 +7190,10 @@
   "8d95b88c-d631-4674-8412-06a8f58561e0": {
     "src": "7a6b8699d601",
     "pl": "Linia ognia o długości 60 stóp"
+  },
+  "8d9b139b-2d8b-455c-9106-bafc97037fb7": {
+    "src": "30de20131273",
+    "pl": "Trwałe ostrze"
   },
   "8dbafd85-4b74-43a5-9ffb-aec6612fd632": {
     "src": "ecd145d98be0",
@@ -6659,6 +7227,10 @@
     "src": "7aa1ae423766",
     "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
   },
+  "8ea57fef-fdbd-4bd8-a29f-31e32cb6670e": {
+    "src": "cd9fad004a23",
+    "pl": "Gdy kinetyk krwi po raz pierwszy wybiera wodę dzięki właściwości Dodatkowy żywioł, nie zyskuje prostego podmuchu zimna ani złożonego podmuchu lodu. Zamiast nich zyskuje złożony podmuch krwi, który kosztuje 2 punkty przepalenia. Podmuch krwi to podmuch fizyczny, który zadaje {g|Encyclopedia:Damage_Type}obrażenia obuchowe{/g}. Jest powiązany z tymi samymi infuzjami co podmuch wody."
+  },
   "8eb2f37f-cc44-4e4f-9567-05d0e06cf2f7": {
     "src": "04aaeeda36fe",
     "pl": "Bard otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}."
@@ -6686,6 +7258,10 @@
   "8f1f78e3-9232-4ad8-a44e-54fdd5b64fe4": {
     "src": "492e4fd3d754",
     "pl": "Pobożna przebiegłość"
+  },
+  "8f2ca3d8-05ca-48d5-aefc-aaf500f81192": {
+    "src": "feb046740afe",
+    "pl": "Pula magii"
   },
   "8f463c65-ee64-429e-92f0-e3b1524f61c0": {
     "src": "5f6cf100e52f",
@@ -6827,6 +7403,10 @@
     "src": "d80870922b87",
     "pl": "Mistyczny potomek"
   },
+  "91950dc6-e7e9-4df2-9ffd-aa23716d9107": {
+    "src": "2049b6d678a0",
+    "pl": "Zmaksymalizowana magia"
+  },
   "919c2d14-4be3-49f9-b1fe-9114fba17822": {
     "src": "e8b5792aa1be",
     "pl": "Na 11. poziomie wszystkie {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} nawróconego czarta liczą się jako {g|Encyclopedia:Alignment}dobre{/g}."
@@ -6834,6 +7414,10 @@
   "919d83a1-5f79-4c6f-ac76-13c54fce9791": {
     "src": "2e8011761936",
     "pl": "Zasięg powietrza"
+  },
+  "91a4a397-b50e-496e-83af-46cedee864dd": {
+    "src": "6ad17686b27d",
+    "pl": "Od 10. poziomu przy spełnianiu wymagań {g|Encyclopedia:Feat}atutów{/g} 1/2 łącznego poziomu magusa liczy się jako poziom wojownika. Jeśli magus ma poziomy wojownika, sumują się one."
   },
   "91b1dd85-4a2e-4142-bd8a-22cfe994bc4f": {
     "src": "95957ff2ce03",
@@ -6874,6 +7458,10 @@
   "928bea64-fdf4-481a-9611-3bc16bfd048b": {
     "src": "4d8a5c98c06c",
     "pl": "Nie wszyscy kawalerzyści chcą jechać na czele szarży, prowadzić z pierwszego szeregu i stawać z wrogiem twarzą w twarz. Niektórzy wolą trzymać się z dala od zamętu, a ich sztandary jaśnieją nad polem bitwy i wiodą oddziały do zwycięstwa. Chorąży używa sztandaru swojego zakonu, pana lub rodu, aby podnosić sojuszników na duchu i zapowiadać wrogom zgubę."
+  },
+  "929114c1-8f2f-4845-bfc4-207f4bf99d15": {
+    "src": "6ba0fef5f5a9",
+    "pl": "Geokinetyk dodaje do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych {g|Encyclopedia:Athletics}Atletykę{/g} i {g|Encyclopedia:Knowledge_World}Wiedzę (o świecie){/g}."
   },
   "92a5c3dc-9402-4079-ad96-9780242c3f03": {
     "src": "931c231af900",
@@ -6923,6 +7511,10 @@
     "src": "c8cbe3babbcb",
     "pl": "Zmieniasz się w olbrzymiego żywiołaka wody. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +8 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na ogień. Zyskujesz też dwa ataki uderzeniem ({g|Encyclopedia:Dice}2k6{/g}) i zdolność Zamrożenie. W postaci żywiołaka nie działają na ciebie {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani ataki z zaskoczenia. Zyskujesz też {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp.\nZamrożenie: Po udanym trafieniu wręcz żywiołak wody oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 2k6 {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Objęte tą zdolnością stworzenia muszą też wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, bo inaczej zaczną zamarzać i otrzymywać 2k6 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez dodatkowe 1k4 rundy. Stworzenia, które trafią zamarzającą istotę {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, otrzymują obrażenia od zimna, jakby to ona je trafiła, i muszą wykonać udany rzut na Refleks, aby nie zacząć zamarzać."
   },
+  "93581e55-386b-4068-9619-abe9cadb3c8a": {
+    "src": "b252f68eb51a",
+    "pl": "Magiczny wierzchowiec"
+  },
   "93779847-78e9-46d1-8ba9-48a2a2588a4b": {
     "src": "a0277531aae0",
     "pl": "Powietrzne uchylanie się"
@@ -6938,6 +7530,10 @@
   "93c96232-23c0-4a1a-8169-37f5a655062b": {
     "src": "ac0a79dd72ca",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby zapewnić sobie {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Odporność ta jest równa 6 + poziom arkanisty."
+  },
+  "93f8dc3c-5e92-454c-9275-3cb010b86237": {
+    "src": "6875de6559ed",
+    "pl": "Magus może dodać właściwość {g|EnhancementGhostTouch}widmowy dotyk{/g} do broni wzmocnionej z puli magii, ale zużywa to 1 punkt {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nBroń widmowego dotyku zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g} {g|ConditionIncorporeal}bezcielesnym{/g} stworzeniom, bez względu na swoją premię. Zmniejszenie o 50% obrażeń, które bezcielesne stworzenia otrzymują z cielesnych źródeł, nie dotyczy {g|Encyclopedia:Attack}ataków{/g} bronią widmowego dotyku."
   },
   "942dd8f4-87d7-4c90-bc0e-f4412cb1c788": {
     "src": "58596fb663d0",
@@ -7027,6 +7623,10 @@
     "src": "8bd84a34b386",
     "pl": "Taktyka myśliwego"
   },
+  "96027aeb-0fb7-47b8-bdb3-c8a296ef717b": {
+    "src": "fe4dadf56548",
+    "pl": "Mistrzostwo różdżek"
+  },
   "960648cd-82f0-4b73-88c6-885b15bd9450": {
     "src": "54f2644df773",
     "pl": "Za sprawą niebiańskiego przodka lub boskiej interwencji krew aniołów napełnia twoje ciało świętą potęgą, która podczas krwawego szału zapewnia ci majestatyczne oblicze i anielskie moce.\nTwój rodowód daje ci różne odporności, a w krwawym szale zmienia twoją postać w coś anielskiego i strasznego zarazem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Unik, Ulepszona inicjatywa, Żelazna wola, Twardość, Skupienie na broni.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsBless}błogosławieństwo{/g} (7. poziom), {g|SpellsResistEnergy}odporność na energię{/g} (10. poziom), {g|SpellsHeroism}bohaterstwo{/g} (13. poziom), {g|SpellsCrusadersEdge}ostrze krzyżowca{/g} (16. poziom)."
@@ -7050,6 +7650,10 @@
   "963fc7a8-1304-4347-b6a4-fa1e6ac3e2e7": {
     "src": "e392c6ccdb7a",
     "pl": "Umysł ponad materią"
+  },
+  "964ed2de-7b6f-495b-9b19-084522e475ad": {
+    "src": "c60d0cfbadeb",
+    "pl": "Cios przez wymiary"
   },
   "96796304-347a-47f6-a659-dde60e178899": {
     "src": "aed6fc7b38a3",
@@ -7115,6 +7719,10 @@
     "src": "fe66cd999c32",
     "pl": "Na 6. poziomie przyzywacz gromów potrafi wzbudzić wściekły szał we wszystkich wrogach w promieniu 30 stóp. Efekt działa jak czar {g|SpellsRage}szał{/g} i trwa, dopóki cel słyszy występ przyzywacza. Działa także na niechętne stworzenia, jeśli nie powiedzie im się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu przyzywacza + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}).\nUdany rzut sprawia, że cel jest niewrażliwy na tę moc przez 24 godziny. Przyzywacz gromów nie może obrać za cel samego siebie.\nKażde objęte efektem stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do rzutów na Wolę i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}, a także nie może rzucać czarów."
   },
+  "97f5802b-1ebc-4ba3-a35a-ab330ad82668": {
+    "src": "feb3b708d4c8",
+    "pl": "Metakineza: wzmocnienie"
+  },
   "97fb82ba-3cec-411e-b6f3-201283969f00": {
     "src": "9ad71d443950",
     "pl": "Masz teraz postać dużego żywiołaka wody. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +6 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na ogień. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}1k8{/g} i zdolność zamrożenie. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp."
@@ -7154,6 +7762,10 @@
   "987f3e69-61c9-4870-bcd4-5ef23154d320": {
     "src": "9aea900ee677",
     "pl": "Podmuch powietrza"
+  },
+  "989b5179-ddb2-4f13-b98c-87c4b2902a4f": {
+    "src": "108eeef15457",
+    "pl": "Jako sekret mistrz wiedzy może zyskać dowolny {g|Encyclopedia:Feat}atut{/g} bojowy. Nie musi spełniać wymagań tego atutu."
   },
   "98a7699a-25f8-4a3c-8e9e-3dbe15b1f696": {
     "src": "c5b908c8af17",
@@ -7226,6 +7838,10 @@
   "9a417849-574c-4ade-80fe-df389e64c5ab": {
     "src": "56691ca448f2",
     "pl": "Osłona przed rozbłyskiem"
+  },
+  "9a5f7712-0fb8-40d1-9501-d7390766e7cb": {
+    "src": "8dbc47f33826",
+    "pl": "Energia żywiołu nie przekształca ciała psychokinetyka materią żywiołu, lecz wysyła przez jego mózg dziwne humory żywiołów i echa sfer. Zamiast {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Ability_Scores}atrybutów{/g} fizycznych z przypływu żywiołu psychokinetyk otrzymuje takie same premie alchemiczne do atrybutów umysłowych (na 6. poziomie +2 do dwóch atrybutów umysłowych, jeśli ma co najmniej 3 punkty przepalenia, na 11. poziomie +4 do jednego i +2 do dwóch pozostałych, jeśli ma co najmniej 5 punktów, a na 16. poziomie +6 do jednego, +4 do drugiego i +2 do ostatniego, jeśli ma co najmniej 7 punktów). Psychokinetyk nie zyskuje dzięki przepaleniu szansy na zanegowanie {g|Encyclopedia:Critical}trafień krytycznych{/g} i ataków z zaskoczenia. Poza tym jego przypływ żywiołu działa tak samo jak u zwykłego kinetyka."
   },
   "9a615b8c-122c-49af-82c6-0b27f281c05e": {
     "src": "60fe10cfc986",
@@ -7323,6 +7939,10 @@
     "src": "162a51cb4159",
     "pl": "Przemiana w wiedźmę"
   },
+  "9c291453-cd50-47b2-9a7e-ee0aaa7a54af": {
+    "src": "3fa92b49a756",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
   "9c3dee9d-5577-43fa-8e96-ef1657d0d338": {
     "src": "0be142668a3e",
     "pl": "Niewrażliwość na trucizny"
@@ -7346,6 +7966,10 @@
   "9cbceb5c-64b3-4fed-8049-f63243f1367b": {
     "src": "3eb12a18859c",
     "pl": "Obrońca prawdziwego świata otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią przeciwko istotom baśniowym.\nMoże przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary przywołania, których wcześniej nie przygotował, ale nie może przywołaniem sojusznika natury wezwać istot baśniowych. Może poświęcić przygotowany czar 7. lub niższego poziomu, aby rzucić dowolny czar przywołania sojusznika natury tego samego lub niższego poziomu. Może poświęcić przygotowany czar 8. poziomu, aby rzucić przywołanie pradawnego żywiołaka ziemi, lub czar 9. poziomu, aby rzucić przywołanie pradawnego czerwia."
+  },
+  "9ce4edeb-9719-4c4f-881c-0d1a64ea4fa6": {
+    "src": "4f056323b2c7",
+    "pl": "Przedłużona magia"
   },
   "9cf13d4e-0699-4bbb-b8c8-3a87cb71076c": {
     "src": "72b4f49f8ff4",
@@ -7391,6 +8015,14 @@
     "src": "d7baf613890b",
     "pl": "Na 6. poziomie bard może swoim występem zafascynować jedno lub więcej stworzeń w promieniu 30 stóp.\nKażde stworzenie w zasięgu wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu barda + jego modyfikator {g|Encyclopedia:Charisma}Cha{/g}), który neguje efekt. Jeśli się powiedzie, bard nie może próbować znowu zafascynować tego stworzenia przez 24 godziny. Jeśli się nie powiedzie, stworzenie stoi spokojnie i ogląda występ, dopóki bard go podtrzymuje. Wszelkie {g|Encyclopedia:Damage}obrażenia{/g} celu automatycznie przerywają efekt."
   },
+  "9dfc3178-c0e9-4c41-8600-d4141f11427c": {
+    "src": "5960f9495fa6",
+    "pl": "Dodatkowy atut kinetyka: ziemia"
+  },
+  "9e08a6bb-891f-4404-aa55-46911fa379da": {
+    "src": "4ae85abb5982",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
   "9e1e3cf0-63dd-4190-b761-00291e11dca6": {
     "src": "834ceefaa000",
     "pl": "Ta właściwość zapewnia następujące korzyści zależnie od rangi:\n1.: {g|Encyclopedia:Bonus}premia{/g} +5 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko {g|Encyclopedia:Alignment}praworządnym{/g} wrogom\n2.: premia +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i premia +5 do rzutów na obrażenia przeciwko praworządnym wrogom\n3.: efekt średniej fortyfikacji; premia +2 do rzutów na atak i premia +5 do rzutów na obrażenia przeciwko praworządnym wrogom\n4.: efekt średniej fortyfikacji; premia +2 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n5.: efekt średniej fortyfikacji; premia +4 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n6.: ulepszony efekt średniej fortyfikacji (60%); premia +4 do rzutów na atak i premia +10 do rzutów na obrażenia przeciwko praworządnym wrogom\n7.: ulepszony efekt średniej fortyfikacji (60%); premia +4 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n8.: ulepszony efekt średniej fortyfikacji (60%); premia +6 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n9.: efekt ciężkiej fortyfikacji; premia +6 do rzutów na atak i premia +15 do rzutów na obrażenia przeciwko praworządnym wrogom\n10.: efekt ciężkiej fortyfikacji; premia +6 do rzutów na atak i premia +20 do rzutów na obrażenia przeciwko praworządnym wrogom"
@@ -7398,6 +8030,10 @@
   "9e2e6f70-c5a1-432f-b7d9-033e2ea23bfb": {
     "src": "840b29931042",
     "pl": "Na 8. poziomie tancerz płomieni dodaje do znanych {g|Encyclopedia:Spell}czarów{/g} barda {g|SpellsBurningHands}płonące dłonie{/g}, {g|SpellsBurningArc}płonący łuk{/g} i {g|SpellsFireball}kulę ognia{/g} (odpowiednio jako czary 1., 2. i 3. poziomu)."
+  },
+  "9e3767dc-130a-441d-be7b-843da67466bd": {
+    "src": "0785be02f512",
+    "pl": "Ilekroć magus wzmacnia broń z puli magii, do dostępnych opcji dochodzą specjalne zdolności {g|EnhancementAnarchic}anarchiczna{/g}, {g|EnhancementAxiomatic}aksjomatyczna{/g}, {g|EnhancementHoly}święta{/g} i {g|EnhancementUnholy}bluźniercza{/g}. Magus może dodać tylko taką z tych zdolności, która odpowiada jego {g|Encyclopedia:Alignment}charakterowi{/g}."
   },
   "9e4b9014-572b-46a2-94bf-299a8b0aa187": {
     "src": "188e9ecc1af4",
@@ -7495,6 +8131,10 @@
     "src": "8069a3434142",
     "pl": "Trucizna magicznej bestii"
   },
+  "a0568011-15e0-4887-b469-0eb24107b823": {
+    "src": "3fced76f5295",
+    "pl": "Magiczna broń: aksjomatyczna"
+  },
   "a079aad7-a95e-417c-8376-9906cb282e53": {
     "src": "eaf27d047b97",
     "pl": "Masz teraz postać małego żywiołaka ognia. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na zimno. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp. Masz też jedno grzmotnięcie {g|Encyclopedia:Dice}1k4{/g} i zdolność podpalenie."
@@ -7534,6 +8174,10 @@
   "a13b5ca3-9d29-4823-b30a-7be32eef12c1": {
     "src": "3021d70ed42c",
     "pl": "Metamorf zyskuje zdolność przybierania innej postaci. Efekt trwa 1 godzinę na poziom alchemika lub do powrotu do dawnej postaci. Zmiana postaci (w dowolną stronę) to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Po każdej zmianie metamorf jest {g|ConditionFatigued}zmęczony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}.\nMetamorf może używać tej zdolności dwa razy dziennie na 4. poziomie i raz więcej co 2 następne poziomy alchemika, łącznie do dziesięciu razy na 20. poziomie.\nZdolność działa jak {g|SpellsBeastShapeI}kształt bestii I{/g} na 4. poziomie, {g|SpellsBeastShapeII}kształt bestii II{/g} na 9., {g|SpellsBeastShapeIII}kształt bestii III{/g} na 11., {g|SpellsBeastShapeIV}kształt bestii IV{/g} lub {g|SpellsDragonkindI}smocza postać I{/g} na 13. i {g|SpellsDragonkindII}smocza postać II{/g} na 15. poziomie.\nTa zdolność zastępuje alchemię (w tym bomby, ekstrakty i mutagen) oraz Rzucanie czymkolwiek."
+  },
+  "a16deb81-daa8-4cc3-8b9c-b557baf26418": {
+    "src": "5480c0e27580",
+    "pl": "Podstawowa hydrokineza"
   },
   "a1761779-188f-4311-b4fe-685cbe4b336f": {
     "src": "eb28eb05ad80",
@@ -7659,6 +8303,10 @@
     "src": "33d023443fe8",
     "pl": "Mutagen: siła"
   },
+  "a34f9483-4274-41d1-bc01-2ee990ae6766": {
+    "src": "51fc70047ca9",
+    "pl": "Arkany magusa"
+  },
   "a3527f01-b1e8-441c-b84d-26514783a5ac": {
     "src": "ae492b9bd5d3",
     "pl": "Na 12. poziomie potrafisz zakłócać rzucanie czarów w swoim otoczeniu. Każdy wróg w promieniu 10 stóp od ciebie, aby rzucić {g|Encyclopedia:Spell}czar{/g}, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} o {g|Encyclopedia:DC}ST{/g} 15 + podwojony poziom czaru. Zdolność działa stale, nawet poza krwawym szałem."
@@ -7706,6 +8354,10 @@
   "a3d6af7f-c77c-4bc2-b5a0-3886a29dd627": {
     "src": "92bbf70b645e",
     "pl": "Podmuch pary"
+  },
+  "a3df37b7-488c-46b0-a83f-9be7d14274de": {
+    "src": "95377f4cafaa",
+    "pl": "Podmuch krwi: kinetyczne ostrze"
   },
   "a3e24291-0468-4861-b680-31ad672bf323": {
     "src": "a00d8d122038",
@@ -7759,6 +8411,10 @@
     "src": "b101b05afebc",
     "pl": "Żywioł: woda\nRodzaj: użytkowy\nPoziom: 5\nPrzepalenie: 1\nWymagania: wodny całun\nTwój całun zakrzywia światło i tworzy migotliwy miraż. Dopóki działa Wodny całun, {g|Encyclopedia:Attack}ataki{/g} przeciwko tobie mają 20% szansy na chybienie dzięki {g|Encyclopedia:Concealment}ukryciu{/g}. Efekt trwa do chwili, gdy następnym razem usuniesz przepalenie."
   },
+  "a49e6054-d133-48bf-bdb7-8efdb18ee831": {
+    "src": "a5759ed1eb7b",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
   "a4bda0d4-9aa4-43a3-840f-67737c9feac8": {
     "src": "14378f91f3a6",
     "pl": "Żywioł: ziemia\nRodzaj: infuzja substancji\nPoziom: 3\nPrzepalenie: 2\nPowiązany podmuch: metal\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nPanujesz nad właściwościami metalu, dzięki czemu twój metalowy podmuch przełamuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} jak adamantyt, zimne żelazo i srebro. Metal stworzony tą infuzją szybko się rozsypuje i nie ma wartości pieniężnej."
@@ -7810,6 +8466,10 @@
   "a5efc88a-2f5e-419f-91fd-3b646f1b3615": {
     "src": "1ee3bedc9cf6",
     "pl": "Zwierzęca postać (smilodon)"
+  },
+  "a5f90983-5ebc-4872-945d-3729c95b28b8": {
+    "src": "978c0a616aaf",
+    "pl": "Żywioł: krew\nRodzaj: infuzja substancji\nPoziom: 2\nPrzepalenie: 2\nPowiązane podmuchy: woda, krew\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: Wytrwałość neguje\nPo nieudanym rzucie na Wytrwałość cel otrzymuje 1 punkt {g|Encyclopedia:Damage}obrażeń{/g} od krwawienia za każdą kość obrażeń podmuchu."
   },
   "a602218c-1bae-4e03-a54a-c8d335f5ef89": {
     "src": "0d431b1007cd",
@@ -7999,6 +8659,14 @@
     "src": "6745c99a2d1a",
     "pl": "Lecznicza infuzja"
   },
+  "ab163f42-4c17-4045-97d5-a8bd1eec1be2": {
+    "src": "be126535a68a",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "ab263f8f-d607-449a-b566-2b6ec940ba02": {
+    "src": "3ce22ba0d2b6",
+    "pl": "Stale otacza cię wirujący prąd powietrza, trzaskające łuki błyskawic lub jedno i drugie, co chroni cię przed {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}. Wszystkie ataki dystansowe zwykłą bronią mają 20% szansy na chybienie przeciwko tobie. Zdolność nie działa na {g|Encyclopedia:Attack}ataki{/g} promieniem. Szansa na chybienie rośnie o 5% za każde 5 twoich poziomów kinetyka powyżej 2. Przyjmując 1 punkt przepalenia, możesz zwiększyć szansę na chybienie o 5% do chwili, gdy następnym razem usuniesz przepalenie. Możesz przyjmować kolejne punkty przepalenia, aby dalej zwiększać szansę na chybienie, maksymalnie do 75%."
+  },
   "ab2c9d71-aba5-4af2-82dd-63db3192b37c": {
     "src": "eedce09d7b0d",
     "pl": "Domena pogody"
@@ -8030,6 +8698,10 @@
   "ac34238f-7ede-4bff-8ebe-cf9b08f5a268": {
     "src": "5b280e581d30",
     "pl": "Smoczy rodowód: srebrny"
+  },
+  "ac4ebe17-5dc6-469b-85ff-6f825dca49a2": {
+    "src": "af8554823d43",
+    "pl": "Zdolności magicznego jeźdźca, które wydają punkty z puli magii, działają też na jego wierzchowca."
   },
   "ac54b62c-1a4f-400a-a955-63b11d86836e": {
     "src": "825fed5f102d",
@@ -8175,13 +8847,21 @@
     "src": "0c6f8bd3e691",
     "pl": "Metamorf dodaje {g|Encyclopedia:Stealth}Skradanie się{/g} do swoich {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
+  "af295e07-f8f1-4886-acd6-655b570a378a": {
+    "src": "f7911d042f0e",
+    "pl": "Magus może dodać właściwość {g|EnhancementFrost}mroźna{/g} do broni wzmocnionej z puli magii, ale zużywa to 1 punkt {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nMroźną broń spowija straszliwe, lodowate zimno, które po udanym trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Zimno nie rani władającego."
+  },
+  "af30630c-8ec0-4fe6-8249-29118c89d274": {
+    "src": "8ff5e3b0c3a2",
+    "pl": "Oddane ostrze"
+  },
   "af53a946-f90d-4057-ac3f-6aaf44555f41": {
     "src": "f25959bb4809",
     "pl": "Postać miedzianego smoka"
   },
   "af630ad3-d2e6-4722-97bb-44e11f7f3f08": {
     "src": "7695e279f261",
-    "pl": "Niektórzy kinetycy nie chcą ponosić skutków przewodzenia mocy. Studiują najmroczniejsze, ezoteryczne energie sfer i zasilają swoją okultystyczną potęgę duszami. Duchowe tortury, które ci mroczni żywiołacy zadają duszom ofiar, to przerażająco samolubne czyny, godne daimonów."
+    "pl": "Niektórzy kinetycy nie chcą ponosić skutków przewodzenia mocy. Studiują najmroczniejsze, ezoteryczne energie sfer i zasilają swoją okultystyczną potęgę duszami. Duchowe tortury, które ci mroczni żywiołacy zadają duszom ofiar, to przerażająco samolubne czyny, godne daemonów."
   },
   "af64f6e2-7d05-4446-b82c-ea26db832a3a": {
     "src": "3850314230fd",
@@ -8222,6 +8902,10 @@
   "b020c1da-d99d-4727-8666-f60b9e2fe2ab": {
     "src": "5fb413118822",
     "pl": "Prawdziwy mutagen"
+  },
+  "b04e0a07-f4de-4409-822e-2680241fcde3": {
+    "src": "604416446a4c",
+    "pl": "Podmuch burzy piaskowej: kinetyczne ostrze"
   },
   "b04e6fb0-5f03-4bec-a88a-b9a46a04c8d1": {
     "src": "c4df18fe7c7c",
@@ -8311,6 +8995,10 @@
     "src": "3fe62bd00862",
     "pl": "Osąd: przebicie"
   },
+  "b1bb308b-bfe2-4c63-b3ce-74e67532c534": {
+    "src": "d8ce4de86452",
+    "pl": "Magus może dodać właściwość {g|EnhancementHoly}święta{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nŚwięta broń jest nasycona świętą mocą. Dzięki tej mocy broń jest {g|Encyclopedia:Alignment}dobra{/g} i przełamuje odpowiednią {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Wszystkim stworzeniom o złym charakterze zadaje dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
   "b20a286a-62c3-4061-bdb1-5808393551b0": {
     "src": "368d55f761bb",
     "pl": "Przeklęta bomba: klątwa wyniszczenia"
@@ -8322,6 +9010,10 @@
   "b26d7b7a-eff4-4c01-931f-8b3d46fb6d39": {
     "src": "fed8452f6638",
     "pl": "Masz teraz postać dużego żywiołaka ziemi. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na elektryczność. Masz niewrażliwość na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp."
+  },
+  "b27dcd9e-e3d3-41a9-a7d8-9bc94e4c803c": {
+    "src": "01bbf9cd4086",
+    "pl": "Dodatkowy atut kinetyka: woda"
   },
   "b29fd9e7-7f45-4aa8-82d3-b62fb86bd5c2": {
     "src": "b0b3c99c7f77",
@@ -8371,6 +9063,10 @@
     "src": "d191f252707f",
     "pl": "Podczas szału, gdy na barbarzyńcę działa {g|Encyclopedia:Spell}czar{/g} lub inny efekt {g|Encyclopedia:Healing}leczący{/g} utratę {g|Encyclopedia:HP}punktów wytrzymałości{/g}, leczy on 1 dodatkowy punkt obrażeń za każdy {g|Encyclopedia:Character_Level}poziom postaci{/g}. Nie dotyczy to {g|Encyclopedia:Fast_Healing}szybkiego leczenia{/g} ani {g|Encyclopedia:Regeneration}regeneracji{/g}."
   },
+  "b3e5e24f-08ab-44e9-80fe-a5d85fd53da3": {
+    "src": "b1cda262821a",
+    "pl": "Liczba {g|Encyclopedia:Combat_Round}rund{/g} równa {g|Encyclopedia:Bonus}premii{/g} magusa z {g|Encyclopedia:Intelligence}Inteligencji{/g}"
+  },
   "b3e7c2b0-c10b-4faf-8087-6778fcbd6890": {
     "src": "646895cd8d15",
     "pl": "Dla kinetyka krwi woda we krwi stworzenia nie różni się od każdej innej, a wiedzę tę wykorzystuje on do brutalnych celów."
@@ -8410,6 +9106,10 @@
   "b4d610d0-ceef-4f08-a2a7-21050149df03": {
     "src": "45d38ba00056",
     "pl": "Księżycowy ogień"
+  },
+  "b4e7bd38-5209-4a21-aa92-a0df641c79b7": {
+    "src": "05a7ff91798d",
+    "pl": "Hydrokinetyk dodaje do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g} i {g|Encyclopedia:Athletics}Atletykę{/g}."
   },
   "b4ea5e86-779a-4903-9132-b1223a0534ac": {
     "src": "5e7ed58956b6",
@@ -8583,6 +9283,10 @@
     "src": "488830597e6a",
     "pl": "Domena rzemiosła"
   },
+  "b829f178-b346-44b1-9766-9847a8c58799": {
+    "src": "de481e93d466",
+    "pl": "Magus może dodać właściwość {g|EnhancementAnarchic}anarchiczna{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nBroń anarchiczna jest nasycona mocą chaosu. Dzięki temu jest {g|Encyclopedia:Alignment}chaotyczna{/g} i przełamuje odpowiednią {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Wszystkim stworzeniom o praworządnym charakterze zadaje dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
   "b833deaf-671b-4556-8e93-4d93c9df977b": {
     "src": "a700f5eef243",
     "pl": "Żywioł: uniwersalny\nRodzaj: użytkowy\nPrzepalenie: —\nDo {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}, które twój główny żywioł dodał do listy umiejętności klasowych, otrzymujesz {g|Encyclopedia:Bonus}premię{/g} równą 1/2 twojego poziomu kinetyka."
@@ -8595,9 +9299,17 @@
     "src": "e548d3bec1d3",
     "pl": "Masz teraz postać małego żywiołaka powietrza. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20 i {g|Encyclopedia:Energy_Vulnerability}podatność{/g} na kwas. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 30 stóp. Zyskujesz też jedno grzmotnięcie {g|Encyclopedia:Dice}1k4{/g} i zdolność trąba powietrzna."
   },
+  "b86420bd-74f2-486c-9fb0-21d9750e53cc": {
+    "src": "95c27f3e02c5",
+    "pl": "Kinetyk poświęca {g|Encyclopedia:Full_Round_Action}akcję całorundową{/g}, aby zebrać energię lub materię żywiołu i zmniejszyć łączny koszt przepalenia wybranego podmuchu o 2. Potem używa wybranego podmuchu. Jeśli koszt przepalenia spadnie do 0 przed upływem całej {g|Encyclopedia:Combat_Round}rundy{/g}, kinetyk przestaje zbierać moc i od razu używa podmuchu. Aby użyć tej zdolności, kinetyk musi mieć obie ręce wolne. Zdolność nigdy nie zmniejsza kosztu przepalenia podmuchu poniżej 0 punktów."
+  },
   "b8821273-4890-4e29-be99-382f6cd8a146": {
     "src": "128596b907e2",
     "pl": "Drogi zwodziciela"
+  },
+  "b88edaf8-d764-4805-a918-6a3e1662e5f0": {
+    "src": "5013e0f3e521",
+    "pl": "Większy dostęp do czarów"
   },
   "b8aa4c55-f231-4a56-8e87-407c66cbbc08": {
     "src": "cdd4aec349f1",
@@ -8611,6 +9323,10 @@
     "src": "4646a409abe0",
     "pl": "Na 16. poziomie raz dziennie możesz stać się bezcielesną istotą. Magiczne źródła cielesne zadają ci tylko połowę {g|Encyclopedia:Damage}obrażeń{/g}, a niemagiczna broń i przedmioty nie zadają ich wcale."
   },
+  "b9183d35-2036-4dd8-b311-e85cf5e3d4ea": {
+    "src": "28f26aa7765b",
+    "pl": "Magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby do końca swojej tury otrzymać do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g} {g|Encyclopedia:Bonus}premię{/g} z intuicji równą swojej premii z {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
   "b92c5f0c-663d-4126-8cd0-d8a6ef7005fd": {
     "src": "917d13c818ad",
     "pl": "Wielki kognatogen: inteligencja i roztropność"
@@ -8618,6 +9334,10 @@
   "b93da52b-1ecd-49f7-b659-d8c8eab2eb9f": {
     "src": "99ca6c3f765b",
     "pl": "Kadzidlana mgła: większy zasięg"
+  },
+  "b9408995-6fd5-416d-ab3f-f087030c7b4a": {
+    "src": "e42f881a1651",
+    "pl": "Ta zdolność pozwala naładować broń {g|Encyclopedia:Spell}czarem{/g} wymagającym {g|Encyclopedia:TouchAttack}ataku dotykowego{/g}, a potem przekazać go, {g|Encyclopedia:Attack}atakując{/g} wroga tą bronią."
   },
   "b94f431a-98bb-40de-a822-06b6e67d10d2": {
     "src": "bf53a2471169",
@@ -8638,6 +9358,14 @@
   "b9c88c04-fc15-4baa-a304-2d2f46ce3a54": {
     "src": "dd19fb65fe4d",
     "pl": "Smoczy rodowód: niebieski"
+  },
+  "b9caa2cd-f5d8-475d-8bf5-e310cdbf66b1": {
+    "src": "c21788967512",
+    "pl": "Magia w średnim pancerzu"
+  },
+  "b9d9f1b0-1b0c-4a57-8b01-f923491901f7": {
+    "src": "24a8eb49674c",
+    "pl": "Zbieranie mocy: małe"
   },
   "ba2a581e-a8f8-4793-b5a5-5d5590b47aaa": {
     "src": "db98d2fa6e5a",
@@ -8697,7 +9425,7 @@
   },
   "bb612921-6275-4f03-b446-b43252b6ead1": {
     "src": "57e930ba0086",
-    "pl": "Na 20. poziomie koszt zdolności metamagicznych widmowego maga maleje o 1 punkt rezerwuaru magii."
+    "pl": "Na 20. poziomie koszt zdolności metamagicznych widmowego maga maleje o 1 punkt puli magii."
   },
   "bb7d1a5d-3978-4ad0-a5d1-69dbe9f9fd57": {
     "src": "2831765527af",
@@ -8739,6 +9467,10 @@
     "src": "1d79fa224923",
     "pl": "Odwet"
   },
+  "bc5ab4c1-1910-438d-9602-bc14d6a65bf6": {
+    "src": "a402c4f9c6c7",
+    "pl": "Przewidujący atak"
+  },
   "bc5c3052-0355-4919-a6fe-ce2b97aacffe": {
     "src": "37f7e81181a4",
     "pl": "Na 6. poziomie kinetyk zna już swoje ciało i płynące przez nie siły żywiołów tak dobrze, że potrafi stworzyć wewnętrzny bufor na dodatkową energię.\nBufor jest początkowo pusty i nie odnawia się codziennie, ale kinetyk może w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} przyjąć 1 punkt przepalenia, aby dodać do bufora 1 punkt, maksymalnie do 1 punktu łącznie. Maksimum to rośnie do 2 punktów na 11. poziomie i do 3 punktów na 16. Punkty dodane do bufora pozostają w nim, dopóki kinetyk ich nie wyda.\nGdy kinetyk ma przyjąć przepalenie, może wydać 1 punkt z bufora, aby uniknąć 1 punktu przepalenia. Na jeden dziki talent nie może w ten sposób wydać więcej niż 1 punktu z bufora. Punkty wydane z wewnętrznego bufora nie uruchamiają przypływu żywiołu ani nie wzmacniają jego efektów. Tak samo można użyć bufora, aby przekroczyć limit punktów przepalenia przyjmowanych w jednej turze."
@@ -8762,6 +9494,10 @@
   "bce4b56a-cc4f-4c5d-8fc1-446f4f8e754b": {
     "src": "2a9cbfea9ad8",
     "pl": "Pożeracz ciał zyskuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie). Na 8. poziomie zyskuje też Uchylanie się i Nieprawdopodobny unik (jak zdolności łotrzyka o tych nazwach)."
+  },
+  "bcffd31a-ea7b-47d5-a442-caca6d163cb4": {
+    "src": "dee4942d5fae",
+    "pl": "Od 16. poziomu ilekroć wróg w {g|Encyclopedia:Reach}zasięgu{/g} magusa z powodzeniem rzuci {g|Encyclopedia:Spell}czar{/g} defensywnie, po rzuceniu czaru prowokuje {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} magusa."
   },
   "bd1a6f49-6bd1-48a3-8891-b80eaa198a8d": {
     "src": "0c31325a6518",
@@ -8883,6 +9619,10 @@
     "src": "35e64c5d61dd",
     "pl": "Pomniejszy totem daemona"
   },
+  "bf37b057-9316-4331-870b-634a936a0468": {
+    "src": "b0a3c6948c8f",
+    "pl": "Żywioł: krew\nRodzaj: infuzja substancji\nPoziom: 4\nPrzepalenie: 3\nPowiązane podmuchy: woda, krew\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: Refleks neguje\nNa 9. poziomie kinetyk krwi może tak napełnić swoje podmuchy, aby zaburzały pracę wnętrzności przeciwnika. Po nieudanym rzucie na Wytrwałość cel jest {g|ConditionSickened}zamroczony{/g} przez 1 minutę."
+  },
   "bf470a7c-51e5-4034-98e1-18bda4e12702": {
     "src": "7d42a9044b78",
     "pl": "Na 3. poziomie myśliwy automatycznie obdarza zwierzęcego towarzysza swoimi {g|Encyclopedia:Feat}atutami{/g} współpracy. Towarzysz nie musi spełniać wymagań tych atutów."
@@ -8903,6 +9643,10 @@
     "src": "651b9ed6d0a0",
     "pl": "Na 1. poziomie mistyczny figlarz wybiera klasę {g|Encyclopedia:Spell}rzucającą czary{/g} wtajemniczeń, do której należał przed wybraniem klasy prestiżowej. Z każdym nowym poziomem mistycznego figlarza otrzymuje nowe dzienne czary i nowe znane czary, jakby zyskał też poziom w tamtej klasie."
   },
+  "bfa0bb3b-41f9-4f5b-8a1f-0c0bffeb3c89": {
+    "src": "b92518f182ad",
+    "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Można go wybrać z następującej listy: Odbijanie strzał, Błyskawiczny refleks, Ulepszony błyskawiczny refleks, Unik, Ruchliwość w walce."
+  },
   "bfa913b5-932d-4c88-bb1d-dd0975161ae4": {
     "src": "f2dcda4f1a6d",
     "pl": "Największa mistyfikacja"
@@ -8922,6 +9666,14 @@
   "bfef7c16-25e1-44e1-a6e6-665bc0566677": {
     "src": "e22a28704f16",
     "pl": "Na 6. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 10. Na 12. poziomie odporność ta rośnie do 20. Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień."
+  },
+  "bff7b1b7-ce2b-4d3d-b443-2995563e2e4b": {
+    "src": "f4f20ee5f098",
+    "pl": "Przypływ umysłu"
+  },
+  "bffc2e74-7352-4183-91da-ecee67ea335f": {
+    "src": "c3d29fb18949",
+    "pl": "Moc dusz"
   },
   "c0063b1f-b1c6-49f5-a429-148f64a6c0fe": {
     "src": "95300baba70d",
@@ -9007,6 +9759,10 @@
     "src": "ddb354761622",
     "pl": "Rycerz Piekła: aksjomatyczna"
   },
+  "c1a2d52f-de19-45e1-8f51-1a7f3467a937": {
+    "src": "d231c4958412",
+    "pl": "Magiczna broń (+3)"
+  },
   "c1b1f860-2b56-4da8-aed6-269caaa6ecad": {
     "src": "635173d0bf29",
     "pl": "Zaprzysięgły wróg: chaotyczny"
@@ -9031,6 +9787,10 @@
     "src": "97ff63508195",
     "pl": "Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz zesłać na stworzenie wizję szaleństwa. Cel otrzymuje {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum +1) i {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum –1). Efekt mija po 3 {g|Encyclopedia:Combat_Round}rundach{/g}. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
   },
+  "c213f6d4-9760-4939-a9fe-9d34f9747240": {
+    "src": "e877af37388c",
+    "pl": "Z każdym nowym poziomem mistrza wiedzy postać otrzymuje nowe dzienne {g|Encyclopedia:Spell}czary{/g}, jakby zyskała też poziom w klasie rzucającej czary, do której należała przed wybraniem klasy prestiżowej. Nie zyskuje jednak żadnych innych korzyści tamtej klasy oprócz dodatkowych czarów dziennie, znanych czarów (jeśli rzuca czary spontanicznie) i wyższego efektywnego poziomu rzucania czarów. Jeśli postać miała więcej niż jedną klasę rzucającą czary, zanim została mistrzem wiedzy, musi zdecydować, do której z nich dodaje nowy poziom przy określaniu liczby czarów dziennie."
+  },
   "c23b7d43-3993-4555-8fe5-15eb970c9767": {
     "src": "5f1676f7fb94",
     "pl": "Wodny całun"
@@ -9038,6 +9798,10 @@
   "c26e2888-bde3-4f7a-a470-26f2f3a385c2": {
     "src": "5af2a5c490ca",
     "pl": "Tragedia fałszywej nadziei"
+  },
+  "c29c2740-bcfb-4cb1-b2a8-b1075b3444f6": {
+    "src": "e3f613ddaf0c",
+    "pl": "Widmowe ostrze"
   },
   "c29fc33a-e8a4-40e9-8cb6-583505b15606": {
     "src": "35a4f73b4411",
@@ -9067,6 +9831,10 @@
     "src": "0a263480a9cc",
     "pl": "Zionięcie złotego smoka"
   },
+  "c31b1226-f6eb-4f55-8fd0-09dddc99b644": {
+    "src": "ccfa75d0fe7c",
+    "pl": "Metakineza: przyspieszenie"
+  },
   "c3438d4f-bb6f-4972-b625-e546ffb936ab": {
     "src": "36d02674d3a2",
     "pl": "Masz teraz postać wiru. Wir ma 40 stóp szerokości, a każde stworzenie, które spędzi w nim {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, bo inaczej otrzyma {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. Nie możesz {g|Encyclopedia:Attack}atakować{/g}, ale możesz używać swoich zdolności."
@@ -9074,6 +9842,10 @@
   "c37c3b6f-eb95-49b5-94d7-8491dd89d863": {
     "src": "5b47a85dd068",
     "pl": "Natura najlepiej współgra zwykle z magią objawień, ale czasem więź ze światem przyrody objawia się w magicznym nurcie płynącym w żyłach furiatów krwi zwanych zielonymi furiatami. Przekuwają oni mistyczne dziedzictwo w zdolności, które pozwalają im wzywać potężnych sojuszników natury i wzmacniać ich krwawym szałem."
+  },
+  "c38840c6-2601-4e77-b75a-ab6a85cd9d7a": {
+    "src": "bb0010e1528f",
+    "pl": "Dodatkowy atut magusa"
   },
   "c3a288e3-0e33-423a-b160-f40de098beef": {
     "src": "4193bc858a12",
@@ -9131,6 +9903,10 @@
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
   },
+  "c580bd13-c5e7-4031-95a0-a61eb6513795": {
+    "src": "8cf7f78b2e34",
+    "pl": "Umiejętności klasowe ziemi"
+  },
   "c58c3b16-0059-4f88-997e-ba519fbe03fc": {
     "src": "c98f45d39d75",
     "pl": "Ślepowyczucie"
@@ -9150,6 +9926,10 @@
   "c5d36736-5c89-44e0-b844-af22bb4b1903": {
     "src": "2ffe921b24c0",
     "pl": "Dotyk prawa"
+  },
+  "c5f6a68d-2ae0-452a-8333-42ec9b98e1fb": {
+    "src": "d558d7ee4731",
+    "pl": "Podmuch elektryczności: kinetyczne ostrze"
   },
   "c6037b79-efe1-46db-a728-673c3603d0e0": {
     "src": "fb87de8e4486",
@@ -9231,6 +10011,10 @@
     "src": "3d985dcd98f9",
     "pl": "Znajomość terenu: las"
   },
+  "c7b63599-5388-44d9-9745-9ec876a21bc2": {
+    "src": "956d12035f33",
+    "pl": "Magus może dodać właściwość {g|EnhancementFlaming}płonąca{/g} do broni wzmocnionej z puli magii, ale zużywa to 1 punkt {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nPłonącą broń spowija ogień, który po udanym trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ogień nie rani władającego."
+  },
   "c7ca0afa-0683-4181-8d91-0ab5b3d7d631": {
     "src": "ffa0b3af2f0d",
     "pl": "Na 1. poziomie kinetyk krwi może zadać mękę celowi w promieniu 30 stóp, wpływając na jego krew od wewnątrz. Cel otrzymuje połowę zwykłych {g|Encyclopedia:Damage}obrażeń{/g} podmuchu kinetyka krwi, a udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} zmniejsza je do 1/4 zwykłych. Obrażenia te nie mają rodzaju i ignorują {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. To infuzja formy 1. poziomu, która kosztuje 0 punktów przepalenia i działa z podmuchami wody i krwi."
@@ -9251,6 +10035,10 @@
     "src": "bb4207b7e75e",
     "pl": "Kinetyk, który ma obie ręce wolne, może zebrać energię lub materię żywiołu w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g}. Takie zbieranie mocy zmniejsza o 1 punkt łączny koszt przepalenia dzikiego talentu podmuchu użytego w tej samej {g|Encyclopedia:Combat_Round}rundzie{/g}. Kinetyk może też zbierać moc przez 1 pełną rundę, aby zmniejszyć o 2 punkty (minimum do 0) łączny koszt przepalenia dzikiego talentu podmuchu użytego w następnej turze. Jeśli to zrobi, w następnej turze może też zebrać moc w ramach akcji ruchu i zmniejszyć koszt przepalenia łącznie o 3 punkty. Zdolność nigdy nie zmniejsza kosztu przepalenia dzikiego talentu poniżej 0 punktów."
   },
+  "c86c44f9-0343-47c4-975a-295440cd47f2": {
+    "src": "801b0b8f2142",
+    "pl": "Otaczające wiatry"
+  },
   "c86e6d6a-6246-4c90-90f2-4e01e62c01cb": {
     "src": "9e97911b2a2c",
     "pl": "Pożarte ciało: smok (zimno)"
@@ -9262,6 +10050,10 @@
   "c8b3d20a-5d75-4da0-b21b-373a0fcf6d2f": {
     "src": "7814c632de1c",
     "pl": "Zmieniasz się w małego żywiołaka ognia. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na zimno. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp. Zyskujesz też jeden atak uderzeniem ({g|Encyclopedia:Dice}1k4{/g}) i zdolność Podpalenie.\nPrzepalenie: trafienie żywiołaka ognia w walce wręcz oprócz zwykłych {g|Encyclopedia:Damage}obrażeń{/g} zadaje 1k4 {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Trafiony musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej stanie w ogniu i otrzyma 1k4 obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} przez kolejne 1k4 rundy. Stworzenia, które trafią płonącą istotę {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, otrzymują obrażenia od ognia, jakby to ona je trafiła, i muszą wykonać udany rzut na Refleks, aby się nie zapalić."
+  },
+  "c94ec3cb-c30f-40a2-8887-730d7cb87c73": {
+    "src": "43aff7b9ff3d",
+    "pl": "Żywioł: woda\nRodzaj: użytkowy\nPrzepalenie: 1\nWzywasz potężną falę pływową jak czarem {g|SpellsTsunami}tsunami{/g}."
   },
   "c94eddae-3d37-4805-b12d-8d9215c18027": {
     "src": "c0f508147ddc",
@@ -9319,9 +10111,17 @@
     "src": "b37207879dce",
     "pl": "Żywioł: uniwersalny\nRodzaj: infuzja formy\nPoziom: 5\nPrzepalenie: 3\nWymagania: kinetyczne ostrze\nPowiązane podmuchy: dowolne\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nTworzysz kinetyczne ostrze i zataczasz nim łuk wokół siebie. Wykonujesz nim pojedynczy {g|Encyclopedia:Attack}atak{/g} przeciwko wszystkim wrogom w promieniu 10 stóp. Po ataku ostrze natychmiast znika."
   },
+  "caf28181-92ad-47ff-891c-296cbde0316c": {
+    "src": "d8714b5edb60",
+    "pl": "Nieugięty"
+  },
   "cb0aff62-898c-4c01-9c4b-1f2dbb156fc4": {
     "src": "4b1df29fbe35",
     "pl": "Na 9. poziomie stworzenia wezwane przez zielonego furiata {g|Encyclopedia:Spell}czarem{/g} przywołania sojusznika natury otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g} oraz zyskują zdolność druida Leśny krok. Premia rośnie do +6 na 11. poziomie i do +8 na 20. poziomie."
+  },
+  "cb1a2620-8fe9-4281-b470-fc22e4c7d64b": {
+    "src": "eb57c29aa817",
+    "pl": "Męka"
   },
   "cb1fb347-5ff2-413b-990b-b58bc40dbaff": {
     "src": "d6a1d79b4255",
@@ -9391,6 +10191,10 @@
     "src": "a572fe43352b",
     "pl": "Na 3. poziomie przemieniający o brązowym futrze uczy się wzmacniać przemiany mocą swojej magii. Gdy rzuca {g|Encyclopedia:Spell}czar{/g} przemiany z miejsca na czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru magii, aby go wzmocnić. Jeśli czar zapewnia {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, premia ta rośnie wtedy o 2. Nie można w ten sposób zużyć więcej niż 1 punktu."
   },
+  "cc7b2ad9-67b5-4cdb-bdb0-d570c100553f": {
+    "src": "33171cda225d",
+    "pl": "Podmuch powietrza: kinetyczne ostrze"
+  },
   "cc8641cd-1e65-4a70-b224-8e151b8666ee": {
     "src": "640382f2feb6",
     "pl": "Dodatkowy czar: ochrona przed dobrem"
@@ -9419,6 +10223,10 @@
     "src": "7279023b7a05",
     "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby stworzyć chroniącą go magiczną barierę. Zapewnia ona liczbę {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} równą poziomowi arkanisty + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} i trwa 1 minutę na poziom arkanisty lub do utraty wszystkich tych punktów. Każde następne użycie w ciągu dnia kosztuje o 1 punkt rezerwuaru więcej (maksymalnie 3). Tymczasowe punkty wytrzymałości z tej zdolności się nie kumulują, ale kolejne użycia odnawiają ich liczbę i czas działania."
   },
+  "ccf0c337-75eb-4ae1-bacb-751d1a7289e5": {
+    "src": "cf01f7de3ea0",
+    "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}."
+  },
   "ccfd7646-3b08-4b95-91a9-9fbbece7b936": {
     "src": "2f1383f12266",
     "pl": "Zguba czarów"
@@ -9446,6 +10254,10 @@
   "cd61535a-8c7d-4761-b4fc-ebdd5c0c986c": {
     "src": "4cf17dfaf883",
     "pl": "Używanie trucizn: Kondycja"
+  },
+  "cd6a99a8-df48-4ce2-bd0f-d335c18cb49d": {
+    "src": "b6d36b9a68bd",
+    "pl": "Magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby poruszać się szybciej. Działa to jak {g|SpellsHaste}przyspieszenie{/g}, ale tylko na magusa i przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Intelligence}Inteligencji{/g}."
   },
   "cd84ad6e-4d7a-46b8-8c90-707db42b43c4": {
     "src": "eb9113f55825",
@@ -9498,6 +10310,10 @@
   "ce50f076-d06d-4e12-8f61-963615a6cd2a": {
     "src": "b848b6cfbe07",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} i wystrzelić z palca sopel lodu w dowolnego wroga w promieniu 30 stóp. Sopel zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} + 1 punkt za każde dwa poziomy w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "ce6c06f6-331a-47d3-9de6-7ff798132894": {
+    "src": "fc14263f17d3",
+    "pl": "Przyspieszona magia"
   },
   "ce75f60c-a2f8-40d6-9839-466854b5e98b": {
     "src": "c5df2b3d43de",
@@ -9903,6 +10719,10 @@
     "src": "32393b6f862f",
     "pl": "Żywioł: uniwersalny\nRodzaj: użytkowy\nPoziom: 6\nPrzepalenie: 0\nTego dzikiego talentu możesz użyć w ramach uwalniania kinetycznego podmuchu. Przemieniasz się w swój żywioł lub energię i lecisz razem z podmuchem. Pojawiasz się na końcu drogi podmuchu obok jego celu (lub ostatniego celu przy infuzjach formy takich jak Łańcuch) albo w środku rozbłysku przy infuzjach formy takich jak Eksplozja. Zdolność nie działa z infuzjami formy, które obejmują {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} (jak Kinetyczne ostrze) lub mają kształt stożka (jak Bryzgi)."
   },
+  "d70811a0-c850-4bf4-b084-845dfa0931b6": {
+    "src": "d5fef33a767e",
+    "pl": "Dodatkowy atut magusa"
+  },
   "d709d966-d6f0-445c-9659-382fa20e4e48": {
     "src": "c0d8a2e574c5",
     "pl": "Więź z ziemią"
@@ -9987,6 +10807,10 @@
     "src": "edebc730f9de",
     "pl": "Mistrz zabójców"
   },
+  "d8f422ca-58cd-4bc3-a7ba-93aeabe62fd4": {
+    "src": "ada030167043",
+    "pl": "Podmuch wody: kinetyczne ostrze"
+  },
   "d8ffe0f9-18c3-48b6-a76f-039e63501203": {
     "src": "9c7aea0a77e1",
     "pl": "Zmysł taktyczny: wytrzymałość (zło)"
@@ -10015,6 +10839,10 @@
     "src": "bc4773d6e332",
     "pl": "Gdy ty i twój zwierzęcy towarzysz jesteście w promieniu 10 stóp od siebie i atakujecie to samo stworzenie bronią do walki wręcz, otrzymujecie {g|Encyclopedia:Bonus}premię{/g} z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} równą 1/4 twojego poziomu myśliwego."
   },
+  "d9cbb3d2-3ea3-465d-a6cd-41e97f407f67": {
+    "src": "97f39f51c027",
+    "pl": "Na 5. poziomie i co sześć następnych poziomów magus zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} oprócz atutów ze zwykłego rozwoju. Dodatkowe atuty trzeba wybierać spośród atutów bojowych lub magicznych. Magus musi normalnie spełniać ich wymagania."
+  },
   "d9fea9d9-a09c-4673-b2cd-49ab7764b30a": {
     "src": "b238eba4a63d",
     "pl": "To stworzenie zamarza i co turę otrzymuje {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}."
@@ -10027,9 +10855,21 @@
     "src": "6f7c2fe5aaec",
     "pl": "Ugodzenie chaosu"
   },
+  "da23d1e1-c7af-4cc5-8eb2-12187edaa275": {
+    "src": "ecd7a8818183",
+    "pl": "Magiczny jeździec może teraz używać jazdy przez wymiary w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Po teleportacji magiczny jeździec i jego wierzchowiec zyskują efekt czaru {g|SpellsHaste}przyspieszenie{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą {g|Encyclopedia:Bonus}premii{/g} jeźdźca z {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
   "da4efc83-5224-4430-bc9e-64755eacde01": {
     "src": "f9d39470ed22",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz użyć ataku wzrokowego przeciwko wrogom w promieniu 30 stóp. Wrogowie muszą wykonać {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + 1/2 twojego poziomu kapłana + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}). Ci, którym się nie powiedzie, otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każde dwa twoje poziomy kapłana i są zafascynowani przez jedną {g|Encyclopedia:Combat_Round}rundę{/g}. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator Roztropności. To efekt wpływający na umysł."
+  },
+  "da51ceb7-66fe-4862-807e-d2e2cf2da580": {
+    "src": "593b8414167c",
+    "pl": "Podmuch plazmy: kinetyczne ostrze"
+  },
+  "da5e0980-3df6-4b1d-9cea-ba7a6ecc6b50": {
+    "src": "2e77aae5ff7c",
+    "pl": "Magus może dodać właściwość {g|EnhancementSpeed}szybka{/g} do broni wzmocnionej z puli magii, ale zużywa to 3 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nPodczas pełnego {g|Encyclopedia:Attack}ataku{/g} władający szybką bronią może wykonać nią jeden dodatkowy atak. Atak ten korzysta z pełnej {g|Encyclopedia:BAB}podstawowej premii do ataku{/g} oraz modyfikatorów właściwych dla sytuacji. (Korzyść ta nie kumuluje się z podobnymi efektami, na przykład z czarem {g|SpellsHaste}przyspieszenie{/g})."
   },
   "da666fcb-dd02-4f0c-84ae-9e19dffee3ba": {
     "src": "7e57f8aec120",
@@ -10107,6 +10947,10 @@
     "src": "993d772bad5f",
     "pl": "Na 9. poziomie rycerz muru z tarczą dodaje do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} {g|Encyclopedia:Bonus}premię{/g} równą premii z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}. Nie wlicza się do niej premii z usprawnienia magicznej tarczy."
   },
+  "dc0b32d6-746c-4a99-a574-3965525505d9": {
+    "src": "068f1336a405",
+    "pl": "Magus może dodać właściwość {g|EnhancementUnholy}bluźniercza{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nBluźniercza broń jest nasycona bluźnierczą mocą. Dzięki tej mocy broń jest {g|Encyclopedia:Alignment}zła{/g} i przełamuje odpowiednią {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Wszystkim stworzeniom o dobrym charakterze zadaje dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
   "dc0c8034-0827-43f8-a9b1-27ede756395e": {
     "src": "af2d19efdf59",
     "pl": "Na 20. poziomie fałszywa gwiazda może swoim występem ośmieszać i osłabiać wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -10123,6 +10967,10 @@
     "src": "e523a020906e",
     "pl": "Zmieniasz się w dużego żywiołaka ziemi. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Attack}ataków{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. Zyskujesz też dwa ataki uderzeniem ({g|Encyclopedia:Dice}2k6{/g}), {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na elektryczność. W postaci żywiołaka nie działają na ciebie {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani ataki z zaskoczenia. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp."
   },
+  "dc3481fc-103d-423c-a083-f3c9d0ecfa32": {
+    "src": "971d2ced3d52",
+    "pl": "Wybór księgi czarów"
+  },
   "dc36af9e-375d-412f-8ca2-132d1fde15c9": {
     "src": "daaa4f098611",
     "pl": "Niewrażliwość na elektryczność"
@@ -10134,6 +10982,10 @@
   "dc5431f8-6bf6-472a-bef9-b10527237112": {
     "src": "a1c1212619a3",
     "pl": "Powiększenie"
+  },
+  "dc69e72b-b265-4e00-a389-9fa019b6560a": {
+    "src": "9d6fbafab0f1",
+    "pl": "Magia o zwiększonym zasięgu"
   },
   "dc711ecd-4923-4c71-8137-2ffcfc032812": {
     "src": "a4e8b101d17b",
@@ -10170,6 +11022,10 @@
   "dd1e2b6f-572b-4865-94c8-2483dd134892": {
     "src": "a8bef0a83b99",
     "pl": "Archeolog"
+  },
+  "dd37465f-ad33-4b6f-a75e-ed6c2a88f5a8": {
+    "src": "9568fe5840b2",
+    "pl": "Magiczna broń: ognisty wybuch"
   },
   "dd4a2ba4-7e03-4524-b12f-2d9e427961ab": {
     "src": "1395342673ef",
@@ -10363,6 +11219,10 @@
     "src": "bf68fa979652",
     "pl": "Prędkość"
   },
+  "e1f6ecd7-b302-47f3-a0ee-480b3d5e3189": {
+    "src": "2dd1b9b5a32f",
+    "pl": "Wodny całun: premia do KP za przepalenie"
+  },
   "e225e372-195c-4d3c-aa68-d726c9bd3e77": {
     "src": "c461c4fc4299",
     "pl": "Wspólny aspekt"
@@ -10382,6 +11242,14 @@
   "e266501d-9dd7-41ab-b47c-cc4f5b0b7277": {
     "src": "5f05cd554fee",
     "pl": "Na stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
+  },
+  "e27bc9dc-3e6c-4836-836b-75a38bd2151f": {
+    "src": "b718ac7127ab",
+    "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "e2b6bd73-9add-4968-ad09-f39b6543f09c": {
+    "src": "4de5fe95b6a3",
+    "pl": "Bluźniercza"
   },
   "e2cd34ab-d75d-42f4-9e49-c0ee22937fee": {
     "src": "6a460f4cee0a",
@@ -10623,6 +11491,10 @@
     "src": "a2e66f2c5aa9",
     "pl": "Inkwizytor potrafi posługiwać się wszystkimi {g|Encyclopedia:Weapon_Proficiency}prostymi broniami{/g} oraz długim łukiem, krótkim łukiem i ulubioną bronią swojego bóstwa. Potrafi też nosić lekkie i średnie pancerze i używać tarcz (z wyjątkiem tarcz wieżowych)."
   },
+  "e7b83071-82bb-441a-a01d-5a25c6ff6971": {
+    "src": "412812f74ec7",
+    "pl": "Podmuch ziemi: kinetyczne ostrze"
+  },
   "e7bad2c0-8053-4c95-82fa-73321f09fdea": {
     "src": "34e059db675f",
     "pl": "Rezerwuar magii: uporczywy czar"
@@ -10654,6 +11526,10 @@
   "e86f5e71-bd5d-49ec-acc0-38ff3598feb2": {
     "src": "d1fd82742a37",
     "pl": "Na 20. poziomie magiczny zwodziciel staje się legendarnym mistrzem blefu. Gdy wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}, aby rzucić {g|Encyclopedia:Spell}czar{/g} dzięki zdolności Fabrykacja czaru, {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} tego czaru rosną o 2."
+  },
+  "e874d6b6-d4e7-479b-a8c2-7f12df528c31": {
+    "src": "03d098568af2",
+    "pl": "Jako dodatkowe atuty magiczny jeździec może wybierać {g|Encyclopedia:Feat}atuty{/g} walki konnej."
   },
   "e877d893-dd32-415f-8fd0-f6a0bf38a08f": {
     "src": "42d5cea4b299",
@@ -10827,6 +11703,10 @@
     "src": "eac1afa03193",
     "pl": "Piekielna wytrzymałość"
   },
+  "eb5e8a56-6376-44a2-ad02-40cbdb66e6a2": {
+    "src": "c4eb1d65ce67",
+    "pl": "Ostrze zguby"
+  },
   "eb6882f8-c49c-4b0c-86e8-dd96b54cf5fc": {
     "src": "65059ed88cf4",
     "pl": "Święty miecza"
@@ -10854,6 +11734,10 @@
   "ec34c2c5-ad6a-41a7-aa30-d896d098431f": {
     "src": "89f22e39f456",
     "pl": "Na 3. poziomie budzący strach przywódca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu. Premia rośnie o 1 co trzy następne poziomy."
+  },
+  "ec392823-fa20-4d4b-a005-8387bf80d696": {
+    "src": "f57a6054da22",
+    "pl": "Czar czarodzieja"
   },
   "ec43767f-8d02-4ac0-abe6-f35a52f5a38f": {
     "src": "cd1c94d32f83",
@@ -10959,6 +11843,10 @@
     "src": "c9a4c049f531",
     "pl": "Na 2. poziomie kawalerzysta musi wybrać jeden {g|Encyclopedia:Alignment}charakter{/g}. Dopóki go zachowuje, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do jednego wybranego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
   },
+  "edd78c52-b624-4aa5-a5b3-f55a5ffbf42f": {
+    "src": "d027bc23832d",
+    "pl": "Infuzja krwawiąca"
+  },
   "ede4837c-e7e6-476e-8a9c-fc0812b2624d": {
     "src": "c76521c4531e",
     "pl": "Badanie zwłok"
@@ -10967,13 +11855,25 @@
     "src": "2da11f681e46",
     "pl": "Duelista potrafi zadawać precyzyjne ciosy lekką lub {g|Encyclopedia:Light_Weapon}jednoręczną{/g} bronią {g|Encyclopedia:Damage_Type}kłującą{/g}. Dodaje wtedy swój poziom duelisty do {g|Encyclopedia:Damage}rzutu na obrażenia{/g}.\nAby zadać precyzyjny cios, nie może mieć broni w drugiej ręce ani używać tarczy. Precyzyjny cios duelisty działa tylko na stworzenia o wyraźnej budowie anatomicznej. Stworzenia niewrażliwe na {g|Encyclopedia:Critical}trafienia krytyczne{/g} są też niewrażliwe na precyzyjny cios, a każdy przedmiot lub zdolność, które chronią przed trafieniami krytycznymi, chronią także przed precyzyjnym ciosem."
   },
+  "edfd77b0-fb57-4c7d-9b60-faa308016fef": {
+    "src": "df8bfb3c6193",
+    "pl": "Magiczna broń (+5)"
+  },
   "ee024181-499a-4b82-9603-9485f6313665": {
     "src": "c768a1dd1215",
     "pl": "Na 15. poziomie kawalerzysta Zakonu Lwa potrafi chronić swoje otoczenie. Sojusznicy obok niego otrzymują {g|Encyclopedia:Bonus}premię{/g} +3 z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}."
   },
+  "ee1a346d-321f-44c1-8658-7bf258378100": {
+    "src": "2ca89d537483",
+    "pl": "Prędkość: krótka"
+  },
   "ee1de182-21b2-4231-b095-9fbddf1eb66e": {
     "src": "d68a532cf30c",
     "pl": "Na 1. poziomie otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:CMB}PMB{/g} i {g|Encyclopedia:CMD}OMB{/g}. Premia ta rośnie o 1 na 5. i 9. poziomie."
+  },
+  "ee220347-a5e0-4ea4-aacf-91b209f7d410": {
+    "src": "45ca42164851",
+    "pl": "Potężniejsza jazda przez wymiary"
   },
   "ee22f83f-468b-4f59-aaa7-ddb532fb5bc8": {
     "src": "8e2760eab667",
@@ -10982,6 +11882,10 @@
   "ee247c8a-c85a-470e-bda6-832180923d42": {
     "src": "77b10e816e58",
     "pl": "Na 2. poziomie uczeń smoka zyskuje atak ugryzieniem. To główny {g|Encyclopedia:NaturalAttack}atak naturalny{/g}, który zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4, jeśli uczeń smoka jest mały) plus 1,5-krotność jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Na 6. poziomie ugryzienie zadaje też 1k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g}. Rodzaj obrażeń zależy od rodowodu ucznia smoka."
+  },
+  "ee5191d4-5475-4986-9ca5-a6ea87374a44": {
+    "src": "7653451704d5",
+    "pl": "Mroczny żywiołak używa cudzych dusz, aby chronić się przed niebezpieczeństwami przepalenia. Nie może z własnej woli przyjąć przepalenia, jeśli łączna liczba punktów przekroczyłaby 3. Dziennie tyle razy, ile wynosi jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}, może jednak w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} zebrać dusze martwych stworzeń, których suma {g|Encyclopedia:Hit_Dice}KW{/g} jest równa jego {g|Encyclopedia:Character_Level}poziomowi postaci{/g} lub wyższa. Część przepalenia przechodzi wtedy na odchodzące dusze. Zadaje im niewysłowione męki, ale zmniejsza obecne przepalenie o 1 punkt.\nPremie do {g|Encyclopedia:Attack}ataków{/g} i {g|Encyclopedia:Damage}obrażeń{/g} z przypływu żywiołu mrocznego żywiołaka zależą od tego, ile razy danego dnia użył mocy dusz, a nie od obecnej liczby punktów przepalenia. Na przykład mroczny żywiołak 9. poziomu, który w ciągu dnia użył mocy dusz co najmniej trzy razy, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +3 do rzutów na atak i premię +6 do rzutów na obrażenia. Mroczny żywiołak nie otrzymuje z przypływu żywiołu premii z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Ability_Scores}atrybutów{/g} fizycznych ani szansy na zignorowanie {g|Encyclopedia:Critical}trafień krytycznych{/g} i ataków z zaskoczenia.\nZdolność ta zmienia przepalenie i przypływ żywiołu i zastępuje wewnętrzny bufor."
   },
   "ee90e7dc-9187-4e99-8ee4-da70a2690d41": {
     "src": "07053b241fee",
@@ -10994,6 +11898,10 @@
   "eea5e91f-8799-4ea1-adf2-ce19d40e4691": {
     "src": "ef0dc53d8f17",
     "pl": "Opór wobec uroku natury"
+  },
+  "eea791ef-ffc6-4e87-9970-55ea4b9d5400": {
+    "src": "325fc78ddc1c",
+    "pl": "Podczas walki z czarami magus może użyć różdżki lub kostura zamiast rzucać {g|Encyclopedia:Spell}czar{/g}."
   },
   "eeb42ab4-be4b-4720-ab87-6ddb9d7ef56e": {
     "src": "4626a929ec75",
@@ -11063,6 +11971,10 @@
     "src": "cc0bf5ea8c89",
     "pl": "Zwierzęca furia"
   },
+  "effaa25f-8944-4562-a626-6fa692facf5a": {
+    "src": "8d94f60729fd",
+    "pl": "Na 1. poziomie i co dwa następne (na 3., 5., 7. i 9.) mistrz wiedzy wybiera jeden sekret z poniższej listy. Nie może wybrać tego samego sekretu dwa razy."
+  },
   "f00a9f4f-601a-439f-8df7-3fc4753c5d78": {
     "src": "81683bc03aba",
     "pl": "Na 7. poziomie pokryta bliznami skóra wiedźmiego pomiotu staje się gruba i twarda. Otrzymuje on {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Premia rośnie o 1 na 10., 13., 16. i 19. poziomie."
@@ -11070,6 +11982,10 @@
   "f01e8e67-de9e-4dd0-bf5b-b56334dbce82": {
     "src": "289dd444ed06",
     "pl": "Nieugięta postawa"
+  },
+  "f04d2b09-5d70-46b7-bfc5-e4612af731c4": {
+    "src": "17636dd620d7",
+    "pl": "Mroźna"
   },
   "f058543b-cf04-46eb-b3c1-dce296dcf086": {
     "src": "9e4b7e2c9d81",
@@ -11123,6 +12039,10 @@
     "src": "24ce60adee8f",
     "pl": "Od 9. poziomu duelista, który używa lekkiej lub {g|Encyclopedia:Light_Weapon}jednoręcznej{/g} broni {g|Encyclopedia:Damage_Type}kłującej{/g}, korzysta z {g|Encyclopedia:Feat}atutu{/g} Odbijanie strzał. Aby użyć tego atutu, nie potrzebuje wolnej ręki."
   },
+  "f1fe13ce-b758-4a19-8182-e6a8e6512f94": {
+    "src": "442826c35912",
+    "pl": "Atut czarodzieja"
+  },
   "f216385c-62e2-48ff-8053-e5f2a08176b2": {
     "src": "f8c6014581b4",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione oplątującą bombą musi wykonać udany rzut obronny przeciwko ST bomby, bo inaczej zostanie {g|ConditionEntangled}oplątane{/g} i przyklejone do podłogi, jakby nie powiódł mu się rzut obronny przeciwko oplątującej sakwie. Stworzenia w zasięgu rozprysku, którym rzut się nie powiedzie, są oplątane, ale nie przyklejone. Po udanym rzucie w ogóle nie są oplątane."
@@ -11150,6 +12070,14 @@
   "f27aea39-bc13-48e8-ace3-06aa7d8a6341": {
     "src": "5692a4aeda52",
     "pl": "Fałszywe usprawnienie"
+  },
+  "f2a5aa2c-ce45-4877-a66c-175ebf012d52": {
+    "src": "0c8ff2327dc7",
+    "pl": "Zbieranie mocy: duże"
+  },
+  "f2b92a33-7056-40d1-a3e7-f57c95593f5e": {
+    "src": "cb274764b648",
+    "pl": "Magus może dodać właściwość {g|EnhancementAxiomatic}aksjomatyczna{/g} do broni wzmocnionej z puli magii, ale zużywa to 2 punkty {g|Encyclopedia:Bonus}premii{/g} z usprawnienia nadanej tej broni.\nBroń aksjomatyczna jest nasycona mocą prawa. Dzięki temu jest {g|Encyclopedia:Alignment}praworządna{/g} i przełamuje odpowiednią {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Stworzeniom o chaotycznym charakterze zadaje dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
   },
   "f2c86bea-409e-443c-b354-8b465af5424a": {
     "src": "95b9bd7f2b53",
@@ -11263,6 +12191,10 @@
     "src": "499388558529",
     "pl": "Migotliwy miraż"
   },
+  "f52a6238-4d5b-4c5c-8ba8-1ee9a8c57a7e": {
+    "src": "0964bf8c17d6",
+    "pl": "Podmuch magmy: kinetyczne ostrze"
+  },
   "f52ed92b-705f-46f8-a3d7-def259669aa3": {
     "src": "07ab2a28a47b",
     "pl": "Parowanie: duelista"
@@ -11302,6 +12234,10 @@
   "f5fd91e3-53c0-4695-92ed-a60c7e1b8915": {
     "src": "bf39c52bb3d2",
     "pl": "Dodatkowy czar: bohaterstwo"
+  },
+  "f605c646-4aab-4a66-bc8d-ba5d7f5ab7dd": {
+    "src": "7cdeac9bdf7c",
+    "pl": "Psychokinetyk"
   },
   "f6182f4f-3991-405c-9614-1ea3414f63b4": {
     "src": "d731154b1b3d",
@@ -11399,6 +12335,10 @@
     "src": "9d868169aea0",
     "pl": "Stożek ognia o długości 30 stóp"
   },
+  "f7ed0378-6e21-4f3c-a924-38c8b155b14a": {
+    "src": "bcc7be6af1a8",
+    "pl": "Gdy psychokinetyk się przeforsuje, cierpi jego umysł. Zamiast niezabójczych {g|Encyclopedia:Damage}obrażeń{/g} z przepalenia za każdy przyjęty punkt otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Wisdom}Roztropności{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g} opartych na Roztropności. Może przyjąć liczbę punktów przepalenia równą modyfikatorowi Roztropności (zamiast 3 + modyfikator Roztropności). Poza tym jego przepalenie działa tak samo jak u zwykłego kinetyka.\nZdolność ta zmienia przepalenie."
+  },
   "f7f0024f-b6e1-49cd-883d-0484079d5ebe": {
     "src": "7354043839aa",
     "pl": "Oprawca w duecie nie zyskuje {g|Encyclopedia:Spell}czarów{/g} ani zdolności ich rzucania, nie ma {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} i nie może używać magicznych przedmiotów uruchamianych czarem lub dopełniających czar."
@@ -11439,6 +12379,10 @@
     "src": "45bd3482a1a6",
     "pl": "Łuk płomieni"
   },
+  "f876f04f-fbff-4315-840f-da1fddf4abb4": {
+    "src": "3dd76435fb5d",
+    "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureMaximizeSpell}Maksymalizacja czaru{/g}."
+  },
   "f88c6533-0ed9-49b2-b5ff-18283e0eee97": {
     "src": "bea19c7a8457",
     "pl": "Możesz zmienić się w wir i z powrotem. Wir ma 30 stóp szerokości, a każde stworzenie, które spędzi w nim {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, bo inaczej otrzyma {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. W postaci wiru nie możesz {g|Encyclopedia:Attack}atakować{/g}, ale możesz używać swoich zdolności."
@@ -11446,6 +12390,10 @@
   "f88e7e8e-befc-458e-abb1-93c1990f5b7b": {
     "src": "fa6a6afe494d",
     "pl": "Tarcza duszy"
+  },
+  "f89dd4d4-4701-4701-91d9-3cd8a461399d": {
+    "src": "d30a38a5738b",
+    "pl": "Ilekroć magus zaklina broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby wydłużyć czas działania zaklęcia do 1 minuty na poziom magusa."
   },
   "f8b21dc7-8cea-429b-bbe5-4a8a69a8306b": {
     "src": "c00e954dc0d8",
@@ -11563,6 +12511,10 @@
     "src": "23363dfb71f2",
     "pl": "Otchłanny krwawy szał"
   },
+  "fb192bfc-eaba-4a2b-944a-f7d24e440e12": {
+    "src": "d356d8bb48fa",
+    "pl": "Świetlista energia"
+  },
   "fb254456-53c3-4d2c-8104-09d7b6bd4729": {
     "src": "08aedd1f0621",
     "pl": "Arkanista może wypuścić ogłuszający podmuch dźwięku. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje {g|Encyclopedia:Energy_Damage}obrażenia od dźwięku{/g} równe {g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od dźwięku za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę."
@@ -11602,6 +12554,10 @@
   "fbc16c9f-f3dd-4cb8-82af-bb471738ae70": {
     "src": "ebbdbfec3626",
     "pl": "Wiwisekcjonista bada ciała, aby lepiej zrozumieć ich działanie. W odróżnieniu od chirurga nie chodzi mu o leczenie, lecz o eksperymenty i wiedzę, które większość ludzi uznałaby za złe."
+  },
+  "fbe24240-87d8-4ed9-8f51-810e4b513f20": {
+    "src": "b865f2326727",
+    "pl": "Magiczna broń: świetlista energia"
   },
   "fbeb7cc1-c523-4823-9094-3afaf4b7f253": {
     "src": "2ccfe7e802eb",
@@ -11687,6 +12643,10 @@
     "src": "46739dfba430",
     "pl": "Podmuch naelektryzowanej wody"
   },
+  "fd8e8e5c-8ab6-4009-acab-8d2af22a35d3": {
+    "src": "30de20131273",
+    "pl": "Trwałe ostrze"
+  },
   "fd9d8796-f039-4035-a682-f3dd4a204f2f": {
     "src": "1ff9fad5df00",
     "pl": "Mistrz metakinezy"
@@ -11735,6 +12695,10 @@
     "src": "5abcf1364f9a",
     "pl": "Na 12. poziomie poganiacz może zamiast {g|SpellsAnimalAspect}zwierzęcego aspektu{/g} zapewnić sojusznikom korzyści czaru {g|SpellsAspectOfTheStag}aspekt jelenia{/g}."
   },
+  "fe891de8-4d2a-4e61-99d4-32926811fa21": {
+    "src": "fe89b5c7b972",
+    "pl": "Większość kinetyków przewodzi moc żywiołów przez ciało, ale nieliczni robią to umysłem. Psychokinetycy nie mają silnego ducha, więc energia ta sieje spustoszenie w ich umysłach, ale uwalnia moc uwięzioną w rozdartych emocjach. Czasem psychokinetyk mimowolnie uwalnia moc podczas wybuchu silnych emocji, co może uczynić z niego wyrzutka, a nawet przypadkowego zabójcę."
+  },
   "fec1e7a6-07bc-4ecb-8659-8dd0746f043d": {
     "src": "7da96d722b50",
     "pl": "Aura bohaterstwa"
@@ -11742,6 +12706,10 @@
   "fee66f46-c53b-4b1a-a1a7-86b10d25c8df": {
     "src": "784d45c2afa0",
     "pl": "Na 2. poziomie piekielny rycerz zyskuje trening pancerza, tak jak zdolność wojownika o tej samej nazwie. Jeśli już ma tę zdolność, jej premie rosną o 1. Na 5. i 8. poziomie premie z treningu pancerza rosną o kolejny 1."
+  },
+  "fee9d26b-e206-4a99-925c-96beaac8c4d0": {
+    "src": "f74a91efe18b",
+    "pl": "Podmuch pary: kinetyczne ostrze"
   },
   "ff12894c-a1af-4829-917d-03c5276f5abd": {
     "src": "84ba2541eab2",
@@ -11786,6 +12754,10 @@
   "ffd968df-92a9-4d86-98d1-c7b6d68d54d8": {
     "src": "a829427af0d1",
     "pl": "Postać złotego smoka"
+  },
+  "ffddf4d5-5228-44fd-b433-a99752683dd2": {
+    "src": "2bb6953014ed",
+    "pl": "Magiczna broń (+2)"
   },
   "ffe674b5-d277-4b0a-b3e1-e6be7fd3a3aa": {
     "src": "cd9c28b69823",
