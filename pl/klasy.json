@@ -5,7 +5,7 @@
   },
   "00153943-967e-45ce-856b-764c4d0ba89c": {
     "src": "1ce3d39b0b40",
-    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Potężniejsza walka na ślepo, Podstępność, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość."
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Większa walka na ślepo, Oszukańczość, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość."
   },
   "004a8a08-5886-4e0f-bcb4-150b32470f63": {
     "src": "3f4cf0b7e376",
@@ -103,6 +103,10 @@
     "src": "88ef6702982a",
     "pl": "Płomienne rondo"
   },
+  "05880f27-8903-4e69-8f1c-06104da8ec02": {
+    "src": "33c9f6b46c77",
+    "pl": "Kradzież chwały"
+  },
   "0588ef49-54ac-4c71-8598-c46c97b63516": {
     "src": "6ee5ccab64d8",
     "pl": "Bomba zionięcia"
@@ -110,6 +114,10 @@
   "05b39c04-c896-4344-90cc-c725f8598c90": {
     "src": "670b88b0e1bc",
     "pl": "Przeklęta bomba: klątwa słabości"
+  },
+  "05d60cec-f2d5-427b-84f0-47efbdac89e8": {
+    "src": "8cc49acaee20",
+    "pl": "Zakon Lwa"
   },
   "0620b044-011f-410d-ab80-b7c6bc5f025e": {
     "src": "85f75dd46224",
@@ -175,9 +183,21 @@
     "src": "37b5a0e6ef2c",
     "pl": "Kadzidlana mgła: pokrzepiające kadzidło"
   },
+  "0848a0f7-ee69-4dcd-b717-56c7c9ad9fee": {
+    "src": "de7a1c7e1d35",
+    "pl": "Na 4. poziomie rycerz muru specjalizuje się w odbijaniu {g|Encyclopedia:Attack}ataków{/g} tarczą. Dodaje do {g|Encyclopedia:Touch_AC}dotykowej KP{/g} i {g|Encyclopedia:CMD}OMB{/g} {g|Encyclopedia:Bonus}premię{/g} równą premii z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}. Nie wlicza się do niej premii z usprawnienia magicznej tarczy."
+  },
+  "08814441-fda6-48a6-8805-29a7ab0390ba": {
+    "src": "c5da6d1df2f8",
+    "pl": "Upiorny wiatr"
+  },
   "08ed5182-87ac-4bf4-91ff-65ca3f2595ef": {
     "src": "5bb314ac3d5c",
     "pl": "Dodatkowy czar: dotyk wampira"
+  },
+  "09135541-25e3-4902-894b-ddbf8c99585d": {
+    "src": "3cc8df3fdb45",
+    "pl": "Tarcza lenna"
   },
   "091ef6ec-c901-4079-ba16-af056499f9d1": {
     "src": "86462a7fb3f1",
@@ -210,6 +230,10 @@
   "09903f6a-a277-4642-8616-040f37c54dd6": {
     "src": "fae45c603fe6",
     "pl": "Totem bestii"
+  },
+  "09f53417-5c3a-426a-bc98-2c88e6b3ac9e": {
+    "src": "98b70137db08",
+    "pl": "Kawalerzystę określa nie tylko oddanie zakonowi i kunszt na polu bitwy, ale też szczególna więź z wierzchowcem. Jedni kawalerzyści po prostu dobrze jeżdżą konno lub są świetnie wyszkolonymi rycerzami, a jeździec bestii całe życie szuka najdoskonalszego wierzchowca i tworzy więzi z coraz większymi, potężniejszymi i bardziej egzotycznymi stworzeniami."
   },
   "09f97ea5-212b-400a-9764-36d7c4ce814e": {
     "src": "f2d6a9375463",
@@ -266,6 +290,10 @@
   "0b6dd16a-15d8-4434-86af-5e636b5aafef": {
     "src": "43babcc2a5bb",
     "pl": "Śmiertelny atak"
+  },
+  "0b98229c-429d-4f1b-bf6a-eaf3d5bc24c5": {
+    "src": "f2f9cc115bbd",
+    "pl": "Na 2. poziomie kawalerzysta może przygotować sojuszników na nadciągające zagrożenie. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} przygotowuje wszystkich sojuszników w promieniu 30 stóp i zapewnia im {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}. Gdy w ciągu następnej minuty któremuś z nich nie powiedzie się rzut obronny, {g|Encyclopedia:Dice}ponawia{/g} go w ramach natychmiastowej {g|Encyclopedia:CA_Types}akcji{/g} z premią +4 z kompetencji, ale musi przyjąć nowy wynik, nawet jeśli jest gorszy. Zdolności można użyć do trzech razy dziennie."
   },
   "0bb5c17a-ff16-4466-8145-60a636dd8428": {
     "src": "77f39062d1ed",
@@ -337,7 +365,11 @@
   },
   "10821f04-2d35-4944-ae30-b39629b76cab": {
     "src": "c55b57a12b79",
-    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Podstępność, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość bojowa, Twardość."
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Oszukańczość, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość w walce, Twardość."
+  },
+  "1093d41f-49e0-4beb-974c-ebc0a24fff8c": {
+    "src": "9763e0459a42",
+    "pl": "Na 1. poziomie upiorny jeździec może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} stworzyć eteryczną smycz, która łączy jego duszę z upiornym wierzchowcem. Dopóki istnieje, gdy {g|Encyclopedia:HP}punkty wytrzymałości{/g} wierzchowca miałyby spaść do 0 lub niżej, jeździec przekazuje mu część siły życiowej. {g|Encyclopedia:Healing}Leczy{/g} go do 1 punktu wytrzymałości, ale sam otrzymuje tyle {g|Encyclopedia:Damage}obrażeń{/g}, ile wyleczył."
   },
   "1103a3db-7be7-4c71-a26a-43b815e4336c": {
     "src": "b238901a2191",
@@ -387,6 +419,14 @@
     "src": "cd76ef824793",
     "pl": "Dzięki temu odkryciu alchemik może używać ekstraktów nie tylko na sobie, lecz także na innych. Pod względem celów i zasięgu wszystkie jego ekstrakty działają dokładnie tak jak {g|Encyclopedia:Spell}czary{/g} o tych samych nazwach."
   },
+  "12ca7dc6-2e49-48a6-92be-1e62e478d8bf": {
+    "src": "f96a55d5a5d1",
+    "pl": "Kawalerzysta tego zakonu służy tylko sobie, dąży do własnych celów i zwiększa własny prestiż. Tacy kawalerzyści bywają samolubni i dbają wyłącznie o osobiste zamiary."
+  },
+  "12d5efc2-2e36-4a3b-b927-2517deb80c2c": {
+    "src": "b40657cad2fb",
+    "pl": "Budzący strach przywódca potrafi własnym pokazem pomóc sojusznikom otrząsnąć się z lęku przed wrogiem.\nZa każdym razem, gdy używasz Olśniewającego pokazu, próbujesz też rozproszyć wszystkie efekty strachu działające na sojuszników w tym samym promieniu, a poziom kawalerzysty liczy się jako {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}.\nOd 9. poziomu sojusznicy zyskują też korzyści czaru {g|SpellsGoodHope}dobra nadzieja{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojej {g|Encyclopedia:Charisma}Charyzmie{/g}, ale najwyżej raz na walkę."
+  },
   "132bebab-0575-4d6a-81c3-3c8a2686566e": {
     "src": "1ccd3028f9e6",
     "pl": "Alchemiczna broń: fiolka kwasu"
@@ -419,6 +459,10 @@
     "src": "567eb50352a5",
     "pl": "Na 12. poziomie manipulator czasu potrafi na chwilę spowolnić otaczający go świat, aby uniknąć niebezpieczeństwa. Może wykonywać {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} zamiast {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}."
   },
+  "1533529a-b972-4216-86d7-f86f48971161": {
+    "src": "ff7b753aee52",
+    "pl": "Mistrzostwo w siodle"
+  },
   "1542bde0-a24f-4219-8896-1c4508e0bd20": {
     "src": "f109b41bace7",
     "pl": "Potężna magia"
@@ -433,7 +477,7 @@
   },
   "159d0601-6443-4219-8a40-a2f23698c6d9": {
     "src": "2fde24316e8a",
-    "pl": "Dodatkowy czar: szybki odwrót"
+    "pl": "Dodatkowy czar: pospieszny odwrót"
   },
   "15eecb6f-73b7-46e7-a423-c6a4ba8b7cab": {
     "src": "c932b277145f",
@@ -450,6 +494,10 @@
   "16e26e88-9c37-45f7-9912-f9058859b857": {
     "src": "e59a076b516b",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa idiotyzmu.\nKlątwa idiotyzmu: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do Inteligencji, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "16ec2bdc-8e3a-4d6c-ba3f-c9a8cb6de076": {
+    "src": "7252e47d892a",
+    "pl": "Na 2. poziomie kawalerzysta może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} odmówić krótką modlitwę, która napełnia go wiarą we własne siły. W ciągu następnej minuty może otrzymać {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} do następnego {g|Encyclopedia:Attack}rzutu na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} lub {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Zdolności może użyć do czterech razy dziennie.\nPonadto przy określaniu efektów przekazywania energii lub nakładania rąk kawalerzysta dodaje połowę swojego poziomu do posiadanych poziomów paladyna lub kapłana."
   },
   "1716910a-ae42-44f1-81ce-0bd8ec357fee": {
     "src": "e505418a040b",
@@ -489,7 +537,7 @@
   },
   "18422d46-e0c1-41df-9b2f-8bdc4932b79b": {
     "src": "68a5d63961a1",
-    "pl": "Dodatkowy czar: krzyk"
+    "pl": "Dodatkowy czar: okrzyk"
   },
   "18581bfe-a75c-4f3f-8e78-eaadf6bbf3df": {
     "src": "96646b0ea8db",
@@ -498,6 +546,10 @@
   "1882dc5f-dcd8-4a84-994e-e800e0066ced": {
     "src": "1d9ac4fa57e5",
     "pl": "Podczas szału {g|Encyclopedia:Critical}trafienie krytyczne{/g} {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} barbarzyńcy nakłada na przeciwnika tymczasowy ujemny poziom. Takie poziomy znikają automatycznie po 1 godzinie (bez {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g})."
+  },
+  "188361ab-54b0-47ad-8c6b-d120ad2900e0": {
+    "src": "1614b61c17fa",
+    "pl": "Łowca potworów"
   },
   "188aeed3-685c-40b2-a8b7-9b3fd14483a4": {
     "src": "0fcd661e1538",
@@ -523,6 +575,10 @@
     "src": "d46c3c665ba3",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} barbarzyńca {g|Encyclopedia:Healing}leczy{/g} sobie {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + swój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Co 4 poziomy powyżej 4. liczba leczonych obrażeń rośnie o 1k8 (maksymalnie do 5k8 na 20. poziomie). Zdolności można użyć tylko raz dziennie. Aby wybrać tę moc szału, barbarzyńca musi mieć co najmniej 4. poziom."
   },
+  "19cf7620-8c00-4328-a3af-5c1d5dcc3f11": {
+    "src": "88de06befbbe",
+    "pl": "Na 1. poziomie upiorny jeździec zyskuje szczególnego wierzchowca, który jest z przywołanej ektoplazmy, a nie z krwi i kości.\nWierzchowiec jest niewrażliwy na krwawienie i wszystkie efekty, które działają tylko na stworzenia ze szkieletem."
+  },
   "1a05a24c-3306-42c7-916d-69515266b02a": {
     "src": "b81ffbeb1b09",
     "pl": "Szybkie pochłanianie"
@@ -537,7 +593,7 @@
   },
   "1a42f4cd-aa13-4a62-bea4-5842bdfc5066": {
     "src": "a35f67ddfce3",
-    "pl": "Podczas krwawego szału wężowa natura napełnia cię złowrogim wdziękiem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Podstępność, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość bojowa, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsExpeditiousRetreat}szybki odwrót{/g} (7. poziom), {g|SpellsCatsGrace}gracja kota{/g} (10. poziom), {g|SpellsHoldPerson}unieruchomienie osoby{/g} (13. poziom), {g|SpellsTouchOfSlime}dotyk szlamu{/g} (16. poziom)."
+    "pl": "Podczas krwawego szału wężowa natura napełnia cię złowrogim wdziękiem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Oszukańczość, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość w walce, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsExpeditiousRetreat}pospieszny odwrót{/g} (7. poziom), {g|SpellsCatsGrace}kocia gracja{/g} (10. poziom), {g|SpellsHoldPerson}unieruchomienie osoby{/g} (13. poziom), {g|SpellsTouchOfSlime}dotyk śluzu{/g} (16. poziom)."
   },
   "1ae63ffd-281b-42a2-8f0f-870392ae617d": {
     "src": "0054ba0c31a5",
@@ -554,6 +610,10 @@
   "1b6560a0-3f38-40e9-a9d2-e74107da2829": {
     "src": "ace1c75d6848",
     "pl": "Postać smoka"
+  },
+  "1b850040-80c6-4bbd-b74a-bbdd03fcac0e": {
+    "src": "32c716886600",
+    "pl": "Na 2. poziomie kawalerzysta zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} Olśniewający pokaz. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} przeciwko celom, na które działają efekty strachu."
   },
   "1ba55a20-7498-4a5d-9570-5c462e691597": {
     "src": "972cc1d2d1bb",
@@ -611,9 +671,17 @@
     "src": "d3aeaf5d4f4d",
     "pl": "Bardowie żałobni komponują donośne lamenty dla zmarłych i wyszukane requiem dla tych, którzy odeszli, lecz wciąż są pamiętani. Opanowują środki i motywy muzyczne, które muszą trafiać do uszu i serc zarówno żywych, jak i umarłych."
   },
+  "1d5248a7-46bb-4929-8cb6-5da810e5941c": {
+    "src": "9ffffef1e47a",
+    "pl": "Kawalerzyści Zakonu Łapy przysięgają bronić niziołków, ich osad i innych niewinnych istot. Patrolują pustkowia i wyszukują zagrożenia zarówno dla pojedynczych osób, jak i dla całych społeczności. Tropią niebezpieczeństwa z bezlitosną skutecznością i determinacją, która zaskakuje, a nawet nieco niepokoi inne rasy."
+  },
   "1d5fdb7c-e2b8-4f6c-b6dd-65e6de5a0982": {
     "src": "c0e71d5f247d",
     "pl": "Publiczna egzekucja"
+  },
+  "1d629ff5-6d06-45db-8a40-03e52ca524f9": {
+    "src": "2ec7b69d2e1a",
+    "pl": "Kawalerzysta Zakonu Miecza dodaje {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g} do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
   "1d77dc9b-a82c-41d5-a2bf-fef6e93b1f97": {
     "src": "a252e1d7b0a1",
@@ -647,6 +715,10 @@
     "src": "527493d3ee8c",
     "pl": "Mistyczna metamagia"
   },
+  "1fb795a2-4083-4895-8fc6-89999353938e": {
+    "src": "5cefb9529e9d",
+    "pl": "Upiorny wierzchowiec"
+  },
   "1fbcd65e-4f80-4b5a-b737-a8e600f3f21b": {
     "src": "34871da1d786",
     "pl": "Dzika przemiana II"
@@ -666,6 +738,10 @@
   "215f7d31-1f2d-4dd5-ac58-870f482a2647": {
     "src": "260dd5b96137",
     "pl": "Potężniejszy mutagen: kondycja i zręczność"
+  },
+  "216bac92-c301-4845-99d8-b9b96c86af3a": {
+    "src": "d75a5f391bd0",
+    "pl": "Na 20. poziomie sztandar chorążego dodaje sił sojusznikom i jest zgubą dla wrogów. Dopóki jest widoczny, sojusznicy w promieniu 60 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g}, niewrażliwość na efekty strachu i premię +3 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł."
   },
   "2196a670-ccc2-406a-abf0-a25dfcd8ee67": {
     "src": "9cbcd4da8903",
@@ -690,6 +766,10 @@
   "21f2e9f5-aa42-43b2-a338-4e8ab17cb008": {
     "src": "4b3b6d9f7f08",
     "pl": "Gdy barbarzyńca w Zabójczej postawie uzyska zagrożenie {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, w {g|Encyclopedia:Dice}rzucie{/g} na jego potwierdzenie stosuje podwójną {g|Encyclopedia:Bonus}premię{/g} z tej postawy. Aby wybrać tę moc szału, musi mieć moc szału Zabójcza postawa i co najmniej 4. poziom."
+  },
+  "227c8fbc-cb10-4429-930c-a6396f7b9e26": {
+    "src": "19c4ca0e91b8",
+    "pl": "Przeszywająca szarża"
   },
   "229c3bdb-b8ad-4ee5-9362-b35a7ee56126": {
     "src": "8c5c9f999e90",
@@ -899,6 +979,10 @@
     "src": "359579719ee8",
     "pl": "Większość furiatów krwi woli lekkie pancerze, ale niektórzy poznali sekret używania ciężkich. Stalowokrwiści kroczą po polu bitwy, budzą strach i sieją rzeź z wnętrza stalowej skorupy."
   },
+  "2acd3603-90ee-404e-8c68-883864d81728": {
+    "src": "4ee90a8f7cf7",
+    "pl": "Kawalerzysta Łapy"
+  },
   "2af7be20-2cbb-48a3-8bc3-9ad593b8de1e": {
     "src": "da8cc13e8c25",
     "pl": "Na 11. poziomie pożeracz ciał rośnie, gdy wpada w szał, jeśli stworzenie, którego ciało ostatnio pożarł, było co najmniej o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} większe od niego. Nieskrępowany szał działa jak czar {g|SpellsEnlargePerson}powiększenie osoby{/g}, ale zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}."
@@ -935,6 +1019,10 @@
     "src": "777f5b45bc35",
     "pl": "Na 1. poziomie stalowokrwisty otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i do {g|Encyclopedia:CMD}OMB{/g} przeciwko taranowaniu. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
   },
+  "2cdfda23-a2b1-46be-8a1d-43c4ba5a5778": {
+    "src": "2a69ea6f723b",
+    "pl": "Na 3. poziomie uczeń piki uczy się celniejszych {g|Encyclopedia:Attack}ataków{/g} szarży bronią z grupy broni drzewcowych lub włóczni. Szarżując taką bronią, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} (zamiast zwykłej +2). Ponadto po takiej szarży nie otrzymuje {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
   "2d50a006-7543-4dc5-846e-dfd0a7b0533b": {
     "src": "94c204b68f83",
     "pl": "Spokojne zmysły"
@@ -966,6 +1054,10 @@
   "3074d8dc-22db-4a95-806d-d9a808c9131f": {
     "src": "c52c706957eb",
     "pl": "Nawrócony czart"
+  },
+  "30a5bf3b-c563-4c0d-a361-998672d5fed1": {
+    "src": "8a4da9fea098",
+    "pl": "Rycerz muru"
   },
   "30e0d060-d945-4047-9562-fac5e00b4d69": {
     "src": "4cf17dfaf883",
@@ -1043,6 +1135,10 @@
     "src": "736f6c96e2ae",
     "pl": "Potężniejszy skupiony szał"
   },
+  "34ab067c-1a97-4d38-acd1-3b39eb80b425": {
+    "src": "5b6fdfce1c43",
+    "pl": "Im większe, tym lepiej"
+  },
   "34f2d1e2-52cf-41ab-b075-f1a3709bdb7e": {
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
@@ -1057,7 +1153,7 @@
   },
   "35834e3b-6569-44c8-83cb-ca17bb74acf0": {
     "src": "f89c73621097",
-    "pl": "Dodatkowy czar: zdominowanie potwora"
+    "pl": "Dodatkowy czar: dominacja nad potworem"
   },
   "35a12be5-daf1-4917-8d0d-03c9e4ca9154": {
     "src": "63ee10678f8b",
@@ -1082,6 +1178,10 @@
   "368f92b9-b9f2-4453-81f0-b03508f195e1": {
     "src": "3567821f5748",
     "pl": "Mutagen: kondycja"
+  },
+  "36b6bdb0-7893-4494-b106-2a004f0dfe64": {
+    "src": "ec6feef0166a",
+    "pl": "Na 8. poziomie kawalerzysta Zakonu Lwa może zawołać do sojuszników i natchnąć ich do wielkich czynów. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zapewnia wszystkim sojusznikom w promieniu 30 stóp {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą swojemu modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}. Premia trwa 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Zdolności można użyć raz na walkę."
   },
   "36bf358f-1a85-4b7d-9d44-330cdbd683fe": {
     "src": "390cbfd18ed4",
@@ -1142,6 +1242,14 @@
   "386678b1-4a49-4bc2-9396-be0bb7ace511": {
     "src": "c903ba55ad0a",
     "pl": "Wielki mutagen: kondycja i siła"
+  },
+  "388a5d19-1663-408e-9903-70610ce1f01e": {
+    "src": "a954cd751632",
+    "pl": "Za wiarę"
+  },
+  "3893ab33-b212-4c3a-80df-5a0a14f7e12e": {
+    "src": "d4ce55eeeda5",
+    "pl": "Wspaniała chorągiew"
   },
   "38b44aae-f154-43ba-b50c-50c67f0ac3cd": {
     "src": "27a40a3ef602",
@@ -1223,6 +1331,10 @@
     "src": "a205d86f5891",
     "pl": "Na 4. poziomie, wpadając w krwawy szał, możesz urosnąć o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} ponad swój zwykły rozmiar (jak pod wpływem {g|SpellsEnlargePerson}powiększenia osoby{/g}), nawet jeśli nie jesteś humanoidem."
   },
+  "3be3b57a-9e22-4c5f-a877-03d0b8f1d8fc": {
+    "src": "ce3a97f75bdf",
+    "pl": "Kawalerzysta tego zakonu przysięga wierność władcy: królowi, królowej lub nawet miejscowemu watażce. Tacy kawalerzyści są niezłomni i oddani sprawie. Zrobią wszystko, aby zapewnić bezpieczeństwo swojemu panu i jego ziemiom."
+  },
   "3c427b95-3854-4f2c-b39b-1db1ad9380f4": {
     "src": "4aebd46039cc",
     "pl": "Wężowa elastyczność"
@@ -1247,6 +1359,10 @@
     "src": "00551d9cddcb",
     "pl": "Smok: czerwony"
   },
+  "3d2c5d82-a177-4d55-8c3e-4a7b5006f3ee": {
+    "src": "fdd3ff3ff76d",
+    "pl": "Ilekroć kawalerzysta Zakonu Kuroliszka rzuca wyzwanie, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz przeciwko celowi wyzwania, dopóki jako jedyny mu {g|Encyclopedia:Threatened_Area}zagraża{/g}. Premia rośnie o 1 co cztery poziomy kawalerzysty."
+  },
   "3d36c3c9-06af-4dc5-8453-46a5eb89957b": {
     "src": "2d2ac7af3903",
     "pl": "Podczas szału barbarzyńcy wyrasta para wielkich rogów, dzięki którym zyskuje atak bodnięciem. To atak główny (chyba że atakuje też bronią, bo wtedy jest dodatkowy), wykonywany z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} barbarzyńcy (–5, jeśli jest dodatkowy). Bodnięcie zadaje {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} (1k6, jeśli barbarzyńca jest {g|Encyclopedia:Size}mały{/g}) + modyfikator {g|Encyclopedia:Strength}Siły{/g} barbarzyńcy (1/2, jeśli atak jest dodatkowy)."
@@ -1254,6 +1370,10 @@
   "3d74d54a-fdbf-4b2d-b7a1-b5368780fdc1": {
     "src": "5a04ba60f1ec",
     "pl": "Na 2. poziomie preparator dodaje {g|SpellsSummonNaturesAllyI}przywołanie sojusznika natury I{/g} do księgi formuł jako ekstrakt 1. poziomu."
+  },
+  "3d82cb03-4d4f-4d51-9d2f-4d717297c659": {
+    "src": "6ae37aba63ac",
+    "pl": "Duchowy wierzchowiec"
   },
   "3de3e915-8f81-42f4-8f5f-a7ef2a037c34": {
     "src": "b4af569df605",
@@ -1279,6 +1399,10 @@
     "src": "36b8978dd3f7",
     "pl": "Na 8. poziomie twoja podstawowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp i otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i zdolnościom z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu."
   },
+  "3f22e303-8252-4bf5-9c31-b0905ac7207f": {
+    "src": "3d9d30caaa6d",
+    "pl": "Ochrona przed niebezpieczeństwem"
+  },
   "3f86bc3f-7759-4755-b700-70e6866581b9": {
     "src": "5c8417a85927",
     "pl": "Na 1. poziomie wrogowie w promieniu 10 stóp od ciebie otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. Kumuluje się ona z efektem {g|Encyclopedia:Feat}atutu{/g} Zakłócanie."
@@ -1298,6 +1422,10 @@
   "40558f7a-0f7c-4427-ad2d-7c16331596d6": {
     "src": "742e9e1d3856",
     "pl": "Gdy arkanista używa sztuczki {g|Encyclopedia:Spell_Resistance}Odporność na czary{/g}, odporność ta jest równa 11 + poziom arkanisty.\nAby wybrać tę sztuczkę, arkanista musi mieć Odporność na czary."
+  },
+  "40b7c447-f6e9-4934-a448-04f4f0978992": {
+    "src": "049e61b7dbd8",
+    "pl": "Kawalerzysta Zakonu Całunu dodaje {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g} do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
   "40d62869-cbe5-4e60-a54f-dc267eacf4d9": {
     "src": "bc15adcf5b45",
@@ -1334,6 +1462,10 @@
   "42d9235c-d790-4f18-b5bb-778b386258ac": {
     "src": "6fd7213b7e6d",
     "pl": "Zyskujesz biegłość w każdej {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g}."
+  },
+  "434ba4aa-f220-4caa-a12b-a1af37f8f5b1": {
+    "src": "bf2d4ef165eb",
+    "pl": "Uczeń piki otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko stworzeniom większym od siebie. Premia rośnie o 1, jeśli stworzenie jest większe o dwie kategorie {g|Encyclopedia:Size}rozmiaru{/g}. Na 6. poziomie premia rośnie do +3 przeciwko stworzeniom większym o trzy kategorie, a na 12. poziomie do +4 przeciwko stworzeniom większym o cztery kategorie."
   },
   "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
     "src": "a8c0f062feb6",
@@ -1379,6 +1511,10 @@
     "src": "7948d9b44375",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nNeutralizujące kadzidło można wybrać do 3 razy. Efekty się kumulują."
   },
+  "45880599-5acb-4451-aca6-87c781f59d22": {
+    "src": "c47fc357189f",
+    "pl": "Na 11. poziomie {g|Encyclopedia:Speed}szybkość{/g} wierzchowca upiornego jeźdźca rośnie o 40 stóp. Na 14. poziomie wierzchowiec zaczyna latać, dzięki czemu jest niewrażliwy na efekty działające na ziemi i na podcięcie."
+  },
   "459660e2-348a-4c0d-988c-5d3f1771e301": {
     "src": "25b77ea4bbf4",
     "pl": "Na 3. poziomie cheliaxańska diwa uczy się budzić we wrogach złudne poczucie pewności. Gdy rozpoczyna ten występ, wszyscy wrogowie w promieniu 30 stóp są {g|Encyclopedia:Flat_Footed}nieprzygotowani{/g}, dopóki go podtrzymuje. Udany {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} neguje efekt ({g|Encyclopedia:DC}ST{/g} = 10 + 1/2 poziomu diwy + jej modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}). Występ nie działa na cele z właściwością klasową Nieprawdopodobny unik lub podobną zdolnością. To efekt emocji wpływający na umysł."
@@ -1418,6 +1554,10 @@
   "46955b32-ac10-4f02-9fe7-bd13443276c8": {
     "src": "94dd83501e20",
     "pl": "Bomba mocy"
+  },
+  "46b96b2f-24da-40d6-bf84-be662e9ff01b": {
+    "src": "3fbab2b44719",
+    "pl": "Kawalerzysta Zakonu Lwa dodaje {g|Encyclopedia:Knowledge_World}Wiedzę (o świecie){/g} do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
   "46dbc9b0-53cc-491a-a369-882bc921954c": {
     "src": "6e7fec1ca311",
@@ -1462,6 +1602,10 @@
   "486d64db-af27-4c1d-a174-9472e3604750": {
     "src": "13a5f9af77d4",
     "pl": "Na 20. poziomie mistyczne źródło może raz dziennie w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} odnowić swoje siły. Pozwala mu to przygotować nowe {g|Encyclopedia:Spell}czary{/g} i odzyskać liczbę punktów rezerwuaru magii równą 1/2 swojego poziomu."
+  },
+  "48c0d6d6-bc0b-4ff8-865e-26289e81adee": {
+    "src": "9854279deccf",
+    "pl": "Eteryczna więź"
   },
   "490f5202-1c1c-4a00-9334-1864d414a6b0": {
     "src": "9b2c0747599a",
@@ -1526,6 +1670,10 @@
   "4ae02fdd-8c13-4a5f-af11-96082b7bde08": {
     "src": "e9176910c050",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "4af67f59-8bde-4277-a9eb-53352f85cfbd": {
+    "src": "79ada27bf811",
+    "pl": "Strach dobrze motywuje, a niektórzy dowódcy korzystają z tego, aby inspirować swoje oddziały, i wolą to od zwykłych metod."
   },
   "4b29a6dd-4e4b-48db-b201-44a859e55922": {
     "src": "0e5a95bba430",
@@ -1623,9 +1771,17 @@
     "src": "8903dbef029c",
     "pl": "Na 4. poziomie magiczny zwodziciel zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
   },
+  "4eb0aadf-ff90-4d06-ac3e-b858da1b2fd1": {
+    "src": "e867f6c278cd",
+    "pl": "Na 2. poziomie kawalerzysta Zakonu Lwa potrafi zagrzewać sojuszników do walki. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może wygłosić przemowę, która wszystkim sojusznikom w promieniu 60 stóp zapewnia {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko strachowi i premię +1 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi kawalerzysty. Ilekroć objęty efektem sojusznik ma wykonać rzut obronny przeciwko {g|ConditionFrightened}przerażeniu{/g}, może rzucić dwa razy i wybrać lepszy wynik."
+  },
   "4ebb78ac-d61e-440f-8ddd-1bd59abca6de": {
     "src": "f4aae5702386",
     "pl": "Jedność z naturą"
+  },
+  "4ecde7ed-6819-4880-952e-32d3c6da2796": {
+    "src": "980b4a962d47",
+    "pl": "Sztandar pocieszenia"
   },
   "4f465e91-a18e-49d3-9a18-cd53ecb33f30": {
     "src": "7a3974e30490",
@@ -1658,6 +1814,10 @@
   "5005ee77-50d1-48c6-9cf5-186b6cfbe12f": {
     "src": "23ada5dddf3b",
     "pl": "Na 4. poziomie zabójca zyskuje dostęp do trucizny, która zadaje {g|Encyclopedia:AbilityDamage}obrażenia{/g} {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "502f3abe-7df3-4c01-a916-d671396276ad": {
+    "src": "3db1af009f02",
+    "pl": "Bastion przeciw ciemności"
   },
   "50321cf4-70d4-444c-9eac-20ed87cfcc9c": {
     "src": "9451bcd6b9ac",
@@ -1706,6 +1866,10 @@
   "52dba4af-211b-499f-8961-6c4bb7ef7689": {
     "src": "98716d8856f9",
     "pl": "Sojusznik otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią.\nUlepszone kadzidło można wybrać do 2 razy. Efekty się kumulują."
+  },
+  "52e6a877-efca-489c-8cd0-e86924c639db": {
+    "src": "b68ed232f576",
+    "pl": "Kawalerzyści Zakonu Miecza poświęcają życie kodeksowi rycerskiemu i żyją honorowo, mężnie i uczciwie. Zwykle przysięgają służbę panu lub pani. Spośród wszystkich zakonów Zakon Miecza ma zapewne najszersze cele i ideały."
   },
   "5300ef70-fd1f-4299-a0b6-1f04232425ff": {
     "src": "702dff204afa",
@@ -1795,6 +1959,10 @@
     "src": "44f7cc8c68ad",
     "pl": "Specjalista thassiloński: chciwość"
   },
+  "589175d5-5301-41fc-a59e-59ae30fed661": {
+    "src": "ca6ab2548ee0",
+    "pl": "Bez względu na {g|Encyclopedia:Alignment}charakter{/g} każdy kapłan może uwolnić falę energii, przekazując moc swojej wiary przez święty (lub bluźnierczy) symbol. Energia ta może zadawać lub {g|Encyclopedia:Healing}leczyć{/g} {g|Encyclopedia:Damage}obrażenia{/g}, zależnie od jej rodzaju i celów.\nDobry kapłan (lub neutralny kapłan dobrego bóstwa) przekazuje energię pozytywną i może zadać nią obrażenia nieumarłym lub leczyć żywe stworzenia. Zły kapłan (lub neutralny kapłan złego bóstwa) przekazuje energię negatywną i może zadać nią obrażenia żywym stworzeniom lub leczyć nieumarłych. Neutralny kapłan neutralnego bóstwa musi wybrać rodzaj energii i nie może później zmienić wyboru. Decyduje on też o tym, czy kapłan może spontanicznie rzucać {g|Encyclopedia:Spell}czary{/g} leczące czy zadające rany.\nPrzekazanie energii wywołuje falę, która działa na wszystkie stworzenia jednego typu (nieumarłych lub żywych) w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego."
+  },
   "58fd36b9-6735-41bf-8bed-9d0f5cb60811": {
     "src": "d913ce2b28ce",
     "pl": "Obszar kadzidlanej mgły wokół kadzidlarza rośnie do 30 stóp."
@@ -1807,9 +1975,17 @@
     "src": "cc7fb8480954",
     "pl": "Tarcza energii: kwas"
   },
+  "59612281-9896-4bd5-97b6-c5ee66d26308": {
+    "src": "0994bbaba2c6",
+    "pl": "Budzący strach przywódca"
+  },
   "59bdc792-b8af-4016-8055-2b8529edf28e": {
     "src": "5c82e5f1aeff",
     "pl": "Trwały mutagen"
+  },
+  "59d20b76-ce67-46c0-9b8c-b1d199013291": {
+    "src": "3e448e8383af",
+    "pl": "Żandarma mniej obchodzą subtelności taktyki niż radość szarży: podmuch wiatru w przyłbicy hełmu, ciężar pochylonej kopii, przyjemny zgrzyt pancerza ustępującego pod siłą broni, gdy grot przebija metal i wbija się we wroga."
   },
   "59e928df-ac5c-44bf-ba52-8c5da7bc999d": {
     "src": "d304cb54a02a",
@@ -1899,6 +2075,10 @@
     "src": "57b3acab8dbf",
     "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 20 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}3k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
   },
+  "5cc04d45-9e08-4e8d-9ed0-b37e213bd6b2": {
+    "src": "2d779371071e",
+    "pl": "Kawalerzyści tego zakonu wyszukują i niszczą nieumarłych oraz tych, którzy ich ukrywają lub tworzą. Przeszukują stare krypty, cmentarze i pola bitew, aby nieść wieczny spoczynek."
+  },
   "5cc20cdc-8ec9-4aaa-aa92-51e89755b337": {
     "src": "d751994db14b",
     "pl": "Na 7. poziomie bard może rozpoczynać występ barda w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} zamiast {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}."
@@ -1963,6 +2143,10 @@
     "src": "31f90f6e6084",
     "pl": "Przeciwko twojemu następnemu {g|Encyclopedia:Spell}czarowi{/g} arkanisty wróg {g|Encyclopedia:Dice}rzuca{/g} dwa razy na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} i wybiera gorszy wynik."
   },
+  "60f947ca-8018-461b-a1ce-edf8022d6089": {
+    "src": "c58f245a70fd",
+    "pl": "Zakon Całunu"
+  },
   "61066e97-edd6-4d3a-a5d3-87d5a944d84a": {
     "src": "91374e8650de",
     "pl": "Niektórzy barbarzyńcy przybierają w szale zwierzęce cechy, ale zwierzokrwisty berserker zanurza się w pierwotnej furii tak głęboko, że naprawdę zmienia się w zwierzę. Berserkerzy z powierzchni często utożsamiają się z drapieżnikami, takimi jak niedźwiedzie i wilki, i bywają brani za likantropów. Niektórzy barbarzyńcy zmieniają się w szalejące dinozaury lub megafaunę, a pancerze robią ze skór i kości ulubionych zwierząt."
@@ -1974,6 +2158,10 @@
   "61b9faaa-6bd9-4192-a3bd-abaa7f2d19ee": {
     "src": "7e970e1535a8",
     "pl": "Furia istot baśniowych"
+  },
+  "624a85ad-f14e-44a9-8bc7-e543edb48ae3": {
+    "src": "d26b147ee16b",
+    "pl": "Upiorni jeźdźcy to tajemniczy wojownicy na widmowych rumakach, którzy wyszukują i przepędzają wszelkie spaczenie."
   },
   "62c356ed-f402-4063-99c0-c94eb9cd42cf": {
     "src": "9055fa1c7307",
@@ -2083,6 +2271,14 @@
     "src": "260dd5b96137",
     "pl": "Potężniejszy mutagen: kondycja i zręczność"
   },
+  "6823348c-679d-4ba0-8e21-1b4ac759b838": {
+    "src": "329466d2646c",
+    "pl": "Żandarm"
+  },
+  "686a82f1-1b34-4bcd-82e0-3585eb47740d": {
+    "src": "2d6a8d5780bd",
+    "pl": "Zew lwa"
+  },
   "686c58e1-1b5c-46f7-bf3f-1c55f2c8f6fc": {
     "src": "6675105fe211",
     "pl": "Podłoga to lawa! W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} zadaje wszystkim, którzy na niej stoją, {g|Encyclopedia:Dice}20k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} ({g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} o {g|Encyclopedia:DC}ST{/g} 40 zmniejsza je o połowę)."
@@ -2145,7 +2341,7 @@
   },
   "6a803174-9d5c-4db7-bab6-fa7037bbbd24": {
     "src": "6423e92f91f3",
-    "pl": "Dodatkowy czar: śnieżna kula"
+    "pl": "Dodatkowy czar: śnieżka"
   },
   "6aaf6949-0e86-4a8f-9fd8-b1564b750b60": {
     "src": "15cc6f2a671d",
@@ -2183,6 +2379,10 @@
     "src": "f7b3cbb3718f",
     "pl": "Na 18. poziomie Inspirowanie zaciekłości zapewnia wszystkim objętym nim sojusznikom efekt czaru {g|SpellsGreaterMagicFang}potężniejszy magiczny kieł{/g}."
   },
+  "6c9cdcc8-ff12-4220-a197-cbfd537db9c0": {
+    "src": "d068920b3962",
+    "pl": "Kawalerzyści Zakonu Gwiazdy poświęcają się ochronie i służbie wierze oraz jej wyznawcom. Zwykle przestrzegają wielu nauk i zasad religii, której służą."
+  },
   "6cbfa9c0-8451-41da-9baa-dda78381db54": {
     "src": "3434aff54de9",
     "pl": "Zabójcza postawa"
@@ -2210,6 +2410,10 @@
   "6d915ef1-326a-41d4-a30b-65be66f2c6d1": {
     "src": "6c1fe6dc3f15",
     "pl": "Na 5. poziomie nawrócony czart otrzymuje podczas krwawego szału {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko {g|Encyclopedia:Alignment}złym{/g} stworzeniom. Premia rośnie o 1 co 5 poziomów."
+  },
+  "6d923e33-1de8-4016-8f01-fc64eb06067b": {
+    "src": "0fd172f38d2f",
+    "pl": "Przerażające spojrzenie"
   },
   "6dd2dfc1-eca7-4ab3-9cb1-f15389c78dfe": {
     "src": "e7d44675262d",
@@ -2254,6 +2458,10 @@
   "700baf7a-af90-4fe6-8b41-f1d2424f96a1": {
     "src": "a2eaca48392a",
     "pl": "Requiem banshee"
+  },
+  "7027b9a7-1c67-4a2a-a734-d7ffc7470137": {
+    "src": "95f5d60846fa",
+    "pl": "Ilekroć kawalerzysta Zakonu Łapy rzuca wyzwanie, jego wierzchowiec otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g}, dopóki {g|Encyclopedia:Threatened_Area}zagraża{/g} celowi wyzwania, a kawalerzysta go dosiada. Premia rośnie o 1 co cztery poziomy kawalerzysty."
   },
   "7072b6c7-883e-406b-b1db-733f37e17fae": {
     "src": "95c7d4e2829a",
@@ -2323,6 +2531,10 @@
     "src": "55b49f7b1c6b",
     "pl": "Zionięcie czarnego smoka"
   },
+  "73fab4a2-933e-4788-b3ba-4c1320eae229": {
+    "src": "b7af02639596",
+    "pl": "Powołanie: rzut na atak"
+  },
   "7421e906-6850-460d-8ebf-80431906ffe2": {
     "src": "e805a68f4b4c",
     "pl": "Wielki mutagen: kondycja i zręczność"
@@ -2347,6 +2559,10 @@
     "src": "32d72b45e1c7",
     "pl": "Inspirowanie spokoju"
   },
+  "74b34ee6-e821-4d3e-a41b-6beafa64c80c": {
+    "src": "ff41ae38aa7c",
+    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) przekazuje energię pozytywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym lub {g|Encyclopedia:Healing}leczyć{/g} żywe stworzenia.\nPrzekazanie energii wywołuje falę, która leczy wszystkie żywe stworzenia lub rani wszystkich nieumarłych w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nDobry kapłan (lub neutralny kapłan dobrego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary leczące, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego lub niższego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
+  },
   "74e086ad-57be-4e5f-8273-a5a41416a0f0": {
     "src": "f83bdd4ad7d9",
     "pl": "Ciało żywiołu: woda"
@@ -2367,6 +2583,10 @@
     "src": "2c97c9d6b42f",
     "pl": "Na 8. poziomie trzy razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz spróbować {g|ConditionDaze}oszołomić{/g} przeciwnika w bliskim zasięgu hipnotycznym spojrzeniem. Cel wykonuje {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, aby oprzeć się efektowi ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu furiata krwi + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}). To efekt wzrokowy wpływający na umysł."
   },
+  "768fc60c-7076-49e6-97b4-10119773f788": {
+    "src": "c310c9ab93bf",
+    "pl": "Duchowa tarcza"
+  },
   "769d4d94-65e6-4184-89c4-3a54183b957c": {
     "src": "9d868169aea0",
     "pl": "Stożek ognia o długości 30 stóp"
@@ -2378,6 +2598,10 @@
   "76cb1e0a-5958-4182-81cf-b23b68461b36": {
     "src": "93006d6159aa",
     "pl": "Magia wtajemniczeń"
+  },
+  "771b6869-a864-43d2-91f0-b17e44d25b94": {
+    "src": "d3ba8995dbea",
+    "pl": "Na 15. poziomie kawalerzysta może raz dziennie rzucić wyzwanie rycerza. Działa ono jak zwykłe wyzwanie, ale kawalerzysta dodaje modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko celowi. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +4 z okoliczności do rzutów na potwierdzenie {g|Encyclopedia:Critical}trafień krytycznych{/g} przeciwko niemu."
   },
   "7731f512-dbdf-4291-8380-328187006cfc": {
     "src": "d3baf8f32245",
@@ -2415,6 +2639,10 @@
     "src": "09fd7ea645cb",
     "pl": "Zachowaj moc rodowodu"
   },
+  "78af1f1a-2018-40b0-b803-440396a96a02": {
+    "src": "1054538e48a6",
+    "pl": "Szarża z piką"
+  },
   "78b38ebd-8c09-4213-91f7-509609766f9b": {
     "src": "a7f9cf60b93f",
     "pl": "Pusta iskra"
@@ -2426,6 +2654,10 @@
   "78f4c9c6-43c3-4092-ad90-152ab5fef648": {
     "src": "2a1da4a4b084",
     "pl": "Arkanista ma wrodzony zasób magicznej energii, z którego zasila sztuczki arkanisty i wzmacnia {g|Encyclopedia:Spell}czary{/g}. Rezerwuar magii może pomieścić najwyżej 3 + poziom arkanisty punktów. Każdego dnia podczas przygotowywania czarów napełnia się surową energią i zyskuje 3 + połowa poziomu arkanisty punktów. Punkty z poprzedniego dnia przepadają. Można je też odzyskiwać dzięki właściwości klasowej Pochłanianie czarów i niektórym sztuczkom arkanisty. Rezerwuar nigdy nie pomieści więcej punktów, niż wynosi podane maksimum, a nadwyżka przepada.\nPunkty z rezerwuaru zasilają wiele mocy arkanisty. Ponadto za każdym razem, gdy arkanista rzuca czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru, aby zwiększyć o 1 {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} lub {g|Encyclopedia:DC}ST{/g} tego czaru. Na jeden czar można w ten sposób zużyć najwyżej 1 punkt."
+  },
+  "7aa01fa0-c80a-4ec4-990a-fcf2ab81ea93": {
+    "src": "c6902981c250",
+    "pl": "Na 14. poziomie upiorny jeździec może nierozerwalnie połączyć swoją siłę życiową z duchową esencją upiornego wierzchowca. Dopóki ta więź istnieje, gdy jeździec otrzyma {g|Encyclopedia:Damage}obrażenia{/g}, które zmniejszyłyby jego {g|Encyclopedia:HP}punkty wytrzymałości{/g} do 0 lub niżej, wierzchowiec przekazuje mu część siły życiowej. {g|Encyclopedia:Healing}Leczy{/g} go do 1 punktu wytrzymałości, ale sam otrzymuje tyle obrażeń, ile wyleczył. Zdolność nie może działać jednocześnie z Eteryczną więzią."
   },
   "7ab02f54-4a73-4809-9c99-d369d5d9fe73": {
     "src": "597fc21236aa",
@@ -2479,6 +2711,10 @@
     "src": "9965739e1dff",
     "pl": "Na 2. poziomie i co 2 następne poziomy (do 18.) wiwisekcjonista dokonuje niewiarygodnego odkrycia medycznego. {g|Encyclopedia:DC}ST{/g} każdego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wymaganego przez odkrycie to 10 + 1/2 poziomu wiwisekcjonisty + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
   },
+  "7d1f13ba-afed-4e68-8d74-d747e7c2a809": {
+    "src": "f14bedd8aa82",
+    "pl": "Upiorny jeździec"
+  },
   "7d48345f-88ce-44e9-a820-d91d197c7952": {
     "src": "541cfb75fcc8",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie)."
@@ -2502,6 +2738,10 @@
   "7d87096b-7c3b-4c69-af20-2f81772e6751": {
     "src": "c5b908c8af17",
     "pl": "Na 10. poziomie Inspirowanie zaciekłości zapewnia wszystkim objętym nim sojusznikom efekt czaru {g|SpellsMagicFang}magiczny kieł{/g}. Ponadto wszystkie {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} liczą się jako wykonane srebrem i zimnym żelazem."
+  },
+  "7de8f043-a516-4020-aa50-623fbf8a6672": {
+    "src": "74028104c2ae",
+    "pl": "Powołanie"
   },
   "7dfac650-0c8d-4c32-b695-494d8f0dd6a4": {
     "src": "101dd7747819",
@@ -2563,6 +2803,10 @@
     "src": "c5a185c07828",
     "pl": "Wielki mutagen: siła i zręczność"
   },
+  "7fb64447-283b-49ad-8efd-6aff8c24da4d": {
+    "src": "2559fed4a7d2",
+    "pl": "Na 5. poziomie wierzchowiec upiornego jeźdźca ignoruje trudny teren. Na 8. poziomie zyskuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie)."
+  },
   "7fc793c7-7cd8-4c9c-b471-fa3378124c13": {
     "src": "a0861ec77dec",
     "pl": "Pancerny olbrzym otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i {g|Encyclopedia:CMD}OMB{/g} oraz do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} tratowania. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko atakom szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
@@ -2614,6 +2858,10 @@
   "825c0a6f-ea3d-41af-b61f-6f961b07b7c1": {
     "src": "014d5891977e",
     "pl": "Na 12. poziomie, gdy wpadasz w krwawy szał, z pleców wyrastają ci skrzydła podobne do nietoperzych."
+  },
+  "8287f00c-66aa-487b-95f7-9ff5a96ab89a": {
+    "src": "f32986b997a4",
+    "pl": "Na 5. poziomie uczeń piki zyskuje Trening broni, jak właściwość klasową wojownika. Musi wybrać grupę broni drzewcowych lub włóczni. Premie do wybranej grupy rosną tak, jakby jego poziom wojownika był równy poziomowi kawalerzysty."
   },
   "82e14fd9-5df9-4817-af81-b02f2ae45361": {
     "src": "4555a94832c0",
@@ -2675,6 +2923,14 @@
     "src": "7645d739b936",
     "pl": "Potężniejszy mutagen: zręczność i siła"
   },
+  "8589ff36-94ea-499f-bad7-b6920974b580": {
+    "src": "be8f44ca4447",
+    "pl": "Na 8. poziomie kawalerzysta potrafi skraść chwałę udanego ciosu innego stworzenia. Ilekroć ktoś inny uzyska {g|Encyclopedia:Critical}trafienie krytyczne{/g} przeciwko celowi, któremu kawalerzysta {g|Encyclopedia:Threatened_Area}zagraża{/g}, kawalerzysta może wykonać przeciwko temu celowi {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
+  "85a6f884-740e-43e9-8c58-9b54cfbf60fc": {
+    "src": "7dde0c88f957",
+    "pl": "Na 3. poziomie upiorny jeździec staje się niewrażliwy na strach. Każdy sojusznik w promieniu 10 stóp od niego otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu. Zdolność działa tylko wtedy, gdy jeździec jest przytomny, a nie gdy jest {g|Encyclopedia:Injury_Death}nieprzytomny{/g} lub martwy."
+  },
   "85bfc6a3-ab7f-4cf3-9a34-12d069788516": {
     "src": "f8fe7411ed7e",
     "pl": "Jedni uczą się magii, aby zyskać potęgę, inni w imię wyższego celu. Magiczny zwodziciel nauczył się oszukiwać samą magię i łączy znane czary, aby wymyślać całkiem nowe formy manipulacji."
@@ -2694,6 +2950,10 @@
   "85f562b7-030b-4d19-a043-3dc54049acdb": {
     "src": "ceb1d2c6986d",
     "pl": "Na 3. poziomie pancerny olbrzym potrafi wykorzystać pancerz, aby unikać śmiertelnych ciosów. W ciężkim pancerzu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko {g|Encyclopedia:Dice}rzutom{/g} na potwierdzenie {g|Encyclopedia:Critical}trafienia krytycznego{/g}. Premia rośnie o 1 co 3 poziomy powyżej 3. (maksymalnie +6 na 18. poziomie)."
+  },
+  "86a3cf24-436d-4c58-8287-b83847b2c26b": {
+    "src": "f23f49af4872",
+    "pl": "Na 8. poziomie kawalerzysta może w walce czerpać siłę z wiary. W ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykrzykuje imię swojego bóstwa i na 1 {g|Encyclopedia:Combat_Round}rundę{/g} otrzymuje {g|Encyclopedia:Bonus}premię{/g} z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} równą modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g}. Połowę tej premii (minimum +1) otrzymują też sojusznicy w promieniu 30 stóp, którzy wyznają tę samą wiarę. Zdolności może użyć raz dziennie i raz więcej na 12. poziomie oraz co cztery następne poziomy."
   },
   "8702dfea-af11-4d7c-9f06-8a194929142f": {
     "src": "fef4daf1eb07",
@@ -2763,6 +3023,10 @@
     "src": "d741b6f221b1",
     "pl": "Cheliaxańska diwa dodaje połowę {g|Encyclopedia:Class_Level}poziomu klasowego{/g} (minimum 1) jako {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (przy dyplomacji lub blefie)."
   },
+  "8a877292-fa98-4e68-bf96-bd260dbf0f36": {
+    "src": "1730584bc7bb",
+    "pl": "Chorąży"
+  },
   "8a8b713b-7c61-424b-ad19-aa8e45bf55c7": {
     "src": "fce2e833e37a",
     "pl": "Występ barda (akcja ruchu)"
@@ -2806,6 +3070,10 @@
   "8c5c4e36-c49a-4f7b-b323-28e05f208c3c": {
     "src": "d075ae4f7da5",
     "pl": "Dziki mutagen"
+  },
+  "8cc6c08b-59dc-4dfe-ac88-385c930ada9e": {
+    "src": "99cb02a1d9ea",
+    "pl": "Zakon Gwiazdy"
   },
   "8cce2ac0-01a6-4e7a-bd89-4aa21dbbcfd6": {
     "src": "af8a160a3a89",
@@ -2875,6 +3143,10 @@
     "src": "42ac2739c2a3",
     "pl": "Podczas krwawego szału furiat krwi otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
+  "8faadffb-e971-490c-ad69-77a6bae7ebe2": {
+    "src": "ea80408a9404",
+    "pl": "Powołanie: test umiejętności"
+  },
   "8fb66ac5-95af-4745-bf10-96a4400f3b7f": {
     "src": "679588673d6b",
     "pl": "Od 17. poziomu instynktowny wojownik nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu szału."
@@ -2943,6 +3215,10 @@
     "src": "89f2e9cbf55e",
     "pl": "Kadzidlana mgła: gęsta mgła"
   },
+  "928bea64-fdf4-481a-9611-3bc16bfd048b": {
+    "src": "4d8a5c98c06c",
+    "pl": "Nie wszyscy kawalerzyści chcą jechać na czele szarży, prowadzić z pierwszego szeregu i stawać z wrogiem twarzą w twarz. Niektórzy wolą trzymać się z dala od zamętu, a ich sztandary jaśnieją nad polem bitwy i wiodą oddziały do zwycięstwa. Chorąży używa sztandaru swojego zakonu, pana lub rodu, aby podnosić sojuszników na duchu i zapowiadać wrogom zgubę."
+  },
   "933cda2f-f6e9-4026-a9a2-42828051229e": {
     "src": "82fcc01e3942",
     "pl": "Wiedźmi pomiot"
@@ -2967,6 +3243,10 @@
     "src": "58596fb663d0",
     "pl": "Pożarte ciało: magiczna bestia"
   },
+  "9432a22b-49c1-47fc-9055-c5a51d35c9dd": {
+    "src": "d8f40ae0629a",
+    "pl": "Na 8. poziomie, gdy kawalerzysta na wilku lub psie wykonuje {g|Encyclopedia:Combat_Maneuvers}manewr{/g} szarży byka lub taranowania, wierzchowiec otrzymuje do niego {g|Encyclopedia:Bonus}premię{/g} +4. Kawalerzysta zyskuje też dodatkowy {g|Encyclopedia:Feat}atut{/g} walki wierzchem."
+  },
   "945134f6-ff3a-4419-aaba-cbd55f397b94": {
     "src": "e684ed37feb1",
     "pl": "Czarodziejskie pazury (usprawnienie +2)"
@@ -2975,9 +3255,17 @@
     "src": "4e55908c714c",
     "pl": "Podczas szału barbarzyńca zyskuje zdolność {g|Encyclopedia:Scent}węch{/g}, dzięki której może lokalizować niewidocznych wrogów. Węchem wykrywa przeciwników w promieniu 30 stóp, jakby miał {g|Encyclopedia:Blindsense}ślepowyczucie{/g}."
   },
+  "948d2b9f-52b7-4977-b248-ed920a9c7aa2": {
+    "src": "50b1b10c24b3",
+    "pl": "Samochwała"
+  },
   "94a5cc46-0325-4afc-8b2b-09e044b72b5b": {
     "src": "83c50aed5bea",
     "pl": "Dzika przemiana I"
+  },
+  "94c79f15-fc58-4fc5-a0ad-655b15ff8de4": {
+    "src": "c3fa1e99afdd",
+    "pl": "Powołanie: rzut obronny"
   },
   "95255510-472f-4123-b3b1-8575848f9799": {
     "src": "5bdf014ea30b",
@@ -3069,7 +3357,7 @@
   },
   "991da82f-03bd-48e8-ac27-d0b6745748ef": {
     "src": "959ebaa3325d",
-    "pl": "Wiedźmy często krzyżują się z innymi rasami, a dzieci, które wymkną się z ich szponów, mogą przekazać dziedzictwo późniejszym pokoleniom, zanim znów się ujawni. Silne humory wiedźmiej krwi lepiej pasują do zaciekłości furiata krwi niż do zwykłego rzucania czarów. Podczas krwawego szału ujawnia się w tobie fizyczna moc i magiczne spaczenie wiedźmy, od której pochodzisz.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Potężniejsza walka na ślepo, Podstępność, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsCorrosiveTouch}żrący dotyk{/g} (7. poziom), {g|SpellsBlindness}ślepota{/g} (10. poziom), {g|SpellsBestowCurse}rzucenie klątwy{/g} (13. poziom), {g|SpellsDominateMonster}zdominowanie potwora{/g} (16. poziom)."
+    "pl": "Wiedźmy często krzyżują się z innymi rasami, a dzieci, które wymkną się z ich szponów, mogą przekazać dziedzictwo późniejszym pokoleniom, zanim znów się ujawni. Silne humory wiedźmiej krwi lepiej pasują do zaciekłości furiata krwi niż do zwykłego rzucania czarów. Podczas krwawego szału ujawnia się w tobie fizyczna moc i magiczne spaczenie wiedźmy, od której pochodzisz.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Większa walka na ślepo, Oszukańczość, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsCorrosiveTouch}żrący dotyk{/g} (7. poziom), {g|SpellsBlindness}ślepota{/g} (10. poziom), {g|SpellsBestowCurse}rzucenie klątwy{/g} (13. poziom), {g|SpellsDominateMonster}dominacja nad potworem{/g} (16. poziom)."
   },
   "9937c7e2-c0f9-4165-a583-eb6b353a0788": {
     "src": "73276ed3ebb7",
@@ -3142,6 +3430,10 @@
   "9c7064b2-4c5b-42d6-af72-a753258df26e": {
     "src": "13217445c293",
     "pl": "Specjalista thassiloński: zawiść"
+  },
+  "9d7ed210-0cc0-4051-967e-5f057e231b53": {
+    "src": "dadc616009d9",
+    "pl": "Psia zaciekłość"
   },
   "9da31dc4-daaa-4811-aec9-545cb6c6d9dc": {
     "src": "064bd5185561",
@@ -3379,6 +3671,10 @@
     "src": "bb63496b311e",
     "pl": "Talent barda"
   },
+  "a4d430b2-6b8b-4c26-a0a4-9a61ae4f1af2": {
+    "src": "a9fd430c2986",
+    "pl": "Ilekroć kawalerzysta Zakonu Miecza rzuca wyzwanie, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko celowi wyzwania, dopóki siedzi na wierzchowcu. Premia rośnie o 1 co cztery poziomy kawalerzysty."
+  },
   "a4d728e5-c758-4ce5-bb7f-76a439597b4c": {
     "src": "0677c73969df",
     "pl": "Tajemniczy dar: klątwa"
@@ -3433,7 +3729,7 @@
   },
   "a75bef4f-9e31-4a54-90b1-1f48782854cb": {
     "src": "dd4a691eb50d",
-    "pl": "Jest w tobie plugawe spaczenie nieumarłych. Kiedyś w przeszłości śmierć przeniknęła do twojego rodu. Ta więź z nieumarłymi zapewnia ci w krwawym szale budzącą grozę moc.\nGdy wpadasz w krwawy szał, ujawnia się moc nieumarłych: twoje {g|Encyclopedia:Attack}ataki{/g} budzą strach, a ciało zyskuje plugawe odporności.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Niezłomność, Unik, Wytrzymałość, Zastraszająca siła, Żelazna wola, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsSnowball}śnieżna kula{/g} (7. poziom), {g|SpellsFalseLife}fałszywe życie{/g} (10. poziom), {g|SpellsVampiricTouch}dotyk wampira{/g} (13. poziom), {g|SpellsEnervation}osłabienie energii{/g} (16. poziom)."
+    "pl": "Jest w tobie plugawe spaczenie nieumarłych. Kiedyś w przeszłości śmierć przeniknęła do twojego rodu. Ta więź z nieumarłymi zapewnia ci w krwawym szale budzącą grozę moc.\nGdy wpadasz w krwawy szał, ujawnia się moc nieumarłych: twoje {g|Encyclopedia:Attack}ataki{/g} budzą strach, a ciało zyskuje plugawe odporności.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Niezłomność, Unik, Wytrzymałość, Zastraszająca siła, Żelazna wola, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsSnowball}śnieżka{/g} (7. poziom), {g|SpellsFalseLife}fałszywe życie{/g} (10. poziom), {g|SpellsVampiricTouch}dotyk wampira{/g} (13. poziom), {g|SpellsEnervation}osłabienie energii{/g} (16. poziom)."
   },
   "a78056a6-b63f-48b5-82fc-f7d532dcec5a": {
     "src": "c71f49b3f54a",
@@ -3446,6 +3742,10 @@
   "a7dbd804-21ba-4296-9fd8-c90b2c568835": {
     "src": "3fd33647f3ac",
     "pl": "Smok: mosiężny"
+  },
+  "a7fdc690-0e09-4286-8608-b12d446223f4": {
+    "src": "588765cba129",
+    "pl": "Na 11. poziomie uczeń piki nie otrzymuje podczas szarży {g|Encyclopedia:Penalty}kar{/g} za trudny teren. Ruch nadal utrudniają mu przeszkody, słaba widoczność i inne warunki. Zdolność nie pozwala przechodzić przez teren nie do przebycia."
   },
   "a8485c0a-117c-40c4-809f-6e0808ece448": {
     "src": "d40780cb45e5",
@@ -3471,13 +3771,25 @@
     "src": "4942e925b57d",
     "pl": "Podczas szału barbarzyńca zyskuje atak ugryzieniem. W ramach pełnego ataku wykonuje go z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} –5. Ugryzienie zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli barbarzyńca jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}."
   },
+  "a90dbedf-8377-479a-a455-87d0c5e0268a": {
+    "src": "45275fc021d3",
+    "pl": "Na 15. poziomie, gdy kawalerzysta trafi cel wyzwania {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, a cel ma co najmniej duży {g|Encyclopedia:Size}rozmiar{/g}, otrzymuje do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:Bonus}premię{/g} równą połowie poziomu kawalerzysty. Obrażenia te mnożą się przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
+  },
   "a9854822-4f7a-4840-9c18-0081a2639a0b": {
     "src": "1eabf31c69c7",
     "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz przybrać postać wybranego smoka (jak {g|SpellsDragonkindII}smocza postać II{/g})."
   },
+  "a995ab84-ac8c-44f0-9197-73e5d05ab23d": {
+    "src": "0516ba7fe5ab",
+    "pl": "Ilekroć kawalerzysta Zakonu Lwa rzuca wyzwanie, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} celu wyzwania. Premia rośnie o 1 co cztery poziomy kawalerzysty."
+  },
   "a9a72874-1a13-4e04-8741-920f6708e505": {
     "src": "5090403935fb",
     "pl": "Ocalający spokój"
+  },
+  "aa3f9cee-6d2a-4f0d-9b7c-2cc132084e93": {
+    "src": "47670ca91731",
+    "pl": "Chwila triumfu"
   },
   "aad59597-c63c-4413-bb72-e6e774d5a288": {
     "src": "385f0a1d5673",
@@ -3510,6 +3822,10 @@
   "aca0f5c9-5a6d-44bf-b715-a85b0356ab88": {
     "src": "d81a98b0be40",
     "pl": "Nawiedzone oczy"
+  },
+  "aca4033f-ce3c-4d6b-9ca5-b6ee7b9dd3d5": {
+    "src": "5e99ed0cd1b1",
+    "pl": "Na 1. poziomie kawalerzysta musi przystąpić do określonego zakonu. Zakon zapewnia mu {g|Encyclopedia:Bonus}premie{/g}, {g|Encyclopedia:Skills}umiejętności{/g} klasowe i {g|Encyclopedia:Special_Abilities}zdolności specjalne{/g}."
   },
   "acb32451-225a-49e4-8030-461110e7c8e2": {
     "src": "e5bca2f37654",
@@ -3631,6 +3947,10 @@
     "src": "359a78d60149",
     "pl": "Bard żałobny"
   },
+  "b089240e-1e64-4de3-b96e-a96d26fd0e5f": {
+    "src": "2ec1f76da1f7",
+    "pl": "Na 1. poziomie upiorny jeździec może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} użyć tej zdolności przeciwko wrogom w promieniu 30 stóp. Stworzenia w zasięgu muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + połowa poziomu upiornego jeźdźca + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}), bo inaczej strach {g|ConditionParalyzed}sparaliżuje{/g} je na 1 {g|Encyclopedia:Combat_Round}rundę{/g}. To efekt strachu wpływający na umysł. Stworzenia, którym powiedzie się rzut, są niewrażliwe na Przerażające spojrzenie tego jeźdźca przez 24 godziny.\nNa 9. poziomie zdolność może działać na stworzenia niewrażliwe na efekty wpływające na umysł lub efekty strachu. Ponadto stworzenia niewrażliwe na paraliż po nieudanym rzucie są {g|ConditionStaggered}zachwiane{/g}.\nUpiorny jeździec może użyć tej zdolności dziennie tyle razy, ile wynosi jego modyfikator Charyzmy."
+  },
   "b0b7e1bb-e12f-4ed9-977d-b9e968daa836": {
     "src": "44b996edf979",
     "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Refleks bojowy, Unik, Ulepszona inicjatywa, Błyskawiczny refleks, Ulepszony błyskawiczny refleks, Zastraszająca siła."
@@ -3642,6 +3962,10 @@
   "b0e4f7f3-9c52-4576-a0b7-1abea9be2bb4": {
     "src": "8c87e9a6d2f4",
     "pl": "Zręczne sztuczki na odległość"
+  },
+  "b0ef18e5-87bc-405c-afc9-8e4c6a2bf500": {
+    "src": "0667f2dd1813",
+    "pl": "Na 3. poziomie cała broń upiornego wierzchowca liczy się jako magiczna przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Na 10. poziomie liczy się ona przy tym tak, jakby miała ten sam {g|Encyclopedia:Alignment}charakter{/g} co upiorny jeździec."
   },
   "b0f03c16-e97b-407e-8548-b87b4f5b87e0": {
     "src": "670b9ce3a1d7",
@@ -3759,6 +4083,10 @@
     "src": "a818892b7be5",
     "pl": "Przewodnik klątw"
   },
+  "b7208685-d213-41b3-bbbe-f70d740a97e8": {
+    "src": "6049c316ecdd",
+    "pl": "Na 11. poziomie sztandar chorążego jest dla otoczenia jeszcze silniejszym symbolem ochrony i inspiracji. Raz dziennie, gdy sztandar jest rozwinięty, chorąży może nim zamachać w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g}. Zapewnia wtedy wszystkim sojusznikom w promieniu 60 stóp {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} w liczbie równej 1/2 poziomu kawalerzysty i {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Damage}rzutów na obrażenia{/g}, dopóki te punkty się utrzymują. Na 15. poziomie i co cztery następne poziomy premia rośnie o 1 (maksymalnie do +4 na 19. poziomie). Tymczasowe punkty wytrzymałości znikają po 10 minutach lub po wyczerpaniu."
+  },
   "b74f6e3b-6989-44a4-8ba2-494f07004db3": {
     "src": "ddf3f17e52b4",
     "pl": "Odkrycie medyczne"
@@ -3766,6 +4094,10 @@
   "b75e5a8e-e72f-498a-9e08-92099e887fbc": {
     "src": "16dfc946167f",
     "pl": "Primadonna"
+  },
+  "b762698e-aa73-45ad-b16a-4057e9178c09": {
+    "src": "722551148a62",
+    "pl": "Siewca strachu"
   },
   "b77c5b47-fba6-45ef-b894-8bdd42d63289": {
     "src": "972f61baeb09",
@@ -3778,6 +4110,10 @@
   "b79c030e-4e84-4e0f-b63c-3f0138424464": {
     "src": "584fab6a609f",
     "pl": "Sojusznik w butelce V"
+  },
+  "b7f12cd1-7807-4204-b511-0c33c29bf47a": {
+    "src": "2aa657daa51b",
+    "pl": "Na 16. poziomie raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy wierzchowcowi upiornego jeźdźca nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, jeździec może sam wykonać taki rzut, aby osłonić umysł towarzysza. Rzut wierzchowca uznaje się za udany, jeśli wynik jeźdźca jest równy {g|Encyclopedia:DC}ST{/g} efektu lub wyższy."
   },
   "b8821273-4890-4e29-be99-382f6cd8a146": {
     "src": "128596b907e2",
@@ -3811,9 +4147,17 @@
     "src": "3008848a8b08",
     "pl": "Bomby mocy"
   },
+  "ba430734-785e-4bc1-8e7e-c9d9983356cc": {
+    "src": "939564a24d9d",
+    "pl": "Za króla"
+  },
   "ba771723-04f8-4170-8bb7-d2d0e340f165": {
     "src": "1e7e336cdcf4",
     "pl": "Mistyczni łucznicy sieją śmierć z daleka i przerzedzają szeregi wrogów, gdy ich sojusznicy ruszają do walki wręcz. Potrafią zasypać wroga gradem strzał i są szczytowym osiągnięciem walki na dystans."
+  },
+  "babffa3a-eb38-47e8-b5a7-19503af66f83": {
+    "src": "49b8db5fc495",
+    "pl": "Na 15. poziomie kawalerzysta może brać odwet na tych, którzy ośmielą się uderzyć sługę jego wiary. Ilekroć wrogowi powiedzie się {g|Encyclopedia:MeleeAttack}atak wręcz{/g} przeciwko kawalerzyście lub sojusznikowi obok niego, który wyznaje tę samą wiarę, prowokuje on {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} kawalerzysty. Kawalerzysta otrzymuje do niego {g|Encyclopedia:Bonus}premię{/g} +2 z morale. Jeśli atak wroga był {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, podczas ataku okazyjnego kawalerzysta może traktować wroga jako cel wyzwania. Zdolności może użyć raz na {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
   "bacf127d-5a1a-4964-a6b2-30daf3a6ed63": {
     "src": "d56951c0d839",
@@ -3822,6 +4166,10 @@
   "bb1b0de5-32a6-475b-91b7-5468218b8d7c": {
     "src": "f7b3cbb3718f",
     "pl": "Na 18. poziomie Inspirowanie zaciekłości zapewnia wszystkim objętym nim sojusznikom efekt czaru {g|SpellsGreaterMagicFang}potężniejszy magiczny kieł{/g}."
+  },
+  "bb1bb0de-457e-47b5-a7ba-4cd54918aa1e": {
+    "src": "a0baca656c2d",
+    "pl": "Na 2. poziomie kawalerzysta może wzywać na pomoc duchy poległych. Gdy {g|Encyclopedia:Attack}atakuje{/g} go nieumarły będący celem wyzwania, otrzymuje sakralną {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g}. Premia rośnie o 1 co 4 poziomy kawalerzysty."
   },
   "bb612921-6275-4f03-b446-b43252b6ead1": {
     "src": "57e930ba0086",
@@ -3851,9 +4199,21 @@
     "src": "8160e6e756b1",
     "pl": "Magiczny krwawy szał"
   },
+  "bc4f9356-af05-4c88-8cca-8d6b5331f74f": {
+    "src": "1d79fa224923",
+    "pl": "Odwet"
+  },
   "bc7a87e2-f618-4500-92c3-4ccf79253ff1": {
     "src": "c726056173c7",
     "pl": "Na 2. poziomie cheliaxańska diwa może zużyć 1 {g|Encyclopedia:Combat_Round}rundę{/g} występu barda, aby skierować w stworzenie lub przedmiot falę naładowanych dźwiękiem słów. Zadaje ona przedmiotowi {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} + poziom diwy, a żywemu stworzeniu połowę tych obrażeń. Obrażenia rosną o 1k6 co 4 poziomy diwy powyżej 3. Stworzenie, na które działa Tragedia fałszywej nadziei, jest na nie wrażliwe."
+  },
+  "bc7dd707-98bf-4b94-bc43-53a9e251e82e": {
+    "src": "9b7516bbb349",
+    "pl": "Na 8. poziomie broń kawalerzysty przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} nieumarłych liczy się tak, jakby miała jego {g|Encyclopedia:Alignment}charakter{/g}. Jeśli celem wyzwania jest nieumarły, kawalerzysta automatycznie przełamuje każdą jego redukcję obrażeń."
+  },
+  "bcd4a4ac-ed06-4997-acdd-0c266b643531": {
+    "src": "12749b416fdd",
+    "pl": "Na 20. poziomie, ilekroć uczeń piki szarżuje z bronią drzewcową lub włócznią, zadaje podwójne {g|Encyclopedia:Damage}obrażenia{/g}. Ponadto jeśli podczas takiej szarży potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g}, cel jest {g|ConditionStunned}ogłuszony{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Jeśli celowi powiedzie się {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} kawalerzysty), jest zamiast tego {g|ConditionStaggered}zachwiany{/g} przez 1k4 rundy."
   },
   "bce4b56a-cc4f-4c5d-8fc1-446f4f8e754b": {
     "src": "2a9cbfea9ad8",
@@ -3890,6 +4250,10 @@
   "bebdc14d-346c-4728-bfc9-38016b166a6f": {
     "src": "86833fd79c15",
     "pl": "Magiczna supremacja"
+  },
+  "bebdf9bd-5b75-45a6-97a5-219ab45aea96": {
+    "src": "09687a84ded2",
+    "pl": "Na 15. poziomie kawalerzysta może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} ogłosić chwilę triumfu. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} otrzymuje {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g}, {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g}. Premię dodaje też do {g|Encyclopedia:Armor_Class}KP{/g}. Ponadto wszystkie jego zagrożenia krytyczne są automatycznie potwierdzane. Zdolności można użyć raz dziennie."
   },
   "bf1068b9-e2d7-40e2-be12-432f75666e6b": {
     "src": "2dbc3d34b9ea",
@@ -3943,6 +4307,10 @@
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
   },
+  "c03ef3f2-796b-43ef-8a51-d03892805812": {
+    "src": "d7d36d15627d",
+    "pl": "Ilekroć kawalerzysta Zakonu Całunu rzuca wyzwanie nieumarłemu, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko celowi wyzwania. Premia rośnie o 1 co 4 poziomy kawalerzysty."
+  },
   "c09078a7-b4ec-42d7-a0dc-515dc2542272": {
     "src": "65359a4157f8",
     "pl": "Smok: brązowy"
@@ -3982,6 +4350,10 @@
   "c2af6d0a-5b19-4fa5-b75d-796a158bdd81": {
     "src": "6b7da20711a2",
     "pl": "Przymierze prawa"
+  },
+  "c2d0c353-cf90-4bbd-8851-e53e48ae74a2": {
+    "src": "b4de0e3fe360",
+    "pl": "Wyzwanie rycerza"
   },
   "c2d6a81c-7541-49f1-8323-287c52f71f90": {
     "src": "ed3ba6ea9a84",
@@ -4023,6 +4395,10 @@
     "src": "ac2d9b409ce1",
     "pl": "Na 1. poziomie trzy razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz nasycić {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} energią żywiołu. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} zadają one dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od twojego rodzaju energii. Na 8. poziomie możesz używać tej zdolności do pięciu razy dziennie. Na 20. poziomie wszystkie twoje ataki wręcz zadają te obrażenia, a zdolność nie wymaga już akcji szybkiej."
   },
+  "c5a7cbf9-5da5-4419-bb33-12149531a373": {
+    "src": "ce09c0e4d989",
+    "pl": "Obronne wyzwanie"
+  },
   "c5c0a20b-9eb6-4593-ad85-d0b5ca41ff66": {
     "src": "fe99140bbe1b",
     "pl": "Używanie trucizn: więcej udanych rzutów do usunięcia"
@@ -4045,7 +4421,7 @@
   },
   "c6354d0e-7203-4457-8774-d6802c19eec3": {
     "src": "ce281693d0d2",
-    "pl": "Dodatkowy czar: gracja kota"
+    "pl": "Dodatkowy czar: kocia gracja"
   },
   "c66b1a3a-07fc-4a25-89f1-cfaff1fc8b73": {
     "src": "f6e110109947",
@@ -4066,6 +4442,10 @@
   "c86e6d6a-6246-4c90-90f2-4e01e62c01cb": {
     "src": "9e97911b2a2c",
     "pl": "Pożarte ciało: smok (zimno)"
+  },
+  "c8a8ad3a-672a-47ce-b49a-67b12461b225": {
+    "src": "6ce142d3a0f1",
+    "pl": "Jeździec bestii potrafi nosić lekkie i średnie pancerze oraz używać tarcz (z wyjątkiem tarcz wieżowych)."
   },
   "c94eddae-3d37-4805-b12d-8d9215c18027": {
     "src": "c0f508147ddc",
@@ -4159,6 +4539,10 @@
     "src": "ef90572ae9bd",
     "pl": "Ta sztuczka działa jak Strumień kwasu, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, otrzymuje wtedy dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} w następnych {g|Encyclopedia:Combat_Round}rundach{/g}. W następnej rundzie otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} za każde 2k6 punktów obrażeń od kwasu zadanych pierwszym {g|Encyclopedia:Attack}atakiem{/g}. W kolejnych rundach nadal otrzymuje 1k6 punktów obrażeń od kwasu za każde 2k6 zadane w poprzedniej rundzie. Trwa to, dopóki obrażenia od kwasu z poprzedniej rundy nie spadną do 1k6. Na przykład arkanista na 9. poziomie zadaje (5k6 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}) punktów obrażeń od kwasu, w następnej rundzie 2k6, a w trzeciej i ostatniej 1k6. Aby wybrać tę sztuczkę, arkanista musi mieć Strumień kwasu."
   },
+  "ce48ecfe-f7a4-4921-b65d-c3ae509acd14": {
+    "src": "09a4ebc6c442",
+    "pl": "Budząca strach inspiracja"
+  },
   "ce4c64fe-98be-4012-a2d0-4ba7f6e2ed63": {
     "src": "bb68e9b8a91a",
     "pl": "Zionięcie niebieskiego smoka"
@@ -4191,6 +4575,10 @@
     "src": "8d93e61c4bb8",
     "pl": "Niektórzy barbarzyńcy gardzą futrami i skórami, których większość ich pobratymców używa jako pancerzy. Opanowują za to najcięższe zbroje, nawet te stworzone przez bardziej cywilizowane ludy, aby zyskać w walce lepszą ochronę i stabilność."
   },
+  "d0423859-9222-4966-9e3a-32eaf3d2d5eb": {
+    "src": "abd3a867053d",
+    "pl": "Kawalerzysta Zakonu Gwiazdy dodaje {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g} do listy {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
+  },
   "d073ca61-194b-492a-b1b3-e5e89cae6463": {
     "src": "fa4453465fec",
     "pl": "Postać żywiołu: ziemia"
@@ -4210,6 +4598,10 @@
   "d1f684b4-db25-4a28-b83c-42859342848c": {
     "src": "0ba311e4a462",
     "pl": "Biegłość w tarczach"
+  },
+  "d2057624-753b-470f-ae07-f245a51c5e90": {
+    "src": "df64469d948a",
+    "pl": "Zabójcza szarża"
   },
   "d23d1ad7-089c-4a2c-a247-806beb7fbd95": {
     "src": "25666de43c91",
@@ -4387,6 +4779,10 @@
     "src": "eaf75d6ae377",
     "pl": "Biegłość w pancerzach (średnie ladrowanie)"
   },
+  "dbec045f-f7e7-418a-bd53-49abb295a519": {
+    "src": "993d772bad5f",
+    "pl": "Na 9. poziomie rycerz muru z tarczą dodaje do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} {g|Encyclopedia:Bonus}premię{/g} równą premii z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}. Nie wlicza się do niej premii z usprawnienia magicznej tarczy."
+  },
   "dc0c8034-0827-43f8-a9b1-27ede756395e": {
     "src": "af2d19efdf59",
     "pl": "Na 20. poziomie fałszywa gwiazda może swoim występem ośmieszać i osłabiać wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -4398,6 +4794,10 @@
   "dc151a8c-bbeb-45ae-8732-c7acaf9eae5b": {
     "src": "699add24d32c",
     "pl": "Wykorzystujesz rzadkie postacie magii, aby nawet czas dał się nabrać na twoje podstępy."
+  },
+  "dc8287c4-ba63-4f78-9cb9-e23089518b60": {
+    "src": "4c1779813928",
+    "pl": "Przekazanie energii pozytywnej wywołuje falę, która {g|Encyclopedia:Healing}leczy{/g} wszystkie żywe stworzenia w promieniu 30 stóp od kapłana. Liczba wyleczonych {g|Encyclopedia:Damage}obrażeń{/g} to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej)."
   },
   "dcb8e527-5018-4aab-8549-18358559eea0": {
     "src": "6ee5ccab64d8",
@@ -4537,7 +4937,7 @@
   },
   "e30db111-f748-4b1a-ab61-027d918fe219": {
     "src": "924b39e303c3",
-    "pl": "Dodatkowy czar: dotyk szlamu"
+    "pl": "Dodatkowy czar: dotyk śluzu"
   },
   "e32b6abd-ab86-4dfa-8f5f-8e74bdb59a68": {
     "src": "f507619aef4b",
@@ -4554,6 +4954,10 @@
   "e366fd37-c3b6-41d0-ad9e-956953f3fd21": {
     "src": "5a55165f8ba3",
     "pl": "Na 1. poziomie możesz przekląć przeciwnika złowrogim spojrzeniem. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} nakładasz na jeden widoczny cel w promieniu 30 stóp {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Attack}rzutów na atak{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} na {g|Encyclopedia:Class_Level}poziom klasowy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} skraca ten czas do 1 rundy ({g|Encyclopedia:DC}ST{/g} = 10 + połowa twojego poziomu furiata krwi + twój modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator Charyzmy. Na 8. poziomie kara rośnie do –4."
+  },
+  "e3a848ba-2c5a-48db-98bc-6edfad0e2e0c": {
+    "src": "f73fec528a8d",
+    "pl": "Na mój honor"
   },
   "e3b840cd-4161-4eb1-8336-01db6e2169f9": {
     "src": "7f0f56ad275e",
@@ -4573,7 +4977,7 @@
   },
   "e45a8672-d5d0-422f-a536-1a45b99f6ed7": {
     "src": "c03b4104bbf9",
-    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Podstępność, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola."
+    "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Oszukańczość, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola."
   },
   "e45ec73a-667e-4ae9-a430-e6e01a14122e": {
     "src": "744433967d6f",
@@ -4587,6 +4991,10 @@
     "src": "b588841cb874",
     "pl": "Na 2. poziomie każda {g|Encyclopedia:Bonus}premia{/g} z usprawnienia, którą przedmiot zapewnia magicznemu wynalazcy, rośnie o 1. Jeśli jest to premia z usprawnienia do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, rośnie o 2."
   },
+  "e4d75eae-696b-4ed4-a6bf-f721fe7bd541": {
+    "src": "70c5f25f0364",
+    "pl": "Niszczyciel nieumarłych"
+  },
   "e5143593-8d11-4ff3-894b-7e490a67e325": {
     "src": "bbef567535b4",
     "pl": "Pazury wiedźmy"
@@ -4599,6 +5007,10 @@
     "src": "e88ad4f87c24",
     "pl": "Arkaniści potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają miejsc na czary."
   },
+  "e5cf99fd-e3c5-4059-8420-608930ecceb0": {
+    "src": "566bc226a926",
+    "pl": "Zakon Piki to słynni łowcy potworów, którzy polują na grubego zwierza, łącząc prastare sztuki walki z nowoczesnym sprzętem."
+  },
   "e5d46340-ec25-492d-b1c9-7953ed20a70b": {
     "src": "5b3012613ffa",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} + 1 runda za każde 5 punktów ponad {g|Encyclopedia:DC}ST{/g}."
@@ -4610,6 +5022,10 @@
   "e5fa8bbf-5481-4908-88e1-a1969d184cd2": {
     "src": "070a399aea6e",
     "pl": "Dzięki akrobatyce możesz przechodzić przez {g|Encyclopedia:Threatened_Area}zagrożony obszar{/g}, nie prowokując {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g} wroga. Poruszasz się wtedy z połową {g|Encyclopedia:Speed}szybkości{/g}."
+  },
+  "e613c1ca-3c2e-486e-8e02-31bc992fa358": {
+    "src": "81aef49c5c92",
+    "pl": "Kawalerzyści znani jako rycerze muru czczą słynnego generała, który odegrał kluczową rolę w pokonaniu potężnego króla czarodziejów."
   },
   "e63838e6-e4dc-4ad6-8047-126020638d34": {
     "src": "1f740287bbce",
@@ -4639,6 +5055,10 @@
     "src": "f5a910dc9e50",
     "pl": "Szał barbarzyńcy bywa dziko piękny i zabójczo pełen gracji. Choć takie niepohamowane pokazy rzezi zwykle nie liczą się z taktyką grupy, są barbarzyńcy, których szał inspiruje sojuszników i pobudza ich do działania w zaciekłym tańcu śmierci."
   },
+  "e7226694-0337-4e69-9b77-ffc9cce18fcd": {
+    "src": "c0bc5a46af96",
+    "pl": "Na 20. poziomie żandarm jest wzorem walki wierzchem. Ilekroć {g|Encyclopedia:Attack}atakuje{/g} w szarży wierzchem, zadaje potrójne {g|Encyclopedia:Damage}obrażenia{/g}. Ponadto jeśli podczas takiej szarży potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g}, atak zadaje dodatkowe obrażenia równe obrażeniom broni. Dodatkowe obrażenia z właściwości broni, efektów magicznych, premii za precyzję i innych źródeł {g|Encyclopedia:Dice}rzuca się{/g} normalnie."
+  },
   "e75acf83-d7e1-4031-8d94-65c7505382b8": {
     "src": "08a436ca5bda",
     "pl": "Przenikliwość zaklinacza"
@@ -4658,6 +5078,10 @@
   "e7deb8dd-11cf-453b-819d-aace6cd33ea9": {
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "e8319c23-cabd-4b0a-a36c-673888c127ca": {
+    "src": "82fe130c09ec",
+    "pl": "Zwinna szarża"
   },
   "e85e77ef-41d4-4b02-ad8e-e1e0fe3a20e7": {
     "src": "826a812a75da",
@@ -4745,7 +5169,7 @@
   },
   "eb2c62b8-c5d3-4852-9b58-690e9552a1e9": {
     "src": "533080e8af2c",
-    "pl": "W twojej krwi mieszka Czeluść. Może któregoś z twoich przodków uwiodły moce Piekła albo zawarł układ z diabłem. Tak czy inaczej, w twoim rodzie wrze jego spaczenie.\nPodczas krwawego szału piekielny ogień przenika twoją krew i wywołuje przerażające efekty.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Podstępność, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsProtectionFromGood}ochrona przed dobrem{/g} (7. poziom), {g|SpellsScorchingRay}palący promień{/g} (10. poziom), {g|SpellsFireball}kula ognia{/g} (13. poziom), {g|SpellsShout}krzyk{/g} (16. poziom)."
+    "pl": "W twojej krwi mieszka Czeluść. Może któregoś z twoich przodków uwiodły moce Piekła albo zawarł układ z diabłem. Tak czy inaczej, w twoim rodzie wrze jego spaczenie.\nPodczas krwawego szału piekielny ogień przenika twoją krew i wywołuje przerażające efekty.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Oszukańczość, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsProtectionFromGood}ochrona przed dobrem{/g} (7. poziom), {g|SpellsScorchingRay}palący promień{/g} (10. poziom), {g|SpellsFireball}kula ognia{/g} (13. poziom), {g|SpellsShout}okrzyk{/g} (16. poziom)."
   },
   "eb3ea8cd-8723-43fe-9d9d-1a436cc4eb8d": {
     "src": "35a3fa2a4eff",
@@ -4775,6 +5199,10 @@
     "src": "a7c184036667",
     "pl": "Anielskie ataki"
   },
+  "ec34c2c5-ad6a-41a7-aa30-d896d098431f": {
+    "src": "89f22e39f456",
+    "pl": "Na 3. poziomie budzący strach przywódca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu. Premia rośnie o 1 co trzy następne poziomy."
+  },
   "ec43767f-8d02-4ac0-abe6-f35a52f5a38f": {
     "src": "cd1c94d32f83",
     "pl": "Mistyczny przypływ: poziom rzucającego i ST"
@@ -4799,6 +5227,10 @@
     "src": "bd6216ee037a",
     "pl": "Pożarte ciało: nieumarły"
   },
+  "ed56d52a-438a-4407-8be3-9320fdf8b6f8": {
+    "src": "6986c5fe44d0",
+    "pl": "Na 4. poziomie uczeń piki zyskuje niezwykłą zdolność rozpoznawania potworów. Otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g} {g|Encyclopedia:Bonus}premię{/g} równą połowie poziomu kawalerzysty."
+  },
   "ed65c494-b9dc-4e10-a527-8f6d5d19ffd0": {
     "src": "c771cf32fef0",
     "pl": "Mistrz trucizn"
@@ -4806,6 +5238,10 @@
   "ed946280-3eb0-4032-a751-9fa2a52da3e5": {
     "src": "e38059cd1307",
     "pl": "Uderzenia żywiołu: ogień"
+  },
+  "edb4c627-fc19-41a5-9aa2-f2866696459e": {
+    "src": "90564b9c8fad",
+    "pl": "Ilekroć kawalerzysta Zakonu Gwiazdy rzuca wyzwanie, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, dopóki {g|Encyclopedia:Threatened_Area}zagraża{/g} celowi wyzwania. Premia rośnie o 1 co cztery poziomy kawalerzysty."
   },
   "edbfa142-c036-436d-86eb-7753a0cc12b3": {
     "src": "8b58ec1d9fe8",
@@ -4815,13 +5251,25 @@
     "src": "9f63b1987dd4",
     "pl": "Na 5. i 9. poziomie liczba udanych {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} potrzebnych do usunięcia trucizn zabójcy rośnie o 1 (maksymalnie do 3 na 9. poziomie)."
   },
+  "edcc145f-84ea-487d-937e-9bdf73753b9d": {
+    "src": "c9a4c049f531",
+    "pl": "Na 2. poziomie kawalerzysta musi wybrać jeden {g|Encyclopedia:Alignment}charakter{/g}. Dopóki go zachowuje, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do jednego wybranego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
+  },
   "ede4837c-e7e6-476e-8a9c-fc0812b2624d": {
     "src": "c76521c4531e",
     "pl": "Badanie zwłok"
   },
+  "ee024181-499a-4b82-9603-9485f6313665": {
+    "src": "c768a1dd1215",
+    "pl": "Na 15. poziomie kawalerzysta Zakonu Lwa potrafi chronić swoje otoczenie. Sojusznicy obok niego otrzymują {g|Encyclopedia:Bonus}premię{/g} +3 z tarczy do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
   "ee22f83f-468b-4f59-aaa7-ddb532fb5bc8": {
     "src": "8e2760eab667",
     "pl": "Rezerwuar magii: przyspieszenie czaru"
+  },
+  "eea24898-732d-490c-ab8e-676ec2663746": {
+    "src": "32293015ab3f",
+    "pl": "Na 8. poziomie, ilekroć kawalerzysta {g|Encyclopedia:Attack}atakuje{/g} w szarży wierzchem, dodaje do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} modyfikator {g|Encyclopedia:Strength}Siły{/g} wierzchowca oprócz własnego. Zyskuje też dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy: Nieposkromiony wierzchowiec, Walka konna, Konna tarcza, Żarliwa szarża lub Tratowanie. Musi spełniać jego wymagania."
   },
   "eeb42ab4-be4b-4720-ab87-6ddb9d7ef56e": {
     "src": "4626a929ec75",
@@ -4839,6 +5287,10 @@
     "src": "8824e1c1cbd6",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "ef09b8c9-00e9-43c3-b166-769039c54391": {
+    "src": "4724b0be5033",
+    "pl": "Zabójca olbrzymów"
+  },
   "ef8207fd-e49e-4ea7-b56c-41a007f463d7": {
     "src": "36e67ba6438f",
     "pl": "Na 1. poziomie moc istot baśniowych przenika twoje {g|Encyclopedia:Attack}ataki{/g}. Za każdym razem, gdy potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej będzie {g|ConditionConfusion}zdezorientowany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + połowa twojego poziomu furiata krwi + twój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. To efekt przymusu wpływający na umysł."
@@ -4854,6 +5306,10 @@
   "efc3d971-62bd-47cd-9d4a-80dc1b570de5": {
     "src": "d1d4f4f7b7cc",
     "pl": "Na 1. poziomie możesz do trzech razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} nasycić swoje {g|Encyclopedia:Attack}ataki{/g} piekielnym ogniem. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} mają zdolność specjalną broni {g|EnhancementFlaming}płonąca{/g}. Na 12. poziomie możesz używać tej zdolności pięć razy dziennie, a efekt liczy się jako {g|EnhancementFlamingBurst}płonący wybuch{/g}."
+  },
+  "efdd1d54-babd-4713-99bc-1084891d3233": {
+    "src": "ff4d148222aa",
+    "pl": "Żandarm szkoli się na postrach w siodle niemal kosztem wszystkich innych zdolności. Zyskuje dodatkowe {g|Encyclopedia:Feat}atuty{/g} bojowe lub walki wierzchem na 1. i 3. poziomie, a potem co trzy poziomy."
   },
   "eff28a46-88e3-4ab6-9da6-7170de663eca": {
     "src": "cc0bf5ea8c89",
@@ -4874,6 +5330,10 @@
   "f08fb596-03b2-47f4-8673-80a14d380e20": {
     "src": "3510a1e2f9ed",
     "pl": "Niszczycielski szał"
+  },
+  "f0dfcae6-87c8-4e45-b118-e4d33345021c": {
+    "src": "38c10f19d23c",
+    "pl": "Magiczne ataki"
   },
   "f182a722-4070-4aca-a8cf-2b9e678836ac": {
     "src": "a7fc05c54870",
@@ -4939,6 +5399,10 @@
     "src": "eeb8c22c1ba9",
     "pl": "Gorejący płomień"
   },
+  "f4128431-e78a-40d0-9485-3eb1fd525a96": {
+    "src": "286a93a0085e",
+    "pl": "Wspólne umysły"
+  },
   "f42486a4-1dce-49ac-bcd4-ac13b5f64b13": {
     "src": "9fa116af3c3f",
     "pl": "Moc z ciała"
@@ -4959,9 +5423,17 @@
     "src": "4044ace8545c",
     "pl": "Potężniejszy krwawy szał"
   },
+  "f4a9fdd0-12e3-4535-8c55-25036df29c61": {
+    "src": "86aa204635c7",
+    "pl": "Odbijająca tarcza"
+  },
   "f508ee09-ab9b-460f-9b1c-159fba4b96dd": {
     "src": "bc816ec4486f",
     "pl": "Rezerwuar magii: zwiększenie zasięgu czaru"
+  },
+  "f510068c-503b-499e-9b11-e18f1ac89a74": {
+    "src": "35cb98333ff8",
+    "pl": "Na 15. poziomie kawalerzysta może mścić się na nieumarłych, którzy ośmielą się uderzyć jego lub tych, których chroni. Ilekroć nieumarły trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} kawalerzystę lub sojusznika obok niego, prowokuje {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} kawalerzysty. Do takich ataków kawalerzysta otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale. Zdolności może użyć raz na {g|Encyclopedia:Combat_Round}rundę{/g}.\nJeśli nieumarły będący celem wyzwania zagrozi kawalerzyście {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, kawalerzysta otrzymuje przeciwko {g|Encyclopedia:Dice}rzutowi{/g} na potwierdzenie premię z odbicia równą modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g}. Premia działa jak {g|Encyclopedia:Special_Abilities}zdolność nadprzyrodzona{/g}."
   },
   "f54a7190-74c5-4a9e-ab39-d9c6649b43f3": {
     "src": "b6851a7c2a0b",
@@ -4970,6 +5442,10 @@
   "f5580f6c-d911-4749-9dbb-cc88084ae1b2": {
     "src": "3e75bb981f6b",
     "pl": "Na 1. poziomie alchemik odkrywa, jak stworzyć mutagen, który zwiększa jego sprawność fizyczną kosztem osobowości.\nWypicie mutagenu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}. Alchemik staje się potężniejszy i bardziej zwierzęcy, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię alchemiczną +4 do wybranego {g|Encyclopedia:Ability_Scores}atrybutu{/g} na 10 minut na poziom alchemika. Ponadto dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do jednego z atrybutów umysłowych. Jeśli mutagen wzmacnia {g|Encyclopedia:Strength}Siłę{/g}, nakłada karę na {g|Encyclopedia:Intelligence}Inteligencję{/g}. Jeśli wzmacnia {g|Encyclopedia:Dexterity}Zręczność{/g}, nakłada karę na {g|Encyclopedia:Wisdom}Roztropność{/g}. Jeśli wzmacnia {g|Encyclopedia:Constitution}Kondycję{/g}, nakłada karę na {g|Encyclopedia:Charisma}Charyzmę{/g}.\nEfekty mutagenów się nie kumulują. Gdy alchemik wypije mutagen, efekty poprzedniego natychmiast się kończą."
+  },
+  "f5c1325f-2739-43cf-b7db-618b764b8573": {
+    "src": "79771220c845",
+    "pl": "Na 12. poziomie, ilekroć rycerz muru rzuca wyzwanie, cel musi zwracać na niego szczególną uwagę. Dopóki cel jest na {g|Encyclopedia:Threatened_Area}obszarze zagrożonym{/g} przez kawalerzystę, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko wszystkim innym."
   },
   "f5cf804a-2159-4658-8490-8247752bb5da": {
     "src": "b4fec2f8b2e2",
@@ -5043,6 +5519,10 @@
     "src": "45bd3482a1a6",
     "pl": "Łuk płomieni"
   },
+  "f88e7e8e-befc-458e-abb1-93c1990f5b7b": {
+    "src": "fa6a6afe494d",
+    "pl": "Tarcza duszy"
+  },
   "f8b2569e-9869-4686-bef6-6c1ee0c9a1a2": {
     "src": "1920fc88d378",
     "pl": "Zmienna postać"
@@ -5050,6 +5530,10 @@
   "f8fbf329-3a95-4c91-90e0-11a592f45647": {
     "src": "2fe1eef932c5",
     "pl": "Ta zdolność zadziałała już dziś na ten cel"
+  },
+  "f916ba20-06cd-4530-b8e9-b409d198e22a": {
+    "src": "1a37d76def15",
+    "pl": "Zakon Kuroliszka"
   },
   "f928b680-f621-4426-9611-1c1fcd4df037": {
     "src": "a439a5d3734a",
@@ -5066,6 +5550,10 @@
   "f98465ae-17e5-432c-b504-db7ee8763abc": {
     "src": "c6df400ff6ed",
     "pl": "Wydłużona mikstura"
+  },
+  "f9bed884-3fd5-41d1-8ba9-87c1540bdf41": {
+    "src": "5f9616ea8a9d",
+    "pl": "Zakon Miecza"
   },
   "f9f9657b-4cb9-4054-b666-aef0315349d1": {
     "src": "ff4c835cf97e",
@@ -5135,6 +5623,10 @@
     "src": "6e15bd457da9",
     "pl": "Używanie trucizn (szybkie)"
   },
+  "fda6e311-8bde-4bc6-9178-4e36c8c4ae85": {
+    "src": "fa2cfa7a4c98",
+    "pl": "Uczeń piki"
+  },
   "fdcee8cf-2c8d-49a7-b10e-3ef0cbd9bf6e": {
     "src": "a51cd83a21f5",
     "pl": "Na 6. poziomie przyzywacz gromów potrafi wzbudzić wściekły szał we wszystkich stworzeniach w promieniu 30 stóp. Efekt działa jak czar {g|SpellsRage}szał{/g} i trwa, dopóki cel słyszy występ przyzywacza. Działa także na niechętne stworzenia, jeśli nie powiedzie im się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu przyzywacza + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}).\nUdany rzut sprawia, że cel jest niewrażliwy na tę moc przez 24 godziny. Przyzywacz gromów nie może obrać za cel samego siebie.\nKażde objęte efektem stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do rzutów na Wolę i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}, a także nie może rzucać czarów."
@@ -5166,6 +5658,10 @@
   "ff39cd43-625d-48d0-accd-13e862a8c5c2": {
     "src": "3846758816ea",
     "pl": "Na 20. poziomie razmirański infiltrator staje się tak bliski samemu Razmirowi, że ten zdradza mu sekrety znane tylko nielicznym. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy wróg w promieniu 30 stóp rzuca {g|Encyclopedia:Spell}czar{/g}, infiltrator może wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g}, aby go skontrować. {g|Encyclopedia:DC}ST{/g} tego testu jest równe ST czaru."
+  },
+  "ff3e5ebd-ec7e-4408-bcea-714b381f3255": {
+    "src": "15f61356167d",
+    "pl": "Duchowa więź"
   },
   "ff3f8b29-2647-4a00-951b-e0b5d1e303ab": {
     "src": "62fdf371bbd3",
