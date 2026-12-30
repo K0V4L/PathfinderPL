@@ -1,0 +1,1098 @@
+{
+  "011df3c1-ad60-4159-9777-7f90f5e53b6a": {
+    "src": "d0a8311c546d",
+    "pl": "Aby wykonać {g|Encyclopedia:Attack}atak{/g}, postacie potrzebują broni: jedni machają mieczem, inni gryzą żuwaczkami, a jeszcze inni palą wroga magicznym ogniem. {g|Encyclopedia:Damage}Obrażenia{/g} od udanego ataku zależą od samej broni, wyniku {g|Encyclopedia:Dice}rzutu{/g} kośćmi i innych czynników, takich jak odporność lub podatność celu na dany rodzaj obrażeń.\n{br}Na przykład {t|SourceUnit} atakuje wroga {t|TargetUnit} i zadaje obrażenia: {t|Damage}. Rozłóżmy ten wynik na części:\n{t|DamageDetails}.\n{br}Obrażenia zmniejszają {g|Encyclopedia:HP}punkty wytrzymałości{/g} celu. Gdy spadną one do 0, postać gracza mdleje, a wróg ginie. Punkty wytrzymałości mogą spaść poniżej zera. Postać żyje, dopóki liczba jej ujemnych punktów jest mniejsza niż {g|Encyclopedia:Ability_Scores}wartość atrybutu{/g} {g|Encyclopedia:Constitution}Kondycja{/g}. Gdy ją osiągnie, postać umiera."
+  },
+  "0134c5c5-469c-4b57-94f2-6f81fc992733": {
+    "src": "d9328886413f",
+    "pl": "W swojej turze postać może wykonać jedną {g|Encyclopedia:Standard_Actions}akcję standardową{/g}, jedną {g|Encyclopedia:Move_Action}akcję ruchu{/g}, jedną {g|Encyclopedia:Swift_Action}akcję szybką{/g} i dowolną liczbę {g|Encyclopedia:Free_Action}akcji darmowych{/g} (wszystkie te {g|Encyclopedia:CA_Types}akcje{/g} zajmują razem 6 sekund „czasu rzeczywistego”). Akcja ruchu służy najczęściej do przemieszczania się lub wypicia mikstury, akcja standardowa do {g|Encyclopedia:Attack}ataków{/g}, {g|Encyclopedia:Spell}rzucania czarów{/g} lub dodatkowego ruchu, a akcja szybka do aktywacji specjalnych zdolności klasowych. Możliwe są też inne połączenia. Istnieją również „{g|Encyclopedia:Full_Round_Action}akcje całorundowe{/g}”, które zużywają akcję standardową i akcję ruchu. Domyślnie system wybiera najlepsze połączenie akcji do wykonania polecenia. Możesz je zmienić przyciskiem <b>{console_bind|Func01}</b>.\n{br}<b>{g|Encyclopedia:Surprise}Runda z zaskoczenia{/g}</b>\nJeśli rozpoczniesz walkę z przeciwnikiem, który nie wie o twojej obecności, drużyna zyskuje „rundę z zaskoczenia”. W tej {g|Encyclopedia:Combat_Round}rundzie{/g} twoje postacie mogą wykonać ograniczoną liczbę akcji, a przeciwnik nie może działać."
+  },
+  "01d3c72a-9676-4ce2-91b1-b860973e3e49": {
+    "src": "169f33764f58",
+    "pl": "Postacie i interaktywne obiekty"
+  },
+  "022b9881-12ec-482d-a05b-a61392f60afd": {
+    "src": "a22daa7f02a2",
+    "pl": "Pojemniki"
+  },
+  "030b1724-b3ee-4fc8-aafc-54de9d078363": {
+    "src": "41df185cb6c2",
+    "pl": "Przypomnienie: kamerę możesz obracać, przesuwając mysz z wciśniętym środkowym przyciskiem lub klawiszem <b>[Alt]</b>. Możesz też używać klawiszy <b>[{bind|CameraRotateLeft}]</b> i <b>[{bind|CameraRotateRight}]</b>."
+  },
+  "05442d7c-9bdb-4716-887b-4cc03f952fe5": {
+    "src": "6cdc3a7e1b3a",
+    "pl": "Z różnymi obiektami, takimi jak drzwi i skrzynie, możesz wejść w interakcję, klikając je <b>[PPM]</b>. Nad niektórymi obiektami widać ikonę. W ten sam sposób rozmawia się z postaciami.\n{br}Przytrzymaj <b>[{bind|HighlightObjects}]</b>, aby podświetlić wszystkie interaktywne obiekty i pokazać ikony interakcji."
+  },
+  "05b44e17-f4a2-4f1f-841f-7ac2de0e7fe4": {
+    "src": "2b60d292365d",
+    "pl": "Wyniki testu umiejętności"
+  },
+  "068b1ccf-deb6-4a83-9551-ae3d4342f55d": {
+    "src": "99e42187d0ef",
+    "pl": "Czekają cię trudne walki. Twoi bohaterowie mogą być ranni i mogło im zabraknąć {g|Encyclopedia:Spell}czarów{/g}. Potrzebują odpoczynku.\nAby odzyskać siły, rozbij {g|Encyclopedia:Rest}obóz{/g} i odpocznij.\nObóz rozbijesz funkcją {ui|Restcamp} — naciśnij <b>{console_bind|RightBottom}</b> i wybierz „Odpoczynek”. Następnie wskaż miejsce na obóz.\nObóz zajmuje dużo miejsca, więc znajdź odpowiedni teren."
+  },
+  "06b16848-b794-4591-b9d8-a3dd3f2587a6": {
+    "src": "83861bf6efdc",
+    "pl": "Czekają cię trudne walki. Twoi bohaterowie mogą być ranni i mogło im zabraknąć {g|Encyclopedia:Spell}czarów{/g}. Potrzebują odpoczynku.\nAby odzyskać siły, rozbij {g|Encyclopedia:Rest}obóz{/g} i odpocznij.\nObóz rozbijesz funkcją {ui|Restcamp} (klawisz <b>[{bind|OpenRestCamp}]</b>). Następnie wskaż miejsce na obóz.\nObóz zajmuje dużo miejsca, więc znajdź odpowiedni teren."
+  },
+  "07893f61-386d-431d-a34c-92254f9d4b20": {
+    "src": "dd5e7ebd9396",
+    "pl": "Aby {g|Encyclopedia:Spell}czary{/g} sojuszników częściej działały na tę postać, usuń efekt, który daje jej {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}."
+  },
+  "09fb70dc-fe83-4d5b-a4a9-e0224415961a": {
+    "src": "8334f34a0b80",
+    "pl": "Każdy wróg ma własne statystyki i zdolności. Znajomość jego mocnych i słabych stron może przesądzić o zwycięstwie.\nAby włączyć podpowiedzi o istotach, z którymi walczysz, użyj przycisku badania na pasku interfejsu lub klawisza <b>[{bind|Inspect}]</b>. Te informacje pomogą ci w decyzjach taktycznych."
+  },
+  "0bca5feb-ffeb-482c-8ac0-1ec0d4debeaa": {
+    "src": "1c037f613c89",
+    "pl": "„Uwaga!”"
+  },
+  "0fed79aa-3631-4d1d-9d91-719f7d873417": {
+    "src": "ce9279574131",
+    "pl": "Opuszczanie lokacji"
+  },
+  "10bb3ae1-ccf6-4745-bb15-86939e9e9b72": {
+    "src": "96a7412e28d4",
+    "pl": "W porcie możesz {g|Encyclopedia:Rest}odpocząć{/g}, uzupełnić zapas zwojów i mikstur, kupić nowe wyposażenie i zatrudnić nowych członków drużyny. Po powrocie do portu znika całe spaczenie Otchłani z wyprawy."
+  },
+  "113ca465-f372-4163-97f0-39d926428c73": {
+    "src": "34d71073833a",
+    "pl": "{t|SourceUnit} przygotowuje {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g} {t|SourceAbility}, choć i tak może go rzucić spontanicznie, poświęcając dowolny inny przygotowany czar."
+  },
+  "12704aa1-acf4-4dea-922d-0d23d999a743": {
+    "src": "c15349bf7fce",
+    "pl": "Obozowanie"
+  },
+  "12c243c9-cba0-441e-82c3-aa81cf682cb7": {
+    "src": "2b60d292365d",
+    "pl": "Wyniki testu umiejętności"
+  },
+  "12f4f4e9-9d2e-42cc-8fb2-b519ed1bd0a2": {
+    "src": "f6952613b621",
+    "pl": "Pancerz tej postaci chwilowo nie działa. Nie daje żadnych korzyści, jakby postać go nie nosiła. Sam pancerz nie jest uszkodzony i po bitwie znów zadziała normalnie."
+  },
+  "13793ab1-07c8-44ca-b4c3-fde56ec584db": {
+    "src": "a8dd1d288e9e",
+    "pl": "Wybierz jeden dar na następną rozgrywkę. Im więcej poziomów podziemi udało się ostatnio pokonać, tym lepsze są dary."
+  },
+  "1484f6d6-a73d-42a0-8646-20100f3b0453": {
+    "src": "40b30087dc94",
+    "pl": "Potrzebujesz wzmocnić drużynę? Porozmawiaj z Wędkarzem — ten podejrzany typ zna każdego poszukiwacza przygód w mieście.\nPotrzebujesz zapasów? Znajdź kapelana, a da ci wszystko, czego ci trzeba."
+  },
+  "154ca9ad-8db3-4f52-a736-dd5e1a5a9c0a": {
+    "src": "fb63d4bcfd61",
+    "pl": "Gdy zadanie się zmienia, na górze głównego ekranu pojawia się powiadomienie.\nWszystkie informacje o zadaniach i sprawach do załatwienia są zapisane w Dzienniku.\n{br}Aby go otworzyć, naciśnij <b>[{bind|OpenJournal}]</b> lub kliknij powiadomienie <b>[LPM]</b>."
+  },
+  "1690227b-5594-4785-9534-2c5d19bc4f2a": {
+    "src": "8334f34a0b80",
+    "pl": "Każdy wróg ma własne statystyki i zdolności. Znajomość jego mocnych i słabych stron może przesądzić o zwycięstwie.\nAby włączyć podpowiedzi o istotach, z którymi walczysz, użyj przycisku badania na pasku interfejsu lub klawisza <b>[{bind|Inspect}]</b>. Te informacje pomogą ci w decyzjach taktycznych."
+  },
+  "174903d1-bef9-4ed5-851c-2e12d1828f39": {
+    "src": "a838746fc5a9",
+    "pl": "Wyssanie Kondycji"
+  },
+  "1788192a-b357-4428-9ce2-13466967934c": {
+    "src": "702be296a6ad",
+    "pl": "„Ogień zniszczył magazyn. Uchroń pozostałe budynki przed tym samym losem!”"
+  },
+  "1838338c-a02e-4e17-b52c-9456b0cfdb69": {
+    "src": "881420d01d99",
+    "pl": "Używaj {g|Encyclopedia:Attack}ataków{/g} obszarowych, takich jak wybuchowe {g|Encyclopedia:Spell}czary{/g} lub ogień alchemiczny."
+  },
+  "18e41e08-a8e6-4c15-ab9d-fd1797f3bac6": {
+    "src": "a4283c8630d3",
+    "pl": "Mapa globalna"
+  },
+  "196a3b21-dc93-4185-b093-4eb9468f5629": {
+    "src": "194d84d8df52",
+    "pl": "Do poruszania się używaj <b>{console_bind|LeftStickX}</b>. Możesz też poruszać się w trybie kursora. Aby go włączyć, naciśnij <b>{console_bind|DPadLeft}</b> i używaj <b>{console_bind|Confirm}</b>."
+  },
+  "1a1f4ec6-e4eb-435f-baea-e73d63b57093": {
+    "src": "980170b85ee9",
+    "pl": "{t|SourceUnit} ma zdolność {t|SolutionAbility}. Aby jej użyć:\n1. Naciśnij <b>{console_bind|LeftBottom}</b> i wybierz postać: {t|SourceUnit}.\n2. Wybierz {t|SolutionAbility} na pasku akcji i naciśnij <b>{console_bind|Confirm}</b>.\n3. Najedź kursorem na postać {t|SourceUnit} i naciśnij <b>{console_bind|Confirm}</b>, aby ją {g|Encyclopedia:Healing}uleczyć{/g}.\nLeczenie przywraca utracone {g|Encyclopedia:HP}punkty wytrzymałości{/g}."
+  },
+  "1bd76eeb-dee7-4d7b-b58a-8311b91ffcf3": {
+    "src": "7966b56dcf4e",
+    "pl": "Testy umiejętności w dialogach"
+  },
+  "1c3fb977-5631-4c47-8fce-9bd77163aa80": {
+    "src": "bcc927b386e3",
+    "pl": "Nocna warta daje drużynie przewagę w razie niespodziewanego ataku na obóz. Aby ją pełnić, postać musi zdać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli wynik jest wystarczająco wysoki, postacie rozpoczną walkę obudzone i w pełni uzbrojone. Przy mniejszej nadwyżce będą tylko obudzone. Przy porażce wynik wpłynie na to, ile postaci będzie spać na początku walki. Najlepiej nadają się do tego Wenduag i Lann, bo mają wyższą Percepcję niż inni.\n{br}Role w obozie wpływają też na wydarzenia na mapie globalnej."
+  },
+  "1eb20536-870b-412e-a3fc-aaa128407606": {
+    "src": "ef207719f189",
+    "pl": "Prądy"
+  },
+  "1ef4fa61-21b2-40db-918e-6389544bf676": {
+    "src": "f6e3564e5eb8",
+    "pl": "Staraj się, by wróg nie zastał cię {g|Encyclopedia:Flat_Footed}w chwili nieprzygotowania{/g}."
+  },
+  "1fc0362b-7f5e-4379-9268-8dcaed860fb6": {
+    "src": "36a688d6352e",
+    "pl": "Jeden z twoich sojuszników zachorował i jest w 1. stadium choroby.\nPodczas przygód sojusznicy mogą zapaść na groźne choroby, które ich osłabią. Przy każdym {g|Encyclopedia:Rest}odpoczynku{/g} wszystkie choroby przechodzą w kolejne stadium. Mogą się też nasilić, gdy postać napotyka przeszkody i próby.\n{br}Skala choroby ma pięć stadiów, które widać po wyglądzie postaci.\nW stadium 0 sojusznik jest w pełni zdrowy i jego stan się nie pogarsza.\nW 1. stadium postać jest zakażona i różne niekorzystne czynniki mogą pogorszyć jej stan.\nW 2. i 3. stadium sojusznik czuje się źle i nie może robić części rzeczy, które robił wcześniej. 3. stadium to stan krytyczny, który wymaga natychmiastowego leczenia. Postać jest zbyt słaba, by długo stać, i kładzie się przy każdej okazji.\nW 4. stadium postać umiera.\n{br}Chorobę całkowicie leczy zwój {g|SpellsRemoveDisease}usunięcia choroby{/g}, do 1. stadium cofa ją mikstura {g|SpellsRestoration}przywrócenia{/g}, a o jedno stadium mikstura {g|SpellsRestorationLesser}pomniejszego przywrócenia{/g}.\n{br}Aby sprawdzić, jak czuje się postać, porozmawiaj z nią."
+  },
+  "1fe7a6c7-cb6b-4bf4-a418-d2e0efe1f54e": {
+    "src": "5ba44bc7ca8e",
+    "pl": "Postacie próbują przygotować pożywny posiłek, który zapewni drużynie długotrwałe korzyści. O wyniku decyduje {g|Encyclopedia:Dice}rzut{/g} głównego kucharza przeciw {g|Encyclopedia:DC}ST{/g} obszaru. Każda dodatkowa postać pomaga mu, zwiększając wynik rzutu."
+  },
+  "2011fc6f-89e8-416d-aa5a-7ecdb595ba4b": {
+    "src": "b39799e883f4",
+    "pl": "Wyssanie Roztropności"
+  },
+  "215ac653-398c-4c4a-8c14-035871839e21": {
+    "src": "1d29254df05e",
+    "pl": "Jeśli nie możesz rzucić {g|Encyclopedia:Spell}czaru{/g} na cel, sprawdź jego typ funkcją badania."
+  },
+  "2230e553-5e5e-4811-a743-6f633d89acea": {
+    "src": "5e31549b69c5",
+    "pl": "Podczas gry {g|Encyclopedia:Skills}umiejętności{/g} przydadzą ci się w wielu sytuacjach.\n{br}Często trzeba wykonać {g|Encyclopedia:Check}test{/g} umiejętności w rozmowie — tutaj na przykład pomagamy Seelah wydobyć Anevię spod gruzów. Wynik takiego testu decyduje o dalszych wydarzeniach.\n{br}Zwykle wykonuje go postać z najwyższą premią do danej umiejętności w drużynie."
+  },
+  "22c44c0c-76c9-4564-8bc7-dee6682aa3a8": {
+    "src": "d1c5c6de11b7",
+    "pl": "Z upływem czasu postacie męczą się i działają mniej skutecznie. Pokazują to ikony stanów „{g|ConditionFatigued}zmęczenie{/g}” i „{g|ConditionExhausted}wyczerpanie{/g}” na portretach. Dlatego potrzebują regularnego {g|Encyclopedia:Rest}odpoczynku{/g}.\n{br}Podczas odpoczynku wszystkie postacie {g|Encyclopedia:Healing}odzyskują{/g} część utraconych {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Postacie rzucające {g|Encyclopedia:Spell}czary{/g} odzyskują też swoje czary.\nOdpoczynek pomaga również pozbyć się niektórych negatywnych stanów. Trwa co najmniej 8 godzin."
+  },
+  "242b9a77-5b46-497c-a336-d66dbbb28194": {
+    "src": "c80e44d60e51",
+    "pl": "Postać na tym stanowisku może spisywać zwoje. Aby to zrobić, musi znać dany {g|Encyclopedia:Spell}czar{/g}, mieć {g|Encyclopedia:Skills}umiejętność{/g} spisywania zwojów i wszystkie składniki oraz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} dla czaru objawień lub {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} dla czaru wtajemniczeń. Spisywanie zwoju wymaga czasu. Im wyższy poziom czaru i wybrany {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}, tym dłużej trwa: od 1 do 5 dni. Udany test przesuwa prace o jeden etap, a nieudany nie daje postępu."
+  },
+  "24429f52-f545-4878-b5a2-007630f810b9": {
+    "src": "30b55eecb9e7",
+    "pl": "Gdy zadanie się zmienia, na górze głównego ekranu pojawia się powiadomienie.\nWszystkie informacje o zadaniach i sprawach do załatwienia są zapisane w Dzienniku.\n{br}Aby go otworzyć, naciśnij <b>{console_bind|RightBottom}</b> i wybierz „Dziennik” albo naciśnij <b>{console_bind|FuncAdditional}</b>, gdy na górze ekranu pojawi się powiadomienie."
+  },
+  "24cc43ae-d338-4d7c-875a-a23ab6576727": {
+    "src": "823b3bf6468d",
+    "pl": "W tym DLC masz tylko jeden zapis gry."
+  },
+  "24d85af7-44a8-465d-a74c-c8d6394de228": {
+    "src": "372f3cca870b",
+    "pl": "Gratulacje! Twoja drużyna pokonała groźnego wroga i odkryła tajemnicę prowadzącą do celu. Podróż tego bohatera dobiegła końca, ale pogoń za skarbem trwa. Zbierz nową załogę i zbadaj niedostępne dotąd wyspy.\nNa drodze do skarbu stoi trzech potężnych strażników. Jeden już poległ, zostało dwóch. Drużyna, która pokonała strażnika, opuszcza statek i robi miejsce nowym bohaterom. Ponadto każde zwycięstwo daje statkowi przydatne ulepszenie, które ułatwi kolejne przygody."
+  },
+  "2599dbb2-0822-4361-bb2d-e5682bb37d01": {
+    "src": "eaa4a02e7d16",
+    "pl": "Usprawniona broń"
+  },
+  "25e3f0ad-44a6-46b7-841f-fba36050f0ad": {
+    "src": "9704d6063f0c",
+    "pl": "Dotykowa KP"
+  },
+  "269583f9-3cb6-4091-90f7-12a0a4a0aa2e": {
+    "src": "142c1689f865",
+    "pl": "Aby nauczyć się {g|Encyclopedia:Spell}czaru{/g} ze zwoju, otwórz ekran wyposażenia postaci, która ma go poznać, kliknij zwój prawym przyciskiem myszy i wybierz z menu „Zapamiętaj”."
+  },
+  "26968055-6fff-4693-9a0d-0fa87bfaf4e5": {
+    "src": "b5d7ff499d51",
+    "pl": "Postacie rzucające czary zużywają wszystkie pozostałe {g|Encyclopedia:Spell}czary{/g} {g|Encyclopedia:Healing}leczące{/g}, aby uleczyć rannych towarzyszy."
+  },
+  "271f7241-b1a9-4883-bd95-8950c693635c": {
+    "src": "01cd9310c7c8",
+    "pl": "{g|ConditionEntangled}Oplątana{/g} postać porusza się z połową {g|Encyclopedia:Speed}szybkości{/g}, nie może biegać ani szarżować, ma {g|Encyclopedia:Penalty}karę{/g} –2 do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g} i karę –4 do {g|Encyclopedia:Dexterity}Zręczności{/g}. Próbując rzucić {g|Encyclopedia:Spell}czar{/g}, musi zdać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 15 + poziom czaru) albo traci czar."
+  },
+  "295cbe3e-56df-4480-9627-6be7770e324d": {
+    "src": "bae10b2e0eac",
+    "pl": "W podróży postacie muszą {g|Encyclopedia:Rest}odpoczywać{/g}. Odzyskują wtedy utracone {g|Encyclopedia:HP}PW{/g}, przygotowują {g|Encyclopedia:Spell}czary{/g} i pozbywają się niektórych negatywnych efektów, takich jak {g|ConditionFatigued}zmęczenie{/g} i {g|ConditionExhausted}wyczerpanie{/g}. Na każdym stanowisku w obozie mogą być najwyżej dwie postacie, ale jedna postać może zajmować tylko jedno stanowisko.\nWyznaczone postacie wykonują {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g}, aby chronić i maskować obóz, tworzyć zwoje, mikstury i magiczne zupy oraz przeciwdziałać wpływowi Rany Świata i spowalniać spaczenie Otchłani,"
+  },
+  "2976526f-0717-4954-ae9f-9653e2cf9a5d": {
+    "src": "4aa4bff092b8",
+    "pl": "Z różnymi obiektami, takimi jak drzwi i skrzynie, możesz wejść w interakcję, podchodząc do nich lub najeżdżając na nie kursorem i naciskając <b>{console_bind|Confirm}</b>. Nad niektórymi obiektami widać ikonę. W ten sam sposób rozmawia się z postaciami.\n{br}Przytrzymaj <b>{console_bind|LeftStickButton}</b>, aby podświetlić wszystkie interaktywne obiekty i pokazać ikony interakcji."
+  },
+  "2b6cffe0-9d4c-4dbc-83a0-873ef38b3d5e": {
+    "src": "c23b7298b631",
+    "pl": "Niektóre walki w trybie turowym mogą się dłużyć. Pamiętaj, że w każdej chwili, nawet w środku starcia, możesz przejść na walkę w czasie rzeczywistym z pauzą.\n{br}Tryb turowy i tryb czasu rzeczywistego przełączysz przyciskiem <b>{console_bind|DPadUp}</b>."
+  },
+  "2e45782f-8660-431f-8cc4-f99f2c022278": {
+    "src": "61881a7c883c",
+    "pl": "Awans na kolejny poziom"
+  },
+  "304c5474-16ba-4aa9-80a3-20226349a59a": {
+    "src": "8c757ef051c2",
+    "pl": "{t|SourceUnit} może poświęcić dowolny przygotowany {g|Encyclopedia:Spell}czar{/g}, aby zamiast niego rzucić {t|SourceAbility}."
+  },
+  "3061f9a5-61ab-4814-a8ca-2688cfd2e781": {
+    "src": "fb63d4bcfd61",
+    "pl": "Gdy zadanie się zmienia, na górze głównego ekranu pojawia się powiadomienie.\nWszystkie informacje o zadaniach i sprawach do załatwienia są zapisane w Dzienniku.\n{br}Aby go otworzyć, naciśnij <b>[{bind|OpenJournal}]</b> lub kliknij powiadomienie <b>[LPM]</b>."
+  },
+  "329f99fe-bdfa-4e61-bc4d-97f84dd2832f": {
+    "src": "41f2da4fd288",
+    "pl": "Zdobyto nowe wyposażenie dla głównej postaci.\nAby je założyć, otwórz {ui|Inventory}: wybierz postać i naciśnij <b>[{bind|OpenInventory}]</b>."
+  },
+  "334c1db3-5942-431e-9f94-b58d804c64aa": {
+    "src": "8988208ff7c4",
+    "pl": "Aby opuścić lokację, podejdź do ikony wyjścia i naciśnij <b>{console_bind|Confirm}</b> lub najedź na nią kursorem.\nCała drużyna musi znajdować się blisko wyjścia.\nPrzed wyjściem możesz przejrzeć i zebrać znalezione, ale niezabrane łupy."
+  },
+  "34d737c6-69bf-4476-9b45-cac5aa648e28": {
+    "src": "83dab5151fe1",
+    "pl": "Finnean, mówiąca broń"
+  },
+  "369104e6-904c-4116-8eb1-254b458e841f": {
+    "src": "bf9a975da7e6",
+    "pl": "Główna ręka jest rozbrojona."
+  },
+  "384e6b6e-87a2-467e-9866-dcdde2c24a8d": {
+    "src": "ebe928ddd390",
+    "pl": "Zwój to przedmiot jednorazowy zawierający {g|Encyclopedia:Spell}czar{/g}. Aby go odczytać, postać musi mieć poziomy w klasie zdolnej rzucić ten czar oraz odpowiednio wysoki {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Można też spróbować odczytać zwój bez poziomów w odpowiedniej klasie, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g}.\nZwoje pozwalają rzucać czary przydatne w szczególnych sytuacjach bez zużywania dziennych komórek czarów."
+  },
+  "3862051b-11d8-4f92-ba14-e37d43f55bef": {
+    "src": "8692a92bd391",
+    "pl": "Zwykła broń jest przeciw takim wrogom mało skuteczna albo całkiem bezużyteczna. Każdy rój jest jednak podatny na {g|Encyclopedia:Attack}ataki{/g} obszarowe.\nNa poziomach trudności niższych niż „Podstawowe zasady” rój można trafić zwykłą bronią, ale otrzyma tylko połowę {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "3866fc2f-3673-43ff-9350-0fff5904726d": {
+    "src": "5f1d50fc0e4c",
+    "pl": "Tworzenie zwojów"
+  },
+  "3a1638f7-f5c3-421f-9ddf-780175d540d3": {
+    "src": "2f33cb464833",
+    "pl": "Na mapie możesz wytyczyć trasę wyprawy, wybierając wyspy, które chcesz odwiedzić w drodze do celu."
+  },
+  "3ae335b6-d95a-4d32-8164-d32ce819505a": {
+    "src": "191f59a5a3f9",
+    "pl": "Jeśli nie możesz znaleźć drogi przez Labirynt Tarczy, przeszukaj kieszenie kultystów zwanych Ręką Hosilli. Być może znajdziesz tam wskazówki."
+  },
+  "3ae60bd8-a82d-4e68-965b-6b69f15c7755": {
+    "src": "b8d3648debf2",
+    "pl": "Twoja drużyna liczy teraz kilka postaci.\nAby wybrać jedną z nich, kliknij jej portret lub użyj odpowiedniego klawisza: <b>[{bind|SelectCharacter0}]</b> — <b>[{bind|SelectCharacter5}]</b>.\n{br}Aby wybrać kilka postaci i wydać im jedno polecenie, zaznacz je ramką, trzymając <b>[LPM]</b>, albo kliknij ich portrety, używając <b>Shift + [LPM]</b>.\n{br}Aby wybrać wszystkie postacie, naciśnij <b>{bind|SelectAllCharacters}</b>."
+  },
+  "3b866f01-bdb0-41ea-be8b-9821f77f1ab4": {
+    "src": "2d573489716a",
+    "pl": "Domyślny rozwój"
+  },
+  "3d621da7-0687-4508-9a71-b286c249c3fa": {
+    "src": "668a9302de55",
+    "pl": "Aby skuteczniej walczyć, spróbuj użyć tego:"
+  },
+  "3dbe373b-33ae-4883-9494-31a57a5aa997": {
+    "src": "f2b072c2192c",
+    "pl": "U handlarzy możesz kupić broń, pancerze, zwoje {g|Encyclopedia:Spell}czarów{/g}, mikstury i inne rzeczy.\nHandlarz może kupić trofea przyniesione z jaskiń i sprzedać coś, co przyda ci się w nadchodzącej przygodzie, na przykład mikstury {g|SpellsCureLightWounds}leczenia lekkich ran{/g}."
+  },
+  "3ff01f11-adda-43b3-9aff-f6ebf42ad4b6": {
+    "src": "01501691a8df",
+    "pl": "Potwór z łańcucha"
+  },
+  "409465de-0a70-4295-bb87-7dd5e010c4e1": {
+    "src": "15be65c1fe51",
+    "pl": "Zdobyto nowe wyposażenie dla głównej postaci.\nAby je założyć, otwórz ekran wyposażenia: wybierz postać, naciśnij <b>{console_bind|RightBottom}</b> i wybierz „Wyposażenie”."
+  },
+  "4262addb-cc37-44b6-b567-f766318b3ffa": {
+    "src": "1e8707b7e229",
+    "pl": "Mikstura {g|SpellsCureLightWounds}leczenia lekkich ran{/g} to dobry sposób na {g|Encyclopedia:Healing}leczenie{/g} w walce.\n{br}Aby jej użyć, najpierw przenieś ją z ekwipunku na miejsce na pasie postaci. W tym celu otwórz ekwipunek, wybierz miksturę, otwórz menu kontekstowe i wybierz „Załóż”."
+  },
+  "42832773-1632-4aa4-908e-445e1baffe0c": {
+    "src": "69d938aab2ba",
+    "pl": "Przypomnienie: kamerę możesz obracać w trybie obrotu. Aby to zrobić, naciśnij <b>{console_bind|RightStickButton}</b> i używaj <b>{console_bind|RightStickY}</b>."
+  },
+  "442c1b27-0c63-41d0-8790-c0f28253a8cd": {
+    "src": "cd75a3824092",
+    "pl": "{g|Encyclopedia:Armor_Class}Klasa pancerza{/g} (KP) określa, jak trudno zadać istocie {g|Encyclopedia:Damage}obrażenia{/g} — dzięki ciężkiemu pancerzowi, zwinnym unikom, magii ochronnej czy czemuś innemu. Aby pokonać KP i zranić cel, wynik {g|Encyclopedia:Attack}rzutu na atak{/g} musi być równy KP celu lub wyższy. {g|Encyclopedia:Dice}Rzut{/g} niższy niż KP oznacza pudło.\nBazowa KP każdej istoty wynosi 10. Zmienia ją wiele {g|Encyclopedia:Bonus}premii{/g} i {g|Encyclopedia:Penalty}kar{/g}: z noszonego pancerza, {g|Encyclopedia:Dexterity}Zręczności{/g}, zdolności, aktywnych {g|Encyclopedia:Spell}czarów{/g} i innych czynników.\n{br}Na przykład twój wróg {t|TargetUnit} ma KP równą {t|SourceRollDC}. To suma następujących czynników:\n{t|SourceRollDCDetails}\n{br}Aby zobaczyć KP i premię do ataku swojej postaci, wybierz ją i otwórz {ui|Inventory}. Liczby te widać po lewej stronie ekranu."
+  },
+  "44e7a60f-4742-4384-9f41-4baeb463e2d0": {
+    "src": "0b97486f53a1",
+    "pl": "Gdy skończą się racje, wszystkie czynności {g|Encyclopedia:Rest}obozowe{/g} oprócz polowania są niedostępne."
+  },
+  "463d3376-73f1-42e1-8905-5ab411807f99": {
+    "src": "af09fc8addac",
+    "pl": "Chwyt broni"
+  },
+  "468525d5-8ec7-4bd5-90d7-33fd023e8007": {
+    "src": "f95e866ac62d",
+    "pl": "W ciemnych miejscach, takich jak jaskinie, niewiele widać. Drogę możesz oświetlić na dwa sposoby. Pierwszy to rzucić {g|Encyclopedia:Spell}czar{/g} {t|SourceAbility} na postać idącą na czele drużyny. Drugi to dać jednej z postaci do niesienia {t|SourceItem}."
+  },
+  "46a5de79-ec07-4ca0-9eb9-261d2adbd604": {
+    "src": "ff29eb48605a",
+    "pl": "Czasem twoja postać musi podejmować trudne decyzje zgodnie z własnym sumieniem (lub jego brakiem).\nDecyzje te wpływają na jej {g|Encyclopedia:Alignment}charakter{/g} moralny, stopniowo przesuwając go ku dobru lub złu, prawu lub chaosowi. Mogą też mieć konsekwencje, bliższe lub odległe w czasie.\nCharakter postaci widać na karcie „Postać”."
+  },
+  "47030192-a97d-4640-8c5f-4dc7d70934f5": {
+    "src": "e98b64d4dcbb",
+    "pl": "Postać próbuje użyć swojej specjalnej zdolności {g|Encyclopedia:Rest}obozowej{/g}, wykonując {g|Encyclopedia:Dice}rzut{/g} przeciw {g|Encyclopedia:DC}ST{/g} obszaru."
+  },
+  "47bc15cd-05b3-483d-9d49-efd38a87676f": {
+    "src": "8fb87758c6d2",
+    "pl": "Gdy postać trzyma broń w jednej ręce, a drugą ma wolną, możesz zmienić chwyt przyciskiem obok zestawu broni. Jeden miecz na przycisku oznacza, że postać trzyma broń jedną ręką. Dwa miecze oznaczają chwyt oburącz. Ikona broni widnieje wtedy w obu miejscach zestawu.\nGdy postać w walce wręcz trzyma broń {g|Encyclopedia:Light_Weapon}jednoręczną{/g} oburącz, do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} dodaje półtorej {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Strength}Siły{/g}."
+  },
+  "47bd00be-a16c-4b72-a6e4-85e859e55731": {
+    "src": "5257d1fcb8b2",
+    "pl": "<align=center>Naciśnij [{bind|Hold}], aby wybrane postacie utrzymały pozycję. Będą nadal atakować wrogów bronią dystansową i czarami.</align>"
+  },
+  "484865dd-b2d7-44af-87ba-abc214f5e055": {
+    "src": "a4afe18062bf",
+    "pl": "Skamieniała postać zmieniła się w kamień i jest uznawana za {g|Encyclopedia:Injury_Death}nieprzytomną{/g}."
+  },
+  "491601f9-5c47-44b5-acce-d0d061da5668": {
+    "src": "c81c3fb67315",
+    "pl": "Pułapki"
+  },
+  "497de5d3-3813-4f3e-bbbe-4dec3f6fcc02": {
+    "src": "1f26126eb3f8",
+    "pl": "Nie nosi pancerza."
+  },
+  "49a67bc6-2d52-4d37-885d-ac13f0a0450a": {
+    "src": "c4144cca7a5c",
+    "pl": "Otwórz folder portretów"
+  },
+  "4aec27cf-ed24-43db-98d8-ee33f557256c": {
+    "src": "34e1adb5478b",
+    "pl": "Aby użyć zwoju, przeciągnij go z ekwipunku na jedno z miejsc na pasie. Postać: {t|SolutionUnit}. Następnie na pasku {g|Encyclopedia:Spell}czarów{/g} otwórz menu kontekstowe, wybierz „Przedmioty użytkowe” i użyj zwoju. Użyty zwój znika."
+  },
+  "4d0ea428-95b3-4c91-8f65-9f4704c5d3b1": {
+    "src": "14c76036f2e3",
+    "pl": "Postacie polują w okolicy, aby zdobyć racje. O wyniku decyduje {g|Encyclopedia:Dice}rzut{/g} głównego myśliwego przeciw {g|Encyclopedia:DC}ST{/g} obszaru. Każda dodatkowa postać pomaga mu, zwiększając wynik rzutu."
+  },
+  "4fbf11f7-79cc-4a56-a82f-0fa62812b757": {
+    "src": "573917896bbd",
+    "pl": "{g|ConditionShaken}Wstrząśnięta{/g} postać ma {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Ability_Scores}testów atrybutów{/g}. Wstrząśnięcie to łagodniejszy stan strachu niż {g|ConditionFrightened}przerażenie{/g}."
+  },
+  "50165731-79f7-4778-943b-200dd5c1303c": {
+    "src": "c95d37be2fbe",
+    "pl": "Akcje w trybie turowym"
+  },
+  "50b157d1-fc27-427d-af19-1c4f45378215": {
+    "src": "563b5a25b640",
+    "pl": "Typy celów"
+  },
+  "50e8cb4c-490a-4434-97cc-2ae818cd3bc8": {
+    "src": "708aba7b2cfb",
+    "pl": "Jeśli na czas wyposażysz towarzyszy w lepszą broń, różne rodzaje {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} przestaną być dla ciebie problemem."
+  },
+  "51de1dc5-6653-4442-bd3f-425016153208": {
+    "src": "f4fc763c4cc2",
+    "pl": "<b>Krok 5 stóp</b>\nPostać może przesunąć się o 5 stóp, nie prowokując {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g} wrogów. W tej samej {g|Encyclopedia:Combat_Round}rundzie{/g} nie może wykonać i kroku 5 stóp, i zwykłego ruchu.\n{br}<b>Akcje darmowe i szybkie.</b>\nTe {g|Encyclopedia:CA_Types}akcje{/g} służą do aktywacji {g|Encyclopedia:Special_Abilities}zdolności specjalnych{/g} postaci, takich jak Ugodzenie zła, Osąd, {g|Encyclopedia:TouchAttack}atak dotykowy{/g} po rzuceniu {g|Encyclopedia:Spell}czaru{/g} i wiele innych."
+  },
+  "5493dd1d-60c4-4b1e-9b9d-095e0b53a487": {
+    "src": "003228db87f5",
+    "pl": "Awansując, postać może zdobyć nowe {g|Encyclopedia:Feat}atuty{/g}, nauczyć się nowych {g|Encyclopedia:Spell}czarów{/g} i {g|Encyclopedia:Skills}umiejętności{/g} oraz zwiększyć {g|Encyclopedia:Ability_Scores}atrybuty{/g}.\nTo, co dokładnie zyskuje, zależy od jej klas i łącznej liczby poziomów."
+  },
+  "54f2985b-f688-431b-bd30-37296e0636a6": {
+    "src": "d56ad3c0205a",
+    "pl": "Każdy {g|Encyclopedia:Attack}atak{/g} w walce wymaga następujących obliczeń:\nNajpierw atakujący wykonuje rzut na atak i porównuje wynik z {g|Encyclopedia:Armor_Class}KP{/g} celu, aby sprawdzić, czy trafił.\nJeśli atak trafi, atakujący wykonuje {g|Encyclopedia:Damage}rzut na obrażenia{/g}.\nAtak to próba zranienia wroga w walce. Aby wykonać rzut na atak, rzucasz {g|Encyclopedia:Dice}k20{/g}, a potem dodajesz różne {g|Encyclopedia:Bonus}premie{/g} i {g|Encyclopedia:Penalty}kary{/g}: z broni, zdolności, aktywnych {g|Encyclopedia:Spell}czarów{/g} i innych czynników. Suma tych liczb to wynik rzutu na atak, który porównuje się z KP celu.\n{br}Na przykład w ostatniej walce {t|SourceUnit} atakuje wroga {t|TargetUnit} z wynikiem {t|SourceRollPlusBonus}. Rozłóżmy ten wynik na części.\nRzut k20: {t|SourceRoll}\n{t|SourceRollDetails}"
+  },
+  "55b610a1-0fb3-4595-935c-6d3d6647fbe6": {
+    "src": "b6656989d3ba",
+    "pl": "Wróg {t|TargetUnit} unika negatywnych efektów twoich {g|Encyclopedia:Spell}czarów{/g} dzięki {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}."
+  },
+  "55f60064-f737-499b-b4b8-ff8e067ce9ab": {
+    "src": "a424406b1915",
+    "pl": "Kotwice Otchłani"
+  },
+  "560c0b0f-2a61-472e-9317-792214eaba98": {
+    "src": "2cf09e72ec81",
+    "pl": "Każdy wróg ma własne statystyki i zdolności. Znajomość jego mocnych i słabych stron może przesądzić o zwycięstwie.\nAby zobaczyć podpowiedzi o istocie, najedź na nią kursorem i naciśnij <b>{console_bind|DPadDown}</b>. Te informacje pomogą ci w decyzjach taktycznych."
+  },
+  "563e3ee1-471d-4411-b368-4e76f54913c3": {
+    "src": "d369bb0ccbfd",
+    "pl": "Kliknij tę ikonę, aby opuścić lokację.\nCała drużyna musi znajdować się w pobliżu.\nPrzed wyjściem możesz przejrzeć i zebrać pozostawione łupy."
+  },
+  "56cf8ab8-284b-4415-a066-bc262f54644c": {
+    "src": "07806d5a031c",
+    "pl": "{g|Encyclopedia:Damage_Reduction}Redukcja obrażeń{/g} (RO) to zdolność, która zmniejsza wszystkie otrzymywane {g|Encyclopedia:Damage}obrażenia{/g} o określoną wartość. {g|Encyclopedia:Energy_Damage}Obrażenia od energii{/g} ją ignorują.\n{br}W opisie zdolności (użyj badania) zobaczysz, jak działa u danej istoty, o ile zmniejsza obrażenia i jaka broń ją omija. Może to być specjalny materiał (jak zimne żelazo lub adamantyt), rodzaj broni ({g|Encyclopedia:Damage_Type}tnąca, kłuta lub obuchowa{/g}) albo {g|Encyclopedia:Alignment}charakter{/g} (dobro, zło). Na przykład „RO 5/adamantyt” oznacza, że wszystkie {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g} są zmniejszane o 5, chyba że zadano je bronią z adamantytu."
+  },
+  "57bf4a79-5071-43b9-9501-73c1096477fb": {
+    "src": "d94c4c47c9d4",
+    "pl": "Obrażenia Roztropności"
+  },
+  "5ae5e332-a6d9-46d3-8dd9-815416ce6a8b": {
+    "src": "942207f6685d",
+    "pl": "Pułapki rozbrajać i zamki otwierać mogą tylko postacie mające co najmniej jedną rangę Złodziejstwa."
+  },
+  "5b06f56f-b0ba-4bb7-83fd-46dd358e4a47": {
+    "src": "d0b9dcb1a258",
+    "pl": "Znajdziesz wiele obiektów zawierających łupy: zwłoki wrogów, skrzynki, beczki i inne elementy otoczenia.\n{br}Aby zobaczyć, co jest w pojemniku, podejdź do niego i użyj go jak każdego innego interaktywnego obiektu."
+  },
+  "5b5282e0-0c2e-430f-8f5d-785502d929a2": {
+    "src": "3c0c9a5174cc",
+    "pl": "Efekty {g|Encyclopedia:Spell}czaru{/g} (takie jak zasięg, czas trwania i zadawane {g|Encyclopedia:Damage}obrażenia{/g}) zwykle zależą od {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, który u większości postaci rzucających czary jest równy ich {g|Encyclopedia:Class_Level}poziomowi klasy{/g}.\nCzasem właściwość klasowa lub inna {g|Encyclopedia:Special_Abilities}zdolność specjalna{/g} zmienia poziom rzucającego. Zmiana dotyczy wtedy nie tylko efektów czaru, ale też szansy przełamania {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu oraz poziomu używanego w {g|Encyclopedia:Check}testach{/g} rozproszenia (i ich {g|Encyclopedia:DC}ST{/g})."
+  },
+  "5be93b59-10c3-4f9d-a818-7f7a23cbc3cd": {
+    "src": "187cb266c672",
+    "pl": "{g|Encyclopedia:Check}Test{/g} {g|Encyclopedia:Skills}umiejętności{/g} się powiódł i udało się pomóc Seelah wyciągnąć Anevię spod gruzów.\nPo nieudanym teście Seelah działałaby sama, więc byłaby {g|ConditionFatigued}zmęczona{/g} i miałaby tymczasową {g|Encyclopedia:Penalty}karę{/g} do niektórych zdolności."
+  },
+  "5dbbb2b4-9189-4049-9d87-9e0b380355a8": {
+    "src": "9939e3238f38",
+    "pl": "Obrażenia Zręczności"
+  },
+  "5dea98b5-e52c-4d23-8b75-419f86dcbf8c": {
+    "src": "0fd2f438108f",
+    "pl": "Rozpoczęto walkę z wrogim rojem: {t|SourceUnit}."
+  },
+  "5eb9133f-ecc0-468d-88e9-e5d45e0d82f5": {
+    "src": "19df9c95402b",
+    "pl": "<b>{g|Encyclopedia:Move_Action}Akcja ruchu{/g}.</b>\nW ramach akcji ruchu postać może przebyć odległość zależną od {g|Encyclopedia:Speed}szybkości{/g} lub wypić miksturę. Może też zmienić aktywny zestaw broni. Podczas {g|Encyclopedia:Surprise}rundy z zaskoczenia{/g} postacie nie mogą wykonać akcji ruchu.\n{br}<b>{g|Encyclopedia:Standard_Actions}Akcja standardowa{/g}.</b>\nSłuży do większości działań w walce, takich jak {g|Encyclopedia:Attack}ataki{/g}, aktywacja magicznych przedmiotów i {g|Encyclopedia:Spell}rzucanie czarów{/g}. Można ją też wykorzystać jako akcję ruchu.\n{br}<b>{g|Encyclopedia:Full_Round_Action}Akcja całorundowa{/g}.</b>\nTo długa akcja, która zużywa w danej rundzie akcję standardową i akcję ruchu (postać nadal może wykonywać akcje szybkie i {g|Encyclopedia:Free_Action}darmowe{/g}). Pozwala przebyć podwójną odległość. Umożliwia też „pełny atak”: jeśli postać może wykonać więcej niż jeden atak na rundę, akcja całorundowa pozwala wykonać je wszystkie. Zużywają ją również niektóre zdolności (na przykład szarża) i czary (na przykład przywołanie potwora)."
+  },
+  "5ebb8fcd-b371-4f06-addf-fdfab01fc400": {
+    "src": "6fe61f2dd72c",
+    "pl": "To globalna mapa miasta Kenabres.\n{br}Do przesuwania widocznej części mapy służy <b>{console_bind|RightStickY}</b>. Aby wyruszyć do odkrytej lokacji, najedź na nią kursorem i naciśnij <b>{console_bind|Confirm}</b>.\n{br}Niektóre lokacje mogą być z różnych powodów niedostępne. Badając mapę i robiąc postępy w grze, odkryjesz nowe miejsca i szlaki.\nW drodze mogą was zaatakować wrogowie, więc zadbaj o {g|Encyclopedia:Rest}odpoczynek{/g} — i nie daj się {g|Encyclopedia:Surprise}zaskoczyć{/g}!"
+  },
+  "5edadfe3-f493-4ac3-9105-40864a717429": {
+    "src": "08886a264658",
+    "pl": "Nauka czarów ze zwojów"
+  },
+  "60205cac-4d02-42dd-9b94-8ed16cba4485": {
+    "src": "228be162143c",
+    "pl": "Wyspy w regionie różnią się zagrożeniem ze strony czyhających na lądzie potworów i pułapek, a także ilością {g|Encyclopedia:XP}doświadczenia{/g} za ich pokonanie i wielkością nagrody na końcu. Na mapie pokazuje to liczba czaszek obok każdej wyspy: jedna to zwykła przygoda i skromny skarb, dwie to poważne wyzwanie i przyzwoita nagroda, trzy to śmiertelne niebezpieczeństwo i wielki łup."
+  },
+  "608f60b2-877f-47c4-82fa-25ed05788e37": {
+    "src": "e75a4c709970",
+    "pl": "Spaczenie możesz w pełni usunąć w bezpiecznych miejscach. Odkryjesz je w miarę postępów w grze.\n{br}W niektórych lokacjach można natrafić na święte artefakty. Oczyszczenie ich lub wejście z nimi w interakcję częściowo zmniejszy spaczenie."
+  },
+  "60cf2d0d-2935-437f-820c-850fbc73bde3": {
+    "src": "8ecf83ec4de4",
+    "pl": "Odśwież portret"
+  },
+  "60d3ef68-1c04-4e37-b73d-2563ca9e0c84": {
+    "src": "f3aa3e20a21b",
+    "pl": "{g|ConditionFrightened}Przerażona{/g} istota ucieka od źródła strachu, jak tylko potrafi. Jeśli nie może uciec, może walczyć, ale ma {g|Encyclopedia:Penalty}karę{/g} –2 do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i testów {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
+  },
+  "61ac483b-42b6-45d6-9d42-5dbcc2a46830": {
+    "src": "4a122749b0f7",
+    "pl": "W tej dziwnej krainie Otchłani sama przestrzeń zachowuje się czasem w osobliwy, nieprzewidywalny sposób.\nObracając kamerę dokładnie na południe, północ, wschód lub zachód, możesz zmieniać otaczające cię miasto i otwierać nowe drogi."
+  },
+  "61e58339-eb38-4c34-b3d5-5e314ba62fe0": {
+    "src": "1fa0738061db",
+    "pl": "Spotykasz wroga, który ma {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}: {t|TargetUnit}."
+  },
+  "63a47991-8de8-4781-ab2b-18952a1dae8a": {
+    "src": "d99ce3e48937",
+    "pl": "Pomyślne wiatry"
+  },
+  "656185d5-4f37-4d81-a44c-18a1fd3b740f": {
+    "src": "0504ee6647fc",
+    "pl": "Negatywny poziom"
+  },
+  "66ddb48e-9ec5-4cdd-8a43-7e328eed087c": {
+    "src": "4567d0303efc",
+    "pl": "Ten wróg jest bardzo silny. Szanse, że pokonasz go za pierwszym razem, są nikłe. Na szczęście nawet przegrana nie pójdzie na marne. Potwór nie odzyskuje {g|Encyclopedia:HP}PW{/g} między walkami, więc każda kolejna próba ma większe szanse powodzenia."
+  },
+  "66e362ca-3480-4b3c-9d8e-0aa935300caf": {
+    "src": "fe12c2c066b7",
+    "pl": "{g|Encyclopedia:Spell_Resistance}Odporność na czary{/g} to rzadka zdolność, którą można też zyskać dzięki niektórym {g|Encyclopedia:Spell}czarom{/g} i przedmiotom. Ma ją większość demonów. Aby skutecznie rzucić czar na istotę z tą odpornością, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + twój poziom rzucającego). Czar zadziała, jeśli wynik jest równy odporności istoty lub od niej wyższy. Odporność działa nawet na korzystne czary sojuszników."
+  },
+  "67f546be-ebec-468a-9ed7-ebb1f7c828d3": {
+    "src": "ed3e39b2fd4e",
+    "pl": "Niektóre interaktywne obiekty trudno znaleźć. Przechodząc obok nich, każda postać automatycznie wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}.\nJeśli test się powiedzie, obiekt zostaje znaleziony i podświetlony. Można już wejść z nim w interakcję.\n{br}Interaktywne obiekty są podświetlane, gdy postać jest blisko, gdy naciśniesz <b>{console_bind|LeftStickButton}</b> lub gdy najedziesz na nie kursorem."
+  },
+  "6801088e-a2c9-4e03-adf6-fbc57593883b": {
+    "src": "07806d5a031c",
+    "pl": "{g|Encyclopedia:Damage_Reduction}Redukcja obrażeń{/g} (RO) to zdolność, która zmniejsza wszystkie otrzymywane {g|Encyclopedia:Damage}obrażenia{/g} o określoną wartość. {g|Encyclopedia:Energy_Damage}Obrażenia od energii{/g} ją ignorują.\n{br}W opisie zdolności (użyj badania) zobaczysz, jak działa u danej istoty, o ile zmniejsza obrażenia i jaka broń ją omija. Może to być specjalny materiał (jak zimne żelazo lub adamantyt), rodzaj broni ({g|Encyclopedia:Damage_Type}tnąca, kłuta lub obuchowa{/g}) albo {g|Encyclopedia:Alignment}charakter{/g} (dobro, zło). Na przykład „RO 5/adamantyt” oznacza, że wszystkie {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g} są zmniejszane o 5, chyba że zadano je bronią z adamantytu."
+  },
+  "6aab48b1-f5f1-4067-be9b-1ed2e43a065b": {
+    "src": "8c13f73ba145",
+    "pl": "Rój"
+  },
+  "6be9c981-9771-41f2-a86b-48a27a653344": {
+    "src": "5c6dd91e79af",
+    "pl": "Postacie próbują ukryć {g|Encyclopedia:Rest}obóz{/g}, aby zmniejszyć ryzyko nocnego starcia. O wyniku decyduje {g|Encyclopedia:Dice}rzut{/g} pomocnika od kamuflażu przeciw {g|Encyclopedia:DC}ST{/g} obszaru. Każda dodatkowa postać pomaga mu, zwiększając wynik rzutu."
+  },
+  "6bf1c84d-4855-4b65-9c6b-2bd241e27f88": {
+    "src": "4f4024845f90",
+    "pl": "„Karczma płonie. Uchroń pozostałe budynki przed tym samym losem!”"
+  },
+  "6e1ebaab-04fe-49d9-855e-bb4df6060fbb": {
+    "src": "c325fe058367",
+    "pl": "W podróży natkniesz się na wiele pułapek. Gdy postać zbliża się do pułapki, automatycznie wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli się powiedzie, zobaczysz strefę, której przekroczenie uruchamia pułapkę.\n{br}Aby spróbować ją rozbroić, podążaj za linią wychodzącą z pułapki i użyj przycisku jak każdego innego interaktywnego obiektu. Próbę wykona postać z najwyższą premią do umiejętności {g|Encyclopedia:Trickery}Złodziejstwo{/g}, więc jak przy każdym teście warto najpierw wybrać całą drużynę.\n{br}Udany test rozbraja pułapkę. Po nieudanym pułapka pozostaje na miejscu albo — przy szczególnie słabym wyniku — uruchamia się. Wyniki wszystkich testów widać w dzienniku walki."
+  },
+  "6ee2a1f8-32eb-430a-98a7-452bddcfe50b": {
+    "src": "778e439e441f",
+    "pl": "Za każdy negatywny poziom istota otrzymuje kumulującą się {g|Encyclopedia:Penalty}karę{/g} –1 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g}, {g|Encyclopedia:Attack}rzutów na atak{/g}, testów {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}, {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g}. Ponadto jej obecne i maksymalne {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadają o 5 za każdy negatywny poziom. Istota ma też niższy poziom na potrzeby {g|Encyclopedia:CA_Types}akcji{/g} zależnych od poziomu (takich jak {g|Encyclopedia:Spell}rzucanie czarów{/g}). Postacie rzucające czary nie tracą jednak przez to przygotowanych czarów ani komórek. Jeśli liczba negatywnych poziomów zrówna się z liczbą {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g} istoty, umiera ona.\nNegatywne poziomy można usunąć czarami takimi jak {g|SpellsRestoration}przywrócenie{/g}. Istoty, której trwałe negatywne poziomy są równe jej kościom wytrzymałości, nie ożywi czar {g|SpellsRaiseDead}wskrzeszenie zmarłych{/g}. Może to zrobić tylko czar {g|SpellsResurrection}zmartwychwstanie{/g}, który po przywróceniu życia usuwa wszystkie negatywne poziomy."
+  },
+  "6f9b1646-54c5-4244-b43d-2395efebad92": {
+    "src": "41862db206f3",
+    "pl": "Druga ręka jest rozbrojona."
+  },
+  "70c5a718-8243-4a6f-9c9b-e6b7f9da9db3": {
+    "src": "aa5e1afaa781",
+    "pl": "Aby zapisać {g|Encyclopedia:Spell}czar{/g} w księdze czarów, musisz obniżyć jego efektywny poziom."
+  },
+  "725e0d17-691d-46ac-a077-d66cde884185": {
+    "src": "153bd1ad90af",
+    "pl": "Ukryte obiekty"
+  },
+  "7368cf30-b879-4c6f-9da8-4afed8bcadb3": {
+    "src": "3aa398c8cc36",
+    "pl": "Obrażenia Charyzmy"
+  },
+  "738a64b2-5c56-4c07-9437-a470fca55c80": {
+    "src": "a8dd1d288e9e",
+    "pl": "Wybierz jeden dar na następną rozgrywkę. Im więcej poziomów podziemi udało się ostatnio pokonać, tym lepsze są dary."
+  },
+  "73ab679d-0c1f-48f0-9db9-3d2a2adff04f": {
+    "src": "880adcd8120f",
+    "pl": "W walce turowej postacie działają po kolei. O kolejności decyduje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}, zależny od odpowiedniego {g|Encyclopedia:Ability_Scores}atrybutu{/g} postaci. Postać działa w swojej turze, a potem zaczyna się tura następnej postaci w kolejce.\n{br}<b>Kolejka inicjatywy.</b>\nKolejność tur wynika z testu inicjatywy na początku walki. Im wyższa inicjatywa postaci, tym niżej widać ją w kolejce na ekranie i tym wcześniej działa. Turę postaci możesz opóźnić do dogodniejszej chwili. W tym celu otwórz ustawienia kolejki przyciskiem <b>{console_bind|DPadLeft}</b>, wybierz postać, której turę chcesz opóźnić, i naciśnij <b>{console_bind|Confirm}</b>. Takich zmian nie da się cofnąć, a nowa inicjatywa obowiązuje do końca walki (możesz jednak ponownie opóźnić turę tej postaci).\n{br}Przytrzymaj <b>{console_bind|LeftBottom}</b>, aby ignorować wrogów i inne obiekty pod kursorem i dokładnie wskazać miejsce, do którego ma pójść postać."
+  },
+  "7546c2f3-288a-4167-a52b-151bd9b902f1": {
+    "src": "4e2382765729",
+    "pl": "Niektóre klasy (takie jak kapłan i druid) potrafią spontanicznie {g|Encyclopedia:Spell}rzucać czary{/g}. {g|Encyclopedia:Alignment}Dobry{/g} kapłan nie musi na przykład przygotowywać czarów {g|Encyclopedia:Healing}leczących{/g}: może poświęcić niemal każdy przygotowany czar (oprócz czarów domen), aby rzucić leczenie ran tego samego poziomu. Podobnie zły kapłan może poświęcać przygotowane czary, aby rzucać zadawanie ran."
+  },
+  "7637d8ca-c270-465f-b07c-9da920dd641b": {
+    "src": "27e597455f4d",
+    "pl": "Aby {g|Encyclopedia:Spell}czary{/g} sojuszników częściej działały na tę postać, usuń efekt, który daje jej {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}:"
+  },
+  "7718d4b5-f4ab-4a81-aa57-0b36b6379f86": {
+    "src": "d811a0618297",
+    "pl": "Mikstura {g|SpellsCureLightWounds}leczenia lekkich ran{/g} to dobry sposób na {g|Encyclopedia:Healing}leczenie{/g} w walce.\n{br}Aby jej użyć, najpierw przeciągnij ją z ekwipunku na miejsce na pasie postaci."
+  },
+  "77e8493e-7365-4e29-bab3-a0cd96000ad6": {
+    "src": "b0d91ce7f8da",
+    "pl": "Grając w DLC Through the Ashes, zwracaj szczególną uwagę na interaktywne obiekty i elementy otoczenia.\n{br}Mogą zwiększyć twoje szanse w walce, a nawet pozwolić całkiem uniknąć starcia ze szczególnie groźnymi wrogami.\n{br}Przytrzymaj <b>[{bind|HighlightObjects}]</b>, aby wyróżnić interaktywne obiekty kolorową obwódką i pokazać ikony interakcji."
+  },
+  "7acb5888-7a01-4d24-9c96-15fca77b585f": {
+    "src": "55ab7090d807",
+    "pl": "Serdecznie dziękujemy wszystkim, którzy uwierzyli w nasz zespół i naszą grę. Dzięki waszemu wsparciu na Kickstarterze, RPG Codex, owlcat.games i w innych miejscach możemy robić to, co kochamy, i tworzyć gry dla was wszystkich!"
+  },
+  "7b2c0e87-b9b0-4525-9646-07f084c6b146": {
+    "src": "52f297a896c5",
+    "pl": "Groźni wrogowie"
+  },
+  "7c8e2a17-be14-4a67-932e-e4c6ba451ce3": {
+    "src": "9eb1f82cbce0",
+    "pl": "W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz bronią do walki wręcz zadać cios łaski {g|Encyclopedia:Helpless}bezbronnemu{/g} przeciwnikowi.\nAutomatycznie trafiasz i zadajesz {g|Encyclopedia:Critical}trafienie krytyczne{/g}. Jeśli obrońca przeżyje {g|Encyclopedia:Damage}obrażenia{/g}, musi zdać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} atakującego + modyfikator atrybutu do obrażeń wręcz + mnożnik krytyczny broni) albo ginie.\nZadanie ciosu łaski prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataki okazyjne{/g} {g|Encyclopedia:Threatened_Area}zagrażających{/g} przeciwników.\nNie można zadać ciosu łaski istocie odpornej na trafienia krytyczne."
+  },
+  "7dc72eeb-7da4-48a7-86f3-a862e1d0ceab": {
+    "src": "978479b46c11",
+    "pl": "Przeniesienie obozu"
+  },
+  "82d56138-bb8a-4170-9574-cc1c39a918ff": {
+    "src": "a5e3aca72968",
+    "pl": "Odporność na czary"
+  },
+  "8445d898-4933-447c-82a1-d2251f481bc3": {
+    "src": "fbe17c9f794e",
+    "pl": "To globalna mapa miasta Kenabres.\n{br}Do przesuwania widocznej części mapy służą <b>[W]</b>, <b>[A]</b>, <b>[S]</b>, <b>[D]</b>. Aby wyruszyć do odkrytej lokacji, najedź na nią kursorem i kliknij <b>[LPM]</b>.\n{br}Niektóre lokacje mogą być z różnych powodów niedostępne. Badając mapę i robiąc postępy w grze, odkryjesz nowe miejsca i szlaki.\nW drodze mogą was zaatakować wrogowie, więc zadbaj o {g|Encyclopedia:Rest}odpoczynek{/g} — i nie daj się {g|Encyclopedia:Surprise}zaskoczyć{/g}!"
+  },
+  "89c2a3aa-b093-48d3-af8c-15c2e293b009": {
+    "src": "4cd093cef434",
+    "pl": "Używanie zdolności"
+  },
+  "8c033bf7-1435-4423-8684-0b9e0ff2fc5e": {
+    "src": "07607d609f9a",
+    "pl": "Oświetlenie"
+  },
+  "8d50bbec-b6f1-41e7-839c-5aa46663842e": {
+    "src": "38e9a9213d33",
+    "pl": "Interakcja z otoczeniem"
+  },
+  "8db7ce81-ecae-4d6a-8dcd-d8bf22729980": {
+    "src": "449c681304e3",
+    "pl": "Gdy najedziesz kursorem na postać, przedmiot lub {g|Encyclopedia:Spell}czar{/g} i naciśniesz Alt + B, na zrzucie ekranu pojawi się specjalny tekst. Pomoże nam on lepiej zrozumieć kontekst błędu i go naprawić."
+  },
+  "8e62a909-70de-4086-b04e-e592b2e6d1cb": {
+    "src": "4ff80270c4d1",
+    "pl": "Otrzymano przedmiot: {t|SourceItem}. Może on omijać {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} N/zimne żelazo, choć nie jest wykonany z zimnego żelaza."
+  },
+  "8f26d8f4-98f7-4a9a-bc62-1c4b2a4555d7": {
+    "src": "a88463ed91e7",
+    "pl": "Postać wyznaczona do rytuałów ochronnych co 30 minut podróży odprawia specjalny rytuał, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}. Udany test tymczasowo zwiększa {g|Encyclopedia:Speed}szybkość{/g} ruchu drużyny. {g|Encyclopedia:DC}ST{/g} rośnie z każdym kolejnym testem i zależy od lokacji.\nPostacie na nocnej warcie zwiększają zasięg widzenia drużyny na mapie globalnej zależnie od {g|Encyclopedia:Perception}Percepcji{/g}. Wykonują też test Percepcji, który zwiększa szansę spotkania wędrownego kupca.\nPostać od kamuflażu wykonuje test umiejętności {g|Encyclopedia:Stealth}Skradanie się{/g}. Udany test zmniejsza prawdopodobieństwo losowej walki na mapie globalnej.\nPostacie od alchemii i tworzenia zwojów mogą podczas podróży znaleźć przydatne składniki."
+  },
+  "9026be9a-5714-498a-ae8c-3a8f57497fa3": {
+    "src": "9d22e86c6575",
+    "pl": "Aby użyć zwoju, przeciągnij go z ekwipunku na jedno z miejsc na pasie. Postać: {t|SolutionUnit}. Następnie na pasku {g|Encyclopedia:Spell}czarów{/g} otwórz pasek pasa i użyj z niego zwoju. Użyty zwój znika."
+  },
+  "904094b2-d2c3-402c-a013-fd35d4ca3753": {
+    "src": "372e9860df31",
+    "pl": "Niektóre walki w trybie turowym mogą się dłużyć. Pamiętaj, że w każdej chwili, nawet w środku starcia, możesz przejść na walkę w czasie rzeczywistym z pauzą.\n{br}Tryb turowy i tryb czasu rzeczywistego przełączysz klawiszem <b>[{bind|SwitchTBM}]</b>."
+  },
+  "9171475f-067d-4a42-bab9-b7ccf417a3af": {
+    "src": "0413f30a646a",
+    "pl": "W tej dziwnej krainie Otchłani sama przestrzeń zachowuje się czasem w osobliwy, nieprzewidywalny sposób.\nObracając kamerę dokładnie na południe, północ, wschód lub zachód, możesz przesuwać części miasta, a nawet latające wyspy, i otwierać nowe drogi."
+  },
+  "928569a0-24c3-484a-9f07-32c9c23e4cc9": {
+    "src": "fa18433b80e0",
+    "pl": "Stanowiska"
+  },
+  "93d3293c-cc74-4384-acff-640e75b19471": {
+    "src": "84d6ce29f4be",
+    "pl": "Dziennik walki"
+  },
+  "944d22e6-ee96-42fe-896b-d54b807ae2aa": {
+    "src": "a90640012117",
+    "pl": "Atak z zaskoczenia to specjalna moc niektórych klas (takich jak mistyczny figlarz, zabójca, łotrzyk, pogromca i wiwisekcjonista). Pozwala zadawać wrogom większe {g|Encyclopedia:Damage}obrażenia{/g}, gdy są {g|Encyclopedia:Flat_Footed}nieprzygotowani{/g} lub oskrzydleni. Obrażenia z zaskoczenia można zadać zarówno bronią, jak i {g|Encyclopedia:Spell}czarami{/g}.\nAby zadać je {g|Encyclopedia:RangedAttack}atakiem dystansowym{/g} lub czarem, musisz znajdować się najwyżej 30 stóp od celu. Czar może zadać obrażenia z zaskoczenia tylko wtedy, gdy wymaga dystansowego {g|Encyclopedia:TouchAttack}ataku dotykowego{/g}."
+  },
+  "95293321-1b95-4e21-a492-4b63b68e7860": {
+    "src": "ec4831f6a184",
+    "pl": "{t|SourceUnit} ma zdolność {t|SolutionAbility}. Aby jej użyć:\n1. Kliknij portret postaci: {t|SourceUnit}.\n2. Kliknij ikonę {g|Encyclopedia:Spell}czaru{/g} {t|SolutionAbility} na pasku akcji.\n3. Kliknij <b>[LPM]</b> portret postaci {t|SourceUnit}, aby ją {g|Encyclopedia:Healing}uleczyć{/g}.\nLeczenie przywraca utracone {g|Encyclopedia:HP}punkty wytrzymałości{/g}."
+  },
+  "95b14b08-66ed-44a6-b91f-22522f75183d": {
+    "src": "474366852848",
+    "pl": "{g|Encyclopedia:Ability_Scores}Atrybut{/g} tej postaci jest obniżony. Można go przywrócić tylko czarem {g|SpellsRestoration}przywrócenie{/g} lub potężniejszą magią ({g|Encyclopedia:Rest}odpoczynek{/g} ani czar {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g} nie pomogą). Postać, której atrybut spadnie do 0, umiera."
+  },
+  "960253e7-280e-4f27-b5bb-aa5a034827a1": {
+    "src": "71e4665d1698",
+    "pl": "W walce turowej postacie działają po kolei. O kolejności decyduje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}, zależny od odpowiedniego {g|Encyclopedia:Ability_Scores}atrybutu{/g} postaci. W swojej turze postać może wykonać określone {g|Encyclopedia:CA_Types}akcje{/g}, a potem zaczyna się tura następnej postaci w kolejce.\n{br}<b>Kolejka inicjatywy.</b>\nKolejność tur wynika z testu inicjatywy na początku walki. Im wyższa inicjatywa postaci, tym niżej widać ją w kolejce na ekranie i tym wcześniej działa. Turę postaci możesz opóźnić do dogodniejszej chwili. W tym celu wybierz w kolejce postać, której turę chcesz opóźnić. Takich zmian nie da się cofnąć, a nowa inicjatywa obowiązuje do końca walki (możesz jednak ponownie opóźnić turę tej postaci)."
+  },
+  "972f3036-b125-4565-baf1-4ca544cdbcab": {
+    "src": "ff9f88ce353a",
+    "pl": "Szarża"
+  },
+  "976b6804-5360-44c8-a5f2-119308138a69": {
+    "src": "2513f69dfe7e",
+    "pl": "Odporność sojuszników na czary"
+  },
+  "9815d450-3c98-4a51-ba6e-937cabce09b5": {
+    "src": "7b29cc30a25e",
+    "pl": "Aby założyć przedmiot, kliknij go dwukrotnie lub przeciągnij na odpowiednie miejsce (podświetli się, gdy trzymasz przedmiot).\nNie zapominaj zaglądać do ekwipunku i ulepszać wyposażenia postaci — dzięki temu będą silniejsze."
+  },
+  "98434b5d-eb57-4d3d-8c69-fcfb7454f47a": {
+    "src": "693518b6c1bf",
+    "pl": "Obrażenia Intelektu"
+  },
+  "99e5dadb-961d-469d-8051-425ca7861c80": {
+    "src": "bf9a975da7e6",
+    "pl": "Główna ręka jest rozbrojona."
+  },
+  "9a257e9d-98e4-4490-a98d-104eebdcc26f": {
+    "src": "4ff72da05b1a",
+    "pl": "Spontaniczne rzucanie czarów"
+  },
+  "9ada27d5-7153-4991-944a-2b497be76ba1": {
+    "src": "cc4935505b26",
+    "pl": "Aby przesuwać kamerę, włącz tryb ruchu przyciskiem <b>{console_bind|RightStickButton}</b> i używaj <b>{console_bind|RightStickY}</b>.\n{br}Aby ją obracać, włącz tryb obrotu. Możesz w nim też przybliżać i oddalać widok za pomocą <b>{console_bind|RightStickY}</b>."
+  },
+  "9c06235a-a1b2-4086-a96a-b6220c18cb9d": {
+    "src": "9bb890e79bb4",
+    "pl": "Otwieranie zamkniętych skrzyń"
+  },
+  "9dd69210-52ab-49cc-9c4a-9a7752ee7dad": {
+    "src": "dd5e7ebd9396",
+    "pl": "Aby {g|Encyclopedia:Spell}czary{/g} sojuszników częściej działały na tę postać, usuń efekt, który daje jej {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}."
+  },
+  "a0ab1a5c-7383-4c27-b076-6818a1360426": {
+    "src": "5a7467395670",
+    "pl": "Wytrychy"
+  },
+  "a1278bf5-44b8-41f9-ad5c-1b1f579b6125": {
+    "src": "69e7cbb72c69",
+    "pl": "Szarża to specjalna {g|Encyclopedia:CA_Types}akcja{/g}, która pozwala ruszyć się na odległość do dwukrotności zwykłej {g|Encyclopedia:Speed}szybkości{/g} i wykonać {g|Encyclopedia:Attack}atak{/g} w ramach tej samej akcji.\nRuch musi nastąpić przed atakiem, nie po nim. Musisz przebyć co najmniej 10 stóp, prosto w stronę wybranego przeciwnika.\nDroga do przeciwnika musi być wolna.\nPo ruchu możesz wykonać pojedynczy {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do rzutu na atak i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} do początku następnej tury."
+  },
+  "a13e5ce1-0aef-46c2-bab7-7b7582dfae5a": {
+    "src": "141fff168daf",
+    "pl": "W tej walce wróg {t|TargetUnit} ma {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}, którą omija broń z zimnego żelaza. Camellia ma akurat odpowiednie ostrze."
+  },
+  "a199284b-c686-4384-b2eb-45a5a6674aae": {
+    "src": "b6a9a26008dd",
+    "pl": "{g|Encyclopedia:Check}Test{/g} {g|Encyclopedia:Skills}umiejętności{/g} się nie powiódł, więc Seelah musiała sama wydobyć Anevię spod gruzów. Przez to jest {g|ConditionFatigued}zmęczona{/g} i ma tymczasową {g|Encyclopedia:Penalty}karę{/g} do niektórych zdolności.\nUdany test pozwoliłby uniknąć negatywnych skutków."
+  },
+  "a2c4d2a0-bfcc-4f67-b449-731f5ef5e09d": {
+    "src": "ab7cac86a8c8",
+    "pl": "Ukrywając się przed przeważającymi siłami wroga, twoja postać nieraz znajdzie się w ciemnym lub słabo oświetlonym miejscu. Aby je oświetlić, użyj pochodni lub rzuć {g|Encyclopedia:Spell}czar{/g} światła."
+  },
+  "a31fdea1-3074-4133-b0f1-922a8533b4b1": {
+    "src": "427bb213f753",
+    "pl": "Im więcej ról pełnią towarzysze w {g|Encyclopedia:Rest}obozie{/g}, tym bardziej się męczą."
+  },
+  "a444ce22-d307-422f-b36d-2d632f7e0a69": {
+    "src": "525cd645ef44",
+    "pl": "Postacie strzegą {g|Encyclopedia:Rest}obozu{/g} na zmianę, według kolejności wart. Jeśli dojdzie do nocnego starcia, wartownik wykonuje {g|Encyclopedia:Dice}rzut{/g} na {g|Encyclopedia:Perception}Percepcję{/g} przeciw {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Stealth}Skradania się{/g} wrogów. Udany rzut pozwala obudzić drużynę przed walką. Nieudany oznacza niespodziewany atak."
+  },
+  "a47afd55-1b41-40ae-9aee-8d1608395b67": {
+    "src": "44f38820d8e0",
+    "pl": "„Ogień zniszczył kuźnię. Uchroń pozostałe budynki przed tym samym losem!”"
+  },
+  "a4943a17-847b-4c9f-90d9-5bb621f3c78c": {
+    "src": "6636a7aff3e5",
+    "pl": "Rzuty kośćmi"
+  },
+  "a4c15661-63ac-4acb-b6ae-f4f1deb237df": {
+    "src": "bf45eac0ee06",
+    "pl": "Podczas eksploracji wyspy nie możesz zapisywać gry w dowolnej chwili. Gra zapisuje się automatycznie, gdy po raz pierwszy docierasz do kotwicy Otchłani, która zwykle ma postać posągu."
+  },
+  "a51ecef5-e500-4a46-a531-45795964edc2": {
+    "src": "e1102640a13b",
+    "pl": "{g|Encyclopedia:Spell_Resistance}Odporność na czary{/g} to rzadka zdolność, którą można też zyskać dzięki niektórym {g|Encyclopedia:Spell}czarom{/g} i przedmiotom. Aby skutecznie rzucić czar na istotę z tą odpornością, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + twój poziom rzucającego). Czar zadziała, jeśli wynik jest równy odporności istoty lub od niej wyższy. Odporność działa nawet na korzystne czary sojuszników."
+  },
+  "a5cd38dc-3a10-42e2-b1de-f53c06a03f97": {
+    "src": "8d610f9611f1",
+    "pl": "Zapamiętywanie czarów"
+  },
+  "a63462d5-458b-4d65-ac4a-303c3d10a254": {
+    "src": "f7b85471603c",
+    "pl": "Zdobyto zwój: {t|SourceItem}. {t|SolutionUnit} może nauczyć się z niego {g|Encyclopedia:Spell}czaru{/g} i dodać go do księgi czarów. Zwój ulegnie przy tym zniszczeniu."
+  },
+  "a7d4686a-422c-4db8-bbec-bd44ae2bfae7": {
+    "src": "0abbc4ecb2b0",
+    "pl": "Nagroda"
+  },
+  "a84d411c-5a60-479d-860f-71be62dad056": {
+    "src": "e5e16e6e2e66",
+    "pl": "Taranowanie"
+  },
+  "ab8a4c57-3aec-4d6b-ad97-4aeaeaa6a981": {
+    "src": "3427f441512b",
+    "pl": "Otrzymano przedmiot: {t|SourceItem}. Może on omijać {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} N/{g|Encyclopedia:Alignment}charakter{/g}, N/adamantyt lub N/zimne żelazo, choć nie jest wykonany z tych materiałów ani odpowiednio zaklęty."
+  },
+  "ab923ef0-5d47-4ba5-8483-fb4285838ef4": {
+    "src": "14e0824a08b0",
+    "pl": "Rozbicie pancerza"
+  },
+  "abc8afaf-d59c-460e-98a4-ea540a7326c8": {
+    "src": "c255e74fa931",
+    "pl": "Koszmary i spaczenie nie pozwalają dobrze wypocząć. Spaczenie rośnie podczas {g|Encyclopedia:Rest}odpoczynku{/g} w tempie zależnym od obszaru. Gdy osiągnie 1., 2. lub 3. poziom, pojawiają się różne negatywne efekty. Są trzy poziomy spaczenia — im wyższy, tym trudniejsze walki.\n{br}Postać wyznaczona do rytuałów ochronnych odprawia je, zanim drużyna pójdzie spać, co spowalnia narastanie spaczenia."
+  },
+  "ad318376-f037-4161-a970-59534da028fd": {
+    "src": "085141d3a675",
+    "pl": "Ograniczone zapisy"
+  },
+  "ae870c1a-c940-4dda-9b2f-daa5b63a7ed4": {
+    "src": "9a7a74417076",
+    "pl": "Czasem interakcja z obiektem wymaga {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g}.\nUdany test może być potrzebny na przykład, by pokonać przeszkodę, otworzyć zamek w drzwiach lub skrzyni, rozbroić pułapkę, przesunąć coś ciężkiego albo odczytać napis w starożytnym języku.\nRóżne zadania wymagają różnych umiejętności. Czynność wykona postać z najwyższą premią do umiejętności."
+  },
+  "b07fa9fa-c7f2-4c80-8c8d-af564231b26f": {
+    "src": "fbdb6072ac1e",
+    "pl": "Każdą zamkniętą skrzynię możesz spróbować otworzyć wytrychem dzięki {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Trickery}Złodziejstwo{/g} albo wyłamać siłą.\n{br}Wyłamanie skrzyni nie wymaga {g|Encyclopedia:Check}testów{/g}, ale trochę trwa. Część zawartości zniszczy się przy tym i straci na wartości.\n{br}Otwarcie zamka Złodziejstwem jest znacznie korzystniejsze, bo nie grozi uszkodzeniem zawartości. Wymaga jednak udanego testu umiejętności."
+  },
+  "b146e41e-9956-464d-a5b1-b37483cb0338": {
+    "src": "2513f69dfe7e",
+    "pl": "Odporność sojuszników na czary"
+  },
+  "b29f1539-eb5c-4c09-bd68-b172f3786659": {
+    "src": "83dab5151fe1",
+    "pl": "Finnean, mówiąca broń"
+  },
+  "b4985621-3a84-4a9b-9835-c8924c9affa7": {
+    "src": "6f1ce79aa5f3",
+    "pl": "Zwycięstwa w walce i inne osiągnięcia dają postaci {g|Encyclopedia:XP}punkty doświadczenia{/g}. Gdy zbierze ich dość, awansuje na kolejny poziom.\nMożesz wtedy wybrać nową klasę lub zwiększyć poziom w już posiadanej, a także zyskać inne korzyści, na przykład więcej {g|Encyclopedia:HP}punktów wytrzymałości{/g}.\nAby awansować, wybierz postać, naciśnij <b>{console_bind|RightBottom}</b> i wybierz „Awans”. Możesz też nacisnąć <b>{console_bind|LeftBottom}</b>, wybrać postać i nacisnąć <b>{console_bind|RightUp}</b>."
+  },
+  "b6e3889b-603b-4a91-a953-7c2fe41fc570": {
+    "src": "4887bbde6265",
+    "pl": "Otrzymano przedmiot: {t|SourceItem}. Może on omijać {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} N/adamantyt lub N/zimne żelazo, choć nie jest wykonany z tych materiałów."
+  },
+  "ba3a591f-e1b2-45e8-86c6-a38ce93de017": {
+    "src": "dbed74235b21",
+    "pl": "Wyssanie Siły"
+  },
+  "be56b363-5346-4cca-9f0d-7b2724c7e90e": {
+    "src": "7406fb931be7",
+    "pl": "Masz zwój: {t|SourceItem}. {t|SolutionUnit} może go odczytać, aby {g|Encyclopedia:Healing}uleczyć{/g} rannego sojusznika: {t|SourceUnit}."
+  },
+  "befee0e6-feda-4aea-90c5-9608e05ccea4": {
+    "src": "b339c7ebec5b",
+    "pl": "Odblokowano pomyślne wiatry. Za każdym razem, gdy tworzysz nową postać, by szukać skarbu Nocnych Wysp, możesz wybrać jeden z nich. Każdy daje drużynie własne, wyjątkowe korzyści — jeśli znajdziesz sposób, by dobrze je wykorzystać!"
+  },
+  "bf12dab6-68ae-4ba1-8583-e40db52d762d": {
+    "src": "7fbb327b62bf",
+    "pl": "Nowi członkowie drużyny"
+  },
+  "bf953166-24d4-4061-8678-ff42417811ab": {
+    "src": "085dbb75a150",
+    "pl": "Walka może toczyć się w czasie rzeczywistym lub w turach. Gdy się rozpoczyna, gra się zatrzymuje. Pauza ułatwia wydawanie poleceń postaciom.\n{br}Aby włączyć lub wyłączyć pauzę, naciśnij <b>{console_bind|Func01}</b>. Aby {g|Encyclopedia:Attack}zaatakować{/g} przeciwnika, wskaż go kursorem i naciśnij <b>{console_bind|Confirm}</b> lub użyj <b>{console_bind|LeftUp}</b> <b>{console_bind|RightUp}</b>.\n{br}Tryb turowy i tryb czasu rzeczywistego przełączysz przyciskiem <b>{console_bind|DPadUp}</b>.\n{br}Wrogowie są podświetleni na czerwono, a sojusznicy na zielono. Przerywana linia łączy postać z jej obecnym celem.\n{br}Licznik nad głową postaci odmierza czas do następnej {g|Encyclopedia:Combat_Round}rundy{/g} i pokazuje zaplanowaną {g|Encyclopedia:CA_Types}akcję{/g}."
+  },
+  "bfb55dfd-a1c8-4132-a7a7-7d885bce8175": {
+    "src": "a3ef6315efbf",
+    "pl": "U handlarzy możesz kupić broń, pancerze, zwoje {g|Encyclopedia:Spell}czarów{/g}, mikstury i inne rzeczy.\n{t|SourceUnit} może kupić trofea przyniesione z jaskiń i sprzedać coś, co przyda ci się w nadchodzącej przygodzie, na przykład mikstury {g|SpellsCureLightWounds}leczenia lekkich ran{/g}."
+  },
+  "c03d29c7-3329-48a5-955f-6143bfb97014": {
+    "src": "190757c8dbe7",
+    "pl": "Pokonanie strażnika"
+  },
+  "c0a1edb2-4f5d-474f-9834-3c1e0bfcc5a2": {
+    "src": "c70b46835371",
+    "pl": "Po pokonaniu niebezpieczeństw wyspy możesz zabrać nagrodę. Jej zawartość widać na mapie podczas wytyczania trasy."
+  },
+  "c150cdb1-c393-45ff-8ae0-8460de6a879f": {
+    "src": "f2c7a8fbc9c5",
+    "pl": "<b>{target}</b>: niewrażliwość na kumulujące się kary od: <b>{text}</b>. Negatywne poziomy nadal są naliczane."
+  },
+  "c1d3d82f-6e82-438f-8237-e91aac39c528": {
+    "src": "8f1e3e18c7cf",
+    "pl": "Trudność wyspy"
+  },
+  "c2ee7072-fc4c-4727-b5a0-d75d198d2518": {
+    "src": "7e405d104b91",
+    "pl": "Większość wrogów próbuje {g|Encyclopedia:Attack}atakować{/g} najsłabiej chronionych członków drużyny.\n{br}Zamiast ręcznie ustawiać szyk, zawsze możesz użyć szyku optymalnego. To pierwszy szyk na liście. Automatycznie ustawia drużynę, stawiając najsilniejszych z przodu.\n{br}Działa automatycznie, więc gdy go używasz, nie możesz ręcznie zmieniać ustawienia drużyny."
+  },
+  "c304d095-42b1-4b53-a6f7-057faeecdd84": {
+    "src": "cddac4f22585",
+    "pl": "Wróg {t|SourceUnit} zadaje zwiększone {g|Encyclopedia:Damage}obrażenia{/g} atakiem z zaskoczenia. Cel: {t|TargetUnit}."
+  },
+  "c39d7ecc-5c9c-45b0-9c98-f6cabd49d000": {
+    "src": "81aeaca15994",
+    "pl": "Podczas {g|Encyclopedia:Rest}odpoczynku{/g} postacie mogą obecnie zająć się trzema rzeczami: rytuałami ochronnymi, kamuflażem i nocną wartą.\n{br}Rytuały ochronne spowalniają narastanie spaczenia Otchłani podczas odpoczynku. Aby je odprawić, postać musi zdać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}. Poziom spaczenia Otchłani zależy od lokacji.\n{br}Kamuflaż zmniejsza ryzyko wykrycia obozu. Aby go przygotować, postać musi zdać test umiejętności {g|Encyclopedia:Stealth}Skradanie się{/g}. Udany test pozwala całkiem wykluczyć niespodziewany atak. Najlepiej nada się do tego Camellia, bo skrada się lepiej niż inni."
+  },
+  "c4ea2c25-9330-46e3-ac75-da7fb0e12643": {
+    "src": "d0121647e81c",
+    "pl": "Większość mechanik gry opiera się na zasadach stołowej gry fabularnej Pathfinder, w której o wyniku różnych {g|Encyclopedia:CA_Types}akcji{/g} decydują kości.\nNajczęściej używa się kości o 20 ściankach (w zasadach oznaczonej jako k20) — rzuca się nią przy {g|Encyclopedia:Attack}atakach{/g} i {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Rodzaj rzutu zapisuje się jako XkN, gdzie N to liczba ścianek kości, a X to liczba kości. Na przykład 1k20 oznacza wynik od 1 do 20 (jeden rzut kością dwudziestościenną), a 2k6 od 2 do 12 (rzut dwiema kośćmi sześciościennymi i suma wyników).\n{br}{t|SourceUnit} próbuje przejść przez gruzy i uzyskuje wynik {t|SourceRollPlusBonus}. To suma rzutu kością, czyli {t|SourceRoll}, i różnych modyfikatorów, takich jak premia do umiejętności {g|Encyclopedia:Mobility}Mobilność{/g}.\n{g|Encyclopedia:DC}Stopień trudności{/g} testu wynosił {t|SourceRollDC}. Ponieważ {t|SourceRollPlusBonus} to nie mniej niż {t|SourceRollDC}, próba się powiodła."
+  },
+  "c964673f-94e5-4666-92fe-d96d36b920f9": {
+    "src": "e6265d4e9514",
+    "pl": "Niektóre {g|Encyclopedia:Spell}czary{/g} można rzucać tylko na określone cele. Na przykład {g|SpellsHoldPerson}unieruchomienie osoby{/g} działa tylko na humanoidy. Wielu wrogów wygląda jednak jak humanoidy, choć w rzeczywistości są przybyszami z innych sfer lub innymi istotami."
+  },
+  "cb81723a-7a36-4888-a011-19093069f2d0": {
+    "src": "23f02ec43d02",
+    "pl": "<align=center>Naciśnij [{bind|Stop}], aby zatrzymać wybrane postacie. Jeśli SI walki jest włączona, będą działać według jej wzorca.</align>"
+  },
+  "cd01f886-2d14-4e3e-a21f-4e100df43b0f": {
+    "src": "772276b7b5d4",
+    "pl": "Walcząc z wrogiem o niskiej {g|Encyclopedia:Touch_AC}dotykowej KP{/g}, używaj {g|Encyclopedia:Spell}czarów{/g} bojowych."
+  },
+  "cd410b37-2861-47a1-9ad4-166f4c4addfc": {
+    "src": "f8d2c59a1159",
+    "pl": "Czasem interakcja z obiektem wymaga {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g}.\nUdany test może być potrzebny na przykład, by pokonać przeszkodę, otworzyć zamek w drzwiach lub skrzyni, rozbroić pułapkę, przesunąć coś ciężkiego albo odczytać napis w starożytnym języku.\nRóżne zadania wymagają różnych umiejętności. Jeśli wybranych jest kilka postaci, czynność wykona ta z najwyższą premią do umiejętności, dlatego przed testem warto wybrać całą drużynę."
+  },
+  "cd8a5651-f308-4063-8984-757459a7e888": {
+    "src": "05493787841a",
+    "pl": "Postać stoi u wrót {g|Encyclopedia:Injury_Death}śmierci{/g} i tylko cudem uniknęła zabójczego ciosu. Jeśli jej {g|Encyclopedia:HP}punkty wytrzymałości{/g} znów spadną poniżej ujemnej wartości {g|Encyclopedia:Constitution}Kondycji{/g}, umrze naprawdę. Ten stan usuwa wizyta u uzdrowiciela w bezpiecznym miejscu lub {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}."
+  },
+  "cf4dc5ad-cf9b-48bc-9374-9791683c9a64": {
+    "src": "19df9c95402b",
+    "pl": "<b>{g|Encyclopedia:Move_Action}Akcja ruchu{/g}.</b>\nW ramach akcji ruchu postać może przebyć odległość zależną od {g|Encyclopedia:Speed}szybkości{/g} lub wypić miksturę. Może też zmienić aktywny zestaw broni. Podczas {g|Encyclopedia:Surprise}rundy z zaskoczenia{/g} postacie nie mogą wykonać akcji ruchu.\n{br}<b>{g|Encyclopedia:Standard_Actions}Akcja standardowa{/g}.</b>\nSłuży do większości działań w walce, takich jak {g|Encyclopedia:Attack}ataki{/g}, aktywacja magicznych przedmiotów i {g|Encyclopedia:Spell}rzucanie czarów{/g}. Można ją też wykorzystać jako akcję ruchu.\n{br}<b>{g|Encyclopedia:Full_Round_Action}Akcja całorundowa{/g}.</b>\nTo długa akcja, która zużywa w danej rundzie akcję standardową i akcję ruchu (postać nadal może wykonywać akcje szybkie i {g|Encyclopedia:Free_Action}darmowe{/g}). Pozwala przebyć podwójną odległość. Umożliwia też „pełny atak”: jeśli postać może wykonać więcej niż jeden atak na rundę, akcja całorundowa pozwala wykonać je wszystkie. Zużywają ją również niektóre zdolności (na przykład szarża) i czary (na przykład przywołanie potwora)."
+  },
+  "d0d8d57e-d4b5-4089-abda-d102956abe9f": {
+    "src": "132992b0ae8a",
+    "pl": "Gdy rozpoczyna się walka, gra się zatrzymuje. Pauza ułatwia wydawanie poleceń postaciom.\n{br}Aby włączyć lub wyłączyć pauzę, naciśnij <b>[{bind|Pause}]</b>.\nAby postać {g|Encyclopedia:Attack}zaatakowała{/g}, wybierz ją i kliknij wroga <b>[LPM]</b>.\n{br}Tryb turowy i tryb czasu rzeczywistego przełączysz przyciskiem {ui|SwitchTBM} lub klawiszem <b>[{bind|SwitchTBM}]</b>.\n{br}Wrogowie są podświetleni na czerwono, a sojusznicy na zielono. Przerywana linia łączy postać z jej obecnym celem.\n{br}Licznik nad głową postaci odmierza czas do następnej {g|Encyclopedia:Combat_Round}rundy{/g} i pokazuje zaplanowaną {g|Encyclopedia:CA_Types}akcję{/g}."
+  },
+  "d1008821-cb27-4f88-8dc5-6b2734e40c93": {
+    "src": "9f4415796639",
+    "pl": "Obrażenia Kondycji"
+  },
+  "d1c3acee-91bf-49cb-b7c9-cb9f9657f81c": {
+    "src": "33ca231632be",
+    "pl": "U bardzo niewielkiej liczby osób pewne wzory świetlne lub migające światła mogą wywołać napady padaczkowe albo utratę przytomności. Mogą je wywołać określone wzory lub tła na ekranie telewizora bądź w grach wideo. Mogą też ujawnić niewykryte wcześniej objawy padaczki lub napady u osób, które nigdy ich nie miały.\nJeśli ty lub ktoś z twojej rodziny choruje na padaczkę lub miał jakiekolwiek napady, przed rozpoczęciem gry skonsultuj się z lekarzem. W razie objawów NATYCHMIAST PRZERWIJ grę i skonsultuj się z lekarzem, zanim do niej wrócisz."
+  },
+  "d20cde5f-9ef7-48e0-bba6-501a0abcad61": {
+    "src": "ca6b05d9ff49",
+    "pl": "Obrażenia Siły"
+  },
+  "d26aeb15-cdb9-469a-aea9-f0bc1e29afd6": {
+    "src": "8edb4c06a6c6",
+    "pl": "Wyssanie Zręczności"
+  },
+  "d3436f9b-0b4a-4e39-be47-a6427ca53241": {
+    "src": "19c5e4b796f1",
+    "pl": "Twój {g|Encyclopedia:Rest}obóz{/g} wojskowy zmienił położenie. W miarę postępów fabuły i kolejnych etapów krucjaty obóz będzie się czasem przenosił wzdłuż drogi, coraz bliżej Drezen."
+  },
+  "d5ce113b-b7e4-438b-be72-9c738e689197": {
+    "src": "aa5e1afaa781",
+    "pl": "Aby zapisać {g|Encyclopedia:Spell}czar{/g} w księdze czarów, musisz obniżyć jego efektywny poziom."
+  },
+  "d65e0e37-bfb9-4966-a60b-f45e92d56db9": {
+    "src": "3ca119d9eea3",
+    "pl": "Twoja drużyna liczy teraz kilka postaci.\nAby wybrać jedną z nich, naciśnij <b>{console_bind|LeftBottom}</b>.\n{br}Aby połączyć kilka postaci i wydawać im te same polecenia, naciśnij <b>{console_bind|LeftBottom}</b>, wybierz postać, którą chcesz dołączyć, i naciśnij <b>{console_bind|Func02}</b>.\n{br}Aby połączyć wszystkie postacie, przytrzymaj <b>{console_bind|Func02}</b>."
+  },
+  "d7040d1f-ab2d-4921-b47c-069abc48cea6": {
+    "src": "767242dc9fcf",
+    "pl": "Każde zdarzenie jest zapisywane w dzienniku walki w prawym dolnym rogu ekranu.\nZobaczysz tam wyniki {g|Encyclopedia:Dice}rzutów{/g} swoich postaci i wrogów, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i wiele więcej.\nJeśli walka nie idzie po twojej myśli, sprawdź szczegóły rzutów — mogą pomóc ulepszyć taktykę."
+  },
+  "d7f39782-85f4-4913-9c14-b977be8e15ad": {
+    "src": "0978f984b819",
+    "pl": "Każde zdarzenie jest zapisywane w dzienniku walki w prawym dolnym rogu ekranu. Możesz go otworzyć, naciskając <b>{console_bind|DPadRight}</b>.\nZobaczysz tam wyniki {g|Encyclopedia:Dice}rzutów{/g} swoich postaci i wrogów, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i wiele więcej.\nJeśli walka nie idzie po twojej myśli, sprawdź szczegóły rzutów — mogą pomóc ulepszyć taktykę. Zdarzenia w dzienniku posortujesz przyciskami <b>{console_bind|LeftUp}</b> i <b>{console_bind|RightUp}</b>."
+  },
+  "d9c9c742-d404-4616-8789-98e5eeb6955b": {
+    "src": "69e7cbb72c69",
+    "pl": "Szarża to specjalna {g|Encyclopedia:CA_Types}akcja{/g}, która pozwala ruszyć się na odległość do dwukrotności zwykłej {g|Encyclopedia:Speed}szybkości{/g} i wykonać {g|Encyclopedia:Attack}atak{/g} w ramach tej samej akcji.\nRuch musi nastąpić przed atakiem, nie po nim. Musisz przebyć co najmniej 10 stóp, prosto w stronę wybranego przeciwnika.\nDroga do przeciwnika musi być wolna.\nPo ruchu możesz wykonać pojedynczy {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do rzutu na atak i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} do początku następnej tury."
+  },
+  "da55068c-9a4d-4a6d-bcbc-c0eb5941dfb2": {
+    "src": "9ff38e12c636",
+    "pl": "Masz teraz wyjątkowego towarzysza: Finneana, mówiącą broń.\n{br}Dostęp do niego daje specjalny przycisk w ekwipunku. Kliknij go, aby porozmawiać z Finneanem lub zmienić jego formę. Może przybrać kształt dowolnej broni, którą następnie możesz dać jednej z postaci w drużynie.\n{br}Formę Finneana można zmieniać bez ograniczeń. W miarę rozwoju jego osobistej historii stanie się potężniejszy."
+  },
+  "dac49568-a9e2-4059-9678-81b0715b8d0f": {
+    "src": "1af5a397ce77",
+    "pl": "W swojej turze postać może wykonać jedną {g|Encyclopedia:Standard_Actions}akcję standardową{/g}, jedną {g|Encyclopedia:Move_Action}akcję ruchu{/g}, jedną {g|Encyclopedia:Swift_Action}akcję szybką{/g} i dowolną liczbę {g|Encyclopedia:Free_Action}akcji darmowych{/g} (wszystkie te {g|Encyclopedia:CA_Types}akcje{/g} zajmują razem 6 sekund „czasu rzeczywistego”). Akcja ruchu służy najczęściej do przemieszczania się lub wypicia mikstury, akcja standardowa do {g|Encyclopedia:Attack}ataków{/g}, {g|Encyclopedia:Spell}rzucania czarów{/g} lub dodatkowego ruchu, a akcja szybka do aktywacji specjalnych zdolności klasowych. Możliwe są też inne połączenia. Istnieją również „{g|Encyclopedia:Full_Round_Action}akcje całorundowe{/g}”, które zużywają akcję standardową i akcję ruchu. Domyślnie system wybiera najlepsze połączenie akcji do wykonania polecenia. Możesz je zmienić, używając <size=120%><sprite name=RightMouseBTN></size>.\n{br}<b>{g|Encyclopedia:Surprise}Runda z zaskoczenia{/g}</b>\nJeśli rozpoczniesz walkę z przeciwnikiem, który nie wie o twojej obecności, drużyna zyskuje „rundę z zaskoczenia”. W tej {g|Encyclopedia:Combat_Round}rundzie{/g} twoje postacie mogą wykonać ograniczoną liczbę akcji, a przeciwnik nie może działać."
+  },
+  "db02850b-08ca-459c-8c87-0386c7408186": {
+    "src": "e1102640a13b",
+    "pl": "{g|Encyclopedia:Spell_Resistance}Odporność na czary{/g} to rzadka zdolność, którą można też zyskać dzięki niektórym {g|Encyclopedia:Spell}czarom{/g} i przedmiotom. Aby skutecznie rzucić czar na istotę z tą odpornością, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + twój poziom rzucającego). Czar zadziała, jeśli wynik jest równy odporności istoty lub od niej wyższy. Odporność działa nawet na korzystne czary sojuszników."
+  },
+  "db4a522d-f181-4d01-8af9-3240c01dd478": {
+    "src": "a584cad4da10",
+    "pl": "{t|TargetUnit} nie korzysta z pozytywnych efektów twoich {g|Encyclopedia:Spell}czarów{/g} przez {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}."
+  },
+  "dcb1be42-0115-4691-a292-84f80b7b6164": {
+    "src": "63dc200da44f",
+    "pl": "Charakter i konsekwencje"
+  },
+  "dd15ab47-8b38-4273-9bd7-22e35a4b3e5c": {
+    "src": "05794478a386",
+    "pl": "Jeden z twoich sojuszników jest w 3. stadium choroby. Bez pomocy umrze!\n{br}3. stadium to stan krytyczny, który wymaga natychmiastowego leczenia. Postać jest zbyt słaba, by długo stać, i kładzie się przy każdej okazji.\n{br}Chorobę całkowicie leczy zwój {g|SpellsRemoveDisease}usunięcia choroby{/g}, do 1. stadium cofa ją mikstura {g|SpellsRestoration}przywrócenia{/g}, a o jedno stadium mikstura {g|SpellsRestorationLesser}pomniejszego przywrócenia{/g}.\n{br}Aby sprawdzić, jak czuje się postać, porozmawiaj z nią. Pilnuj stanu sojuszników, bo choroba może ich zabrać, gdy najmniej się tego spodziewasz."
+  },
+  "de53d82d-2fb4-4dfe-b64f-e40ae7a2c7bf": {
+    "src": "c684191bb00e",
+    "pl": "{t|SourceUnit} przygotowuje {g|Encyclopedia:Spell}czar{/g} {t|SourceAbility}, choć i tak może go rzucić, poświęcając dowolny inny przygotowany czar."
+  },
+  "dfaa9f84-6181-402d-9cb7-88d2ac9d29c4": {
+    "src": "bcd0204a875d",
+    "pl": "Niektóre interaktywne obiekty trudno znaleźć. Przechodząc obok nich, każda postać automatycznie wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}.\nJeśli test się powiedzie, obiekt zostaje znaleziony i podświetlony. Można już wejść z nim w interakcję.\n{br}Interaktywne obiekty są podświetlane, gdy najedziesz na nie myszą lub naciśniesz <b>[{bind|HighlightObjects}]</b>."
+  },
+  "e02ff92a-f108-4167-b7c3-127650a0250a": {
+    "src": "cbe14229d253",
+    "pl": "Wytrychy pomagają pokonać trudniejsze zamki. Można je znaleźć wśród łupów lub kupić u handlarza. Wytrych zużywa się i daje {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Trickery}Złodziejstwo{/g} przy próbie otwarcia zamka.\n{br}Aby używać wytrychów, postać musi mieć co najmniej jedną rangę Złodziejstwa.\n{br}W miarę postępów w grze natrafisz na coraz lepsze wytrychy."
+  },
+  "e089103e-0f95-43d0-9b25-8fb05b15c88e": {
+    "src": "aed93ca33f35",
+    "pl": "Przywołanie"
+  },
+  "e1fd712b-8200-4a16-9592-fd0cb88656d7": {
+    "src": "d84d3d5babef",
+    "pl": "Możesz spróbować staranować cel, tratując go.\nJeśli manewr się powiedzie, przechodzisz przez pole celu i zadajesz mu {g|Encyclopedia:Damage}obrażenia{/g}. Jeśli wynik {g|Encyclopedia:Attack}ataku{/g} przekroczy {g|Encyclopedia:CMD}OMB{/g} przeciwnika o 5 lub więcej, cel zostaje dodatkowo {g|ConditionProne}powalony{/g}.\nJeśli próba się nie powiedzie, zatrzymujesz się tuż przed przeciwnikiem albo na najbliższym wolnym polu przed celem."
+  },
+  "e28e691f-3303-4af4-a01e-0cd4911210d9": {
+    "src": "4fc4531ffef8",
+    "pl": "Używanie mikstur"
+  },
+  "e3415773-430d-4fc4-976f-8238ffa011a9": {
+    "src": "15c374a69c83",
+    "pl": "Wyssanie Intelektu"
+  },
+  "e34ad273-7ae7-4c1a-bfe6-cfaaa285eff1": {
+    "src": "7938ae4712c4",
+    "pl": "Na wyspę działa magiczny prąd, który utrudnia eksplorację. Takich prądów jest wiele i każdy inaczej wpływa na twoje postacie, potwornych mieszkańców wyspy i samą jej powierzchnię. Schodząc na ląd, zwróć uwagę na działanie prądu, bo inaczej wyprawa może się nagle skończyć."
+  },
+  "e558b979-851e-457c-baa7-9c9725a2b6a3": {
+    "src": "b851ccaba2df",
+    "pl": "Choroby"
+  },
+  "e5a38b29-158a-424c-b705-e225fd8b35e4": {
+    "src": "06d375c77047",
+    "pl": "Tratowanie"
+  },
+  "e60e2cb0-4673-4357-90d6-dce455b5312f": {
+    "src": "30da8f2c9292",
+    "pl": "Zwoje"
+  },
+  "e6c77e11-78c8-4976-86d0-b3ca9df22882": {
+    "src": "6e4fa13da486",
+    "pl": "Badanie"
+  },
+  "e78817a2-28a6-485c-97aa-d5d693d6d53f": {
+    "src": "26de5d1aed00",
+    "pl": "Wyssanie Charyzmy"
+  },
+  "e7abafaf-8c2f-496b-a065-7d1f0b7dd1e4": {
+    "src": "da1713143f5d",
+    "pl": "{t|TargetUnit} nie korzysta z pozytywnych efektów twoich {g|Encyclopedia:Spell}czarów{/g} przez {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}."
+  },
+  "e9134e0d-eaf7-4fc8-bf0b-85af28e70a54": {
+    "src": "d526c53b3221",
+    "pl": "Zwycięstwa w walce i inne osiągnięcia dają postaci {g|Encyclopedia:XP}punkty doświadczenia{/g}. Gdy zbierze ich dość, awansuje na kolejny poziom.\nMożesz wtedy wybrać nową klasę lub zwiększyć poziom w już posiadanej, a także zyskać inne korzyści, na przykład więcej {g|Encyclopedia:HP}punktów wytrzymałości{/g}."
+  },
+  "e99c1975-3a0d-434e-832c-bbf7fdad6e82": {
+    "src": "f9a89a41f00c",
+    "pl": "Do przesuwania kamery służą klawisze: <b>[{bind|CameraUp}], [{bind|CameraLeft}], [{bind|CameraDown}]</b> i <b>[{bind|CameraRight}]</b>.\n{br}Aby obracać kamerę, przytrzymaj środkowy przycisk myszy albo naciskaj <b>[{bind|CameraRotateLeft}]</b> i <b>[{bind|CameraRotateRight}]</b>."
+  },
+  "e99d5fba-0df9-4e56-adc7-f2529480e578": {
+    "src": "5c129c09aa9d",
+    "pl": "Jak poruszać się po Alushinyrze"
+  },
+  "e9bb3f5f-2694-441e-adb3-7511022e7ccb": {
+    "src": "68a731285801",
+    "pl": "{g|Encyclopedia:Armor_Class}Klasa pancerza{/g} (KP) określa, jak trudno zadać istocie {g|Encyclopedia:Damage}obrażenia{/g} — dzięki ciężkiemu pancerzowi, zwinnym unikom, magii ochronnej czy czemuś innemu.\nAby pokonać KP i zranić cel, wynik {g|Encyclopedia:Attack}rzutu na atak{/g} musi być równy KP celu lub wyższy. {g|Encyclopedia:Dice}Rzut{/g} niższy niż KP oznacza pudło.\nBazowa KP każdej istoty wynosi 10. Zmienia ją wiele {g|Encyclopedia:Bonus}premii{/g} i {g|Encyclopedia:Penalty}kar{/g}: z noszonego pancerza, {g|Encyclopedia:Dexterity}Zręczności{/g}, zdolności, aktywnych {g|Encyclopedia:Spell}czarów{/g} i innych czynników.\n{br}Na przykład twój wróg {t|TargetUnit} ma KP równą {t|SourceRollDC}. To suma następujących czynników:\n{t|SourceRollDCDetails}\n{br}Aby zobaczyć KP i premię do ataku swojej postaci, otwórz {ui|Inventory} lub ekran wyposażenia. Liczby te widać po prawej stronie ekranu. Jeśli w wybranym miejscu jest już przedmiot, możesz nacisnąć <b>{console_bind|RightStickButton}</b>, aby wyświetlić potrzebne informacje."
+  },
+  "ea57eff6-1033-48d5-aa19-6351ad438b3f": {
+    "src": "a0b6cf0062d2",
+    "pl": "Przed wieloma {g|Encyclopedia:Spell}czarami{/g} i zdolnościami pancerz cię nie ochroni: wystarczy, że dotkną celu. To {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, który ignoruje pancerz i tarczę. {g|Encyclopedia:Touch_AC}Dotykowa KP{/g} istoty jest zwykle niższa niż pełna {g|Encyclopedia:Armor_Class}KP{/g}, bo nie obejmuje {g|Encyclopedia:Bonus}premii{/g} z pancerza, naturalnego pancerza i tarczy.\nAtaki dotykowe można wykonywać wręcz i na odległość (promień).\nNa ogół im większa istota, tym większa różnica między pełną a dotykową KP."
+  },
+  "eb1f60c8-b6b7-4570-8e4d-3ca2ded83ebe": {
+    "src": "af1e5f6bf337",
+    "pl": "W grze występują opcjonalni, ale szczególnie groźni przeciwnicy i grupy wrogów, którym sprostają tylko najbardziej doświadczeni poszukiwacze przygód. Jeden z nich czeka po drugiej stronie tych drzwi. Zanim wejdziesz, dokładnie rozważ ryzyko!"
+  },
+  "eb254acc-f84f-4147-8319-d737a80b2399": {
+    "src": "c94e9876e3ba",
+    "pl": "Cios łaski"
+  },
+  "eb4b586e-ed9e-4475-b5b7-75dade03b1d7": {
+    "src": "41862db206f3",
+    "pl": "Druga ręka jest rozbrojona."
+  },
+  "ebcd49b7-5b28-4cb0-9740-5ecdb635c942": {
+    "src": "af0952b40f72",
+    "pl": "Przeciw rojowi wrogów użyj tego:"
+  },
+  "ed4dac1d-78ea-4724-b4bd-04d9a9d9af67": {
+    "src": "ff25ce29fb67",
+    "pl": "Zrzut ekranu możesz edytować w oknie zgłoszenia błędu. Dzięki temu zaznaczysz obszar lub obiekt, którego dotyczy problem."
+  },
+  "edbe88c6-e071-4a72-b9b8-4a14b78e9c1d": {
+    "src": "146cc9e3bc22",
+    "pl": "Testy umiejętności"
+  },
+  "ef728085-6ae0-4694-8517-89ef1c2acd4b": {
+    "src": "ecbe268a5fcc",
+    "pl": "Próbujesz użyć {t|SourceAbility} na nieprawidłowym celu: {t|TargetUnit}."
+  },
+  "f0d82e7a-7e51-4b2e-93fe-6077f9bbbe9b": {
+    "src": "139783021b1a",
+    "pl": "Postać ma {g|Encyclopedia:Penalty}karę{/g} –2 do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i testów {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
+  },
+  "f129dde0-347d-4794-9795-9329d9c68535": {
+    "src": "e7ae61addc7e",
+    "pl": "Grając w DLC Through the Ashes, zwracaj szczególną uwagę na interaktywne obiekty i elementy otoczenia.\n{br}Mogą zwiększyć twoje szanse w walce, a nawet pozwolić całkiem uniknąć starcia ze szczególnie groźnymi wrogami.\n{br}Przytrzymaj <b>[{console_bind|LeftStickButton}]</b>, aby wyróżnić interaktywne obiekty kolorową obwódką i pokazać ikony interakcji."
+  },
+  "f3050d25-c407-4704-8959-985ecf94b647": {
+    "src": "a7b4cf9f7e42",
+    "pl": "Wskazówka"
+  },
+  "f3a7a5ab-0351-4b4d-aaf2-7f70aa35edaa": {
+    "src": "b9d6a85c631a",
+    "pl": "Często chybiasz. Wróg: {t|TargetUnit}."
+  },
+  "f3c025ec-27e8-4832-9165-21feef20f1ef": {
+    "src": "fc62af43489d",
+    "pl": "Kliknij <b>[PPM]</b> miejsce, do którego ma pójść postać, a wyruszy ona w drogę.\n{br}Wskazany punkt zostanie oznaczony specjalnym symbolem. Jeśli nie da się do niego dotrzeć, symbol pojawi się w najbliższym dostępnym miejscu."
+  },
+  "f3d0e6a4-89d6-4fa7-8238-e3f0750670a0": {
+    "src": "1f26126eb3f8",
+    "pl": "Nie nosi pancerza."
+  },
+  "f53d7d02-c767-4a80-be54-c9aac7f47d88": {
+    "src": "cc09dea2c385",
+    "pl": "„Ogień zniszczył stajnię. Uchroń pozostałe budynki przed tym samym losem!”"
+  },
+  "f63fd1e4-d041-4a98-a667-dcc775ddce88": {
+    "src": "df3d3d27bd36",
+    "pl": "Aby przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} wrogów, daj postaci rzucającej {g|Encyclopedia:Spell}czary{/g} {g|Encyclopedia:Feat}atut{/g} Przebicie odporności na czary lub ulepsz jej czary metamagią.\nJeśli odporność wroga jest zbyt wysoka, nie marnuj na niego czarów i {g|Encyclopedia:Attack}atakuj{/g} w inny sposób."
+  },
+  "f6edc21a-9112-4425-97cc-bb163cc3fc43": {
+    "src": "9fd1e9a10d42",
+    "pl": "Spaczenie i koszmary"
+  },
+  "f72ac08d-2653-4da0-99a2-536b4f8e8914": {
+    "src": "44d1f13d8a41",
+    "pl": "Aby założyć przedmiot, najedź na niego kursorem i naciśnij <b>{console_bind|Confirm}</b> albo otwórz menu kontekstowe i wybierz „Załóż”.\nNie zapominaj zaglądać do ekwipunku i ulepszać wyposażenia postaci — dzięki temu będą silniejsze."
+  },
+  "f7ba70e5-92ac-4f0b-ac09-5509f4e57eff": {
+    "src": "8bb3dfee0ff7",
+    "pl": "Aby zadawać wrogom dodatkowe {g|Encyclopedia:Damage}obrażenia{/g}, staraj się oskrzydlać ich w walce wręcz."
+  },
+  "f8e332be-9d7b-4263-965a-e67616de13e1": {
+    "src": "a3d4f6304888",
+    "pl": "Potem użyj jej z paska akcji.\n{br}Możesz to zrobić zarówno w walce, jak i poza nią. Większości mikstur używa się w ten sposób."
+  },
+  "f91434aa-00af-499b-b138-f11c58ed8d6d": {
+    "src": "a72047b1ed21",
+    "pl": "{g|ConditionShaken}Wstrząśnięta{/g} postać ma {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i testów {g|Encyclopedia:Ability_Scores}atrybutów{/g}. Wstrząśnięcie to łagodniejszy stan strachu niż {g|ConditionFrightened}przerażenie{/g}."
+  },
+  "f9f6bb44-3aaa-4124-9e90-00930e77232e": {
+    "src": "764165887019",
+    "pl": "Niektóre klasy (takie jak kapłan i druid) potrafią spontanicznie {g|Encyclopedia:Spell}rzucać czary{/g}. Druid może na przykład poświęcić dowolny przygotowany czar, aby rzucić przywołanie sojusznika natury tego samego poziomu."
+  },
+  "fa158c8f-b2c1-4bea-a01d-350ee10a1296": {
+    "src": "c9f4824abbcb",
+    "pl": "Masz teraz wyjątkowego towarzysza: Finneana, mówiącą broń.\n{br}Dostęp do niego uzyskasz, naciskając <b>{console_bind|RightBottom}</b> i wybierając „Finnean”. Otwórz to okno, aby z nim porozmawiać lub zmienić jego formę. Może przybrać kształt dowolnej broni, którą następnie możesz dać jednej z postaci w drużynie.\n{br}Formę Finneana można zmieniać bez ograniczeń. W miarę rozwoju jego osobistej historii stanie się potężniejszy."
+  },
+  "fb88df83-337c-46f0-a03e-dc2d3720b5cb": {
+    "src": "709bc6fec69c",
+    "pl": "Przedmioty +3, +4 i +5 mogą omijać niektóre rodzaje {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}. Każda broń +3 automatycznie omija RO N/zimne żelazo, a broń +4 omija N/adamantyt. Broń +5 pozwala zadawać pełne {g|Encyclopedia:Damage}obrażenia{/g} istotom, których RO opiera się na {g|Encyclopedia:Alignment}charakterze{/g}."
+  },
+  "fbf15fa8-77d3-42d8-b88c-4a6fddd03339": {
+    "src": "d080c4a7f667",
+    "pl": "W twojej grupie jest teraz {t|SourceUnit} — postać zdolna zadawać wrogom zwiększone {g|Encyclopedia:Damage}obrażenia{/g} atakiem z zaskoczenia."
+  },
+  "fc25a783-9df1-4c21-8c53-fe8ee17acf51": {
+    "src": "b7897ea702ba",
+    "pl": "Przypisz aspekt do zgłaszanego błędu. Jeśli na przykład istota źle wygląda, najedź na nią kursorem, naciśnij Alt + B i wybierz z menu aspekt wizualny."
+  },
+  "fc324b4a-3f37-4649-8a6f-eacc07e3e0c3": {
+    "src": "fc03a99a2fb4",
+    "pl": "{g|Encyclopedia:Ability_Scores}Atrybut{/g} tej postaci jest obniżony. Można go przywrócić dzięki {g|Encyclopedia:Rest}odpoczynkowi{/g}, czarowi {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g} lub potężniejszej magii. Postać, której atrybut spadnie do 0, umiera."
+  },
+  "fda144dc-d674-4022-ae59-3ccf5d2998f4": {
+    "src": "a372f5463e56",
+    "pl": "Port Alushinyrry"
+  },
+  "fe85c241-5d90-4233-b10a-4c4b83b6a7eb": {
+    "src": "762cc1ad2522",
+    "pl": "Aby nauczyć się {g|Encyclopedia:Spell}czaru{/g} ze zwoju, otwórz ekran wyposażenia postaci, która ma go poznać, wybierz zwój, otwórz menu kontekstowe i wybierz „Przepisz do księgi czarów”."
+  },
+  "ff2f502f-df31-4d57-8730-26aec778deea": {
+    "src": "236355d7139d",
+    "pl": "Usuwanie spaczenia"
+  },
+  "ff66b10f-489b-4477-b43e-6c20b64d1fed": {
+    "src": "cea35a199eb9",
+    "pl": "Aby {g|Encyclopedia:Spell}czary{/g} sojuszników częściej działały na tę postać, usuń efekt, który daje jej {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. W tym celu otwórz ekran postaci i kliknij ten efekt prawym przyciskiem myszy."
+  }
+}

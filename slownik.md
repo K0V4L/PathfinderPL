@@ -21,6 +21,7 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | DC | stopień trudności (ST) |
 | Feat | atut |
 | Feature | właściwość |
+| Full-round / standard / move / swift / free action | akcja całorundowa / standardowa / ruchu / szybka / darmowa |
 | Hit Dice (HD) | kości wytrzymałości (KW) |
 | Hit points (HP) | punkty wytrzymałości (PW) |
 | Knowledge (Arcana / World) | Wiedza (tajemna / o świecie) |
@@ -36,6 +37,17 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Stealth / Trickery | Skradanie się / Złodziejstwo |
 | STR / DEX / CON / INT / WIS / CHA | SIŁ / ZRĘ / KON / INT / ROZ / CHA |
 | Trait | cecha |
+| Damage reduction (DR) | redukcja obrażeń (RO) |
+| Challenge rating (CR) | skala wyzwania (SW) |
+| Shaken / frightened | wstrząśnięty / przerażony |
+| Sickened / nauseated | zamroczony / mający mdłości |
+| Fatigued / exhausted | zmęczony / wyczerpany |
+| Restoration, Lesser / Greater | pomniejsze / potężniejsze przywrócenie |
+| Raise Dead / Resurrection | wskrzeszenie zmarłych / zmartwychwstanie |
+| Cure Light Wounds | leczenie lekkich ran |
+| Midnight Isles | Nocne Wyspy |
+| Worldwound | Rana Świata |
+| Corruption | spaczenie |
 | Trickster / Azata / Aeon / Lich | Figlarz / Azata / Eon / Licz |
 
 W komunikatach interfejsu unikaj form zależnych od płci gracza. W dialogach używaj `{mf|męska|żeńska}`.

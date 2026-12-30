@@ -83,6 +83,10 @@
     "src": "4e349ba6cdc0",
     "pl": "Zobacz ostatnie zgłoszenie"
   },
+  "01d97625-c183-4535-a279-5b93ccea4855": {
+    "src": "b832553be9e2",
+    "pl": "Określa, kiedy widać cele i linie ataku sojuszników:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po zaznaczeniu</b> — pojawią się, gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\nOpcje dotyczą tylko sojuszników biorących udział w walce."
+  },
   "01e2ada3-0a65-4413-8a21-e0b11b254de0": {
     "src": "e78041ab51a8",
     "pl": "Tydzień"
@@ -111,6 +115,10 @@
     "src": "f2cb5e5fe531",
     "pl": "Awans"
   },
+  "02a2c861-b34d-4890-9cc4-b4ca2c9691e4": {
+    "src": "617c278ce1c2",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} mają największy możliwy efekt.\nKorzyść: wszystkie zmienne efekty liczbowe czaru zmodyfikowanego tym {g|Encyclopedia:Feat}atutem{/g} osiągają maksimum.\nNie dotyczy to {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Dice}rzutów{/g} przeciwstawnych ani czarów bez zmiennych losowych.\nWzrost poziomu: +3 (zmaksymalizowany czar zajmuje komórkę o trzy poziomy wyższą niż jego faktyczny poziom).\nCzar wzmocniony i zmaksymalizowany zyskuje osobne korzyści obu atutów: maksymalny wynik plus połowę normalnie rzuconego wyniku."
+  },
   "02a92ddf-0a31-4bb7-affd-800f7e78399f": {
     "src": "1cb0ba125f84",
     "pl": "Informacje"
@@ -130,6 +138,10 @@
   "02e39927-ea17-4970-ae80-9fba38961d5e": {
     "src": "fb57e95d255f",
     "pl": "Pauza po rozpoczęciu rzucania czaru"
+  },
+  "02e48789-118f-4128-b3ca-e9328f0894da": {
+    "src": "0c4fa8df66f1",
+    "pl": "Udany test umiejętności spowalnia narastanie spaczenia o 1/3.\nPo nieudanym teście spaczenie narasta z pełną siłą."
   },
   "02e731f9-83fa-434c-b98c-f8ae2b457aab": {
     "src": "ec8699c02f9d",
@@ -158,6 +170,10 @@
   "03285a2a-d9a5-47e6-85dc-778d1636d350": {
     "src": "839e7c035334",
     "pl": "Łupy"
+  },
+  "034dde03-f246-45c2-afb1-07162bac88ca": {
+    "src": "761f3ccb0f86",
+    "pl": "Krótko opisz błąd, na przykład: „Nie mogę kontynuować gry po rozmowie z postacią” albo „Nie mogę założyć przedmiotu w miejscu na broń”."
   },
   "035be547-dd0d-4049-966a-4300d87bfe37": {
     "src": "75079e97b3cc",
@@ -195,6 +211,10 @@
     "src": "bb054ec9c5e6",
     "pl": "Kontynuuj ruch po rozpoczęciu walki"
   },
+  "04260a00-2631-4df0-8c60-820541a89df5": {
+    "src": "3d36e151c85d",
+    "pl": "Twoja dusza stała się silniejsza, a całe istnienie zmieniło się w cud. Zyskujesz nowe moce, które mogą wynieść cię ponad granice śmiertelników."
+  },
   "04444986-7832-486e-85a3-2ab194e37857": {
     "src": "8ffd1a1c1299",
     "pl": "Pokazuj akcje członków drużyny"
@@ -206,6 +226,10 @@
   "04594b6a-c605-4fd0-8b81-16d3117ca381": {
     "src": "c6778d165b4e",
     "pl": "<b>{source}</b>: ciężkie obciążenie."
+  },
+  "047a37ab-9424-4c1d-a2dc-354d72ad8c2c": {
+    "src": "188dc0f074bc",
+    "pl": "Osoba na warcie będzie was strzec przez połowę odpoczynku."
   },
   "047aeedc-1bef-4caa-84bf-b60f2726caec": {
     "src": "8eb6368d6746",
@@ -235,6 +259,10 @@
     "src": "85e7b343306f",
     "pl": "Badanie w walce taktycznej"
   },
+  "0520dd42-0d72-45b8-a6c0-bd8a8a799b78": {
+    "src": "7646e05fc15b",
+    "pl": "Stwórz bohatera od podstaw! Wybierz jego rasę, klasę, płeć i charakter, dostosuj wygląd i dopracuj atrybuty, umiejętności oraz atuty."
+  },
   "053ffc40-d3ec-4f25-88cb-da1bb9902102": {
     "src": "31fbef162594",
     "pl": "Kontynuuj"
@@ -262,6 +290,10 @@
   "061b2578-ea59-42e6-b9f8-35260c9afd31": {
     "src": "e0fa9829e3dc",
     "pl": "Losuj imię"
+  },
+  "061c76d2-b23d-4d57-a1ed-a79038f9c2e7": {
+    "src": "5fa20f7b7116",
+    "pl": "Zalecana właściwość to ważna właściwość, która korzystnie wpływa na postać. Mogą to być {g|Encyclopedia:Spell}czary{/g}, zdolności lub inne właściwości warte rozwijania."
   },
   "06334449-a32f-4eb3-a0f4-920c4782e08c": {
     "src": "a8f761bd8f08",
@@ -323,6 +355,10 @@
     "src": "c141faa80e43",
     "pl": "Ogień"
   },
+  "06f85e64-236c-43d4-b798-14dfcd71839e": {
+    "src": "1b9e05327e81",
+    "pl": "Średnie obciążenie zmniejsza szybkość drużyny na mapie globalnej o 20%. Drużyna męczy się o 20% szybciej.\nDrużyna z ciężkim obciążeniem porusza się poza walką z szybkością 20 stóp. Jej szybkość na mapie globalnej spada o 66%, a zmęczenie następuje o 50% szybciej.\nPrzekroczenie maksymalnego obciążenia jeszcze bardziej spowalnia drużynę poza walką."
+  },
   "071fa512-70e8-44df-bed8-1d083637cd81": {
     "src": "cb071780ae10",
     "pl": "Pasek akcji (przywódca)"
@@ -339,6 +375,10 @@
     "src": "1b67e87768ab",
     "pl": "Premia z posiłku"
   },
+  "076d54ad-fb8c-4eae-ba73-9b4105bed802": {
+    "src": "59de8c9e19b4",
+    "pl": "Względna skuteczność klasy w przywoływaniu istot i kontrolowaniu wrogów przy użyciu gotowego schematu."
+  },
   "0787b86a-53d2-4fcc-8319-629edef5e35d": {
     "src": "a52ace420f21",
     "pl": "Wszyscy"
@@ -354,6 +394,10 @@
   "079d87e0-181e-4b1c-92b0-08a94930adc8": {
     "src": "794a80237a28",
     "pl": "Finnean"
+  },
+  "07b7a7a4-9f43-4e06-868f-82414cd9b015": {
+    "src": "ee198e81f59a",
+    "pl": "Włącz tę opcję, aby ukryć mniej istotne informacje w opisach czarów i zdolności. Pełny opis nadal przeczytasz, klikając czar prawym przyciskiem w księdze czarów i wybierając „Informacje”."
   },
   "07ee1721-8e83-41d3-a40c-cab342dce9eb": {
     "src": "cd475dba764a",
@@ -583,6 +627,10 @@
     "src": "6d784d95c638",
     "pl": "Rozmiar czcionki"
   },
+  "0c5eb4de-ac40-4a27-b19a-f0a63f0550e9": {
+    "src": "5df2dee03145",
+    "pl": "Oficerowie armii zdobyli dość doświadczenia, by znacznie poprawić współdziałanie wojsk. Możesz wybrać jedno z dwóch ulepszeń."
+  },
   "0c6d5277-78db-4fdf-b111-814424e8e7cd": {
     "src": "946ed70539f0",
     "pl": "Nowa gra"
@@ -610,6 +658,10 @@
   "0d1c30e8-3722-4d0c-b979-4dbcfbf6506a": {
     "src": "997c544f1be0",
     "pl": "Specjalne"
+  },
+  "0d396ea6-ed41-4e83-a778-9cff2e40fe6d": {
+    "src": "c667bfc2e3fe",
+    "pl": "Przełącza automatyczne awansowanie członków drużyny. Gdy jest włączone, postacie zdobywają poziomy same, a ty możesz obserwować, jak rozwijają się ich umiejętności i zdolności. Automatyczne awansowanie można wyłączyć dla dowolnego towarzysza, ale do końca gry trzeba będzie rozwijać go ręcznie.\n<b>Wył.</b> — wszystkie postacie awansują ręcznie.\n<b>Towarzysze</b> — postać gracza awansuje ręcznie, a towarzysze automatycznie.\n<b>Wszystkie możliwe</b> — wszystkie postacie awansują automatycznie."
   },
   "0d46783b-b21d-4401-a76f-d78d44447c16": {
     "src": "6d5cd9b9dc38",
@@ -678,6 +730,10 @@
   "0e568fa2-5611-4d4a-bd2b-7f00a38c1925": {
     "src": "42d6fd618932",
     "pl": "Wyżyny"
+  },
+  "0e569a08-71a2-4be1-83bf-587ae256abcb": {
+    "src": "4b74b623db49",
+    "pl": "Pozwala głównej postaci zwabić specjalną zdolnością wszystkie zwierzątka na obecnym obszarze."
   },
   "0e6f2519-2ede-4e43-b254-e413d029b47f": {
     "src": "c6216f0a624e",
@@ -843,6 +899,10 @@
     "src": "6936a9053b81",
     "pl": "Wybierz postać do ponownego szkolenia"
   },
+  "12a24c0a-ae94-491a-8f7d-2f215cc7eddf": {
+    "src": "df2058891fb7",
+    "pl": "Określa, kiedy widać ikony akcji nad wrogami:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po najechaniu myszą</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko wrogów biorących udział w walce."
+  },
   "12badae3-9995-438f-9ee6-1cbca92ae80b": {
     "src": "e0934dca22a7",
     "pl": "Zebrano odczynniki"
@@ -922,6 +982,14 @@
   "13ce1bd6-d5c9-4d05-9720-32a3886246db": {
     "src": "c0bf75bd78bf",
     "pl": "Zmień"
+  },
+  "13e59e50-b4d2-41fe-a1c6-227f26a67fba": {
+    "src": "10480e4dd9c5",
+    "pl": "Względna skuteczność klasy w obronie, unikach i {g|Encyclopedia:Saving_Throw}rzutach obronnych{/g} przy użyciu gotowego schematu."
+  },
+  "13f05681-a89b-4ba7-b382-52405e6f0f02": {
+    "src": "3009d759a572",
+    "pl": "Wszystkie twoje postacie są zmęczone.\nZmęczona postać nie może szarżować i ma karę –2 do Siły i Zręczności. Zmęczenie mija po pełnym odpoczynku.\nCzy chcesz rozpocząć odpoczynek?"
   },
   "140a0076-9c86-4790-b9ae-0854a333155a": {
     "src": "196220c113d7",
@@ -1047,6 +1115,10 @@
     "src": "db1b1f9483f1",
     "pl": "<b>Zdobyte doświadczenie: {0}</b>"
   },
+  "171c0d0c-45b8-47d1-a2a1-8c3dc3f79934": {
+    "src": "8177db08236a",
+    "pl": "Wygląda na to, że ostatnio gra uległa awarii przez błąd w zainstalowanych modach. Niestety nie możemy w tym pomóc. Prześlij pliki GameLogFull.txt i GameLogFullPrev.txt twórcy moda. Jeśli nie używasz modów, wyślij nam raport o awarii na stronie https://owlcat.games/support."
+  },
   "172077ce-7dad-4b9e-91e2-6ceb7b6c6f63": {
     "src": "31b2fb624d36",
     "pl": "Długi łuk"
@@ -1123,6 +1195,10 @@
     "src": "d31741a794d7",
     "pl": "Nie ma poziomów w klasie {0}"
   },
+  "18d76261-bd5e-4298-a807-881680e8f2f0": {
+    "src": "57220eee77f1",
+    "pl": "Wspólny ekwipunek obciąża wszystkich członków grupy. Jeśli chcesz podróżować po świecie bez {g|Encyclopedia:Penalty}kar{/g} do {g|Encyclopedia:Speed}szybkości{/g} i bez {g|ConditionFatigued}zmęczenia{/g}, pozbądź się zbędnego ciężaru!"
+  },
   "1929fd4c-d450-465f-a25d-502c0e8a0680": {
     "src": "5a9ba0ba4acc",
     "pl": "Używaj automatycznie"
@@ -1179,6 +1255,10 @@
     "src": "eb2e1b09ae9e",
     "pl": "Przesuń suwak, aby zmienić głośność inkantacji."
   },
+  "1a830377-a2aa-4a32-b79f-6efedb70eb78": {
+    "src": "928adab685c8",
+    "pl": "Wygląda na to, że ostatnio gra uległa awarii. Czy chcesz wysłać twórcom raport o awarii?"
+  },
   "1a98734b-f45a-4f3f-aa41-36f52ddac3d2": {
     "src": "8e9dc9fcff65",
     "pl": "Zaawansowana rozgrywka"
@@ -1198,6 +1278,10 @@
   "1ab86d92-8fbb-46c4-a518-418ad148d7cb": {
     "src": "b6883aeb9044",
     "pl": "Numer ataku: {attack_number} z {attacks_count}"
+  },
+  "1ab9d976-ade4-4077-ab11-b1104ec101b8": {
+    "src": "885da3bd3534",
+    "pl": "Szansa na utratę {g|Encyclopedia:Spell}czaru{/g} podczas rzucania. W dużym stopniu zależy od noszonego wyposażenia."
   },
   "1ab9fbb5-3146-4998-a097-7769363c7775": {
     "src": "d43d35415e68",
@@ -1239,6 +1323,10 @@
     "src": "44bc3799892c",
     "pl": "Leczenie"
   },
+  "1bbf3ec9-fb72-41ba-8f9a-22a8fca24fd9": {
+    "src": "df8ef336b1e2",
+    "pl": "Po udanym teście umiejętności wrogowie pojawiają się dalej od obozu, a wszyscy towarzysze są uzbrojeni i gotowi do walki.\nPo nieudanym teście wrogowie pojawiają się w obozie, a pancerz i gotowość do walki ma tylko nocna warta."
+  },
   "1bc9e19e-cac2-4bb0-9259-689638e2538d": {
     "src": "fc1c6cb188db",
     "pl": "Czas odpoczynku"
@@ -1250,6 +1338,10 @@
   "1bd98755-1950-4c0d-9d19-98b2ad106381": {
     "src": "9a52cbc75e9f",
     "pl": "Obecna grupa"
+  },
+  "1bf37264-2ede-48fe-b5e7-b57ec8ac69e5": {
+    "src": "225ce8e92826",
+    "pl": "Desnus"
   },
   "1bf53570-6d82-4828-a158-8f5b43808772": {
     "src": "5819adc86819",
@@ -1323,6 +1415,10 @@
     "src": "4eb0dd667325",
     "pl": "Nie pokazuj samouczka"
   },
+  "1d836602-e8af-41ab-aeb5-078976b01d93": {
+    "src": "e9f2e7049c43",
+    "pl": "Gdy ta opcja jest włączona, podczas walki w trybie turowym między utworami muzycznymi pojawia się przerwa."
+  },
   "1d99af47-7858-4a59-81f1-2bad186fa7f5": {
     "src": "f082ac980336",
     "pl": "Kompas"
@@ -1383,6 +1479,10 @@
     "src": "2e24eb8ac337",
     "pl": "Wręcz"
   },
+  "1f18e92f-3797-4069-9bb8-fd2cbb921cbb": {
+    "src": "ec288a514ceb",
+    "pl": "Tyle czasu upłynie w grze podczas odpoczynku"
+  },
   "1f1d0ae3-93b2-4b48-9553-c420af91387b": {
     "src": "81932b99d9d9",
     "pl": "Zdolności"
@@ -1399,9 +1499,17 @@
     "src": "b94296d390e9",
     "pl": "Sprzedaż hurtowa"
   },
+  "1f503546-6fde-44ac-9c32-d33e7a7d179e": {
+    "src": "1dce58360d80",
+    "pl": "Tryb pracy okna gry w systemie.\nPełny ekran na wyłączność — szybkość renderowania jest największa, ale ten tryb bywa niestabilny i szczególnie źle działa z dwoma monitorami.\nPełnoekranowe okno bez ramek — klasyczny tryb pełnoekranowy.\nW oknie — tryb okienkowy."
+  },
   "1f7537df-6085-4619-89ac-355e8887ceb8": {
     "src": "33dbfea24ffb",
     "pl": "Zmaksymalizowany"
+  },
+  "1f8784b8-1d2e-4701-bb97-af39bc144f9c": {
+    "src": "72abd619aa8e",
+    "pl": "Określa, kiedy widać cele czarów i zdolności sojuszników:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po zaznaczeniu</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\nOpcje dotyczą tylko sojuszników biorących udział w walce."
   },
   "1f881de8-c617-49a8-9ae0-7cc39d970c89": {
     "src": "ea125361b042",
@@ -1499,9 +1607,17 @@
     "src": "eeebd533ebee",
     "pl": "Pas"
   },
+  "21d0b5b3-0623-452c-a9d5-01750d6a4768": {
+    "src": "35fbfb16a469",
+    "pl": "Określa, kiedy widać ikony akcji nad sojusznikami:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>W bezczynności</b> — pojawią się, gdy towarzysz jest bezczynny albo wybrany pojedynczo lub w grupie.\n<b>Po zaznaczeniu</b> — pojawią się, gdy towarzysz jest wybrany pojedynczo lub w grupie.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko sojuszników biorących udział w walce."
+  },
   "21d4f223-f2e1-42d0-a04f-ad7410e90de3": {
     "src": "3fee95da5ab6",
     "pl": "Prosta"
+  },
+  "227a189e-a708-4998-8f04-d1284fb6c4ab": {
+    "src": "9e66a366ca36",
+    "pl": "Włącz, aby zobaczyć samouczek na początku gry. Możesz go wyłączyć w dowolnym momencie."
   },
   "228047fa-bb47-4ae2-b90b-9b29189aa120": {
     "src": "166dbd737506",
@@ -1591,6 +1707,10 @@
     "src": "0ec605011898",
     "pl": "Zacznij od nowa"
   },
+  "23d7f313-2aad-4882-b87b-dd2a366f1fbb": {
+    "src": "1a8868361c51",
+    "pl": "Jeśli obciążenie postaci jest średnie lub ciężkie, jej szybkość ruchu w walce spada. Ograniczona jest też maksymalna premia do KP, a testy Atletyki, Mobilności i Złodziejstwa mają kary. Szybkość spada o 10 stóp przy szybkości bazowej 30 stóp lub o 5 stóp przy szybkości bazowej 20 stóp. Maksymalna premia ze Zręczności do KP wynosi +3 przy średnim obciążeniu i +1 przy ciężkim. Kary do testów Atletyki, Mobilności i Złodziejstwa wynoszą -3 przy średnim obciążeniu i -6 przy ciężkim. Nie kumulują się z karami za pancerz. Jeśli obciążenie przekracza maksymalny udźwig postaci, nie może się ona poruszać."
+  },
   "23e3b22f-aa79-4227-8905-c38e475bbf9d": {
     "src": "1fc91201eedb",
     "pl": "Oskóruj"
@@ -1626,6 +1746,10 @@
   "24558deb-4000-431e-a8ed-078d7118085a": {
     "src": "f6f4688ff23d",
     "pl": "Wyślij"
+  },
+  "245649c5-8240-4aa6-b74f-1ec007e7b075": {
+    "src": "d2b590369329",
+    "pl": "Gdy ta opcja jest włączona, ślepota, obrażenia atrybutów i wiele innych negatywnych efektów znika od razu po odpoczynku."
   },
   "24788a19-f2cf-46cd-91d4-9d7cb66640db": {
     "src": "c414b4f0175f",
@@ -1666,6 +1790,10 @@
   "25272d16-072d-4206-a4c0-c81797017956": {
     "src": "83b12c2216ef",
     "pl": "Wyczyść"
+  },
+  "252da926-b86f-4ae2-81ec-f916c13aa9b6": {
+    "src": "701a5add58b8",
+    "pl": "Twoja postać otrzymuje <b>podwójne obrażenia</b> od wrogów i pułapek. Wrogów jest <b>więcej niż zwykle</b>, są <b>niezwykle silni</b> i zadają <b>zwykłe obrażenia przy trafieniach krytycznych</b>. Ponadto niektórzy wrogowie używają <b>dodatkowych czarów i zdolności bojowych</b>.\nTwoja postać <b>zginie po odniesieniu śmiertelnej rany</b>.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód.\n<b><color=#ae1600>\nTen poziom trudności NIE JEST ZALECANY graczom, którzy nie znają systemu Pathfinder ani jego realizacji w tej grze, a także tym, którzy nie chcą cierpieć. Wrogowie nie wybaczą żadnych błędów popełnionych w walce, a rozwój twoich postaci musi być wręcz doskonały.</color></b>"
   },
   "257f736d-ef96-41a3-a918-e08bce5859b1": {
     "src": "1d7c655818cc",
@@ -1730,6 +1858,10 @@
   "26e25a51-7318-4dde-bce9-8f214b075284": {
     "src": "8d580085ce28",
     "pl": "Kompetencja"
+  },
+  "26fc6d69-9d9f-44f6-b641-7a9337f1a403": {
+    "src": "8331c0826aff",
+    "pl": "Gdy ta opcja jest włączona, pewien bohater niezależny może ponownie wyszkolić twoją postać i towarzyszy. Zmiana tej opcji przełącza poziom trudności na Własny."
   },
   "27020580-3530-4662-9d62-8e695375de5e": {
     "src": "0a25a95dc475",
@@ -1887,6 +2019,10 @@
     "src": "bbc894021788",
     "pl": "Ataki wręcz"
   },
+  "2a67b18e-e50b-4a5c-ae60-2ac4319b1528": {
+    "src": "daa147f500f5",
+    "pl": "Technologia zmniejszająca widoczność postrzępionych krawędzi.\nFXAA — większa szybkość.\nSMAA — lepsza jakość."
+  },
   "2a7c5663-aeb9-4419-9d70-1bdecf730d28": {
     "src": "759400a54716",
     "pl": "Wybrana postać"
@@ -1927,6 +2063,10 @@
     "src": "3721f3cd11a4",
     "pl": "Niewrażliwości"
   },
+  "2b3c15c7-d934-4a5f-beeb-9fa60ff4de4a": {
+    "src": "2c2bca82280e",
+    "pl": "Postać nie ma komórek, by zapamiętać czary tego poziomu."
+  },
   "2b445a05-daaa-4a60-aea9-37c9a3865432": {
     "src": "bc28553f4fa1",
     "pl": "Szybki zapis"
@@ -1946,6 +2086,10 @@
   "2b72df3a-c909-4b28-b588-1281a4c5dfe6": {
     "src": "be176b0015c4",
     "pl": "Mapa"
+  },
+  "2b7bf4f8-3a8d-43ec-8f34-849a23377704": {
+    "src": "75fdd6a31678",
+    "pl": "{0} ma okaleczającą ranę odniesioną w bitwie. Ten stan usunie tylko odpoczynek w bezpiecznym miejscu."
   },
   "2b7d794c-310c-4d8b-ad18-ae33c2489daa": {
     "src": "480d4be7d61f",
@@ -2047,6 +2191,10 @@
     "src": "53fc98a7e78a",
     "pl": "<align=center>Kliknij, aby otworzyć.</align>"
   },
+  "2d731423-2a7b-43d1-9246-dd5687b67f51": {
+    "src": "0b388bda290c",
+    "pl": "Względna skuteczność klasy w walce wręcz przy użyciu gotowego schematu."
+  },
   "2d897262-2f2b-4451-9273-85828d6c873a": {
     "src": "3331d5456d2d",
     "pl": "Oszczep"
@@ -2086,6 +2234,10 @@
   "2e7750b6-7bc8-4dca-8a02-31e6ba94bb3a": {
     "src": "cff53f2efe28",
     "pl": "Żaden towarzysz nie ma tego atutu"
+  },
+  "2e7811b7-4953-4208-80af-4c495d82334c": {
+    "src": "26cf28308b52",
+    "pl": "Alt + B otwiera okno zgłaszania błędów. Najedź myszą na obiekty, aby zobaczyć kontekst."
   },
   "2e86053e-0f4e-4a11-aae9-6e1b8eeff64a": {
     "src": "b764cdc0eab7",
@@ -2143,6 +2295,10 @@
     "src": "427dd2969bd1",
     "pl": "Krytyczne"
   },
+  "302c1033-9baa-4135-a428-4ef3df66fb45": {
+    "src": "bf3d256308fb",
+    "pl": "Określa, czy wartości atrybutów wrogów są zmniejszone, czy zwiększone.\n<b>Słabi</b> wrogowie mają atrybuty niższe o 4, a bazową premię do ataku i KP niższe o 2.\n<b>Normalni</b> wrogowie mają niezmienione atrybuty.\n<b>Wzmocnieni</b> wrogowie mają atrybuty wyższe o 4, a bazową premię do ataku i KP wyższe o 2.\n<b>Szaleni</b> wrogowie mają atrybuty wyższe o 8, a bazową premię do ataku i KP wyższe o 4."
+  },
   "303328c4-0d1e-4c85-9403-4d91b1162b12": {
     "src": "bf9b9585d8bb",
     "pl": "Premia klasowa"
@@ -2150,6 +2306,10 @@
   "303fad04-48b4-41c9-b477-4767568bccea": {
     "src": "2c2c9f149ad5",
     "pl": "czary 5. poziomu"
+  },
+  "3045641b-7b7c-409e-9cb4-02ed4296ce40": {
+    "src": "121483f502ca",
+    "pl": "Obrażenia, które twoja postać otrzymuje od wrogów i pułapek, są <b>zmniejszone o 60%</b>. Wrogowie są <b>znacznie słabsi</b> i <b>nie mogą trafić krytycznie</b>.\nTwoja postać <b>nie zginie po pierwszej śmiertelnej ranie</b>. Zamiast tego otrzyma stan <b>U wrót śmierci</b>. Jeśli postać w tym stanie odniesie śmiertelną ranę, umrze. Odpoczynek w wygodnym i bezpiecznym miejscu usuwa stan U wrót śmierci. Postać nadal może zginąć od efektu natychmiastowej śmierci, wyssania energii, trucizny lub innego podobnego stanu.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód."
   },
   "304a7f2e-816f-46b1-bbbd-f69657e7a600": {
     "src": "cdd472f399bf",
@@ -2362,6 +2522,10 @@
   "34099dbc-ad24-4758-989d-d5523c80318f": {
     "src": "e23b488fcb88",
     "pl": "Wyłam zamek"
+  },
+  "3415c2d7-cfbd-44e1-b0b6-15b2f69951b8": {
+    "src": "8ae3405c897a",
+    "pl": "Wszystkie twoje postacie są wyczerpane.\nWyczerpana postać porusza się z połową szybkości, nie może szarżować i ma karę –6 do Siły i Zręczności. Wyczerpanie mija po pełnym odpoczynku.\nCzy chcesz rozpocząć odpoczynek?"
   },
   "34410ea3-80c7-41ca-a4ca-54067743dda1": {
     "src": "61d252b4cd2f",
@@ -2603,6 +2767,10 @@
     "src": "dca68375fa4f",
     "pl": "Usuń przypisanie"
   },
+  "3845698e-541f-4771-8172-c046c8e87952": {
+    "src": "676b92f79616",
+    "pl": "Ochronne amulety i rytuały spowolnią narastanie spaczenia, ale nie zdołają całkiem go powstrzymać."
+  },
   "38581d6c-6f74-4acc-bb07-bef4619b3b28": {
     "src": "bec69036aa27",
     "pl": "Sortuj"
@@ -2646,6 +2814,10 @@
   "3955e52d-c4b8-4396-adae-14e48c550570": {
     "src": "5a9cdb55c6b3",
     "pl": "Dostosowuje obraz do protanopii."
+  },
+  "398c5c2c-865f-4340-ba24-a7f629f77340": {
+    "src": "9ef73c63a19b",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} mogą trwać dwa razy dłużej.\nKorzyść: przedłużony czar trwa dwa razy dłużej niż zwykle. Ten {g|Encyclopedia:Feat}atut{/g} nie wpływa na czary o czasie trwania zależnym od {g|Encyclopedia:Concentration}koncentracji{/g}, natychmiastowe i stałe.\nWzrost poziomu: +1 (przedłużony czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom)."
   },
   "39929bf8-5dc8-4911-b746-8591f3d068e8": {
     "src": "ea4b229cf5dc",
@@ -2859,6 +3031,10 @@
     "src": "a8e8b7d5a23c",
     "pl": "Naturalny pancerz"
   },
+  "3d395541-786e-4a19-8255-1d1393bdaa74": {
+    "src": "308b6a01190b",
+    "pl": "Zalecana właściwość to ta, która w danej sytuacji daje postaci najwięcej korzyści. Może to być właściwość, czar lub inna zdolność bądź cecha, którą warto rozwijać w pierwszej kolejności."
+  },
   "3d47508e-46b2-4145-898f-d7a91f9b7ae4": {
     "src": "f45ad3ee2986",
     "pl": "Znasz już ten przepis"
@@ -2886,6 +3062,10 @@
   "3d8d8e3d-5ea1-47bc-96cb-d4823ab4a464": {
     "src": "b4d41a3fea0e",
     "pl": "Atak z zaskoczenia"
+  },
+  "3d91f7bf-cb32-473d-953f-661151f93fa1": {
+    "src": "062f325badc3",
+    "pl": "Określa, kiedy widać czas odnowienia u sojuszników:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po zaznaczeniu</b> — pojawi się po zaznaczeniu.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko sojuszników biorących udział w walce."
   },
   "3d954000-7045-4e7c-8b5d-54320f128167": {
     "src": "04adda4ac0c7",
@@ -2926,6 +3106,10 @@
   "3e9698ac-7b27-4a04-93ac-2cf7a07fba72": {
     "src": "f97e9da0e3b8",
     "pl": "Inne"
+  },
+  "3eb54b81-5f42-450d-8cfb-e0c15defd2bb": {
+    "src": "fb10be60d910",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} sięgają dalej niż zwykle.\nKorzyść: możesz zwiększyć zasięg czaru dotykowego, bliskiego lub średniego o jedną kategorię w kolejności: dotyk, bliski, średni, daleki.\nWzrost poziomu: +1 (czar o zwiększonym zasięgu zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom).\nCzary zmodyfikowane tym {g|Encyclopedia:Feat}atutem{/g}, które wymagają {g|Encyclopedia:TouchAttack}ataków dotykowych{/g} wręcz, wymagają zamiast nich dystansowych ataków dotykowych.\nAtut nie działa na czary o innym zasięgu niż dotyk, bliski lub średni."
   },
   "3ebb9663-1096-4ce2-8988-7210d4b998bd": {
     "src": "69f689509987",
@@ -2995,6 +3179,10 @@
     "src": "a6310a76554a",
     "pl": "Pokaż wszystkie czary"
   },
+  "407d7be2-f324-4ed2-8603-6c899eb217dd": {
+    "src": "ba53db700bef",
+    "pl": "Dopóki ten przycisk jest wciśnięty, postać zamiast zwykłej akcji ruchu wykona krok 5 stóp, o ile jest on jeszcze dostępny w tej turze."
+  },
   "4087542d-0070-432b-a446-8f868629ece1": {
     "src": "8d14f6e72de8",
     "pl": "Wydarzenia"
@@ -3018,6 +3206,10 @@
   "40c45718-9ae2-414e-9c32-dac63da3fd13": {
     "src": "1f39a1235ee6",
     "pl": "<align=center>Kliknij, aby otworzyć wybór szyku.</align>\n<align=center>Kliknij prawym przyciskiem, aby otworzyć okno szyków.</align>"
+  },
+  "40d11668-957c-48e6-bbcd-2c8bafe48820": {
+    "src": "f87d07a72332",
+    "pl": "Aby zapisać czar w księdze czarów, musisz obniżyć jego efektywny poziom."
   },
   "40ed2b07-ba93-46ec-bcd1-1f342b69b0ba": {
     "src": "79622828d2d8",
@@ -3191,6 +3383,10 @@
     "src": "1d7c655818cc",
     "pl": "Używa:"
   },
+  "44336bba-0250-4e1c-977d-efa0dab2b5e2": {
+    "src": "52ff745c5c4c",
+    "pl": "Nie można zmienić języka podczas dialogów, ilustrowanych wydarzeń książkowych ani przerywników."
+  },
   "4435371f-4cff-4bf5-b75a-97abf89971d5": {
     "src": "5ad26002ad2a",
     "pl": "Wrogowie"
@@ -3219,6 +3415,10 @@
     "src": "1a2529c25742",
     "pl": "Punkty wytrzymałości"
   },
+  "44d18fb9-4d16-4553-99fb-a82ed4f00321": {
+    "src": "9c4295822590",
+    "pl": "Wartość atrybutu <b>{0}</b> jest niższa niż <b>{1}</b>, więc nie możesz rzucać czarów tego poziomu."
+  },
   "44d6f437-2e64-4a79-9d35-678103d73eac": {
     "src": "ce9c9590ba6e",
     "pl": "Odznacz"
@@ -3234,6 +3434,10 @@
   "451336bf-47e4-4578-93e2-54756bff9530": {
     "src": "7447226407b6",
     "pl": "Pozwól na wysyłanie statystyk gry"
+  },
+  "451540e2-cbae-4fb8-b857-21a677642907": {
+    "src": "da7fcfb58ef2",
+    "pl": "Niektóre zmiany zadziałają dopiero po ponownym uruchomieniu gry. Uruchomić ją teraz ponownie? Cały niezapisany postęp zostanie utracony!"
   },
   "451d1b2b-c8bc-47ff-9d79-cdea0924b019": {
     "src": "24cbda88b1a4",
@@ -3299,6 +3503,10 @@
     "src": "c1f88e9d6c41",
     "pl": "W toku"
   },
+  "4605aaa7-f604-4a38-87af-6089c8c2663c": {
+    "src": "3c47fdee96b9",
+    "pl": "Osoba na warcie będzie was strzec przez cały odpoczynek."
+  },
   "460d6746-5e85-4614-89eb-bc77eb02c4b3": {
     "src": "aa49006dc03b",
     "pl": "Komunikaty samouczka"
@@ -3314,6 +3522,10 @@
   "46351d29-7bce-4a63-b1ee-d736c1087d97": {
     "src": "681fc1efc43e",
     "pl": "Ukryj ukończone zadania"
+  },
+  "4639dde3-519a-4bf9-84e1-7eb6027ab1fa": {
+    "src": "e62a61d5917a",
+    "pl": "Określa, kiedy widać paski zdrowia nad wrogami:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po najechaniu myszą</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko wrogów biorących udział w walce."
   },
   "46689f34-0397-4c7e-854e-4fc82d989af3": {
     "src": "28b959a4da85",
@@ -3402,6 +3614,22 @@
   "47b1d856-5ed3-4f3c-ad93-fbb2f4ae1c13": {
     "src": "3016539813b7",
     "pl": "Obóz"
+  },
+  "47c2ae0e-a9be-4e1d-8a04-97c164428dd8": {
+    "src": "0d3d107194a0",
+    "pl": "Gdy ta opcja jest włączona, na rannych istotach widać krew. Zmiana zadziała po wejściu do dowolnej lokacji lub wczytaniu gry."
+  },
+  "47c358ee-32fb-4f67-b59a-9cb480cbdca1": {
+    "src": "fe70a55b4c41",
+    "pl": "Do zgłoszenia zostaną dołączone zrzut ekranu, plik zapisu i specyfikacja twojego systemu."
+  },
+  "47e9d440-9ede-411b-8ee1-7630f624aca1": {
+    "src": "6447c4d23741",
+    "pl": "1. Opisz błąd. Im więcej szczegółów podasz, tym łatwiej będzie nam go naprawić.\n2. Pomóż nam odtworzyć błąd. Jakie kroki do niego doprowadziły?"
+  },
+  "47f02e77-7d19-4093-b7e7-658b342f471e": {
+    "src": "2cdae6b900ba",
+    "pl": "Możesz uczynić swój {g|Encyclopedia:Spell}czar{/g} nieco mniej magicznym.\nSpadek poziomu: 1 (całkowicie normalny czar zajmuje komórkę o jeden poziom niższą niż jego faktyczny poziom)."
   },
   "480e2ed7-d29d-48a5-8c9a-dc38991f30e3": {
     "src": "71387f066068",
@@ -3507,6 +3735,10 @@
     "src": "ca7981b46ecf",
     "pl": "Wył."
   },
+  "4a61ac82-3003-438d-a3ca-58f3700e0034": {
+    "src": "5065d29266d9",
+    "pl": "Wyznaczone postacie odprawią święte rytuały ochronne, aby spowolnić narastanie spaczenia i zapewnić wszystkim lepszy odpoczynek. Muszą zdać test umiejętności Znawstwo (religia) przeciw ST obszaru, w którym odpoczywacie. Druga wyznaczona postać pomoże zdać ten test.\n{br}Na mapie globalnej wyznaczona postać odprawia boskie rytuały, aby zwiększyć szybkość drużyny. W tym celu musi zdać test umiejętności Znawstwo (religia) przeciw ST zależnemu od obszaru. ST rośnie z każdym udanym testem aż do odpoczynku drużyny."
+  },
   "4a6d285f-aacb-4322-9f9c-15488f56b0c1": {
     "src": "f7ab06452f7b",
     "pl": "Oferta handlarza"
@@ -3571,6 +3803,14 @@
     "src": "68e8bec93dd1",
     "pl": "Katar"
   },
+  "4bde229e-9527-4407-b8af-89d29df9182f": {
+    "src": "420df919cfb9",
+    "pl": "Gdy ta opcja jest włączona, twoja postać i towarzysze nie giną po odniesieniu śmiertelnej rany, lecz otrzymują stan „U wrót śmierci”. Jeśli w tym stanie odniosą kolejną śmiertelną ranę, umrą. Śmierć głównej postaci oznacza koniec gry. Niektóre stany i efekty mogą zabić postać z pominięciem Wrót śmierci."
+  },
+  "4be87a01-98e5-487c-9172-24d8d8eb65a7": {
+    "src": "bc32d6dc48cb",
+    "pl": "Twoja postać otrzymuje <b>pełne obrażenia</b> od wrogów i pułapek. Wrogów jest <b>więcej niż zwykle</b>, mają <b>standardową siłę</b> i zadają <b>zwykłe obrażenia przy trafieniach krytycznych</b>.\nTwoja postać <b>zginie po odniesieniu śmiertelnej rany</b>.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód.\n<b><color=#ae1600>\nTen poziom trudności NIE JEST ZALECANY graczom, którzy nie znają systemu Pathfinder.</color></b>"
+  },
   "4bf5fd3f-49e5-4195-bc3a-ec73420804c8": {
     "src": "04135f433e3a",
     "pl": "Młot bojowy"
@@ -3602,6 +3842,10 @@
   "4c479b1b-e7e2-4a71-9d7c-f74efdaabc1b": {
     "src": "2a78025de6aa",
     "pl": "Wybierz"
+  },
+  "4c6ac19a-573a-40af-b84c-e9340d72b190": {
+    "src": "de2fb627bd0d",
+    "pl": "Pokazuje imiona członków drużyny:\n<b>Nigdy</b> — imiona nie pojawią się ani w walce, ani poza nią.\n<b>Po zaznaczeniu</b> — pojawią się, gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę."
   },
   "4c9e0334-ba61-415e-a72e-bfb7853ed1b4": {
     "src": "c6fe15cba7b7",
@@ -3638,6 +3882,10 @@
   "4d1cfe1f-52af-4dff-bec4-284900605c29": {
     "src": "002c7c68468b",
     "pl": "Bezpośrednie"
+  },
+  "4d34ee42-c1ea-4e64-aa68-ff4b82f7364b": {
+    "src": "2985f10cd5f6",
+    "pl": "Gdy ta opcja jest włączona, trafienia krytyczne zabijają wrogów w drastyczny sposób, na przykład odcinając kończyny lub rozrywając ich na krwawe strzępy."
   },
   "4d39e902-c815-4fee-a6b7-cd2af60a391a": {
     "src": "977e532f772e",
@@ -3799,6 +4047,10 @@
     "src": "c1a8d033caa0",
     "pl": "Szansa powodzenia: <color=#{0}>{1}%</color>"
   },
+  "5000c2a7-86bd-485b-8897-db731c03cb25": {
+    "src": "e9197a6772dd",
+    "pl": "Opóźniając turę postaci, dobrowolnie obniżasz jej inicjatywę do końca walki. Kontynuować?"
+  },
   "500cfa46-2975-4cc5-a790-605724637418": {
     "src": "c83974cca132",
     "pl": "Przedmiot użytkowy"
@@ -3843,6 +4095,14 @@
     "src": "1af851907331",
     "pl": "Rozmiar"
   },
+  "5154c11e-2eb2-4d7e-b0f2-0f20c49f5cbe": {
+    "src": "bb7233e9c5cd",
+    "pl": "Błąd spowodowały prawdopodobnie uszkodzone pliki lokalne. Zalecamy sprawdzenie spójności plików: https://owlcat.games/how-to-verify-integrity."
+  },
+  "5195f3cc-58f2-4b5d-b1ff-f91ed37d6fb3": {
+    "src": "620be5cacef6",
+    "pl": "<align=center>Naciśnij [{bind|Pause}], aby zakończyć turę bieżącej postaci lub przyspieszyć jej animację, jeśli się porusza.</align>"
+  },
   "51b665ae-049b-4651-a7a9-52d938160496": {
     "src": "5280bfbb82a8",
     "pl": "Dostępne zadania:"
@@ -3878,6 +4138,10 @@
   "52d09b59-aec8-40f8-89e6-f6d54ac77bb1": {
     "src": "cc0557f11def",
     "pl": "Podwójna głośność"
+  },
+  "52e7f9a0-b606-4ba6-a6f8-8bed09bf0a11": {
+    "src": "650d7bd0d951",
+    "pl": "Włącz tę opcję, aby niektórzy wrogowie używali dodatkowych zdolności i czarów."
   },
   "52f4a4dd-f218-4971-aeed-bcaedc6cda8d": {
     "src": "5af8b7db1f16",
@@ -3955,6 +4219,10 @@
     "src": "3750f31a2156",
     "pl": "Przywrócono: <b>{count} {description}</b>"
   },
+  "54320894-b4a3-4821-a1d9-753950a05c54": {
+    "src": "046f418b758d",
+    "pl": "Postać awansuje na kolejny poziom, gdy tylko zdobędzie dość punktów doświadczenia. Awans przebiega podobnie do tworzenia postaci. Nowy poziom zwykle daje nowe zdolności, dodatkowe punkty umiejętności, więcej punktów wytrzymałości, a czasem także możliwość zwiększenia atrybutu lub zdobycia kolejnego atutu. Z czasem twoja postać stanie się prawdziwą potęgą, zdolną rządzić narodami — albo rzucać je na kolana!"
+  },
   "543a4c0a-7de5-4c41-9792-0f96068fb799": {
     "src": "dfc5d1c129a5",
     "pl": "Chaotyczny neutralny"
@@ -3998,6 +4266,10 @@
   "54a928ad-56e4-4d60-8041-0be8c34f229f": {
     "src": "53c3985e3ea7",
     "pl": "Odpoczynek zajmie"
+  },
+  "54b9478e-a5dd-4a59-a4ad-af385098f25c": {
+    "src": "a0ccdb744472",
+    "pl": "Wygląda na to, że podczas ostatniej sesji gra uległa awarii z powodu braku miejsca na dysku."
   },
   "54c4c539-f790-403b-9bb0-cb364618cc71": {
     "src": "025cce900c4c",
@@ -4070,6 +4342,10 @@
   "568a26ce-4a20-45f0-85d4-64092604d7e8": {
     "src": "0e7696009337",
     "pl": "Historia"
+  },
+  "569cb77c-d823-4373-9003-7bc8c5f2e43a": {
+    "src": "0a5ab2cdbde3",
+    "pl": "Aby użyć własnego zestawu portretów, podmień obrazy w folderze:\n<b>{portraits_path}</b>\nAby wszystko działało poprawnie, nie zmieniaj nazw, formatów ani rozmiarów obrazów."
   },
   "56a11b93-6156-48d6-bbb3-f3e09d260645": {
     "src": "f4ddaf0fd1ac",
@@ -4199,6 +4475,10 @@
     "src": "a93d84a7f940",
     "pl": "Zamiast plam krwi czasem pojawią się losowe zwierzątka."
   },
+  "586ee3bc-36d3-40a8-944e-db35c920b100": {
+    "src": "6943e13a9628",
+    "pl": "Zwiadowcy zamaskują obóz i zmniejszą ryzyko niespodziewanego ataku."
+  },
   "587260e5-20eb-44c8-bdad-8ba2584a7f85": {
     "src": "07548c2c6511",
     "pl": "Rozwiń"
@@ -4291,6 +4571,10 @@
     "src": "e3883ef4d998",
     "pl": "<b>{source}</b>: czar przepadł."
   },
+  "59dfb168-6ae1-419c-8891-740118d8ef95": {
+    "src": "2ea81254ac15",
+    "pl": "Przyspiesza animacje postaci gracza i towarzyszy podczas ich tury w trybie turowym."
+  },
   "5a01623f-7ffd-4f09-91d4-69d247e598e6": {
     "src": "de83dfb55463",
     "pl": "Usuwa regenerację"
@@ -4315,6 +4599,14 @@
     "src": "963dad2993d1",
     "pl": "Samouczek kontekstowy"
   },
+  "5a3e46f0-bf4c-46fb-9673-8bd53aea3788": {
+    "src": "197a9d82fb10",
+    "pl": "Pożerając ofiary, Rój zwiększa moc wszystkich swoich zdolności zależnie od SW pożartych istot.\nPierwsza liczba to suma SW wszystkich pożartych istot, a druga to obecny {g|Encyclopedia:Size}rozmiar{/g} Roju."
+  },
+  "5a53366e-527f-4a05-b3b9-e09492ca76af": {
+    "src": "c881f870dac1",
+    "pl": "Zaleca się użycie czarów i zdolności leczących przed odpoczynkiem, aby szybciej wyzdrowieć i rzadziej odpoczywać. Jeśli odznaczysz to pole, postacie odzyskają tylko tyle PW, ile wynosi ich poziom."
+  },
   "5a58f84c-4d0a-4ff7-bb03-6d28a527b31f": {
     "src": "997c4ea40e94",
     "pl": "<b>{target}</b> traci przez wyssanie: <b>{count} {description}</b>. Źródło nieznane."
@@ -4334,6 +4626,10 @@
   "5a8c419e-bb91-4d5f-9cd3-2161316c9f9d": {
     "src": "e46b74eaef04",
     "pl": "Głośność głosów"
+  },
+  "5ab3c6fd-3d21-486d-a8bf-f788075f797a": {
+    "src": "9a9e06267821",
+    "pl": "Przyspiesza wczytywanie interfejsu zarządzania krucjatą kosztem większego zużycia pamięci RAM i VRAM."
   },
   "5aba2616-eaa8-4584-b393-ba2a7a8d4127": {
     "src": "6201111b83a0",
@@ -4423,6 +4719,10 @@
     "src": "f8346d4795a8",
     "pl": "Umocniony"
   },
+  "5cc76024-8ba5-40d9-84e1-e1c69f4930b0": {
+    "src": "ade5e27e9467",
+    "pl": "Stopień trudności testu Percepcji na 1. i 2. zmianie. Rośnie o najniższą premię do Skradania się wśród wrogów w danym starciu."
+  },
   "5cd50ae9-3095-42d1-8011-be3057f12bac": {
     "src": "bfe7eb5a83c4",
     "pl": "Skrzydło"
@@ -4486,6 +4786,14 @@
   "5deab3cf-e2bb-4b87-a172-07a9ffd86aa4": {
     "src": "5b9a06c10b59",
     "pl": "Gnomi młot z hakiem"
+  },
+  "5deaeffb-13a0-4c3d-905d-4d71c5789004": {
+    "src": "b9ec644a46a0",
+    "pl": "Czy na pewno chcesz odesłać ten oddział do rezerwy na ponowne szkolenie?\nRezerwa zwiększy się o {0}."
+  },
+  "5df9a9aa-47e6-4dd4-b295-295c8fe12e41": {
+    "src": "dbc7a6942f55",
+    "pl": "Włączenie gotowego schematu uruchomi automatyczny awans wszystkich twoich postaci. Poziom trudności gry zmieni się na Własny. Czy chcesz kontynuować?"
   },
   "5dffbc12-d44d-459b-a5be-8c6dc7cf964e": {
     "src": "e89b30aa1dc3",
@@ -4563,6 +4871,10 @@
     "src": "a5bdd877457f",
     "pl": "Zapisać bieżące ustawienia grafiki?\nPoprzednie ustawienia zostaną przywrócone za <b>{0}</b> s."
   },
+  "5f86ec94-b418-42ad-8406-18a8d97f040e": {
+    "src": "90cd963818b4",
+    "pl": "Lamashan"
+  },
   "5f92f19f-3c50-4812-826a-2d6f8915709f": {
     "src": "45989de49fb7",
     "pl": "Szczegóły"
@@ -4590,6 +4902,10 @@
   "5fd3980a-4b31-48be-b623-5a78bb6bc01b": {
     "src": "9472d50b90f1",
     "pl": "Użyj czarów leczących przed odpoczynkiem"
+  },
+  "601427a1-35ff-46b1-9488-9273cebaf094": {
+    "src": "f19836519a19",
+    "pl": "Tego czaru lub zdolności można używać w trybie automatycznym. Aby go włączyć, kliknij prawym przyciskiem ikonę na aktywnym panelu."
   },
   "60176daf-5aeb-40b3-aa55-2c350fe1258c": {
     "src": "a7248eeb45eb",
@@ -4626,6 +4942,10 @@
   "60d66012-9d68-4c67-a0a6-25b45a2ed0cf": {
     "src": "a373c26f7a9d",
     "pl": "Głębia ostrości"
+  },
+  "60da145a-7386-47ad-8f80-ea363af798c8": {
+    "src": "bbc408286430",
+    "pl": "Wygląda na to, że przy ostatnim uruchomieniu gra uległa awarii przez uszkodzone pliki lokalne. Zalecamy sprawdzenie spójności plików: https://owlcat.games/how-to-verify-integrity."
   },
   "60e2278a-2ff5-4382-bb68-b363fe648ace": {
     "src": "f97e9da0e3b8",
@@ -4691,6 +5011,10 @@
     "src": "1dc4ac9dbc33",
     "pl": "Dodatkowy pasek akcji 1"
   },
+  "6279200c-1ea7-4d9e-bed6-f38021ff7662": {
+    "src": "a4fa51fdfe11",
+    "pl": "Głębia ostrości (DoF). Obiekty są ostre tylko w polu ostrości, a rozmyte, gdy znajdują się bliżej lub dalej."
+  },
   "62811e5a-cdfd-45f8-aca5-50a74df2a843": {
     "src": "892b3e482474",
     "pl": "Proca"
@@ -4698,6 +5022,10 @@
   "6281dd15-8c7c-4717-a7db-8de2adbd2574": {
     "src": "2252fe35494a",
     "pl": "Nie wybrano rasy postaci."
+  },
+  "62903278-bbd7-4a88-9f06-c30dce0ee45f": {
+    "src": "b76283482f9b",
+    "pl": "Z nieznanych powodów nie można określić {g|Encyclopedia:Alignment}charakteru{/g} tej postaci. Zwykle oznacza to, że jest zaczarowana lub ma zaczarowany przedmiot, który w tym przeszkadza."
   },
   "62cec413-bcf2-4b66-9f3d-5240be483ed1": {
     "src": "42e37604b638",
@@ -4718,6 +5046,10 @@
   "63227f21-5b59-4eae-a7a0-8933583c4d41": {
     "src": "ffb42bb65004",
     "pl": "Wrath of the Righteous"
+  },
+  "632e9ad5-ec35-41be-910e-1de3d3373e74": {
+    "src": "d61da7dc3dd4",
+    "pl": "Twoja postać otrzymuje <b>pełne obrażenia</b> od wrogów i pułapek. Wrogów jest <b>więcej niż zwykle</b>, są <b>nieco silniejsi</b> i zadają <b>zwykłe obrażenia przy trafieniach krytycznych</b>. Ponadto niektórzy wrogowie używają <b>dodatkowych czarów i zdolności bojowych</b>.\nTwoja postać <b>zginie po odniesieniu śmiertelnej rany</b>.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód.\n<b><color=#ae1600>\nTen poziom trudności NIE JEST ZALECANY graczom, którzy nie znają systemu Pathfinder ani jego realizacji w tej grze. Wrogowie nie wybaczą żadnych błędów popełnionych w walce, a rozwój twoich postaci musi być wręcz doskonały.</color></b>"
   },
   "63542ce2-ba2e-472d-9b00-8a89d890b35c": {
     "src": "851048823b87",
@@ -4775,6 +5107,10 @@
     "src": "19513aa4f298",
     "pl": "Zwiększona"
   },
+  "6472511d-ee30-4caf-97af-21bb85874c09": {
+    "src": "dc74b80ff63a",
+    "pl": "Wyznaczone postacie poświęcą wolny czas na spisywanie zwoju, dobieranie składników oraz szukanie właściwego atramentu i papieru. Cały czas i wysiłek włożony w zrozumienie magii, wtajemniczeń czy objawień, zostanie teraz wystawiony na próbę. Postać musi zdać test umiejętności Wiedza (tajemna) lub Znawstwo (religia) przeciw ST czaru. Aby spisać zwój, musi znać dany czar. Druga wyznaczona postać pomoże zdać ten test.\n{br}Na mapie globalnej wyznaczona postać zwiększa liczbę składników zebranych w znalezionych przez drużynę składach zasobów. W tym celu musi zdać test umiejętności Wiedza (tajemna) lub Znawstwo (religia) przeciw ST składu."
+  },
   "64b63112-ffc2-4cd7-8169-95006944fed1": {
     "src": "3b02c085aab3",
     "pl": "Dziennik walki"
@@ -4819,6 +5155,10 @@
     "src": "1d7c655818cc",
     "pl": "Używa:"
   },
+  "65ad2d51-a84a-423f-9dbc-f20483e4162c": {
+    "src": "97bf762fd1d8",
+    "pl": "Określa, kiedy widać czas odnowienia u wrogów:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po najechaniu myszą</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko wrogów biorących udział w walce."
+  },
   "65d2fb29-5498-45a5-9c3d-eac6732d5701": {
     "src": "19fa2a1abae9",
     "pl": "Przemiany"
@@ -4827,9 +5167,17 @@
     "src": "bec69036aa27",
     "pl": "Sortuj"
   },
+  "65dd69e7-f5a8-4bf4-9601-9bf65c08eec2": {
+    "src": "eba3c1446590",
+    "pl": "Określa, kiedy widać paski zdrowia nad sojusznikami:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po zaznaczeniu</b> — pojawią się, gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\nOpcje dotyczą tylko sojuszników biorących udział w walce."
+  },
   "6612250a-b616-4af9-be5e-8b40927c5699": {
     "src": "492b41039619",
     "pl": "Pauza na koniec każdej rundy"
+  },
+  "66163d6e-3259-4191-8208-250072322f1a": {
+    "src": "a9d247dc701b",
+    "pl": "Włącz tę opcję, aby towarzysze sterowani przez SI używali w walce tylko nieograniczonych akcji, czarów i zdolności.\nWyłącz ją, aby używali wszystkich dostępnych akcji, czarów i zdolności, także tych, które odnawiają się po odpoczynku.\nW obu przypadkach nie mogą używać przedmiotów."
   },
   "66193d30-9126-407b-8698-c023ac1ba2f5": {
     "src": "31bc589c074c",
@@ -4895,6 +5243,10 @@
     "src": "fc4054904726",
     "pl": "Lekki nadziak"
   },
+  "67dd5e7c-2ff1-48de-b03a-44def6b9e53b": {
+    "src": "0459d8801c77",
+    "pl": "Gdy ta opcja jest włączona, doświadczenie za udany test zdolności zdobywa tylko postać, która go wykonała.\nWyłącz ją, aby doświadczenie za udany test zdobywała cała drużyna."
+  },
   "67e1a218-f71f-4a7d-83f6-a3559cc8e68f": {
     "src": "d64f623d896f",
     "pl": "Zapisz grę"
@@ -4914,6 +5266,10 @@
   "68025f90-46de-40e7-9bcd-723e16ebb882": {
     "src": "53028f5fdb9a",
     "pl": "Zapłać <b>{0}</b> (w skarbcu: <b>{1}</b>), aby przejąć ten zasób."
+  },
+  "683c80a7-a0f3-43d4-8889-1091bc26f113": {
+    "src": "665dc6a8e5f3",
+    "pl": "{name} uchyla zasłonę tajemnicy nad Nocnymi Wyspami.\nPrzed tymi, którzy przyjdą później, otwiera się nowa ścieżka..."
   },
   "687b81ac-a179-4677-b076-ce6538e90e9b": {
     "src": "aab819145c12",
@@ -5006,6 +5362,10 @@
   "6a70e75e-5ddc-4c06-a257-13479da4c7e6": {
     "src": "f2b23cdca8d1",
     "pl": "Zauroczenie"
+  },
+  "6a96741d-1acd-47eb-a1e1-0579b1df8f19": {
+    "src": "53843f1f102b",
+    "pl": "Najnowsza komputerowa gra fabularna Owlcat Games jest już dostępna!\n<br>Podbij rubieże kosmosu w\n<b>Warhammer 40,000:\nRogue Trader</b>"
   },
   "6ad2f180-b261-4454-9711-f55929060e21": {
     "src": "fef81588d2a7",
@@ -5103,6 +5463,10 @@
     "src": "86a4b72b090f",
     "pl": "Dodatkowy pasek akcji 15"
   },
+  "6c86cde9-6d6e-4a8c-9d16-d074d572e3fe": {
+    "src": "ba136941ca86",
+    "pl": "Opóźniasz turę postaci do następnej rundy. Nie zadziała w tej rundzie, ale od następnej aż do końca walki jej inicjatywa będzie wyższa. Kontynuować?"
+  },
   "6c8a1845-e01f-495b-bd38-500e29bcf775": {
     "src": "b265887cfe75",
     "pl": "Bazowa premia do ataku"
@@ -5179,6 +5543,10 @@
     "src": "27841d079b54",
     "pl": "Pomiń do: {0}"
   },
+  "6daecf61-09d9-4db4-ac42-cdd4c1a66c40": {
+    "src": "27209981341d",
+    "pl": "Jako twórcy stale staramy się ulepszać naszą pracę. Potrzebujemy do tego informacji, które możemy uzyskać tylko od ciebie. Pozwalając na wysyłanie statystyk gry, pomagasz nam lepiej zrozumieć, jak grasz i jakie trudności napotykasz.\nDostęp do danych o twojej rozgrywce i zgłoszeń błędów mają wyłącznie nasi twórcy."
+  },
   "6db0bd68-7267-4afb-8a69-13dc7bfdb458": {
     "src": "d5fbfac57b5d",
     "pl": "Łamacz ziemi"
@@ -5210,6 +5578,10 @@
   "6e2c4879-1307-44b1-a9d4-ca4383e9caf0": {
     "src": "3a98b4709ff2",
     "pl": "Obniż poziom czaru"
+  },
+  "6eab4a9d-e2a2-49fd-8c71-5a3ade0da8c7": {
+    "src": "6cb801e92c49",
+    "pl": "Sztuczki rzuca się jak inne czary, ale nie zużywają się i można ich używać wielokrotnie."
   },
   "6eb49960-dbe8-4166-b9c2-d4fd8e9b4d7d": {
     "src": "cb72f5e7d437",
@@ -5263,6 +5635,10 @@
     "src": "491b547ebd56",
     "pl": "Wybierz dar"
   },
+  "6fc1c271-dee1-4dc8-996a-631be9a7dbbc": {
+    "src": "4be06897d234",
+    "pl": "Ogólna rozdzielczość tekstur. Im jest wyższa, tym więcej szczegółów ma obraz."
+  },
   "6ff3eace-f9e3-475d-884d-8209113db0d0": {
     "src": "ec56ff1c91f1",
     "pl": "Wzmocnieni"
@@ -5307,6 +5683,10 @@
     "src": "9e0fbe90d398",
     "pl": "Korekta statystyk wrogów"
   },
+  "70e0f5e0-8f7c-4f50-bfc3-64cb7a85b0d3": {
+    "src": "6e7ab068acf8",
+    "pl": "Wyznaczone postacie będą czujnie stać na warcie, gdy reszta obozu śpi lub odpoczywa. Ich bystry wzrok zwiększa szansę dostrzeżenia wrogów z daleka, podniesienia alarmu i przygotowania się do walki. Muszą zdać test Percepcji przeciw Skradaniu się wrogów. Druga wyznaczona postać pomoże zdać ten test.\n{br}Na mapie globalnej wyznaczona postać zwiększa promień widzenia drużyny zależnie od premii do Percepcji. Spróbuje też zwiększyć szansę na przypadkowe spotkanie wędrownego handlarza. W tym celu musi zdać test Percepcji przeciw ST obszaru."
+  },
   "710950c1-33c5-4fb3-894b-3f91f4857fd0": {
     "src": "29519a182033",
     "pl": "Zmodyfikowana wartość"
@@ -5330,6 +5710,10 @@
   "71525a4c-082f-40f5-8610-6d1fa4735ee3": {
     "src": "6cf1d503fa9a",
     "pl": "Użyj zdolności"
+  },
+  "716315d3-af51-46d5-9269-50b2e82bf593": {
+    "src": "5a0cab75a8fb",
+    "pl": "Wybierz klasę postaci. Klasy dają wiele premii i pozwalają postaciom robić rzeczy, których inaczej by nie potrafiły, na przykład rzucać czary lub zmieniać kształt."
   },
   "717fa1ea-b57b-4c50-a099-6e77c6a2cadc": {
     "src": "8bc6d972cc95",
@@ -5394,6 +5778,10 @@
   "730f1551-6ffc-4555-baf7-ae9e627fd3aa": {
     "src": "dc415dbd4b1a",
     "pl": "Wczytaj grę"
+  },
+  "731b5cb7-cf8c-4227-bf86-e2b9eb7de436": {
+    "src": "da75211d3ad8",
+    "pl": "Gdy ta opcja jest włączona, przerażenie, paraliż i wiele innych negatywnych efektów kontroli znika wkrótce po walce."
   },
   "73737d60-f703-499e-ade2-a3a5c91aa486": {
     "src": "1b432c86eaad",
@@ -5471,6 +5859,10 @@
     "src": "b8972a60680d",
     "pl": "Zdolność karmienia zwierzątek"
   },
+  "753fee05-82d0-439d-990e-9c2c4fbebd70": {
+    "src": "d284b592fdb3",
+    "pl": "Możesz rzucać {g|Encyclopedia:Spell}czary{/g} w ułamku zwykłego czasu.\nKorzyść: rzucenie przyspieszonego czaru jest {g|Encyclopedia:Swift_Action}akcją szybką{/g}. W tej samej {g|Encyclopedia:Combat_Round}rundzie{/g} możesz wykonać inną {g|Encyclopedia:CA_Types}akcję{/g}, a nawet rzucić kolejny czar. Nie można przyspieszyć czaru, którego {g|Encyclopedia:Casting_Time}czas rzucania{/g} przekracza 1 rundę lub 1 {g|Encyclopedia:Full_Round_Action}akcję całorundową{/g}.\nWzrost poziomu: +4 (przyspieszony czar zajmuje komórkę o cztery poziomy wyższą niż jego faktyczny poziom).\nRzucenie przyspieszonego czaru nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}.\nSpecjalne: ten {g|Encyclopedia:Feat}atut{/g} można zastosować do czaru rzucanego spontanicznie, o ile czas rzucania nie przekracza 1 akcji całorundowej, i nie wydłuża to czasu rzucania."
+  },
   "75487543-aba7-4c82-b55b-fdd33d9e4912": {
     "src": "107c6d2c077f",
     "pl": "Poziom trudności gry"
@@ -5490,6 +5882,10 @@
   "75941008-1ec4-4085-ab6d-17c18d15b662": {
     "src": "244dbdb6a7f8",
     "pl": "Wiedza (tajemna)"
+  },
+  "75949097-59da-4c5e-b8f7-96f10e401144": {
+    "src": "128400f9d9b4",
+    "pl": "To jeden z zestawów opcji. Opcje są powiązane, więc zmiana zestawu lub pojedynczej opcji może zmienić inne."
   },
   "759bf6f7-77f5-49d0-b3fa-f90501f3fda4": {
     "src": "253c1846372d",
@@ -5515,9 +5911,21 @@
     "src": "e188d7831c07",
     "pl": "Sejmitar"
   },
+  "75f76d6a-cd18-4bc8-b40b-e7eb584c3e04": {
+    "src": "931dfc9998b6",
+    "pl": "Ta opcja zapisuje naciskane w grze klawisze w dzienniku dołączanym do zgłoszenia błędu. Jeśli gra źle reaguje na klawiaturę, włącz tę opcję, naciśnij problematyczne klawisze i wyślij zgłoszenie."
+  },
   "7663b517-b9ca-4b1d-b338-d6194e11a84c": {
     "src": "31fbef162594",
     "pl": "Kontynuuj"
+  },
+  "766b142e-1f5b-4fd6-8b9b-a490cf3dda0c": {
+    "src": "fcb3647c1d58",
+    "pl": "Włącz tę opcję, aby nowe czary i zdolności automatycznie trafiały na wolne miejsca pasków akcji.\nWyłącz ją, aby dodawać je tam ręcznie."
+  },
+  "76799ff2-2332-4d91-b58a-186b87ec7041": {
+    "src": "617c278ce1c2",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} mają największy możliwy efekt.\nKorzyść: wszystkie zmienne efekty liczbowe czaru zmodyfikowanego tym {g|Encyclopedia:Feat}atutem{/g} osiągają maksimum.\nNie dotyczy to {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Dice}rzutów{/g} przeciwstawnych ani czarów bez zmiennych losowych.\nWzrost poziomu: +3 (zmaksymalizowany czar zajmuje komórkę o trzy poziomy wyższą niż jego faktyczny poziom).\nCzar wzmocniony i zmaksymalizowany zyskuje osobne korzyści obu atutów: maksymalny wynik plus połowę normalnie rzuconego wyniku."
   },
   "769739fb-5c21-4c7a-8104-1f5994900429": {
     "src": "3fe2d4ce3cdd",
@@ -5550,6 +5958,10 @@
   "7715e863-c7cc-44ee-a688-d6b48b0a5571": {
     "src": "c003e47cf9ef",
     "pl": "Premie do testu umiejętności Wiedza (o świecie)"
+  },
+  "77273089-1143-42e0-8559-06d5a93eb6cf": {
+    "src": "7718631153d8",
+    "pl": "Dostosuj wyświetlanie jasnych i ciemnych miejsc do swojego ekranu."
   },
   "772d7116-b1b6-4709-9d82-fe1c8c40d4c3": {
     "src": "25a7d48091b6",
@@ -5643,6 +6055,10 @@
     "src": "1a9c8d3efe2e",
     "pl": "Automatyczne wypełnianie paska akcji"
   },
+  "78fa1ba2-7fe1-4935-b33f-e477dedce504": {
+    "src": "77acfd5ace29",
+    "pl": "Względna skuteczność klasy w walce dystansowej przy użyciu gotowego schematu."
+  },
   "79018e28-a476-44ba-b59a-a618036cedca": {
     "src": "a9876c188582",
     "pl": "Podświetl obiekty"
@@ -5658,6 +6074,10 @@
   "790b13ce-397c-46ae-90f0-96f1e3353d42": {
     "src": "b92641d17cc0",
     "pl": "Biegłość w tarczach wieżowych"
+  },
+  "790e4d02-3cc8-4095-9de0-8d99ff9a5741": {
+    "src": "31998288e2a3",
+    "pl": "Arodus"
   },
   "793cc496-9084-4cde-8344-b7c1bb2fca8c": {
     "src": "b9af41bad025",
@@ -5734,6 +6154,10 @@
   "7afdc1ea-2279-4c29-b670-c4931000679d": {
     "src": "c483fb650812",
     "pl": "Wyznaczenie kucharza może dać premię."
+  },
+  "7b258f85-0d7f-45bc-bf39-e3d8c88c6a3b": {
+    "src": "bca116f345ac",
+    "pl": "Pozwól grze od czasu do czasu, nie częściej niż co godzinę, wysyłać twórcom najnowszy zapis. Dziękujemy za pozostawienie tej opcji włączonej! Dzięki temu szybciej znajdujemy i naprawiamy błędy."
   },
   "7b37b3c0-130f-49be-8ba8-b401ccf99072": {
     "src": "c7f70c42d517",
@@ -5959,6 +6383,10 @@
     "src": "869608639a41",
     "pl": "Wytrwałość"
   },
+  "7f90a712-c7a7-4a40-a0a6-2d31cd683ec1": {
+    "src": "cb962b802ce2",
+    "pl": "To obecny poziom spaczenia. Spaczenie rośnie z każdym dniem odpoczynku i ma 3 poziomy. Staraj się nie dopuścić do poziomu 3. Tempo wzrostu zależy od lokacji. Aby usunąć całe spaczenie, odpocznij w bezpiecznym miejscu."
+  },
   "7f91a288-c4f3-4ecb-9e07-973a4d34664f": {
     "src": "80f921dc9023",
     "pl": "Sztuczna inteligencja"
@@ -6026,6 +6454,10 @@
   "80942ba5-2bfb-4bb2-8187-79725b4e5d12": {
     "src": "6d9a6f97a5fd",
     "pl": "Sukces"
+  },
+  "8096edf2-ac84-4c69-8adc-53cdb7199289": {
+    "src": "c727ceffac4b",
+    "pl": "Zdolność klasowa jest najbardziej przydatna postaciom danej klasy. Wpływa na {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} i inne modyfikatory. Jedna klasa może mieć kilka zdolności klasowych. Zaleca się rozwijać przede wszystkim właśnie je."
   },
   "809f369c-d109-4cb7-a8e7-28204f184cd8": {
     "src": "4cd548f3cc29",
@@ -6127,6 +6559,10 @@
     "src": "6d3b491cc4b3",
     "pl": "Obrona"
   },
+  "82c0217f-cfe3-4406-a48d-ef8864f7012d": {
+    "src": "4e896c73a435",
+    "pl": "Jako twórcy stale staramy się ulepszać naszą pracę. Potrzebujemy do tego informacji, które możemy uzyskać tylko od ciebie. Wysyłając nam statystyki gry i zgłoszenia błędów, pomagasz nam lepiej zrozumieć, jak grasz i jakie trudności napotykasz w naszych grach.\nGra działa na silniku Unity, dlatego do analizy danych o rozgrywce używamy Unity Analytics.\nW każdej chwili możesz zrezygnować ze zbierania danych w menu ustawień.\nCzy chcesz wysyłać statystyki gry?\nWyrażając zgodę, potwierdzasz, że znasz i akceptujesz warunki naszej <link=\"eula\">Umowy licencyjnej użytkownika końcowego</link>, <link=\"pp\">Polityki prywatności</link> oraz <link=\"upp\">Polityki prywatności Unity</link>."
+  },
   "82c17e9d-2afc-4626-8732-1aecd600b189": {
     "src": "6e4f243a283f",
     "pl": "Przełącza powiadomienia o otrzymanych obrażeniach nad postacią w walce."
@@ -6159,6 +6595,10 @@
     "src": "f428bfae670c",
     "pl": "Dostosuj rozmiar czcionki tekstu w grze."
   },
+  "83396ea7-ad2c-4157-85e5-79042ef6322c": {
+    "src": "f13d49f99db3",
+    "pl": "Pharast"
+  },
   "834e1dc3-aec3-4713-a2d1-90e62ba740e0": {
     "src": "aadddd286237",
     "pl": "Bliski śmierci"
@@ -6175,6 +6615,10 @@
     "src": "aaf4a3591346",
     "pl": "Członkowie drużyny"
   },
+  "83d7f779-f7d2-43d6-99fb-4399565c3640": {
+    "src": "efb82ba1ac5b",
+    "pl": "Po włączeniu trybu automatycznego nie będzie można go wyłączyć i ręcznie prowadzić krucjaty."
+  },
   "84263557-bb46-468f-b9fa-b7d3be515982": {
     "src": "f3600594a48c",
     "pl": "Niezalecana właściwość"
@@ -6182,6 +6626,10 @@
   "84387ce5-be9d-4228-92f4-d49146c59c75": {
     "src": "96572228465c",
     "pl": "Importuj główną postać i decyzje"
+  },
+  "845bfaf2-5988-4c7c-990d-378be47e0664": {
+    "src": "02ac7cbee49a",
+    "pl": "Przydatna właściwość ma umiarkowanie korzystny wpływ na postać. Mogą to być {g|Encyclopedia:Spell}czary{/g}, zdolności lub inne właściwości."
   },
   "8467b793-fca6-4c48-bd72-6bed92075a97": {
     "src": "ec1160f95cca",
@@ -6230,6 +6678,10 @@
   "852e8e12-be7b-410d-b4ad-59ad5d763baf": {
     "src": "afc97aeef9de",
     "pl": "Za mało miejsca na dysku."
+  },
+  "853c3886-e2bf-4d8d-b860-6ca2060c27e4": {
+    "src": "cf14fbc6259e",
+    "pl": "Członkowie drużyny wyglądają, jakby nosili stroje swojej klasy zamiast faktycznego wyposażenia."
   },
   "85440206-7c17-4cbd-8c5f-c53d460d11ff": {
     "src": "542a6959051f",
@@ -6299,6 +6751,10 @@
     "src": "44a57fa6e878",
     "pl": "Wydarzenie rozpoczęte"
   },
+  "872833c0-80c4-4de7-b60e-fd45cdcfd22e": {
+    "src": "be53a5b4cbbb",
+    "pl": "Gdy ta opcja jest włączona, doświadczenie zdobywają tylko towarzysze będący obecnie w drużynie. Jeśli jest ich mniej niż sześcioro, każde z nich otrzymuje więcej doświadczenia.\nWyłącz tę opcję, aby doświadczenie zdobywali wszyscy towarzysze, także ci spoza obecnej drużyny."
+  },
   "873314a9-2476-4107-af0d-210baf7a070f": {
     "src": "6300ef800bb8",
     "pl": "Nigdy"
@@ -6318,6 +6774,10 @@
   "87623520-879c-49a9-9f8a-1cbf590a7eea": {
     "src": "a275c0a00eaa",
     "pl": "czary 8. poziomu"
+  },
+  "877f0997-0139-4847-a9f3-25ba75f1208d": {
+    "src": "fb89e99c0e93",
+    "pl": "Ten czar pozostanie niedostępny, dopóki twój poziom rzucającego nie będzie dość wysoki."
   },
   "8783d4ee-72b6-4f4c-a4e0-3ff43dc71a3c": {
     "src": "f7ab06452f7b",
@@ -6391,6 +6851,10 @@
     "src": "a874fca87cdd",
     "pl": "Grafika"
   },
+  "88ebbcf6-d0e4-4aa3-a98b-6ac017a3faaf": {
+    "src": "8679375bd8bd",
+    "pl": "Możesz użyć zalecanej liczby odpoczynków, obliczonej wyłącznie na podstawie PW i obrażeń atrybutów. Jeśli odznaczysz to pole, możesz wybrać I, II lub III cykle odpoczynku."
+  },
   "88ef3d39-70d3-47f4-b397-ff07a88cda50": {
     "src": "4cf56472aa1c",
     "pl": "Typ sylwetki"
@@ -6422,6 +6886,10 @@
   "89834146-4062-40e7-a484-790e0dc84d92": {
     "src": "2c894bfefbd2",
     "pl": "Opóźnienie podwójnego kliknięcia"
+  },
+  "89ae3d4e-af37-45ac-9ff1-8dc30edd0e4e": {
+    "src": "f54216576a9e",
+    "pl": "Niektórzy towarzysze nie mają przydzielonej roli w obozie. Czy na pewno chcesz rozpocząć odpoczynek?"
   },
   "89b7e205-3eea-4127-9ff8-6dec51db0cee": {
     "src": "5300dc04d565",
@@ -6551,6 +7019,10 @@
     "src": "6d700b3fef17",
     "pl": "Ma zwierzęcego towarzysza"
   },
+  "8c4733f4-6f84-4361-9d4f-e9dd3fc00731": {
+    "src": "43455ae28b82",
+    "pl": "Wyślemy ci e-mail z odnośnikiem do formularza, w którym możesz dokładnie opisać problem."
+  },
   "8c56c7bd-bd40-4f17-8605-30779f46fbe4": {
     "src": "69032c11a977",
     "pl": "Krótka włócznia"
@@ -6562,6 +7034,10 @@
   "8c6a98d4-529b-4d3b-8e65-463a8221ddfb": {
     "src": "e77e98e428d7",
     "pl": "czary 4. poziomu"
+  },
+  "8c7be090-a7a9-4765-b1b4-44bdb70b6832": {
+    "src": "9ff9bab1875d",
+    "pl": "Twoi sojusznicy nie muszą obawiać się twoich czarów.\nKorzyść: rzucając wybiórczy {g|Encyclopedia:Spell}czar{/g} obszarowy o natychmiastowym czasie trwania, możesz wybrać w jego obszarze tyle celów, ile wynosi modyfikator {g|Encyclopedia:Ability_Scores}atrybutu{/g} określającego dodatkowe czary tego samego rodzaju ({g|Encyclopedia:Charisma}Charyzma{/g} u bardów, wyroczni, paladynów, zaklinaczy i przywoływaczy; {g|Encyclopedia:Intelligence}Intelekt{/g} u wiedźm i czarodziejów; {g|Encyclopedia:Wisdom}Roztropność{/g} u kapłanów, druidów, inkwizytorów i łowców). Czar nie działa na te cele.\nWzrost poziomu: +1 (wybiórczy czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom).\nTen {g|Encyclopedia:Feat}atut{/g} nie działa na czary, które nie są obszarowe lub nie mają natychmiastowego czasu trwania."
   },
   "8c8a270e-fb03-49d9-ad4c-453b4b15d104": {
     "src": "69549c19791a",
@@ -6590,6 +7066,10 @@
   "8d0caf4d-237a-423b-adb6-547a22931deb": {
     "src": "b67c32596894",
     "pl": "<align=center>Kliknij, aby rozwinąć pasek przedmiotów użytkowych.</align>"
+  },
+  "8d4ae8a8-a892-4cf8-9b6d-e53f3cd45d41": {
+    "src": "bf8f1fba8ad0",
+    "pl": "Zdolność klasowa jest najbardziej przydatna postaciom odpowiednich klas. Wpływa na testy umiejętności i modyfikatory postaci. Jedna klasa może mieć kilka zdolności klasowych. Zaleca się rozwijać przede wszystkim właśnie je."
   },
   "8d654633-afdf-4066-8667-8e7543b51818": {
     "src": "31ff7d6aacc2",
@@ -6623,6 +7103,10 @@
     "src": "23b42545c875",
     "pl": "SI nie używa czarów o ograniczonej liczbie użyć"
   },
+  "8dfcdeac-9641-4e0c-b3da-738f2be26815": {
+    "src": "616aa72c834a",
+    "pl": "Wyspy w regionie różnią się zagrożeniem ze strony czyhających na lądzie potworów i pułapek. Na mapie pokazuje je liczba czaszek obok każdej wyspy: jedna to zwykła przygoda, dwie to poważne wyzwanie, a trzy to śmiertelne niebezpieczeństwo."
+  },
   "8e42c685-3cac-4541-9be7-8926b8013999": {
     "src": "ca7981b46ecf",
     "pl": "Wył."
@@ -6630,6 +7114,14 @@
   "8e511470-4e0e-43b0-a9ea-e20f79d989e8": {
     "src": "5b3d46017adb",
     "pl": "Polowanie zajmie od {0} do {1} godz. Otrzymasz racje: {2}."
+  },
+  "8e5c8d43-8df3-4942-96d2-bcc48bd5c01e": {
+    "src": "6f16d98abfe9",
+    "pl": "Wybierz przedmiot, którego wygląd chcesz zmienić, a potem przedmiot, z którego chcesz przenieść wygląd."
+  },
+  "8e70b889-f28b-418e-8c64-403ed1ed5a9d": {
+    "src": "a43e1c0f5f5d",
+    "pl": "Wymagane dane nie zostały jeszcze zainstalowane. Poczekaj na koniec instalacji lub wróć."
   },
   "8ea51d1b-e313-47a3-ab5e-81c44acf97f5": {
     "src": "b15caf751d67",
@@ -6719,6 +7211,10 @@
     "src": "5342e09f2729",
     "pl": "Włącz"
   },
+  "90d1f87d-a4e7-4f8f-9686-10a39cabe357": {
+    "src": "9ef73c63a19b",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} mogą trwać dwa razy dłużej.\nKorzyść: przedłużony czar trwa dwa razy dłużej niż zwykle. Ten {g|Encyclopedia:Feat}atut{/g} nie wpływa na czary o czasie trwania zależnym od {g|Encyclopedia:Concentration}koncentracji{/g}, natychmiastowe i stałe.\nWzrost poziomu: +1 (przedłużony czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom)."
+  },
   "90e31f10-d58c-4da3-9ddb-9a642ceb8179": {
     "src": "a8f0d6066bfc",
     "pl": "Usuwaj negatywne efekty podczas odpoczynku"
@@ -6754,6 +7250,10 @@
   "91b77e37-1244-43ce-a12a-c42960eee96c": {
     "src": "025cce900c4c",
     "pl": "Podczas pauzy"
+  },
+  "91ba32d8-e72e-470c-b3ff-7e5727c9e688": {
+    "src": "d4afd778e523",
+    "pl": "Zmiana tej wartości wyłączy automatyczne awansowanie tej postaci do końca gry. Czy na pewno chcesz kontynuować?"
   },
   "91c02ae9-cd4a-4194-9423-4ab8d2ca0f80": {
     "src": "19734a1b58ca",
@@ -6798,6 +7298,10 @@
   "92596372-5c48-48f9-b3bc-778b27f6e93b": {
     "src": "dc27573a4ccf",
     "pl": "Atrybuty"
+  },
+  "925e69fe-af84-4773-936d-56a41fcbe5a9": {
+    "src": "b1b8b081dc76",
+    "pl": "Względna skuteczność klasy w rzucaniu czarów ofensywnych przy użyciu gotowego schematu."
   },
   "9271a863-0068-4969-9b50-717b441c22cb": {
     "src": "6c63d742eb16",
@@ -6851,9 +7355,17 @@
     "src": "b0e7f98918f4",
     "pl": "<align=center>Naciśnij [{bind|SelectAllCharacters}], aby wybrać wszystkie postacie.</align>"
   },
+  "93a29b20-56aa-4a32-bbde-359eec927d90": {
+    "src": "57b289ecd172",
+    "pl": "Sukces! {name}, {mf|łowca|łowczyni} skarbów, zdobywa skarb Nocnych Wysp.\nCzy jednak ta historia może mieć inne zakończenie?"
+  },
   "93dd6c71-83dd-48fa-bb28-1e19ff41673b": {
     "src": "a541cb3ee6ae",
     "pl": "Aby korzystać z sieci portali Alushinyrry, potrzebujesz specjalnych monet-talizmanów."
+  },
+  "93f5cf7f-8f81-445b-842e-ae9857ff17d1": {
+    "src": "78cb3c4308db",
+    "pl": "Automatycznie kończy turę, gdy postać wykona akcję standardową i akcję ruchu."
   },
   "9406853d-299c-4d57-b91b-33786996322e": {
     "src": "aa5b20906ef5",
@@ -6907,6 +7419,10 @@
     "src": "6ef7c9b15ecd",
     "pl": "wysokie"
   },
+  "953a59c7-f2f4-4f8d-b6c5-3388bfdc7442": {
+    "src": "481a7ae91cc0",
+    "pl": "Włącza triplanarne mapowanie terenu, które poprawia szczegółowość tekstur na wzniesieniach."
+  },
   "9551548f-c16b-4071-b2b0-dc7997990bd6": {
     "src": "c7e773565a71",
     "pl": "Nie wybrano {g|Encyclopedia:Spell}czaru{/g} do zapisania w księdze czarów."
@@ -6946,6 +7462,10 @@
   "9654e963-68fa-4ddf-a6b3-beafa021ca1a": {
     "src": "14cce2dbdef5",
     "pl": "Otrzymane obrażenia"
+  },
+  "96b395a7-55f7-421d-b3d5-10edee6afcc6": {
+    "src": "91a7b0f45c7a",
+    "pl": "Fuzja magii pozwala tworzyć nowe czary z istniejących. Spośród czarów dostępnych postaci wybierz dwa, które chcesz połączyć w jeden. Następnie wybierz szkołę magii przyszłego czaru. Na koniec określ jego kształt i rodzaj rzutu obronnego."
   },
   "96b9b4dd-d230-4109-8284-0dbf7620ce25": {
     "src": "012f276c7000",
@@ -7267,6 +7787,10 @@
     "src": "bdc53e7b683f",
     "pl": "Jedna istota"
   },
+  "9c33194f-94c3-4886-9316-37722627ea2d": {
+    "src": "6ee3ece5e96a",
+    "pl": "Gdy ta opcja jest włączona, czary obszarowe są przyciągane do najbliższego celu. Aby celować ręcznie, przytrzymaj klawisz Ctrl."
+  },
   "9c34c598-0ec4-4b4e-9f24-e20aede76764": {
     "src": "de9f057a471c",
     "pl": "Zawsze"
@@ -7302,6 +7826,10 @@
   "9d149f1c-5f34-4b36-a11c-9884788d59cb": {
     "src": "83b12c2216ef",
     "pl": "Wyczyść"
+  },
+  "9d1b3d20-1fe2-4f62-9fee-7c62df762b6f": {
+    "src": "9b5d06e39a22",
+    "pl": "Zamknięcie interfejsu wyczyści wybory dokonane podczas tworzenia postaci. Zamknąć interfejs?"
   },
   "9d2eac81-c8fa-4c08-97b7-8289053dfb87": {
     "src": "dcd1d5223f73",
@@ -7395,6 +7923,10 @@
     "src": "43b7c75d56f0",
     "pl": "Dziennik"
   },
+  "9f11fa53-e229-4d1d-9c73-200ac9ada4a6": {
+    "src": "8b4081eee4c9",
+    "pl": "Udany test umiejętności zmniejsza ryzyko niespodziewanego ataku w nocy.\nNieudany test zwiększa to ryzyko."
+  },
   "9f3832fa-028f-4d55-aac9-368782481983": {
     "src": "5960a44a15a4",
     "pl": "Księga czarów"
@@ -7402,6 +7934,10 @@
   "9f38d220-c83d-4ffb-9ad6-7850cf8d31cc": {
     "src": "3ef2f9ae5ba9",
     "pl": "Akcja szybka"
+  },
+  "9f454d60-b705-49ff-aa42-7f0dfe089d12": {
+    "src": "aa27ba9cc6de",
+    "pl": "Ten poziom trudności nie jest zalecany graczom, którzy nie znają systemu Pathfinder ani jego realizacji w tej grze.\nCzy potwierdzasz wybór?"
   },
   "9f6cbff3-a528-49da-bd4b-40b408333574": {
     "src": "9165d096ad4c",
@@ -7414,6 +7950,10 @@
   "9fb77491-6b75-4762-ae5f-dfb384c694a0": {
     "src": "da61a51f770c",
     "pl": "Kara do szybkości"
+  },
+  "9fbadad8-ae70-4b4d-ae21-9d468f9fffdf": {
+    "src": "f099dae5c112",
+    "pl": "Możesz zwiększyć moc swoich {g|Encyclopedia:Spell}czarów{/g}, tak by zadawały więcej {g|Encyclopedia:Damage}obrażeń{/g}.\nKorzyść: wszystkie zmienne efekty liczbowe wzmocnionego czaru rosną o połowę, łącznie z {g|Encyclopedia:Bonus}premiami{/g} do {g|Encyclopedia:Dice}rzutów{/g}.\nNie dotyczy to {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, rzutów przeciwstawnych ani czarów bez zmiennych losowych.\nWzrost poziomu: +2 (wzmocniony czar zajmuje komórkę o dwa poziomy wyższą niż jego faktyczny poziom)."
   },
   "9fc8600c-1fbc-4281-b45b-f03077a65bfa": {
     "src": "6c000d44abbe",
@@ -7587,6 +8127,10 @@
     "src": "874a9f0e79a3",
     "pl": "Nowy odłamek"
   },
+  "a2b89976-c025-4795-9284-1fd0da2b3367": {
+    "src": "fb89e99c0e93",
+    "pl": "Ten czar pozostanie niedostępny, dopóki twój poziom rzucającego nie będzie dość wysoki."
+  },
   "a2df0266-4aa8-4121-a195-121b89548460": {
     "src": "0b4106dc0b83",
     "pl": "Użyj czarów i zdolności leczących przed odpoczynkiem"
@@ -7646,6 +8190,10 @@
   "a386186f-d088-449a-b839-69a13fd5ca51": {
     "src": "de4d50604f25",
     "pl": "Wybierz rasę"
+  },
+  "a39e0bc3-eebc-4293-8911-5c5c6c3ec529": {
+    "src": "736ae58589dd",
+    "pl": "W razie ataku na obóz wartownicy podniosą alarm."
   },
   "a3a90870-c80e-4b0e-842f-15a70493b202": {
     "src": "be44133ed57f",
@@ -7791,6 +8339,10 @@
     "src": "31fbef162594",
     "pl": "Kontynuuj"
   },
+  "a682204d-ad5e-4844-b4f3-92849eb8edff": {
+    "src": "341a86c2cdb2",
+    "pl": "Określa, po jakim czasie od podpowiedzi o przedmiocie pojawią się podpowiedzi o noszonym wyposażeniu."
+  },
   "a69ad72d-704a-4b04-933d-f87de3bcf265": {
     "src": "ff780e546ed3",
     "pl": "Wydarzenie można anulować w dniu jego rozpoczęcia."
@@ -7847,6 +8399,10 @@
     "src": "e3aa67307be2",
     "pl": "Tymczasowe PW"
   },
+  "a77a4ebf-ff3e-4757-aec7-97300b09ee9c": {
+    "src": "99a511912843",
+    "pl": "Obciążenie w osadach nie wpływa na ruch, ale przed opuszczeniem lokacji może być konieczne odłożenie lub sprzedanie części rzeczy."
+  },
   "a791fd42-b60c-4006-9296-d3bb26bab900": {
     "src": "765305c89b4c",
     "pl": "Biegłość w pancerzach (średnie)"
@@ -7875,6 +8431,10 @@
     "src": "daf064fe39bd",
     "pl": "Nieprzytomność"
   },
+  "a816c600-e82f-4b82-a30f-a4ec7a6e8124": {
+    "src": "2f548ca339d3",
+    "pl": "Czy na pewno chcesz odesłać tę armię do rezerwy na ponowne szkolenie?\nRezerwa zwiększy się o {0}."
+  },
   "a8173569-5ad7-4dbe-b0fc-3d2c7213b08a": {
     "src": "7d16eda386e1",
     "pl": "Mdłości"
@@ -7890,6 +8450,10 @@
   "a83ddb2c-8ebe-4cd3-a0aa-4f1b5103900b": {
     "src": "4c1bf00bac8b",
     "pl": "<b>{source}</b>: udany test <b>{text}</b>."
+  },
+  "a83f58b6-9650-4373-b8b8-0d585483b2ca": {
+    "src": "faed64a1ae58",
+    "pl": "Twoja postać otrzymuje <b>pełne obrażenia</b> od wrogów i pułapek. Wrogowie są <b>nieco słabsi</b> i zadają <b>zmniejszone obrażenia przy trafieniach krytycznych</b>.\nTwoja postać <b>nie zginie po pierwszej śmiertelnej ranie</b>. Zamiast tego otrzyma stan <b>U wrót śmierci</b>. Jeśli postać w tym stanie odniesie śmiertelną ranę, umrze. Odpoczynek w wygodnym i bezpiecznym miejscu usuwa stan U wrót śmierci. Postać nadal może zginąć od efektu natychmiastowej śmierci, wyssania energii, trucizny lub innego podobnego stanu.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód."
   },
   "a8719a5b-bd2c-4d90-a22a-d87742defddc": {
     "src": "ccbfbed2ced1",
@@ -7959,6 +8523,10 @@
     "src": "f8d8c6e491ec",
     "pl": "Kusza ręczna"
   },
+  "aa39dbed-19b8-4b0b-a327-0a78ece6eaca": {
+    "src": "2971c38107cd",
+    "pl": "Każdego dnia rzucający czary objawień może przygotować pewną liczbę modlitw, czyli czarów poziomu 0. Rzuca się je jak inne czary, ale nie zużywają się i można ich używać wielokrotnie."
+  },
   "aa44e44d-eee8-454f-a695-60b3898ad2a0": {
     "src": "ea125361b042",
     "pl": "Towarzysze"
@@ -8010,6 +8578,10 @@
   "ab6911c8-a01b-4f25-97eb-3a7a8852cfcc": {
     "src": "db9020ae53fd",
     "pl": "Mityczna Ścieżka Licza"
+  },
+  "ab71c9b4-e71c-4203-a05e-609fe0c2468c": {
+    "src": "2cdae6b900ba",
+    "pl": "Możesz uczynić swój {g|Encyclopedia:Spell}czar{/g} nieco mniej magicznym.\nSpadek poziomu: 1 (całkowicie normalny czar zajmuje komórkę o jeden poziom niższą niż jego faktyczny poziom)."
   },
   "ab72cd7a-085e-4542-a92a-b2988f9256ca": {
     "src": "087048c96afc",
@@ -8155,6 +8727,10 @@
     "src": "ae70c26f9da0",
     "pl": "Pokazuj tekst w walce przy trafieniach krytycznych"
   },
+  "add65235-c919-4a49-b5f9-eb28911881d1": {
+    "src": "ef93f65c022d",
+    "pl": "W to DLC można grać jako w osobną przygodę lub część głównej kampanii. Jeśli chcesz, by twój Dowódca zwiedził Nocne Wyspy, czekaj na zaproszenie od rozdziału 3."
+  },
   "add7e2ab-21ee-4bbf-ac23-df7d8fea9f24": {
     "src": "1405a63e8a78",
     "pl": "Postać"
@@ -8186,6 +8762,14 @@
   "ae8c4269-8a46-4769-9ec8-b62690f51e16": {
     "src": "1067607b4987",
     "pl": "Nie można zdjąć"
+  },
+  "ae9278f2-cfe2-4f99-8f66-5e2691c8cf70": {
+    "src": "20fefb5a5378",
+    "pl": "Rova"
+  },
+  "ae963388-3bf4-4b5e-a97f-6cd295530680": {
+    "src": "62972a8f164b",
+    "pl": "Możesz zmodyfikować {g|Encyclopedia:Spell}czar{/g} tak, by trudniej było oprzeć się jego działaniu.\nKorzyść: gdy istota będąca celem uporczywego czaru lub znajdująca się w jego obszarze zda {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, musi wykonać kolejny. Jeśli drugi rzut się nie powiedzie, czar działa na nią z pełną siłą, jakby nie zdała pierwszego.\nWzrost poziomu: +2 (uporczywy czar zajmuje komórkę o dwa poziomy wyższą niż jego faktyczny poziom).\nTen {g|Encyclopedia:Feat}atut{/g} nie działa na czary, których efektu nie można uniknąć ani osłabić rzutem obronnym."
   },
   "aea216de-7011-48b1-997a-5a7e35e0a37e": {
     "src": "638e249f4a15",
@@ -8298,6 +8882,10 @@
   "b07de28c-e0d6-407c-b5fa-899de14ac5ff": {
     "src": "fe25e4b04e08",
     "pl": "Elficki zakrzywiony miecz"
+  },
+  "b0857f01-ad69-4cc5-9df1-193c9ab0770e": {
+    "src": "f5f46d14f615",
+    "pl": "Nastąpi przekierowanie na stronę Unity, gdzie można zrezygnować ze zbierania danych i poprosić o wgląd w dane już zebrane. Aktywna blokada reklam lub wyskakujących okien może uniemożliwić otwarcie strony."
   },
   "b0a122d3-1bf7-47e5-b1c4-89878f86052b": {
     "src": "0a25a95dc475",
@@ -8447,6 +9035,10 @@
     "src": "90a784255364",
     "pl": "Skórowanie nie powiodło się"
   },
+  "b368aa79-9fff-4959-bfb8-4cbbc372b3c1": {
+    "src": "057d100036dc",
+    "pl": "Sarenith"
+  },
   "b37e330e-22ca-4112-8572-205eab080e8f": {
     "src": "d799b8736426",
     "pl": "Awans rangi mitycznej"
@@ -8511,6 +9103,10 @@
     "src": "5b7c71f53e98",
     "pl": "Lekka kusza powtarzalna"
   },
+  "b45a81a1-4df4-4376-81ba-c6a2da722eee": {
+    "src": "f87d07a72332",
+    "pl": "Aby zapisać czar w księdze czarów, musisz obniżyć jego efektywny poziom."
+  },
   "b45ce62c-23e7-401e-b139-d488914d9296": {
     "src": "5679daa7c55d",
     "pl": "Sztylet"
@@ -8550,6 +9146,10 @@
   "b4e07b72-db87-4a00-9449-cd5cde478a55": {
     "src": "6ad00febcf76",
     "pl": "Pokazuj ruchy wrogich armii"
+  },
+  "b4fa2706-8384-4eab-a897-c440f7611131": {
+    "src": "449b386c0c6e",
+    "pl": "Gdy ta opcja jest włączona, ani twoja postać, ani towarzysze nigdy nie zginą od obrażeń ani efektów. Stracą tylko przytomność i powstaną po zakończeniu walki."
   },
   "b50de6a1-7ef0-4bb1-bf7d-24949be7c0c9": {
     "src": "984b3fbcd9ed",
@@ -8622,6 +9222,10 @@
   "b6c75ea3-8e5a-4f7c-82d6-2b458d414949": {
     "src": "80d40c8d1f84",
     "pl": "Ciężka kusza"
+  },
+  "b6d09257-7a54-4f57-8551-48d69e264727": {
+    "src": "f6178ca0ba04",
+    "pl": "Zaznaczając to pole, zgadzasz się otrzymywać informacje o grze i inne wiadomości od <link=\"pp\">Owlcat Games</link>."
   },
   "b6d6dbb1-ba67-483d-9878-96dc34b2638e": {
     "src": "60511d9ca733",
@@ -8827,6 +9431,10 @@
     "src": "ed1a5a81b812",
     "pl": "Magia"
   },
+  "b9f40be0-6e9d-427a-bbcb-5d82be0f43ab": {
+    "src": "f3a09067768e",
+    "pl": "<b>+2 do jednego atrybutu</b>: podczas tworzenia postać otrzymuje premię +2 do wybranego atrybutu."
+  },
   "ba10b730-f409-4aeb-bfcf-791298c3fe76": {
     "src": "1bc7cca9ac5b",
     "pl": "Zmiana przedmiotu"
@@ -8846,6 +9454,10 @@
   "ba483d1a-1690-4a3a-9b86-77db0bd75837": {
     "src": "de9f057a471c",
     "pl": "Zawsze"
+  },
+  "ba4e2ff7-417f-443f-8daf-f937f5052d90": {
+    "src": "5a67e9fafab5",
+    "pl": "Za mało miejsca, by zapisać grę. Usuń część starszych zapisów."
   },
   "ba5a80a9-643f-4ed6-81ed-c360e5040691": {
     "src": "c3613b1704f5",
@@ -8887,6 +9499,10 @@
     "src": "cebc3a540b81",
     "pl": "<color={0}>Charakter twojego czynu: {1}</color>"
   },
+  "bba2e8fb-3b6e-4394-8f4d-f72804c283dc": {
+    "src": "32bcd48cccd3",
+    "pl": "Obrażenia, które twoja postać otrzymuje od wrogów i pułapek, są <b>zmniejszone o 20%</b>. Wrogowie są <b>słabi</b> i zadają <b>zmniejszone obrażenia przy trafieniach krytycznych</b>.\nTwoja postać <b>nie zginie po pierwszej śmiertelnej ranie</b>. Zamiast tego otrzyma stan <b>U wrót śmierci</b>. Jeśli postać w tym stanie odniesie śmiertelną ranę, umrze. Odpoczynek w wygodnym i bezpiecznym miejscu usuwa stan U wrót śmierci. Postać nadal może zginąć od efektu natychmiastowej śmierci, wyssania energii, trucizny lub innego podobnego stanu.\nŚmierć głównej postaci oznacza koniec gry. Martwego towarzysza można wskrzesić czarem Wskrzeszenie zmarłych lub podobnym — to niezwykle kosztowna usługa, niedostępna dla większości poszukiwaczy przygód."
+  },
   "bbb0accf-29ac-458f-98c4-f908304eea1f": {
     "src": "14e1a0b4f249",
     "pl": "Ofensywa"
@@ -8927,6 +9543,10 @@
     "src": "39eefd5e0ea5",
     "pl": "Tego miejsca nie można teraz odwiedzić."
   },
+  "bc919270-0afb-4b2f-aad0-89696f478ec4": {
+    "src": "d1539e57b2f9",
+    "pl": "Zdolność kłamania. Zależy od umiejętności Perswazja oraz specjalnych efektów i zdolności wpływających na Blef."
+  },
   "bca49083-61a5-4fa5-947b-0586aad2187f": {
     "src": "858e4ba7a29f",
     "pl": "Pauza"
@@ -8942,6 +9562,10 @@
   "bcdb72c6-ccdf-4677-881c-69d72d63cc40": {
     "src": "c001d6e9aa42",
     "pl": "Ma mniej niż {0} z następujących właściwości:"
+  },
+  "bcfbed53-b485-4fab-9608-05a17ac5cbc8": {
+    "src": "4e257b750584",
+    "pl": "Określa, kiedy widać cele i linie ataku wrogów:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po najechaniu myszą</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\nOpcje dotyczą tylko wrogów biorących udział w walce."
   },
   "bd069b63-27cf-478b-8316-9c309ef79e85": {
     "src": "20c80231d790",
@@ -9002,6 +9626,10 @@
   "be42cee2-629e-415a-8bec-c9d7538d789a": {
     "src": "9d6dbe4e6d41",
     "pl": "Założony pancerz"
+  },
+  "be56e0cb-fdd8-4673-8c68-7d2899f48731": {
+    "src": "30262dc781a9",
+    "pl": "Standardowa — prawy przycisk myszy działa tak samo jak lewy.\nWymuś ruch — prawy przycisk myszy wydaje polecenie ruchu.\nKursor w stylu RTS — prawy przycisk myszy działa jak w klasycznych strategiach czasu rzeczywistego: zależnie od wskazanego obiektu wydaje polecenie ruchu lub ataku."
   },
   "be5b6f55-8c2f-4c8e-9c89-ab9849a1949a": {
     "src": "35be5512639d",
@@ -9239,6 +9867,10 @@
     "src": "874a9f0e79a3",
     "pl": "Nowy odłamek"
   },
+  "c31cc588-2834-42f3-b83b-1142aa483e68": {
+    "src": "eaca32cb5bc5",
+    "pl": "Uwaga: tryb pełnego ekranu na wyłączność może być niestabilny, zwłaszcza na komputerach z dwoma monitorami"
+  },
   "c33228e5-e20a-4693-9d5f-849393a6c15d": {
     "src": "66d0f523a379",
     "pl": "Umiejętności"
@@ -9275,6 +9907,10 @@
     "src": "c08e8c2a2618",
     "pl": "Dostosowuje jasność do twojego ekranu."
   },
+  "c4223326-3ba8-418f-85fc-96269dd3c867": {
+    "src": "672fc43a7a68",
+    "pl": "Włącza dynamiczne cienie obiektów statycznych. Poprawia jakość obrazu, gdy postać stoi w cieniu takiego obiektu."
+  },
   "c434f632-e841-49e8-afca-9cffaed2a7e5": {
     "src": "2b35e800b391",
     "pl": "Nie można ukryć się w cieniu. Wrogowie są blisko."
@@ -9298,6 +9934,10 @@
   "c469d20c-520b-4491-b85c-28406a59c2f9": {
     "src": "9913bf87bbdb",
     "pl": "Wspólny schowek"
+  },
+  "c4753b04-e8ee-47d8-b265-f53938021fde": {
+    "src": "91bf4aa12d24",
+    "pl": "Określa, jak dotkliwe są kary i ile obrażeń otrzymują członkowie drużyny podczas burzy."
   },
   "c47c6d90-9304-41c4-83a5-b050e7a29c75": {
     "src": "89e67f5d9c55",
@@ -9383,6 +10023,10 @@
     "src": "41e4ae984c22",
     "pl": "Mikstura"
   },
+  "c5d008cc-aac2-40be-91d1-0eea3e4389af": {
+    "src": "ab611a089600",
+    "pl": "Ogólną postawę moralną i osobistą istoty określa jej charakter: praworządny dobry (PD), neutralny dobry (ND), chaotyczny dobry (CD), praworządny neutralny (PN), neutralny (N), chaotyczny neutralny (CN), praworządny zły (PZ), neutralny zły (NZ) lub chaotyczny zły (CZ). Dobre postacie chronią niewinne życie. Złe postacie poniżają je lub niszczą dla zabawy albo zysku. Praworządne postacie mówią prawdę, dotrzymują słowa, szanują władzę, czczą tradycję i osądzają tych, którzy zaniedbują obowiązki. Chaotyczne postacie kierują się sumieniem, nie lubią, gdy ktoś mówi im, co mają robić, wolą nowe idee od tradycji i dotrzymują obietnic tylko wtedy, gdy mają na to ochotę."
+  },
   "c5ec193c-1da5-44b2-bf1d-7ec5ed891e9e": {
     "src": "a718e3e9aefa",
     "pl": "przeciw"
@@ -9418,6 +10062,10 @@
   "c641ed0c-67f2-4837-8869-1362334ce67f": {
     "src": "71c095b134e2",
     "pl": "Trójząb"
+  },
+  "c652b2cd-9c62-41e9-9008-9fadf6b092ac": {
+    "src": "ceb6fcaa316c",
+    "pl": "Ta opcja pozwala przewijać kamerę, gdy kursor znajdzie się poza oknem gry."
   },
   "c660273d-5ce1-4bdf-a2d2-f43fd7e6b7dc": {
     "src": "88c7f2843239",
@@ -9475,9 +10123,17 @@
     "src": "1ff57a29d7c9",
     "pl": "Dalej"
   },
+  "c7c0a4c7-f889-41b5-8489-244b09685f97": {
+    "src": "5759f89b9655",
+    "pl": "Po opuszczeniu tego obszaru wszystkie pozostawione tu zwykłe trofea zostaną zniszczone."
+  },
   "c7c7b22e-fe76-4316-808c-83db227de0d4": {
     "src": "a52ace420f21",
     "pl": "Wszyscy"
+  },
+  "c7e05da0-f09a-45f2-9258-80713f2ba65e": {
+    "src": "a2d95668e10a",
+    "pl": "Każdego dnia rzucający czary wtajemniczeń może przygotować pewną liczbę sztuczek, czyli czarów poziomu 0. Rzuca się je jak inne czary, ale nie zużywają się i można ich używać wielokrotnie."
   },
   "c7e42597-2c70-44eb-90ef-bdaec8b5cb6b": {
     "src": "88fd22ac4e35",
@@ -9539,6 +10195,10 @@
     "src": "b96da71c6bdc",
     "pl": "Wojskowość"
   },
+  "c97314d5-0f3e-49c8-a501-d6c0d13b96ea": {
+    "src": "dea703f362da",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} stają się silniejsze i zadają dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} obszarowe.\nKorzyść: czar zadaje wszystkim celom o 2 punkty obrażeń więcej za każdą {g|Encyclopedia:Dice}rzuconą{/g} kość. Ponadto wszyscy wrogowie w promieniu 5 stóp od {g|Encyclopedia:Spell_Target}celów czaru{/g} otrzymują 2 punkty obrażeń za każdą kość rzuconą dla pierwotnego czaru. Czar nie może już zadawać obrażeń precyzyjnych.\nWzrost poziomu: +1 (umocniony czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom)."
+  },
   "c9869e4b-b668-4324-a0ba-0655d246958b": {
     "src": "9bb1e5b8033a",
     "pl": "Armia nie ma już punktów ruchu."
@@ -9598,6 +10258,10 @@
   "ca41197e-16eb-4719-a5da-b6205e230b71": {
     "src": "0aac4f3d8041",
     "pl": "Korbacz"
+  },
+  "ca4a3ead-5882-4356-9e7e-ec23fcc346d9": {
+    "src": "a7732c9162bd",
+    "pl": "Określa, kiedy widać imiona wrogów:\n<b>Nigdy</b> — nie pojawią się wcale.\n<b>Po najechaniu myszą</b> — pojawią się po najechaniu myszą lub gdy wybrany jest pojedynczy towarzysz.\n<b>Klawisz podświetlania</b> — pojawią się, gdy przytrzymasz klawisz podświetlania.\n<b>Podczas pauzy</b> — pojawią się, gdy włączysz pauzę.\n<b>Zawsze</b> — będą widoczne w walce.\nOpcje dotyczą tylko wrogów biorących udział w walce."
   },
   "ca542057-249a-456c-b86f-1e7b92e4b759": {
     "src": "0f552b090b75",
@@ -9703,6 +10367,10 @@
     "src": "404314b1f4bd",
     "pl": "godz."
   },
+  "cc340c4b-3c5b-4ab0-8d35-e3eb6cb67322": {
+    "src": "beea707e9ebd",
+    "pl": "Ustaw opóźnienie podwójnego kliknięcia, aby wygodniej wybierać przedmioty i czary."
+  },
   "cc3e51af-2c1b-4fb5-958f-7b9cbc4e9260": {
     "src": "92ffbb13e0ff",
     "pl": "Wielopróbkowanie 2x"
@@ -9747,6 +10415,10 @@
     "src": "b991604729c6",
     "pl": "Przeciążenie"
   },
+  "cd51b553-bcc3-4a7d-a1f3-874d2f09d04d": {
+    "src": "fbf4bb6e5a67",
+    "pl": "<b>Problem krytyczny</b>: uniemożliwia grę, na przykład awaria, uszkodzony zapis, zadanie niemożliwe do ukończenia, zablokowana drużyna lub zablokowany rozwój postaci.\n<b>Zwykły problem</b>: wszystkie pozostałe problemy.\n<b>Sugestia</b>: dowolne pomysły na ulepszenie gry."
+  },
   "cd54aed0-b285-4738-aee4-813d4c8dd050": {
     "src": "c250be5a65ce",
     "pl": "Pokaż płaszcz"
@@ -9783,6 +10455,10 @@
     "src": "c9b3c38247f7",
     "pl": "Razem"
   },
+  "cdc2e4b5-3580-4d74-964b-294e1a72b42d": {
+    "src": "e5562ef48f2f",
+    "pl": "Za mało miejsca na nowy zapis. Aby zapisać grę w nowym miejscu, usuń starszy zapis."
+  },
   "cdd66104-f6c7-4093-bdba-1ccf3dc88ab1": {
     "src": "2a8ab7828411",
     "pl": "Wymagany określony charakter."
@@ -9807,9 +10483,17 @@
     "src": "4f3a9bd00397",
     "pl": "Klasa"
   },
+  "ce6e6725-12da-4403-9058-2b73e271fe9f": {
+    "src": "8e935704e779",
+    "pl": "Kucharz beznadziejnie zepsuł danie: {recipe}. Zapach spalenizny może zdradzić położenie obozu."
+  },
   "ce797f7c-0d0b-4f88-aeaf-ec862a18582d": {
     "src": "a423f2290c9e",
     "pl": "<font=\"Saber_Dist32\"><size=140%><color=#983f1d>T</color></size></font>woja oferta"
+  },
+  "ce7bf408-2672-4c3f-9b70-d5a7ed48bfcc": {
+    "src": "52ff745c5c4c",
+    "pl": "Nie można zmienić języka podczas dialogów, ilustrowanych wydarzeń książkowych ani przerywników."
   },
   "ce9aebc4-7e2c-4d2a-8661-47693e7f6dc5": {
     "src": "115644df77e9",
@@ -9967,9 +10651,17 @@
     "src": "905e1cfc7f1d",
     "pl": "Nie wybrano imienia postaci."
   },
+  "d1a8538d-90b3-40d6-98df-e0cc01b15ee5": {
+    "src": "67f55d7c4f3e",
+    "pl": "Podziel się z nami swoją opinią: {0}\n... a my nadal będziemy czerpać inspirację z twoich komentarzy!"
+  },
   "d1aafe6e-4f13-4bae-a70d-4e090b166ea2": {
     "src": "47961232f823",
     "pl": "Racje: {0}"
+  },
+  "d1adbce9-a10a-4d1b-ba5c-b0c57d0f8a77": {
+    "src": "f5ee5dd3a246",
+    "pl": "Niezalecana właściwość ma niewielki wpływ na postać albo nie ma go wcale. Rozwijając postać, lepiej jej nie wybierać."
   },
   "d1e1f136-d5e2-4774-bbd2-191008f0aa85": {
     "src": "b69a5f69792b",
@@ -9978,6 +10670,10 @@
   "d1f0623d-1b36-42c9-b66f-ead44424d2b4": {
     "src": "1d7c655818cc",
     "pl": "Używa:"
+  },
+  "d20fdf68-61a0-48c1-889e-feef1a993b58": {
+    "src": "121dd68b2186",
+    "pl": "Obecne miejsce: {0}.\n<b>Obciążenie nie wpływa na {g|Encyclopedia:Speed}szybkość{/g} ruchu.</b>"
   },
   "d21138b1-125b-41ba-87ca-69399b3376f1": {
     "src": "19766ed6ccb2",
@@ -9999,6 +10695,10 @@
     "src": "5164b245126a",
     "pl": "Data urodzenia"
   },
+  "d27f5bfa-a88c-40fe-9f9f-e807e2431613": {
+    "src": "a2e26909e176",
+    "pl": "Zmienia stopień trudności wszystkich rzutów w grze oraz zdolności wrogów."
+  },
   "d2d10cfd-d72f-41a0-848f-052b7e633864": {
     "src": "7d935f258918",
     "pl": "Chwyć"
@@ -10014,6 +10714,10 @@
   "d30c61db-d2b1-4bd3-bdab-b1658dc78365": {
     "src": "5ad26002ad2a",
     "pl": "Wrogowie"
+  },
+  "d310159f-4655-4df6-9190-f99d48b50058": {
+    "src": "a18d572f40f5",
+    "pl": "Gdy ta opcja jest włączona, możesz przeszukiwać i ograbiać poległych wrogów w samym środku bitwy."
   },
   "d3212994-f185-453b-97d8-79d19ec5dd0a": {
     "src": "9bfcfd34ef2c",
@@ -10058,6 +10762,10 @@
   "d3ecf6e8-a4df-4f6c-9f66-a27b1ecc479d": {
     "src": "d93d1febdf96",
     "pl": "Wszyscy wrogowie"
+  },
+  "d3eefcd9-d248-44be-80e3-b40709bab229": {
+    "src": "be59147ea461",
+    "pl": "Możesz rzucać {g|Encyclopedia:Spell}czary{/g} tak, jakby miały wyższy poziom.\nKorzyść: podwyższony czar ma wyższy poziom niż zwykle (najwyżej 9.). W odróżnieniu od innych {g|Encyclopedia:Feat}atutów{/g} metamagii Podwyższenie czaru rzeczywiście zwiększa efektywny poziom czaru. Wszystkie efekty zależne od poziomu czaru (takie jak {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i zdolność przebicia pomniejszej kuli niewrażliwości) oblicza się według podwyższonego poziomu.\nWzrost poziomu: podwyższony czar przygotowuje się i rzuca tak samo trudno jak czar o jego efektywnym poziomie."
   },
   "d3fa6272-a6a7-4712-86a2-b79e7eed1095": {
     "src": "2c0f73bb250d",
@@ -10106,6 +10814,10 @@
   "d4e9424e-533b-4cb8-8700-d133e401baff": {
     "src": "efd988ccc9bc",
     "pl": "Wybierz rodowód"
+  },
+  "d52d2957-5121-475a-8483-32073d53afa9": {
+    "src": "5bcd3ae26ec1",
+    "pl": "Włącz tę opcję, aby drużyna szła dalej do wskazanego miejsca, nawet gdy rozpocznie się walka."
   },
   "d554a88d-b191-4b3f-93a5-088b9e47ef31": {
     "src": "32afaa784333",
@@ -10250,6 +10962,10 @@
   "d71d4fda-d6bc-4683-ad0a-d16bc3735860": {
     "src": "76900f1bfd16",
     "pl": "Wstecz"
+  },
+  "d7539815-983d-462e-9246-1d6806828f02": {
+    "src": "21bf6ed3d9f3",
+    "pl": "Wysyłając to zgłoszenie, zgadzasz się na przetwarzanie zawartych w nim danych zgodnie z <link=\"pp\">Polityką prywatności.</link>"
   },
   "d777eb0f-e3b7-4ccd-b02b-dff692a8fb1f": {
     "src": "d952e4e886cd",
@@ -10587,6 +11303,14 @@
     "src": "8e2d5c822dac",
     "pl": "Zestaw alchemika"
   },
+  "df6d370f-925f-4c70-88f0-2b0a1871563f": {
+    "src": "56e1210b5cf8",
+    "pl": "Osoba na warcie podniesie alarm w razie ataku."
+  },
+  "df886073-ad8e-49b3-8f97-71f5fd8a194c": {
+    "src": "79210b99e38d",
+    "pl": "Przyspiesza animacje wrogów podczas ich tury w trybie turowym."
+  },
   "df961c33-d47a-4c2d-b399-b4716e80150d": {
     "src": "474b9e26ecc7",
     "pl": "Pokonani wrogowie"
@@ -10618,6 +11342,10 @@
   "e02135fd-61d6-4f9e-93b2-79347d8cbfee": {
     "src": "442d68709d11",
     "pl": "Odzyskano: <color={0}>czary</color>."
+  },
+  "e06d8e73-f526-4b87-b9cd-870a232cc761": {
+    "src": "be59147ea461",
+    "pl": "Możesz rzucać {g|Encyclopedia:Spell}czary{/g} tak, jakby miały wyższy poziom.\nKorzyść: podwyższony czar ma wyższy poziom niż zwykle (najwyżej 9.). W odróżnieniu od innych {g|Encyclopedia:Feat}atutów{/g} metamagii Podwyższenie czaru rzeczywiście zwiększa efektywny poziom czaru. Wszystkie efekty zależne od poziomu czaru (takie jak {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i zdolność przebicia pomniejszej kuli niewrażliwości) oblicza się według podwyższonego poziomu.\nWzrost poziomu: podwyższony czar przygotowuje się i rzuca tak samo trudno jak czar o jego efektywnym poziomie."
   },
   "e07eccfa-24ac-48c4-81ea-fef165c90540": {
     "src": "5960a44a15a4",
@@ -10694,6 +11422,10 @@
   "e224c76b-8aec-4c6b-9065-6d130b5fb839": {
     "src": "22634bfac861",
     "pl": "{source} tymczasowo wysysa {count_form|poziomy|poziomy}: {count}. Cel: {target}."
+  },
+  "e22ab319-c166-46c6-8907-c4903be8de67": {
+    "src": "13268b2e8be6",
+    "pl": "Pozwala dostosować trudność zarządzania krucjatą. Wpływa na ilość zdobywanych zasobów i liczbę dostępnych rekrutów. Zapewnia też dodatkowe darmowe poszukiwania najemników.\nPoziom „Fabularny” potraja ilość zdobywanych zasobów i liczbę dostępnych rekrutów oraz daje 3 dodatkowe darmowe poszukiwania najemników tygodniowo. Morale krucjaty nie może spaść poniżej –50.\nPoziom „Swobodny” podwaja ilość zdobywanych zasobów i liczbę dostępnych rekrutów oraz daje 1 dodatkowe darmowe poszukiwanie najemników tygodniowo.\nTrudność zarządzania krucjatą nie wpływa na ogólny poziom trudności gry. Na poziomie „Fabularny” ani „Swobodny” nie można zdobyć osiągnięcia „Sadistic Game Design”."
   },
   "e242240f-87cf-4817-aabe-cc43d7571608": {
     "src": "f97e9da0e3b8",
@@ -10775,6 +11507,10 @@
     "src": "de9f057a471c",
     "pl": "Zawsze"
   },
+  "e42b2d4f-3a36-4f93-bb7d-e32de7ab6b55": {
+    "src": "cf169a34b510",
+    "pl": "Wyznacz kogoś na wartę. Podniesie alarm, jeśli obóz zostanie zaatakowany."
+  },
   "e44189d2-cf88-4d79-bf3c-49c4ba13e0d2": {
     "src": "b4c274c98ec6",
     "pl": "Numer próby"
@@ -10807,6 +11543,10 @@
     "src": "4d99dff1fb96",
     "pl": "Powalenie"
   },
+  "e538d82a-634e-41ff-9ad1-866e8980b139": {
+    "src": "47cdcbc207cc",
+    "pl": "Wyznaczona postać przygotuje obóz tak, by ukryć go przed wrogami i zmniejszyć ryzyko niespodziewanego ataku. Musi zdać test umiejętności Skradanie się przeciw ST obszaru, w którym odpoczywacie. Druga wyznaczona postać pomoże zdać ten test.\n{br}Na mapie globalnej wyznaczona postać spróbuje dać drużynie możliwość uniknięcia starć. W tym celu musi zdać test umiejętności Skradanie się przeciw ST starcia."
+  },
   "e56493b8-b360-4063-a402-3d072cfffa91": {
     "src": "caaad60be1eb",
     "pl": "Suma premii (nocna warta)"
@@ -10830,6 +11570,10 @@
   "e5d6c517-ba0c-4285-b2ac-c5d64371ebc5": {
     "src": "41d4a29f16bf",
     "pl": "Ruszaj w pościg"
+  },
+  "e5f8decf-9a93-49aa-a26d-773bc7a92803": {
+    "src": "f0d448c58568",
+    "pl": "Określa siłę wszystkich trafień krytycznych zadawanych członkom twojej drużyny.\n<b>Wył.</b> — członkowie drużyny nie otrzymują trafień krytycznych.\n<b>Słabe</b> — premie do obrażeń nie są mnożone przy trafieniach krytycznych zadanych drużynie, przez co są one znacznie mniej zabójcze.\n<b>Normalne</b> — członkowie drużyny otrzymują pełne obrażenia od trafień krytycznych."
   },
   "e6185756-c6ed-4169-9396-016bff5eb904": {
     "src": "74a883a037bc",
@@ -10867,6 +11611,18 @@
     "src": "a409ec23c1f6",
     "pl": "Finezyjna"
   },
+  "e6bd12d5-6573-44f6-bad7-20c1db31618e": {
+    "src": "5b5a5f3363a1",
+    "pl": "Obrażenia, które twoja postać otrzymuje od wrogów i pułapek, są <b>zmniejszone o 80%</b>. Wrogowie są <b>skrajnie słabi</b> i <b>nie mogą trafić krytycznie</b>.\nTwoja postać <b>nie zginie po odniesieniu śmiertelnej rany</b>. Zamiast tego <b>straci przytomność</b> do końca bitwy.\nJeśli wszystkie twoje postacie stracą przytomność, gra się kończy."
+  },
+  "e6c37e4c-54e3-4572-8b09-3a9e78b1762f": {
+    "src": "60bd741c2e59",
+    "pl": "Opóźnienie tury zmieni kolejność tur do końca walki. Kontynuować?"
+  },
+  "e6d51e69-b15e-4f95-bdaa-0047eecb7764": {
+    "src": "012bb89bdb1f",
+    "pl": "Określa, ile obrażeń ze wszystkich źródeł otrzymują członkowie twojej drużyny."
+  },
   "e6d7cc35-aa74-401a-830c-82eaa094a68f": {
     "src": "5b180dc7cc32",
     "pl": "Grzmotnięcie"
@@ -10898,6 +11654,14 @@
   "e7859fdc-054c-4f61-afc6-3a3dab5186d3": {
     "src": "39921a740bf2",
     "pl": "Przełącz"
+  },
+  "e788aeb4-1a22-4a4c-a70d-6b5b862bf4e5": {
+    "src": "79482c1ebeb1",
+    "pl": "Erastus"
+  },
+  "e790f298-aa04-4ca0-b1ea-5de024983040": {
+    "src": "ac339ac33f1e",
+    "pl": "W trybie „Wóz albo przewóz” masz tylko jeden zapis gry. Zdecyduj teraz, czy chcesz go włączyć: po rozpoczęciu gry nie da się tego zmienić!"
   },
   "e79960aa-afa0-43e8-95ce-7d6f5e58a638": {
     "src": "1ff6927a1e20",
@@ -11103,9 +11867,17 @@
     "src": "e2806703b76d",
     "pl": "Postać nie może użyć tego czaru do wytwarzania. Wybierz inną postać lub zmień czar."
   },
+  "eb5ea8e7-8f5c-4d1c-b291-5d8f7fe3a413": {
+    "src": "46342b4f94e8",
+    "pl": "Historia postaci {0} być może dobiegła końca, ale walka ze złem musi trwać!"
+  },
   "eb6c03cd-fd2a-456f-8c3a-5ddbcf921aab": {
     "src": "a52ace420f21",
     "pl": "Wszyscy"
+  },
+  "eb9fe1c4-0134-45e5-a3d0-8c80756d55a8": {
+    "src": "fcaea2cbd40b",
+    "pl": "Pierwsza liczba to obecny poziom wypalenia, a druga to jego maksimum."
   },
   "eba7d8ce-c583-45a9-8d78-a84055fecda5": {
     "src": "89d199590eb9",
@@ -11163,6 +11935,14 @@
     "src": "da4351141404",
     "pl": "<i>(Kliknij, aby edytować)</i>"
   },
+  "ecb990e7-a007-4faf-b264-384513db6ca9": {
+    "src": "96f4d78ceabe",
+    "pl": "Pożerając ofiary, Rój zwiększa moc wszystkich swoich zdolności zależnie od SW pożartych istot.\nPierwsza liczba to suma SW wszystkich pożartych istot, a druga to obecny rozmiar Roju."
+  },
+  "ece6a936-37db-4eab-878d-42f6f178f06b": {
+    "src": "42b1cd495710",
+    "pl": "Wyznaczone postacie poświęcą wolny czas na sortowanie składników, gotowanie wody, warzenie mikstury i przyrządzanie jedzenia. W tych przeklętych stronach tylko sprawdzone składniki i przepisy zwiększają szanse na przetrwanie tam, gdzie nie może istnieć nic żywego. Postacie muszą zdać test umiejętności Wiedza (o świecie) przeciw ST czaru lub przepisu. Aby przygotować miksturę, wyznaczona postać musi znać dany czar. Druga wyznaczona postać pomoże zdać ten test.\n{br}Na mapie globalnej wyznaczona postać zwiększa liczbę składników zebranych w znalezionych przez drużynę składach zasobów. W tym celu musi zdać test Wiedzy (o świecie) przeciw ST składu."
+  },
   "ecf2ad69-a7a0-4854-bedd-1af6bc6a31bf": {
     "src": "0317c92ad78c",
     "pl": "Pudło"
@@ -11178,6 +11958,14 @@
   "ed0f18f3-773e-449e-859e-26a8813065e7": {
     "src": "b265887cfe75",
     "pl": "Bazowa premia do ataku"
+  },
+  "ed21b651-4a48-459b-956e-8866ac2d23d2": {
+    "src": "ddb87dc21c5e",
+    "pl": "Jeśli chcesz pominąć złożone tworzenie postaci, możesz wybrać gotowy schemat dla ulubionej klasy. Ma on już rozdzielone {g|Encyclopedia:Ability_Scores}atrybuty{/g} i {g|Encyclopedia:Skills}umiejętności{/g} oraz wybrane właściwości, {g|Encyclopedia:Feat}atuty{/g} i {g|Encyclopedia:Spell}czary{/g}. Gotowy schemat pozwala też automatycznie rozwijać postać przez całą grę, jeśli opcja automatycznego awansu w ustawieniach poziomu trudności ma wartość „Wszystkie możliwe”."
+  },
+  "ed225b87-d2a7-49e0-9707-55e4c742f27f": {
+    "src": "d5dba6d6e28a",
+    "pl": "Gra na poziomie Trudnym lub Nieuczciwym wymaga dużej wprawy w komputerowych grach fabularnych, rozległej znajomości systemu Pathfinder, a czasem po prostu wielkiego szczęścia w rzutach.\nWybierasz je na własne ryzyko!"
   },
   "ed41aa12-fa8e-41bb-977b-ee04b1d9d3f3": {
     "src": "caeb304a8791",
@@ -11463,9 +12251,17 @@
     "src": "15595c4cee6f",
     "pl": "Zakończ turę / przyspiesz animację"
   },
+  "f2ffb92e-6153-492f-949c-7d0f3f9d16b1": {
+    "src": "e76b45237843",
+    "pl": "Gdy ta opcja jest włączona, dwukrotne kliknięcie portretu postaci lub naciśnięcie odpowiedniego klawisza przypina kamerę do postaci, dopóki nie przesuniesz kamery ręcznie lub nie zacznie się walka."
+  },
   "f3299b0b-4c19-4219-a3c3-fbb2f5c32951": {
     "src": "ee0fda250862",
     "pl": "Tongi"
+  },
+  "f332990b-ec44-41e9-9f3f-c3312a68845b": {
+    "src": "f58612fa3a72",
+    "pl": "W trybie turowym ten przycisk przełącza akcje dostępne wobec wybranego celu, na przykład między akcją pełnego ataku a pojedynczym atakiem i akcją ruchu."
   },
   "f343b81c-42ba-475c-bf02-4a50107f7158": {
     "src": "1509f561f241",
@@ -11510,6 +12306,10 @@
   "f45956f8-d8b6-4488-879a-6a1363cf17a3": {
     "src": "1ea442a134b2",
     "pl": "Nie"
+  },
+  "f482ae8b-74bc-457f-9ef9-33da2dc152ec": {
+    "src": "9ff9bab1875d",
+    "pl": "Twoi sojusznicy nie muszą obawiać się twoich czarów.\nKorzyść: rzucając wybiórczy {g|Encyclopedia:Spell}czar{/g} obszarowy o natychmiastowym czasie trwania, możesz wybrać w jego obszarze tyle celów, ile wynosi modyfikator {g|Encyclopedia:Ability_Scores}atrybutu{/g} określającego dodatkowe czary tego samego rodzaju ({g|Encyclopedia:Charisma}Charyzma{/g} u bardów, wyroczni, paladynów, zaklinaczy i przywoływaczy; {g|Encyclopedia:Intelligence}Intelekt{/g} u wiedźm i czarodziejów; {g|Encyclopedia:Wisdom}Roztropność{/g} u kapłanów, druidów, inkwizytorów i łowców). Czar nie działa na te cele.\nWzrost poziomu: +1 (wybiórczy czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom).\nTen {g|Encyclopedia:Feat}atut{/g} nie działa na czary, które nie są obszarowe lub nie mają natychmiastowego czasu trwania."
   },
   "f4b97731-8070-4791-8c11-a8a7a3119d8e": {
     "src": "dc937b598926",
@@ -11574,6 +12374,10 @@
   "f6420599-baa4-4038-9f48-01e81ec1eefc": {
     "src": "6f53448f016e",
     "pl": "Fuzja magii"
+  },
+  "f682540c-c27b-44f8-85be-04aa855d28ee": {
+    "src": "f099dae5c112",
+    "pl": "Możesz zwiększyć moc swoich {g|Encyclopedia:Spell}czarów{/g}, tak by zadawały więcej {g|Encyclopedia:Damage}obrażeń{/g}.\nKorzyść: wszystkie zmienne efekty liczbowe wzmocnionego czaru rosną o połowę, łącznie z {g|Encyclopedia:Bonus}premiami{/g} do {g|Encyclopedia:Dice}rzutów{/g}.\nNie dotyczy to {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, rzutów przeciwstawnych ani czarów bez zmiennych losowych.\nWzrost poziomu: +2 (wzmocniony czar zajmuje komórkę o dwa poziomy wyższą niż jego faktyczny poziom)."
   },
   "f68df664-ead1-49e1-8fd6-4395a1bd5ab6": {
     "src": "5e16fa6f1070",
@@ -11654,6 +12458,10 @@
   "f80cf018-0a0a-487c-b790-ccb42190e2c2": {
     "src": "2e24eb8ac337",
     "pl": "Wręcz"
+  },
+  "f81b9bff-e7ab-4fc1-b654-a396765aa947": {
+    "src": "fb10be60d910",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} sięgają dalej niż zwykle.\nKorzyść: możesz zwiększyć zasięg czaru dotykowego, bliskiego lub średniego o jedną kategorię w kolejności: dotyk, bliski, średni, daleki.\nWzrost poziomu: +1 (czar o zwiększonym zasięgu zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom).\nCzary zmodyfikowane tym {g|Encyclopedia:Feat}atutem{/g}, które wymagają {g|Encyclopedia:TouchAttack}ataków dotykowych{/g} wręcz, wymagają zamiast nich dystansowych ataków dotykowych.\nAtut nie działa na czary o innym zasięgu niż dotyk, bliski lub średni."
   },
   "f8344ee6-9528-4107-84c2-f95fcd37d870": {
     "src": "3dfb067bf238",
@@ -11739,6 +12547,10 @@
     "src": "4d99dff1fb96",
     "pl": "Powalenie"
   },
+  "f998d67a-5f52-4351-ac09-4c9c4948816e": {
+    "src": "cdc0dbb74f5e",
+    "pl": "Proponuje import postaci i decyzji z ukończonych kampanii DLC, gdy tylko pojawi się taka możliwość."
+  },
   "f99a0c18-a8c5-40af-ada9-0830588d037a": {
     "src": "6c214f9d6dd8",
     "pl": "<font=\"Saber_Dist32\"><size=140%><color=#983f1d>O</color></size></font>ferta handlarza"
@@ -11771,9 +12583,17 @@
     "src": "74a883a037bc",
     "pl": "Ustawienia"
   },
+  "fa7794d6-b054-4d3b-9a62-a758f78aa37a": {
+    "src": "49073430a31e",
+    "pl": "Gozran"
+  },
   "fa88e31b-b71c-4f1e-873e-82c699048668": {
     "src": "126ea478691e",
     "pl": "Shift+<size=150%><sprite name=RightMouseBTN></size> rozwiń"
+  },
+  "fa8e9e4c-4916-4b73-9b56-6eed12580572": {
+    "src": "b9d829ef1717",
+    "pl": "Grasz z włączoną opcją automatycznego końca tury. Gra sama kończy turę, gdy postać wykona akcję standardową i akcję ruchu. Czy chcesz pozostawić tę opcję włączoną?"
   },
   "faae7513-c7e2-4763-b6b4-4476ccd3abe4": {
     "src": "79fa33618d8e",
@@ -11798,6 +12618,10 @@
   "fb9c594f-caff-4659-8b0e-1e5a07eddae3": {
     "src": "70ea1983c983",
     "pl": "Podstawowe zasady"
+  },
+  "fbcf4253-dca2-43a9-93e9-4fbe6bf57cd5": {
+    "src": "d7495b431f77",
+    "pl": "<align=center>Naciśnij [{bind|CameraRotateLeft}] i [{bind|CameraRotateRight}], aby obrócić kamerę. Kliknij kompas, aby skierować ją na północ.</align>"
   },
   "fbe318d3-3416-480f-93bd-1fa194484a88": {
     "src": "49ba63e89af6",
@@ -11867,6 +12691,10 @@
     "src": "060cac13993a",
     "pl": "Dodatkowy pasek akcji 7"
   },
+  "fd45f4bc-c5a8-4319-845a-85472c492082": {
+    "src": "dd9768e9aa7e",
+    "pl": "W tym trybie dostępny jest tylko jeden zapis gry. Gra zapisuje się automatycznie w kluczowych momentach i przy wyjściu."
+  },
   "fd4ebecb-899e-456f-8670-e27513879e69": {
     "src": "9760e90581ce",
     "pl": "Miecz półtoraręczny"
@@ -11875,6 +12703,10 @@
     "src": "0d51e422bbe2",
     "pl": "Brak wymaganego atutu"
   },
+  "fd58ab76-7f76-45cb-b0b8-4cb2dc5ff6c7": {
+    "src": "dea703f362da",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} stają się silniejsze i zadają dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} obszarowe.\nKorzyść: czar zadaje wszystkim celom o 2 punkty obrażeń więcej za każdą {g|Encyclopedia:Dice}rzuconą{/g} kość. Ponadto wszyscy wrogowie w promieniu 5 stóp od {g|Encyclopedia:Spell_Target}celów czaru{/g} otrzymują 2 punkty obrażeń za każdą kość rzuconą dla pierwotnego czaru. Czar nie może już zadawać obrażeń precyzyjnych.\nWzrost poziomu: +1 (umocniony czar zajmuje komórkę o jeden poziom wyższą niż jego faktyczny poziom)."
+  },
   "fd5ad948-f689-4405-87f2-fe4694f4132a": {
     "src": "f7a6883cd06b",
     "pl": "Główny strażnik"
@@ -11882,6 +12714,10 @@
   "fd6c42b0-10c4-4e71-91c1-ee524b413a41": {
     "src": "5de74a81b192",
     "pl": "Zasięg"
+  },
+  "fd7253f2-3e9c-45d5-8f2c-dac323977d4e": {
+    "src": "8591ea1e69c2",
+    "pl": "Względna skuteczność klasy we wspieraniu i wzmacnianiu drużyny w walce przy użyciu gotowego schematu."
   },
   "fd735ca6-67fa-4e03-af94-b060d435a234": {
     "src": "627a9ad4228f",
@@ -11911,6 +12747,10 @@
     "src": "205c9cf60516",
     "pl": "Praworządny dobry"
   },
+  "fe635764-ae83-493e-bb25-55a685b1e475": {
+    "src": "fa3ee1e102c2",
+    "pl": "Ten tryb wyłącza niemal wszystkie podpowiedzi interfejsu w walce: linie ataku, bieżące akcje wrogów i czas odnowienia. Pokazuje akcje twoich postaci i paski zdrowia wrogów.\nDodatkowe opcje są dostępne w grze."
+  },
   "fe85af60-34a9-4e8f-ada9-b3ba7095dd68": {
     "src": "bc1b88907d3b",
     "pl": "Dźwięk"
@@ -11939,6 +12779,10 @@
     "src": "135435a183a4",
     "pl": "Przysłona"
   },
+  "ff180c58-f643-4c9e-a3dd-1d3e36ce7322": {
+    "src": "6801f785c36b",
+    "pl": "Nie masz racji. Czy chcesz opuścić bezpieczne miejsce?"
+  },
   "ff295e0c-da35-4158-a341-6be46b06424f": {
     "src": "c0bf75bd78bf",
     "pl": "Zmień"
@@ -11958,6 +12802,10 @@
   "ff4aa264-9220-44b7-b71f-7515a5e2c712": {
     "src": "a24f89fb7eb3",
     "pl": "Klasa pancerza"
+  },
+  "ff4ade40-b543-42d9-849f-c4d279af2987": {
+    "src": "62972a8f164b",
+    "pl": "Możesz zmodyfikować {g|Encyclopedia:Spell}czar{/g} tak, by trudniej było oprzeć się jego działaniu.\nKorzyść: gdy istota będąca celem uporczywego czaru lub znajdująca się w jego obszarze zda {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, musi wykonać kolejny. Jeśli drugi rzut się nie powiedzie, czar działa na nią z pełną siłą, jakby nie zdała pierwszego.\nWzrost poziomu: +2 (uporczywy czar zajmuje komórkę o dwa poziomy wyższą niż jego faktyczny poziom).\nTen {g|Encyclopedia:Feat}atut{/g} nie działa na czary, których efektu nie można uniknąć ani osłabić rzutem obronnym."
   },
   "ff621b81-3a51-4c20-812d-4d1688a63e6f": {
     "src": "be44133ed57f",
@@ -11994,6 +12842,10 @@
   "ffeed194-afa8-4371-934e-2fd54a5481ef": {
     "src": "1620c4cb6069",
     "pl": "Ogniskowa"
+  },
+  "fff16fd8-58b0-4092-9e69-c006db78d84e": {
+    "src": "794e8b86ddbc",
+    "pl": "Wpływa na liczebność wrogów w starciach, a czasem także na ich siłę. W trybie „Zwiększona” w wielu trudnych starciach pojawi się jeszcze więcej wrogów, a niektórych zastąpią silniejsi."
   },
   "fffea153-5197-42a4-a097-e03bc88f2a24": {
     "src": "1bcddf872815",
