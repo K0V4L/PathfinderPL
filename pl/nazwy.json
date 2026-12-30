@@ -19,6 +19,10 @@
     "src": "9cb14aad3a00",
     "pl": "Skupienie na żywiole"
   },
+  "00b23e04-0c37-435c-b3fd-8aea38c17818": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
   "00b2e4c2-aafe-487b-b890-d57473373da7": {
     "src": "a82d4c064576",
     "pl": "1 minuta/poziom"
@@ -39,6 +43,10 @@
     "src": "28e5c72088e1",
     "pl": "Wzmocnione przywoływanie"
   },
+  "00f949f1-9ac4-4af5-81a2-8e78fb507324": {
+    "src": "90cd963818b4",
+    "pl": "Lamashan"
+  },
   "011b09b7-3b9e-4b01-ab0c-058a03822035": {
     "src": "e7ee6f7a78aa",
     "pl": "Wstrząs kości"
@@ -46,6 +54,10 @@
   "011fe8f4-3c77-4cc1-8628-5df8a36da4da": {
     "src": "581fa624e736",
     "pl": "Wyczerpujący krytyk"
+  },
+  "0122ac7f-4fa8-44b1-b489-5d28a921b61c": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
   },
   "012fc518-2ada-443b-b69b-bb9902ed41ce": {
     "src": "50a0db7a406c",
@@ -63,6 +75,14 @@
     "src": "bbe963c645f0",
     "pl": "Smok"
   },
+  "01a2f2f7-32ec-4104-bb40-d54a39807ace": {
+    "src": "f81219cabecc",
+    "pl": "Bóstwo"
+  },
+  "01def3cd-f4eb-4d1d-bbf6-b599b06907bf": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "01e108c8-498a-4c6f-a7a9-4806674f2998": {
     "src": "78187681a3df",
     "pl": "Obdarzenie łaską czempiona"
@@ -70,6 +90,10 @@
   "0215fef9-0023-466f-8056-689c68a5b633": {
     "src": "1abda5e1b765",
     "pl": "Biegłość w broni (długi miecz)"
+  },
+  "021a0947-7ca7-4773-b79b-ca309f10f8c2": {
+    "src": "7088a9561b9e",
+    "pl": "Kij"
   },
   "021ef97d-df8d-4fd3-bfe1-dbe9549a0795": {
     "src": "b015b9046a16",
@@ -82,6 +106,10 @@
   "023e329b-6699-4077-8fcd-fad250c1f8a9": {
     "src": "7464dcbe8125",
     "pl": "Bliski strzał"
+  },
+  "02499897-fa60-4a81-b6ca-ed43d60cdb8f": {
+    "src": "b6c7e88b41b7",
+    "pl": "Sai"
   },
   "0263659a-305b-42d6-af17-080ad0b2e47e": {
     "src": "a824f34f6cbe",
@@ -111,6 +139,10 @@
     "src": "550ccd06959f",
     "pl": "Smocza postać I (czarny)"
   },
+  "02dc5147-510c-45dc-8911-847dd4f9009b": {
+    "src": "6d3b491cc4b3",
+    "pl": "Obrona"
+  },
   "02f47f59-83c5-43f6-8284-33b89a0258c9": {
     "src": "73ae2b891df1",
     "pl": "Ulepszone trafienie krytyczne (kukri)"
@@ -139,6 +171,10 @@
     "src": "96f646329c41",
     "pl": "Większa specjalizacja w broni (grzmotnięcie)"
   },
+  "0390dbeb-182f-4b07-914a-ddf54f0bcacd": {
+    "src": "4b2bebbf33ae",
+    "pl": "Spowolnienie"
+  },
   "0396cc94-d99a-4363-a86f-af936776194e": {
     "src": "aa20e0faa793",
     "pl": "Miażdżąca rozpacz"
@@ -155,6 +191,10 @@
     "src": "be473d5ae3ba",
     "pl": "Piłozębna szabla"
   },
+  "03e275f7-154f-47a1-8339-e1a920c92bce": {
+    "src": "20673dad00a2",
+    "pl": "Odporność na czary"
+  },
   "03e30000-0921-4296-a8b4-9566a9777a5d": {
     "src": "639477b5b5af",
     "pl": "Wola — częściowo"
@@ -162,6 +202,14 @@
   "03fdd39d-4fdd-4677-8e74-b95f312b0b53": {
     "src": "5354553b11bb",
     "pl": "Wygnanie"
+  },
+  "0403cee2-e271-4dc4-a1f0-d6bf27050d2b": {
+    "src": "d466bcf52eb6",
+    "pl": "Sen"
+  },
+  "0409c24d-2faa-453b-bfc6-de2c1fcca08b": {
+    "src": "6f9e89b67d77",
+    "pl": "Ogłuszenie"
   },
   "041578da-c82d-46ef-916f-846548a2acdf": {
     "src": "3abbd69ed48b",
@@ -175,6 +223,10 @@
     "src": "883177524590",
     "pl": "Skórznia"
   },
+  "0472893a-80d6-458b-a0d0-c31be7120805": {
+    "src": "a37c4513dda9",
+    "pl": "Ukrycie"
+  },
   "0475cddb-7158-4f49-a2ae-53917108c33c": {
     "src": "c05834ff1bd8",
     "pl": "Walka na ślepo"
@@ -186,6 +238,14 @@
   "04adefef-f1fb-486a-8389-c0acd04d5a07": {
     "src": "e6cd637f954b",
     "pl": "Łowca"
+  },
+  "04ba1316-9697-4ae5-a333-326e7ac4dcc0": {
+    "src": "1c9ed3fbd6a2",
+    "pl": "Żądło"
+  },
+  "04e968b7-8c18-4a95-b0c8-2e96cad1dc10": {
+    "src": "06d375c77047",
+    "pl": "Tratowanie"
   },
   "04fd5b99-74d7-409f-a11f-9d07453bdaa1": {
     "src": "1772c006323e",
@@ -199,9 +259,17 @@
     "src": "30a52f69e2c7",
     "pl": "Półpłytówka +3"
   },
+  "0520c90c-a828-4772-9f1c-894839a83044": {
+    "src": "dbcd5e7bb7a0",
+    "pl": "Światło"
+  },
   "053d5508-65f5-470f-b37e-3d92f824553e": {
     "src": "73b663226b79",
     "pl": "Dobra nadzieja"
+  },
+  "055d4a6e-c0eb-48be-ae1e-58806e108fa3": {
+    "src": "382af9d17561",
+    "pl": "Dziedzictwo"
   },
   "05741bb5-a3de-4091-8da0-1c76e0540341": {
     "src": "c9f59773d1c8",
@@ -231,6 +299,10 @@
     "src": "f42aba6a55dc",
     "pl": "Orla wspaniałość — zbiorowo"
   },
+  "05d7c8bf-209e-4d4a-ba46-0754e9fd00a2": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
+  },
   "05de2a58-efc4-42cd-b970-59de3a320a45": {
     "src": "6b7573221b4f",
     "pl": "Usunięcie klątwy"
@@ -238,6 +310,14 @@
   "05e7bb98-a28c-4a28-85c8-a13c12ce903b": {
     "src": "cf2a63375a57",
     "pl": "Transformacja"
+  },
+  "06323fda-b108-4e94-98ed-08d327d2093e": {
+    "src": "69032c11a977",
+    "pl": "Krótka włócznia"
+  },
+  "064f12c0-bc9e-4f70-801c-9b138ece71a5": {
+    "src": "eb829f2bfbb3",
+    "pl": "Ciężka buława"
   },
   "0650145b-a540-4e15-a1c8-93108540f037": {
     "src": "5acfec42fa0f",
@@ -251,6 +331,10 @@
     "src": "1ff9d5dba3db",
     "pl": "Przywołanie małego żywiołaka ognia"
   },
+  "068c7f95-5d7f-4eab-954a-4e0c2fe61492": {
+    "src": "3aa438140741",
+    "pl": "Wielki topór"
+  },
   "068ecbeb-041c-409e-b93d-f71ca2a816bb": {
     "src": "d3cb5508297a",
     "pl": "Przybysz"
@@ -263,9 +347,17 @@
     "src": "d755c96e2fd4",
     "pl": "Cnota"
   },
+  "06bea78b-e832-45fe-b528-05ab13473f21": {
+    "src": "88fd22ac4e35",
+    "pl": "Kukri"
+  },
   "06c62053-9fb8-4fda-a6db-d9fe4ad9b692": {
     "src": "c4fdf6b89bdc",
     "pl": "Kwas"
+  },
+  "06d0ac7f-7d72-424d-8bfa-987b4651cddc": {
+    "src": "82ddb261e57f",
+    "pl": "Złodziejstwo"
   },
   "06e5e55e-9294-476d-a222-dcf5bf8e74e7": {
     "src": "d26e27fa7c15",
@@ -335,6 +427,10 @@
     "src": "bab337c248b9",
     "pl": "Walka dwiema broniami (mityczne)"
   },
+  "082a134d-fb46-45e2-81fe-44dd9a691b49": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
+  },
   "0831e8d2-d18c-454f-8961-5a7b870818e6": {
     "src": "e5dd303e3208",
     "pl": "Walka konna"
@@ -359,6 +455,10 @@
     "src": "4043e005494b",
     "pl": "Przebicie odporności na czary"
   },
+  "08a59278-aad8-48af-8dc9-a711d66ad465": {
+    "src": "cc172a7c8269",
+    "pl": "Promień"
+  },
   "08b2c542-952e-47e6-974c-98877e84cd66": {
     "src": "05e00081e053",
     "pl": "Trening pancerza"
@@ -370,6 +470,10 @@
   "08c2f1d4-ad66-415f-b63e-0ac59abac9f1": {
     "src": "2b6f372536ce",
     "pl": "Zguba broni"
+  },
+  "08fb14c5-88d3-4454-b328-38f7770cb3f4": {
+    "src": "82ddb261e57f",
+    "pl": "Podstęp"
   },
   "090a566d-7119-42e0-b783-fe873a824b07": {
     "src": "b8ec6b71d141",
@@ -390,6 +494,10 @@
   "09655d4d-b68a-4c87-9877-afa8f8ca0e7f": {
     "src": "efa7b584861d",
     "pl": "Smocza postać II (srebrny)"
+  },
+  "096ce5af-5d61-4a18-b85e-753b27f1c752": {
+    "src": "6cef4ccc1019",
+    "pl": "Wola"
   },
   "096f7b11-6320-4645-b36d-bdf4d47c50ab": {
     "src": "d62b5b4da863",
@@ -415,6 +523,10 @@
     "src": "8cd66b65a090",
     "pl": "Bluźniercza zaraza"
   },
+  "09c637a6-2d13-4c5d-bf7b-93cf9dcecb62": {
+    "src": "04135f433e3a",
+    "pl": "Młot bojowy"
+  },
   "09ccf4a9-db44-4706-9fae-161022f1751d": {
     "src": "c76c07370b5e",
     "pl": "Oszukańczość"
@@ -434,6 +546,10 @@
   "09fd40ea-51ed-4965-8151-42af439ca808": {
     "src": "524b7712a123",
     "pl": "Wyostrzone zmysły"
+  },
+  "0a148c44-dfa1-4066-a0d2-359b115f0209": {
+    "src": "378d83808237",
+    "pl": "Skrzynia"
   },
   "0a36346d-2dcb-43f5-9a45-3d516e070b37": {
     "src": "cf2a63375a57",
@@ -467,9 +583,17 @@
     "src": "2d456da3b67c",
     "pl": "Ugodzenie zła"
   },
+  "0ac742ef-c7e1-47e5-8bcd-5409ec517807": {
+    "src": "32470b677986",
+    "pl": "U wrót śmierci"
+  },
   "0ac8e3fe-b154-4883-999d-c4334b0eb14b": {
     "src": "d9a911d84c4b",
     "pl": "Ulepszone trafienie krytyczne (ubodzenie)"
+  },
+  "0accb02e-5567-4bf3-84f5-a426db3671aa": {
+    "src": "9760e90581ce",
+    "pl": "Miecz półtoraręczny"
   },
   "0add2c65-d40f-4f39-8b30-bf3081104923": {
     "src": "d1779fb543bb",
@@ -499,6 +623,10 @@
     "src": "8d01a224efa5",
     "pl": "Ulepszone trafienie krytyczne"
   },
+  "0af89abb-1a70-46ad-b4ed-9d42270e0cdb": {
+    "src": "75079e97b3cc",
+    "pl": "Wstrząśnięcie"
+  },
   "0afced56-81e0-4f41-bc3c-0dd6f2cd35d7": {
     "src": "24b1869d3a7a",
     "pl": "Unieruchomienie osoby — zbiorowo"
@@ -511,9 +639,17 @@
     "src": "fd4022fd1c0d",
     "pl": "Ciało żywiołu I (woda)"
   },
+  "0b5bb39b-9e2e-4841-9f1c-5c20c306553b": {
+    "src": "455a95491f40",
+    "pl": "Stały"
+  },
   "0b60f3c0-f4ca-4351-82ac-c94f1c884755": {
     "src": "cb9997b7487d",
     "pl": "Większa specjalizacja w broni (kopyto)"
+  },
+  "0b8a23ba-c9f3-436f-af9f-6fe91364af17": {
+    "src": "cc5da43f6911",
+    "pl": "Lekki młot"
   },
   "0b93fc8a-2e6c-4e6c-8a8c-513afdf9490c": {
     "src": "2ce73874f470",
@@ -522,6 +658,14 @@
   "0ba922c9-2d45-4b67-99cf-e4159bcf111d": {
     "src": "63a4c484d6b7",
     "pl": "{g|Encyclopedia:Saving_Throw}Wytrwałość{/g} — neguje; zobacz opis"
+  },
+  "0bce1158-38fd-424b-8ee8-02cae85862fa": {
+    "src": "140262b32b0c",
+    "pl": "Strach"
+  },
+  "0bddc2b1-c0e5-4412-9db2-b473ac1e24bd": {
+    "src": "90d8d6de638c",
+    "pl": "Lekka kusza"
   },
   "0c0bcffb-35ff-48e0-bc03-87a375c2aac8": {
     "src": "059e3425ec44",
@@ -575,6 +719,10 @@
     "src": "3ed69cfd4593",
     "pl": "Żagiew"
   },
+  "0d471dba-8489-4c2b-be4f-99047f86ee54": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "0d572aee-d060-4a97-88a5-15186add51c0": {
     "src": "a76b472acae2",
     "pl": "Większe skupienie na broni (ugryzienie)"
@@ -587,6 +735,10 @@
     "src": "d6f664bcb954",
     "pl": "Praworządna — refleks"
   },
+  "0d88b2c1-75ff-47ec-800d-584f00489525": {
+    "src": "49a63d72be2f",
+    "pl": "Szyk"
+  },
   "0d8ab962-b04e-407e-82b1-050261b6fc5e": {
     "src": "02acee1f502b",
     "pl": "Piekielny rycerz"
@@ -598,6 +750,10 @@
   "0d8f71c2-8f6e-476a-a4a1-61ee8dae0222": {
     "src": "d5818b50a173",
     "pl": "Mistrz bliskiego strzału (krótki łuk)"
+  },
+  "0da8bbf8-227c-4400-aca6-d43d520f6ca5": {
+    "src": "31b2fb624d36",
+    "pl": "Długi łuk"
   },
   "0dfb4650-1fd5-4f1b-aa3e-fa16d9d2be01": {
     "src": "92fd746751de",
@@ -630,6 +786,10 @@
   "0ed4ed7c-b0df-4cb2-81b0-855ec23103e8": {
     "src": "38333bea16c2",
     "pl": "Ochrona przed ogniem — wspólnie"
+  },
+  "0ee2903f-22b3-4ef1-ac59-fc600e0a92cb": {
+    "src": "3ba02cd2a876",
+    "pl": "Macka"
   },
   "0ee77e63-5e70-43e0-90c6-43a16d032002": {
     "src": "56ab1fb1ce7f",
@@ -671,6 +831,14 @@
     "src": "fe0671ca3bf5",
     "pl": "Przywołanie dużego żywiołaka"
   },
+  "0fe32135-81cb-47c4-9ab0-763a0f54ba27": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
+  },
+  "0ff88591-f425-4aa7-8e3e-f5aa8b83e277": {
+    "src": "6f53448f016e",
+    "pl": "Fuzja magii"
+  },
   "10261499-d3b7-476d-a63d-a0c0f5e40f5e": {
     "src": "aa7d64be7be2",
     "pl": "Większa specjalizacja w broni (włócznia)"
@@ -679,9 +847,17 @@
     "src": "8eb992455ae7",
     "pl": "{g|Encyclopedia:Saving_Throw}Wola{/g} — częściowo (rzut co {g|Encyclopedia:Combat_Round}rundę{/g})"
   },
+  "1039cf6c-c71d-4de1-873c-921164712460": {
+    "src": "44bc3799892c",
+    "pl": "Leczenie"
+  },
   "10807faf-8068-460f-85c2-a7c44f911fd0": {
     "src": "63951d038c55",
     "pl": "Zwierzęcy aspekt — goryl"
+  },
+  "1081925c-adf8-4ec0-bc93-998401fdc175": {
+    "src": "4b2bebbf33ae",
+    "pl": "Spowolnienie"
   },
   "109a3257-56c3-4a95-8b65-1365dbe766ac": {
     "src": "40d97e9df59f",
@@ -743,6 +919,10 @@
     "src": "223c400fd789",
     "pl": "Zła — wytrwałość"
   },
+  "120b9059-3ccf-4847-895d-b53e4f1d8ef7": {
+    "src": "efb15e230e24",
+    "pl": "Olśnienie"
+  },
   "120da761-a19f-4898-80a2-1374727cd4a7": {
     "src": "746ddb99eff3",
     "pl": "Biegłość w broni (miecz pojedynkowy)"
@@ -762,6 +942,10 @@
   "126114b4-2d7a-44ec-883e-3bf399ab9498": {
     "src": "0cefd2fb8618",
     "pl": "Oczyszczający finał — paraliż"
+  },
+  "12613d69-6ec1-4cc9-b4a8-6991faf26e24": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
   },
   "12676a55-6f20-47b7-bed3-96022295d51c": {
     "src": "ad679cf34bb2",
@@ -787,6 +971,14 @@
     "src": "1a507821cf4b",
     "pl": "Zbroja łuskowa +2"
   },
+  "1304fbea-552c-4a9d-8a97-81fe266f98b6": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
+  "1307e990-578a-435f-82d2-f6b250199755": {
+    "src": "7f2465ac7cef",
+    "pl": "Wyposażenie"
+  },
   "13313a6a-2d4f-4223-a7ed-d567483fe161": {
     "src": "93fcd463903c",
     "pl": "Wykorzystanie chwili"
@@ -799,6 +991,10 @@
     "src": "ca9bd3e4270b",
     "pl": "Potężniejsze rozproszenie magii"
   },
+  "136df632-32e0-4d1f-8975-41d7e32b8ab7": {
+    "src": "44bc3799892c",
+    "pl": "Leczenie"
+  },
   "13726f0a-c050-4146-b248-37898b4e2934": {
     "src": "b98b015dc255",
     "pl": "Oszołomienie"
@@ -810,6 +1006,10 @@
   "139cbb5d-9548-4536-bfa9-57116b6883f1": {
     "src": "b005c1ecaf89",
     "pl": "Ochrona przed zimnem"
+  },
+  "13a0271b-84d9-4dc2-9304-6b5c36f7131e": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
   },
   "13a84837-daec-49e6-9e45-ba69775f4459": {
     "src": "7079a17ae5ea",
@@ -867,6 +1067,10 @@
     "src": "f383c8de0e5a",
     "pl": "Fałszywe życie"
   },
+  "1461628e-6ad2-48de-a582-5ee9f28dbdaf": {
+    "src": "869608639a41",
+    "pl": "Wytrwałość"
+  },
   "1481267a-bc15-436e-9897-89fcaf7a36ee": {
     "src": "2245e3ab235c",
     "pl": "Dodatkowe przekazywanie energii (przekaźnik uroków)"
@@ -874,6 +1078,14 @@
   "14873288-d686-4267-9ccc-0013ee3fe42b": {
     "src": "d8e7ff4df597",
     "pl": "Wiwerna"
+  },
+  "149fa416-28d6-4f29-895c-ccb275d36114": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
+  },
+  "14b03fbe-446c-42df-9166-e0c17baf1a64": {
+    "src": "63ee3a1b965a",
+    "pl": "Siła"
   },
   "14bb9884-60b0-45e3-a7ac-ec007813ce3b": {
     "src": "5f316c451793",
@@ -935,6 +1147,14 @@
     "src": "be579fe2dee8",
     "pl": "Biegłość w broni (ciężka buława)"
   },
+  "15d7e2d5-7c29-4677-b7b0-dcc1c4747001": {
+    "src": "49a63d72be2f",
+    "pl": "Szyk"
+  },
+  "15df80d3-2767-456b-a0ad-1c091de32314": {
+    "src": "480d4be7d61f",
+    "pl": "Tarcza"
+  },
   "15e732e9-9e82-414b-ad4b-f87caf29c83e": {
     "src": "f1995ca91222",
     "pl": "Kitsune"
@@ -943,9 +1163,17 @@
     "src": "851273181820",
     "pl": "Ulepszone trafienie krytyczne (bez broni)"
   },
+  "15f1496b-70e4-47c5-bcec-35b52490b852": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "16110848-5b45-4b17-9385-5b05da6ea332": {
     "src": "f5972e921d09",
     "pl": "Ogłuszająca bariera"
+  },
+  "162862af-6d63-4e79-84d6-cd1fcdb6c337": {
+    "src": "88fd22ac4e35",
+    "pl": "Kukri"
   },
   "16418411-e361-42af-bfa4-b94458845165": {
     "src": "5a36e355b239",
@@ -959,9 +1187,21 @@
     "src": "670add6339bb",
     "pl": "Promień piekielnego ognia"
   },
+  "166b0b8c-4294-4518-aac2-21503cad9aff": {
+    "src": "f4424b7e134a",
+    "pl": "Stopień trudności"
+  },
   "166e03cb-3b29-4478-a07b-e28bc68a78c0": {
     "src": "2c0f00473519",
     "pl": "Smoczy oddech (srebrny)"
+  },
+  "1670b490-1713-43fb-95ca-ad2af42e9dfd": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
+  },
+  "16973828-0487-47ab-a317-379262effe94": {
+    "src": "dc937b598926",
+    "pl": "Brak"
   },
   "16cbdd13-5c4a-4234-a95d-40f5302f9127": {
     "src": "79bed6305484",
@@ -986,6 +1226,10 @@
   "174a74d7-366f-41db-a53f-731a794629ac": {
     "src": "a3c47cdc7790",
     "pl": "Ochrona przed ogniem"
+  },
+  "174a937e-3764-4e9f-93a1-f404abe77da5": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
   },
   "17526e40-4f8d-4eb4-b822-830c7b9204ed": {
     "src": "2589d67345ce",
@@ -1023,6 +1267,14 @@
     "src": "27cf1792f7bb",
     "pl": "Wyzwanie"
   },
+  "183a5c71-3398-41ce-bf0c-ca33ec931b8d": {
+    "src": "98469a9f0831",
+    "pl": "Krótki łuk"
+  },
+  "183fad6f-21bf-4f2b-a5c5-a9f7b8a69e7b": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "18402b6a-f6b0-4269-94cf-57fb3147b706": {
     "src": "ea858afbf837",
     "pl": "Wilk"
@@ -1039,6 +1291,14 @@
     "src": "a82d4c064576",
     "pl": "1 minuta/poziom"
   },
+  "188b5221-ceec-4a1f-a558-6e3765b5fca6": {
+    "src": "75613f4f9f8a",
+    "pl": "Miecz pojedynkowy"
+  },
+  "18991186-e8d8-40b6-a8ad-4a3b2257a6ad": {
+    "src": "c939327ca16d",
+    "pl": "Dobro"
+  },
   "18a4adac-3f50-4f30-8861-ef539861c693": {
     "src": "dcddc47e957c",
     "pl": "Otępienie umysłu"
@@ -1050,6 +1310,10 @@
   "18b6a796-9a43-4426-8848-a3ac8544df9e": {
     "src": "0af94edc7c21",
     "pl": "Ciało żywiołu III"
+  },
+  "18c17832-510e-4c67-a8ef-f92fdb936991": {
+    "src": "fd9b6df3cdbc",
+    "pl": "Opóźnienie"
   },
   "18cce883-2599-4338-9d41-73fccefdc646": {
     "src": "4de876f7d02b",
@@ -1070,6 +1334,10 @@
   "18ea35f3-e74e-4e35-9797-7ab7854aa714": {
     "src": "cf39ac05e6ab",
     "pl": "Echa kamienia"
+  },
+  "18eb3ec0-2b92-42d6-8b5b-65e1af3b9e53": {
+    "src": "c47593d2cf1d",
+    "pl": "Długi miecz"
   },
   "190acea0-b950-4e0e-a9b9-f61dd5828314": {
     "src": "ce1051a7dbae",
@@ -1103,6 +1371,10 @@
     "src": "4731351397df",
     "pl": "Większa specjalizacja w broni (cios bez broni)"
   },
+  "19be8af9-eec9-48de-a10e-549dc3bca1fe": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "19d0ec7c-3cf2-4d39-b164-854610e460f5": {
     "src": "7ca1752c02bf",
     "pl": "Leczenie średnich ran"
@@ -1134,6 +1406,10 @@
   "1a35c085-2036-48fd-8b5e-07121cb6ca87": {
     "src": "56ab1fb1ce7f",
     "pl": "Broń oddechowa"
+  },
+  "1a9449a2-c183-4388-9415-dfe5c9262ab3": {
+    "src": "9a140d319b0d",
+    "pl": "Toporek"
   },
   "1a98c2e4-7106-4986-8026-fbf6ae29cda4": {
     "src": "926c5b431404",
@@ -1175,6 +1451,10 @@
     "src": "a4e04b20ea62",
     "pl": "Biegłości wojownika"
   },
+  "1ba28f84-85e8-46be-a32a-c20a4867d5c4": {
+    "src": "869608639a41",
+    "pl": "Wytrwałość"
+  },
   "1bcb0e47-4850-4ab6-a9ac-49bb03025d56": {
     "src": "f0d35390cb24",
     "pl": "Unieruchomienie osoby"
@@ -1214,6 +1494,10 @@
   "1c55f165-00a6-425b-b7a4-6ba6c393fd18": {
     "src": "e084e11548ac",
     "pl": "Plucie jadem"
+  },
+  "1c801a36-1fe2-4e7c-a49c-a24cad91fc3c": {
+    "src": "640d9ff82c7d",
+    "pl": "Sierp"
   },
   "1c87516f-7a3d-4f13-8923-97772f90abbd": {
     "src": "84bec5e678d9",
@@ -1275,6 +1559,10 @@
     "src": "8a7c0170cc98",
     "pl": "Skupienie na broni (ubodzenie)"
   },
+  "1e380374-75dc-4508-ac97-8fb88546807f": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
+  },
   "1e4ed644-dc99-468a-a045-feaf656c80b9": {
     "src": "4ae1f39ce37c",
     "pl": "Większe skupienie na broni (długi łuk)"
@@ -1303,6 +1591,14 @@
     "src": "d7ac873e51aa",
     "pl": "Widzenie niewidzialnego"
   },
+  "1ebe1771-0f22-4855-9608-57c11f53c257": {
+    "src": "68e8bec93dd1",
+    "pl": "Katar"
+  },
+  "1ecb9f66-1ecf-403c-bfb6-acd346a3a616": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "1ef0ae3b-6ba4-4376-99cf-bf47e7722dd9": {
     "src": "f3a619f5029e",
     "pl": "Potężniejsza niewidzialność"
@@ -1310,6 +1606,10 @@
   "1f6a4b75-c2d0-4a83-8ec6-f87883d13abd": {
     "src": "0fb5cf506a99",
     "pl": "Broń oddechowa (kwas)"
+  },
+  "1f93aa9e-8c41-4086-8132-fbf7d296a6ed": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
   },
   "1f9b5890-be01-4c11-b951-3e69f460ba76": {
     "src": "02acee1f502b",
@@ -1403,6 +1703,18 @@
     "src": "e315f13fca0e",
     "pl": "Obdzierający krytyk"
   },
+  "21bdb049-4896-445e-93dc-f06110073448": {
+    "src": "713166971d73",
+    "pl": "Rozkaz"
+  },
+  "21d5dc4c-bbe6-4e11-8c76-c7c6eefdc062": {
+    "src": "1709305c9fa9",
+    "pl": "Poziom"
+  },
+  "21ebab84-0e8c-49f4-8672-f8f2dfba5f37": {
+    "src": "e8f000eec857",
+    "pl": "Mobilność"
+  },
   "2206aca4-9b46-4f63-979b-2592ffa8b245": {
     "src": "1f1141226d2a",
     "pl": "Spokój"
@@ -1439,13 +1751,25 @@
     "src": "c28bfecb77d5",
     "pl": "Palec śmierci"
   },
+  "22d825bb-6123-42eb-beb8-97c61b54ff55": {
+    "src": "67845339d2b9",
+    "pl": "Podmuch kinetyczny"
+  },
   "22ddc161-86fb-4a3d-a4a5-8e349afd6908": {
     "src": "6af2bad77d57",
     "pl": "Leczenie lekkich ran"
   },
+  "22ec1ab1-01cd-458b-89d6-b1cde81496fe": {
+    "src": "44bc3799892c",
+    "pl": "Leczenie"
+  },
   "22f3caee-b0ca-48ad-be94-879d6b443841": {
     "src": "b72311aa4b5d",
     "pl": "Mieszaniec"
+  },
+  "23226241-d467-4144-a5a8-e6f2a1edc5d2": {
+    "src": "61b1ba4f2bc2",
+    "pl": "Iluzje"
   },
   "23277bee-7c56-46dc-bb45-8abb73c92e34": {
     "src": "622495b3b8b2",
@@ -1478,6 +1802,18 @@
   "23dcfa57-70a6-46d2-b62d-a37c970941cb": {
     "src": "51355a5f811a",
     "pl": "Skald"
+  },
+  "23eb5837-bb00-48e8-9b24-1907534494ea": {
+    "src": "b12b36cf091b",
+    "pl": "Usprawnienie"
+  },
+  "23f7302d-c5bf-4e7a-9dc2-2f28f64336b5": {
+    "src": "bd4076f29ec7",
+    "pl": "Dyplomacja"
+  },
+  "23f93935-bde4-4ee2-8d87-4db3db2371ba": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "24132630-cbfd-4412-9955-cd3fda0770e1": {
     "src": "044cfbc9b1f5",
@@ -1523,9 +1859,17 @@
     "src": "ddd4c3f0529e",
     "pl": "Rozbrajający cios"
   },
+  "24978975-00e1-437a-babd-42e81d39c67b": {
+    "src": "ec1345a87fbf",
+    "pl": "Atletyka"
+  },
   "24cc8629-7e07-4a05-a468-1f1cfffe25d6": {
     "src": "eceaa44320e4",
     "pl": "Istota baśniowa"
+  },
+  "24e55d44-66a0-4a0f-974d-f39152415d23": {
+    "src": "5819adc86819",
+    "pl": "Nunczako"
   },
   "24e730b7-1394-452e-80eb-9a89fa0d69eb": {
     "src": "da7a335c8eae",
@@ -1534,6 +1878,14 @@
   "25202278-e675-448b-ad31-5ddbe5df4fa3": {
     "src": "71cc2b3b3890",
     "pl": "Redukcja obrażeń"
+  },
+  "25384e7b-52ec-435b-8580-77e5752decd4": {
+    "src": "bd18e320a6bb",
+    "pl": "Percepcja"
+  },
+  "253925eb-8d23-4b34-bb4e-131fbf18e658": {
+    "src": "fc6e4a408d56",
+    "pl": "Wyjdź"
   },
   "253cb683-ad9c-415e-8a94-f454658f3973": {
     "src": "cc39391380f5",
@@ -1562,6 +1914,10 @@
   "260c4ad0-18c6-40bb-b7d9-a44c5d7290be": {
     "src": "38f415bf6665",
     "pl": "Ochrona przed energią — wspólnie"
+  },
+  "261a54f0-7012-456c-a20d-a8838ab5f392": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
   },
   "264630f8-51cf-4c57-b3be-df4de89d0ddf": {
     "src": "ec236b20ee3f",
@@ -1595,9 +1951,17 @@
     "src": "6d612a86bee4",
     "pl": "Android"
   },
+  "26fe54ae-ed3f-4951-bd00-a06cdb38be32": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "2701dd2d-d4b6-4f0c-b808-75c24510c8c3": {
     "src": "cdba4a93804d",
     "pl": "Zaraza: dżuma"
+  },
+  "2710795d-a6a5-46d3-87f4-7333b0941fec": {
+    "src": "ca6b05d9ff49",
+    "pl": "Obrażenia Siły"
   },
   "2720bb29-e9d0-48f9-a435-d06d0881cd13": {
     "src": "b73192cdf8af",
@@ -1611,9 +1975,25 @@
     "src": "b73192cdf8af",
     "pl": "Ochrona przed czarami"
   },
+  "2739408e-0bda-4eb9-9a6f-ff2fdaee5802": {
+    "src": "c35070bce1f5",
+    "pl": "Odporność"
+  },
+  "27443842-4058-4a4a-be7a-46c25d87066e": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
+  },
   "27627580-04e0-4b71-b111-dccf6114813e": {
     "src": "5aa36efaf6b1",
     "pl": "Ciało żywiołu IV"
+  },
+  "2765f30c-588b-4158-a277-c7d3e4a7343b": {
+    "src": "6a0a0288ac6b",
+    "pl": "Czary"
+  },
+  "2768abf6-ba1f-4983-a3be-d6f7007c742a": {
+    "src": "9d597870c4b3",
+    "pl": "Charakter"
   },
   "277518d5-5a1f-456f-85f9-06c7daf12ec8": {
     "src": "043962e1effb",
@@ -1675,9 +2055,17 @@
     "src": "dd12f2db4f4a",
     "pl": "Ochrona przed dźwiękiem"
   },
+  "2897da4e-842f-4dd7-a08d-ba35ad9c7eea": {
+    "src": "117d3c5bad0c",
+    "pl": "Podpalenie"
+  },
   "28b1b973-6832-4aaf-a23b-31a60b5b41cc": {
     "src": "9a4078ebe058",
     "pl": "Półelf"
+  },
+  "28bd3224-fd04-4bf7-b717-90c938dd81fd": {
+    "src": "b7ca5de6b407",
+    "pl": "Otchłań"
   },
   "28bf3494-80c5-4eaa-8102-63b5b307f63e": {
     "src": "16d1df0b9887",
@@ -1690,6 +2078,10 @@
   "29050eda-b92e-4073-ac0f-436d52818332": {
     "src": "698d9ad03b1a",
     "pl": "Elf"
+  },
+  "290ab65d-bfea-4737-bb19-0ba05d87e453": {
+    "src": "c71c66ea7e4c",
+    "pl": "Włócznia"
   },
   "2912ea89-8a1f-48af-b4eb-5e9ec82957aa": {
     "src": "7fd175617478",
@@ -1719,6 +2111,18 @@
     "src": "5923eff286bb",
     "pl": "Smocza postać III (czerwony)"
   },
+  "297ba45a-2e80-4015-b49a-ac4d26cd6a09": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
+  },
+  "2988fa61-e2a1-45ad-a727-dc3dc2e75843": {
+    "src": "359be5f85088",
+    "pl": "Bomba"
+  },
+  "298d10ae-8ea2-4f3e-a74e-f6408febb92e": {
+    "src": "f97e9da0e3b8",
+    "pl": "Inne"
+  },
   "299a7e4b-7ca7-47ef-99fc-269729752ba4": {
     "src": "da1c2e22f436",
     "pl": "Plecami do siebie"
@@ -1739,6 +2143,10 @@
     "src": "538161c828e1",
     "pl": "Większe skupienie na broni (krótki miecz)"
   },
+  "2a1c7b58-9ecc-4032-9d27-91e4abe80e23": {
+    "src": "c141faa80e43",
+    "pl": "Ogień"
+  },
   "2a3514f3-2c17-4b7a-8db8-3e8b618591cb": {
     "src": "70d30f412bd0",
     "pl": "Ciało żywiołu IV (ogień)"
@@ -1755,6 +2163,10 @@
     "src": "c973859f44e0",
     "pl": "Skrytość"
   },
+  "2aebbc40-3f13-46b1-aeed-0d9f4a057c48": {
+    "src": "3028ae4bb9fe",
+    "pl": "Ciężki korbacz"
+  },
   "2b18d38f-c1cc-42e3-8514-78d76c82fc12": {
     "src": "0214caef21ed",
     "pl": "Dezintegracja"
@@ -1763,6 +2175,10 @@
     "src": "5f6505dbf8f7",
     "pl": "Smocza postać III (miedziany)"
   },
+  "2b402204-15bc-442d-94ff-3027f7374d73": {
+    "src": "35de2da49504",
+    "pl": "Regeneracja"
+  },
   "2b5e71ad-e4b9-4f81-9c10-21ca7817ae18": {
     "src": "051a0cbc634c",
     "pl": "Przekazywanie energii pozytywnej"
@@ -1770,6 +2186,10 @@
   "2b687e79-6769-4c76-b627-d873ce253cc3": {
     "src": "665a2ec113a3",
     "pl": "Eon"
+  },
+  "2b81a0ed-7230-4f96-834f-97e4614e6114": {
+    "src": "057d100036dc",
+    "pl": "Sarenith"
   },
   "2b8bc01d-e290-4c39-8605-ca1c58efb2ee": {
     "src": "1bc7a657a992",
@@ -1847,6 +2267,10 @@
     "src": "a8b41baa4cf7",
     "pl": "Elektryczność"
   },
+  "2d1f8683-1b4a-47cc-bab9-c1ac2f0f434a": {
+    "src": "199e60bb991b",
+    "pl": "Topór bojowy"
+  },
   "2d2f922e-6273-44d3-8fe0-571a2f72e015": {
     "src": "d67c38c12772",
     "pl": "Skupienie na broni (maczuga)"
@@ -1854,6 +2278,10 @@
   "2d41a82a-ff48-479a-9aa9-33b3e8cf3bea": {
     "src": "16ae14215303",
     "pl": "Straszliwe więdnięcie"
+  },
+  "2d429c92-9326-4ba7-b30f-31789dab2ba6": {
+    "src": "c141faa80e43",
+    "pl": "Ogień"
   },
   "2d4ea390-4ce8-4fb6-80c1-a6307e71feb4": {
     "src": "5042eee67429",
@@ -1879,6 +2307,10 @@
     "src": "0214af51fb61",
     "pl": "Naturalny czar"
   },
+  "2e00f802-7dbe-4921-8cca-ebf11d3e22de": {
+    "src": "79482c1ebeb1",
+    "pl": "Erastus"
+  },
   "2e19a852-6b64-44bb-8a1a-2045a9767c30": {
     "src": "94b709271700",
     "pl": "Burza zarazy: dżuma"
@@ -1890,6 +2322,10 @@
   "2e461d46-8ee8-4679-babd-71d96c4541dc": {
     "src": "5a4dcd7c4743",
     "pl": "Potężniejszy rozkaz — padnij"
+  },
+  "2e54d623-e44e-4b32-b966-e40108b3b561": {
+    "src": "0aac4f3d8041",
+    "pl": "Korbacz"
   },
   "2e87f662-c4e7-45fe-a6dc-6b3d4733dfe0": {
     "src": "497e634e1621",
@@ -1915,6 +2351,10 @@
     "src": "b620e726e48b",
     "pl": "{g|Encyclopedia:Saving_Throw}Wola{/g} — neguje (zobacz opis)"
   },
+  "2f0b2156-5648-4c84-9e77-2da64f4467b9": {
+    "src": "4326f767cd60",
+    "pl": "Kulenie się ze strachu"
+  },
   "2f53128f-e2d8-49ca-a005-26ea16147b6c": {
     "src": "01467e1a2b73",
     "pl": "Smocza postać II (mosiężny)"
@@ -1935,6 +2375,10 @@
     "src": "82abb155e567",
     "pl": "Wyczucie słabych punktów"
   },
+  "2fb181ee-b0c0-4778-964c-b10c637cc540": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "2fd2f2d2-cbc3-4f29-b423-b50ab944a1f0": {
     "src": "cae6384886c8",
     "pl": "Unieruchomienie potwora — zbiorowo"
@@ -1946,6 +2390,10 @@
   "2feb0c89-27ae-4da3-b509-0d09cb9061f0": {
     "src": "3482e8679c36",
     "pl": "Wyzwanie zła"
+  },
+  "300a4b93-2860-4bcb-ae64-532b0fb762c6": {
+    "src": "43b7c75d56f0",
+    "pl": "Dziennik"
   },
   "300e17c7-f76d-4fec-a0d0-2c9fb3d8d598": {
     "src": "fd7d9370dbec",
@@ -1983,6 +2431,14 @@
     "src": "46e43db02002",
     "pl": "Większe skupienie na szkole magii — nekromancja"
   },
+  "307bbaf7-3b3f-45e7-91ef-105406308deb": {
+    "src": "0aac4f3d8041",
+    "pl": "Korbacz"
+  },
+  "308cdfc1-707e-49ef-b011-31c79ee2021d": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
   "309fd807-b2ba-41f0-b7b4-23ad9aaf3f53": {
     "src": "dc70932789d8",
     "pl": "Przywołanie potwora II (wilk)"
@@ -1990,6 +2446,26 @@
   "30a15b45-1133-40d1-81aa-e99ad600b5e4": {
     "src": "67698a48e641",
     "pl": "Spontaniczne leczenie"
+  },
+  "30d57606-a6be-4a72-8e98-867d43ab75e2": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
+  "30e23986-4b2f-4eb5-9978-00ea729e5b6b": {
+    "src": "e3f0e8afab72",
+    "pl": "Maczuga"
+  },
+  "30fcffa0-d67a-4951-a0fa-3f0ef6371527": {
+    "src": "6f9e89b67d77",
+    "pl": "Ogłuszenie"
+  },
+  "31035050-d91d-4c3c-9137-d5b8260143bf": {
+    "src": "91eb2681ef61",
+    "pl": "Skamienienie"
+  },
+  "3116d10e-4d47-4c9f-873a-1e7f8341f2cb": {
+    "src": "35de2da49504",
+    "pl": "Regeneracja"
   },
   "31302206-62ba-47c4-8fe7-98411d2e5577": {
     "src": "10af9928ba80",
@@ -2007,6 +2483,10 @@
     "src": "31fa4c22ae1e",
     "pl": "Biegłość w broni (tongi)"
   },
+  "31c614ce-92f3-4440-8940-8279f26fdde8": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
   "31db1d60-9ee4-4542-9003-44dc601e7a9a": {
     "src": "4ecd40f10f67",
     "pl": "Rozkaz — podejdź"
@@ -2023,13 +2503,33 @@
     "src": "c7335ee1edc8",
     "pl": "Lisia przebiegłość — zbiorowo"
   },
+  "3204169b-97e0-4d39-a778-decb341df236": {
+    "src": "2d204a36cbd7",
+    "pl": "Berdysz"
+  },
   "323ae880-7583-4991-b654-dc67b8152e5a": {
     "src": "4eb086be82c9",
     "pl": "Mroczna ofiara"
   },
+  "3248832f-dfa6-4e20-94c2-b4a1d47721aa": {
+    "src": "272ec1acd3f7",
+    "pl": "Kama"
+  },
+  "32584258-12f6-4c30-a0e0-aa0f18105e79": {
+    "src": "a5e3aca72968",
+    "pl": "Odporność na czary"
+  },
+  "326ca27e-8cf9-446e-be4a-9c0d56bd4a75": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
+  },
   "329a3488-c20f-4309-a33d-c27302c7b008": {
     "src": "d31290e219dd",
     "pl": "Taktyk — wykorzystanie chwili"
+  },
+  "32a97658-bd72-47bd-bc32-387650ff1a29": {
+    "src": "baea04bd4457",
+    "pl": "Zdolności specjalne"
   },
   "32b22c23-c864-4bf5-9268-2f7142bb77e6": {
     "src": "402c47b1adc2",
@@ -2054,6 +2554,10 @@
   "330a160b-a5b5-4bd4-86b5-1b84852e3bfc": {
     "src": "3301aacea169",
     "pl": "Ołtarz"
+  },
+  "330aa5f1-2b5d-46b2-b191-01f5e5592c73": {
+    "src": "5d6374be4013",
+    "pl": "Oplątanie"
   },
   "330cf091-a41a-4316-9dd6-ee25dca3be56": {
     "src": "aa433e0ea3c6",
@@ -2095,9 +2599,17 @@
     "src": "7482e374b5bd",
     "pl": "Legenda"
   },
+  "341e0f26-fea2-4e54-90de-97f85483d1ef": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "3425f827-81ad-4fbd-968d-fe8515062725": {
     "src": "b4bfa67475d0",
     "pl": "Atut bojowy"
+  },
+  "344c8383-053c-4fa7-8b04-2cd0cc8951dc": {
+    "src": "c141faa80e43",
+    "pl": "Ogień"
   },
   "345650a2-2697-40b9-82e7-40234eba62cd": {
     "src": "c6a1be07346a",
@@ -2110,6 +2622,10 @@
   "3466dd5c-be4b-4aa8-b864-7394c240f927": {
     "src": "67698a48e641",
     "pl": "Spontaniczne leczenie"
+  },
+  "34674143-6908-467d-aa29-8ad99e9e2a54": {
+    "src": "ce1eca2111f9",
+    "pl": "Charakter praworządny"
   },
   "346a1ff5-af9f-4be0-b94f-157eeb25201c": {
     "src": "1a2393e34cc7",
@@ -2143,6 +2659,22 @@
     "src": "296cb9534acf",
     "pl": "Odporność na czary — przemiany"
   },
+  "3512a477-93e3-4792-bd18-ae8f5d3db940": {
+    "src": "b6c7e88b41b7",
+    "pl": "Sai"
+  },
+  "351cf2bc-3616-42c3-9020-6ac5ad5ff415": {
+    "src": "7f2465ac7cef",
+    "pl": "Wyposażenie"
+  },
+  "3555e792-c041-4eb3-8970-253913b1f384": {
+    "src": "6d3b491cc4b3",
+    "pl": "Obrona"
+  },
+  "3568a804-1a69-4863-8566-af4c05f2181a": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "3570f276-4d73-4803-b797-12c907fd0f9c": {
     "src": "ec98f2d1c796",
     "pl": "Zbroja płytowa +2"
@@ -2158,6 +2690,10 @@
   "35942bb5-45b3-4ecb-a9fe-697f6b8a536c": {
     "src": "f9bc3ae9c23d",
     "pl": "Bystre oko"
+  },
+  "35956234-0966-4c21-89b0-4b6d37eaae48": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
   },
   "35ae2ce4-6759-4ea5-b6a3-c3b06b944b41": {
     "src": "1ff324f6217b",
@@ -2175,9 +2711,17 @@
     "src": "f959847f3f89",
     "pl": "Magiczna broń"
   },
+  "367102d1-d8ff-47ec-adae-f04c9dc6e722": {
+    "src": "63c5b77101f2",
+    "pl": "Czar"
+  },
   "36774469-cc0a-46ed-82fe-78523f25fe9f": {
     "src": "f0d35390cb24",
     "pl": "Unieruchomienie osoby"
+  },
+  "367be9b9-9a53-4774-bdd8-e4e1c19fb1f3": {
+    "src": "49ba63e89af6",
+    "pl": "Ruch"
   },
   "36c6e385-e266-4452-8825-2eab3384fcd7": {
     "src": "f242ad2f55dc",
@@ -2186,6 +2730,14 @@
   "36ce13ef-7297-497a-927c-f5578f91db96": {
     "src": "61a2292495df",
     "pl": "Półpłytówka +5"
+  },
+  "36d1aacc-fb7c-4f04-a8ca-76161437860b": {
+    "src": "140262b32b0c",
+    "pl": "Strach"
+  },
+  "36ef8fd2-9c7c-45a3-8203-6c4b7f0322f6": {
+    "src": "d5fbfac57b5d",
+    "pl": "Łamacz ziemi"
   },
   "36f90b17-a0ce-4a78-984f-5ef90a45495b": {
     "src": "a075fda23a6d",
@@ -2231,9 +2783,17 @@
     "src": "329136f5c895",
     "pl": "Kły jaskini"
   },
+  "37e4bad4-1b57-463f-9910-eb6ef2e2be7e": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "3811bd34-2949-4c84-abd4-dd0d756131d5": {
     "src": "153eb4df721b",
     "pl": "Lodowaty dotyk"
+  },
+  "381a2343-5df5-4281-b5a3-19bc1ed94ca2": {
+    "src": "b96da71c6bdc",
+    "pl": "Wojskowość"
   },
   "38470882-4d74-4d05-bbf2-0fbb6139d71b": {
     "src": "783915bf1315",
@@ -2242,6 +2802,10 @@
   "386a4d73-00a3-492c-ab67-38eabaf4f90f": {
     "src": "bab01bf906cc",
     "pl": "Biegłość w broni (falchion)"
+  },
+  "3873320d-476b-4b93-a6ca-a4437c2a5247": {
+    "src": "3e7962d21cc5",
+    "pl": "Różdżka"
   },
   "38780d72-0070-47b8-9828-9a0dfd905b65": {
     "src": "4f2bfb62ec94",
@@ -2259,9 +2823,17 @@
     "src": "cb4663c44e8a",
     "pl": "Cierniste ciało"
   },
+  "38d8f953-ee46-4f30-ac97-c62dae3e8b25": {
+    "src": "75079e97b3cc",
+    "pl": "Wstrząśnięcie"
+  },
   "3904aefc-0a8e-4585-9a5f-742c877f10f9": {
     "src": "e8f498a8b5f5",
     "pl": "Mistrzostwo broni"
+  },
+  "39144650-1619-4a09-a8f2-fbe64a41d2af": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
   },
   "3914b6d4-8bf5-46a2-a2b8-ecfb87915f5b": {
     "src": "c269c29b5a0c",
@@ -2343,6 +2915,10 @@
     "src": "356e7e8add97",
     "pl": "Kapłan"
   },
+  "3a5b2b10-e21b-4112-be72-f44038dbad86": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
+  },
   "3a666b86-e0fe-4376-bb5f-34f8972d145d": {
     "src": "8191dcc1cf8a",
     "pl": "Obłęd"
@@ -2358,6 +2934,14 @@
   "3b368c23-9c93-47c3-8925-75b6d64b941c": {
     "src": "c12322957524",
     "pl": "Empirejski zaklinacz"
+  },
+  "3b4a1a7d-8b0a-4f5d-91ef-33154c4dd542": {
+    "src": "b4d41a3fea0e",
+    "pl": "Atak z zaskoczenia"
+  },
+  "3b4b455f-cf2b-4f90-98d9-62d569f5d75b": {
+    "src": "640d9ff82c7d",
+    "pl": "Sierp"
   },
   "3b8fd7fe-3b7c-4005-b114-db5d7d31139f": {
     "src": "0b8309ccfdd4",
@@ -2386,6 +2970,10 @@
   "3c0a5a19-33ee-451c-8edc-4933f707b0eb": {
     "src": "0af94edc7c21",
     "pl": "Ciało żywiołu III"
+  },
+  "3c0db942-3636-4107-acd0-6637c6f49be5": {
+    "src": "cde8a23f14ed",
+    "pl": "Estok"
   },
   "3c3dfcc6-3597-45eb-b218-0ded2a5d3b84": {
     "src": "044bbdf79552",
@@ -2443,9 +3031,17 @@
     "src": "a7efebd2c31d",
     "pl": "Symbol objawienia"
   },
+  "3d6c537b-8276-4bb4-baad-306d792a68c6": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
   "3d70597a-8d76-46dc-b77d-b5bf30bd71eb": {
     "src": "d2d70b137835",
     "pl": "Najwyższa szarża"
+  },
+  "3d721746-d8ef-4854-bf53-e7676ff37a25": {
+    "src": "dc937b598926",
+    "pl": "Brak"
   },
   "3d7fb9d8-850a-4337-aa55-71a92174dd29": {
     "src": "78187681a3df",
@@ -2499,9 +3095,17 @@
     "src": "4291e73ae5b4",
     "pl": "Ćwiekowana skórznia +4"
   },
+  "3e7481fa-e4b1-4847-be09-9d502166e037": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
+  },
   "3e7a011a-42f3-41c1-9662-b91938c7e6d4": {
     "src": "b3153df11071",
     "pl": "Biegłość w broni (fauchard)"
+  },
+  "3e80327a-bccd-4ea8-b6a4-0e831ca4b19d": {
+    "src": "b4d41a3fea0e",
+    "pl": "Atak z zaskoczenia"
   },
   "3e9ddf73-a0bc-4f48-b628-a24a9ee7a014": {
     "src": "7079a17ae5ea",
@@ -2527,9 +3131,21 @@
     "src": "b0ff6055f69a",
     "pl": "Przysięga pokoju"
   },
+  "3ed414ff-0564-4026-b907-7ab5ccf5cd1b": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
   "3f25ca47-aa6c-4c41-9aa3-c6c276e043f9": {
     "src": "00c165356edb",
     "pl": "Dodatkowy szał"
+  },
+  "3f2e2ab3-c69d-4fb7-afa5-7d2f3c02b238": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
+  "3f4c8539-ec7e-4dfc-ab95-24b335e27f00": {
+    "src": "7caa0fa619e3",
+    "pl": "Wielki miecz"
   },
   "3f4ebf3d-df81-41cf-966c-f9e210f62090": {
     "src": "c1ecc0113f39",
@@ -2546,6 +3162,10 @@
   "3fbe0a60-d6f0-4c15-9a6c-654cbb88d8cb": {
     "src": "16552a8aec42",
     "pl": "Oczyszczenie"
+  },
+  "400ddb04-5eaa-4523-a993-cfd41d4513d6": {
+    "src": "77825c477d91",
+    "pl": "Krasnoludzki urgrosz"
   },
   "4022ec06-2b50-403f-bd0a-113aa5dce2b2": {
     "src": "c6aad34b1538",
@@ -2575,6 +3195,14 @@
     "src": "07e9e4c26617",
     "pl": "Skupienie na broni (pazur)"
   },
+  "40a73b1a-1e77-4f28-91e0-4ea361e4fa62": {
+    "src": "3028ae4bb9fe",
+    "pl": "Ciężki korbacz"
+  },
+  "40ae3def-2cdd-4afd-8a8b-c11b906582de": {
+    "src": "f1c2c2dda158",
+    "pl": "Zmęczenie"
+  },
   "40c1f42c-fab6-46a3-8837-6ad3edb9c8d2": {
     "src": "482dc9901ca8",
     "pl": "Dotyk niezdarności"
@@ -2595,6 +3223,14 @@
     "src": "84475c1eafca",
     "pl": "Większa specjalizacja w broni (miecz półtoraręczny)"
   },
+  "40f01d97-26cd-469b-bb1b-7f2c938fb822": {
+    "src": "a592855d0508",
+    "pl": "Pancerz"
+  },
+  "410e6aae-353d-4a41-b64e-5abc3ef082d6": {
+    "src": "070aa9c975a2",
+    "pl": "Krasnoludzki topór wojenny"
+  },
   "412214c0-b40b-4a01-818a-65f8c8fb462e": {
     "src": "d8c3bff1886b",
     "pl": "Zebranie płomieni"
@@ -2606,6 +3242,10 @@
   "4158b97e-1665-4339-94c8-75a59a01e99e": {
     "src": "d5dfd4b6f7be",
     "pl": "Skupienie na pancerzu (przeszywanica)"
+  },
+  "415b6a85-12d9-4670-ac7b-340b6a4c4d74": {
+    "src": "31b2fb624d36",
+    "pl": "Długi łuk"
   },
   "416691a4-0b11-4d12-ae17-60826ba72c13": {
     "src": "72734c73b0d7",
@@ -2626,6 +3266,14 @@
   "41f677ea-9e93-4c3e-871b-2edb50600b16": {
     "src": "a00b47415b09",
     "pl": "Doskonały cios"
+  },
+  "41f85670-3420-4c21-b940-17df63b64dde": {
+    "src": "dbcd5e7bb7a0",
+    "pl": "Światło"
+  },
+  "420782e4-c269-4e9c-a72d-f5b2ac832050": {
+    "src": "1624e5bc418d",
+    "pl": "Lustrzane odbicie"
   },
   "4212bd7e-9ae2-44c3-9ad1-91119799f4df": {
     "src": "ed88a13882d3",
@@ -2655,6 +3303,10 @@
     "src": "de993bbae079",
     "pl": "Skupienie na żywiole — powietrze"
   },
+  "434e82aa-2c8e-4c43-a2d4-050c6b282d82": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "435ffe54-7811-4177-bb87-f83c36218333": {
     "src": "e13e0ea203e4",
     "pl": "Specjalizacja w broni (sztylet)"
@@ -2666,6 +3318,10 @@
   "43868a54-0f36-4e0b-a95f-957de25d5bf5": {
     "src": "3480ededa60f",
     "pl": "Mistrz pogromców"
+  },
+  "438aee95-2c9c-47d3-9c1f-759888050371": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "43a5db05-eb95-4604-ba8f-ce49baaeedd4": {
     "src": "d004ff3c3b43",
@@ -2687,6 +3343,10 @@
     "src": "eb4dee6f9fdc",
     "pl": "Kontrolowana kula ognia"
   },
+  "43f8dd7f-f441-4c3c-a3f9-3ab437684f40": {
+    "src": "9704d6063f0c",
+    "pl": "Dotykowa KP"
+  },
   "44096da9-71c8-4668-ad65-94e443ff0d8c": {
     "src": "8ae29a94283c",
     "pl": "Aasimar"
@@ -2694,6 +3354,10 @@
   "4422ba4f-6ce7-4f65-b5e0-c6f434a9dea1": {
     "src": "eb283c6a3e2c",
     "pl": "Palący promień (elektryczność)"
+  },
+  "443ba324-4a92-4d2c-9c40-c123d7afa1de": {
+    "src": "a04630ef8bc3",
+    "pl": "Płeć"
   },
   "443cad3f-ee66-4e98-afff-8abe021ccf2c": {
     "src": "9b55ebb448a6",
@@ -2731,9 +3395,17 @@
     "src": "0fb54cd1ca3e",
     "pl": "Zguba"
   },
+  "44aa2f60-8c47-437f-b936-2a6478af293e": {
+    "src": "736c6c9e4924",
+    "pl": "Bezbronność"
+  },
   "44cede48-cf30-4b68-b69b-e0661c0d4519": {
     "src": "68a31aefb013",
     "pl": "Pazury"
+  },
+  "44d22fba-21db-4fce-838c-c85a64246bda": {
+    "src": "5de74a81b192",
+    "pl": "Zasięg"
   },
   "44e0a2b8-8390-4310-8424-d88704775fb6": {
     "src": "b528f9d1a283",
@@ -2799,6 +3471,10 @@
     "src": "a5670743098a",
     "pl": "Większe skupienie na broni (grzmotnięcie)"
   },
+  "46aeb1d1-c6a7-4296-9028-18d068ad9529": {
+    "src": "c47593d2cf1d",
+    "pl": "Długi miecz"
+  },
   "46b00a23-d9de-4cb5-a106-0fba94e6010d": {
     "src": "cfb32f80baec",
     "pl": "Skupienie na szkole magii — wywoływanie"
@@ -2822,6 +3498,10 @@
   "4721dd88-5f75-413c-8d82-8a12cf419b3f": {
     "src": "28bd69dfa308",
     "pl": "Żrący dotyk"
+  },
+  "4730a50a-bfc8-4d5b-85ca-89e801192a83": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
   },
   "47359e76-31f1-4cf5-b3c1-20ea0ff0201f": {
     "src": "a8d3c9dd5540",
@@ -2886,6 +3566,18 @@
   "480672c9-a1d2-4444-9ad8-ac636fc29466": {
     "src": "95f9b45d676e",
     "pl": "Żelazna broda"
+  },
+  "482f31f9-972d-4abb-9d41-ad39935cb4c3": {
+    "src": "73134ce12829",
+    "pl": "Rasa"
+  },
+  "485ccfc5-1107-480a-9614-63692e2d9b28": {
+    "src": "8e588cd18774",
+    "pl": "Średnie"
+  },
+  "487f3845-23af-4b6e-8fd3-2ffac8f0b68b": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
   },
   "488b88b3-2548-423c-949b-490c2109fbfa": {
     "src": "3546c82e867e",
@@ -3019,9 +3711,25 @@
     "src": "32e356666dfc",
     "pl": "Zasłona energii pozytywnej (szybka akcja)"
   },
+  "4ba2ac9a-3a25-4548-858d-dda71c55c4ac": {
+    "src": "b0d07a3924e2",
+    "pl": "Rzut kamieniem"
+  },
+  "4bdfeb8b-49c5-433c-a331-63b72b67c686": {
+    "src": "ea125361b042",
+    "pl": "Towarzysze"
+  },
+  "4be1db22-5fcf-4064-9e64-0753d5d07320": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "4bece008-7bc8-4664-a62b-d22180c6f56b": {
     "src": "c07d62666437",
     "pl": "Skupienie na ciężkim pancerzu"
+  },
+  "4bf26430-890b-4391-a1f2-e72ecd746435": {
+    "src": "5a5c3f75ebce",
+    "pl": "Strzałka"
   },
   "4c014cc7-657b-4a80-a0c0-9df3390c49e0": {
     "src": "82ceda665335",
@@ -3067,6 +3775,10 @@
     "src": "110049cc8ca8",
     "pl": "Szał"
   },
+  "4d7cf216-fbc5-469f-a428-8f0871659116": {
+    "src": "95726a924b58",
+    "pl": "Falchion"
+  },
   "4d849ee7-05b7-453d-bfdb-b470fbe27cd9": {
     "src": "142b3683f2cc",
     "pl": "Przywołanie potwora III (1k3 wilki)"
@@ -3095,6 +3807,10 @@
     "src": "f383c8de0e5a",
     "pl": "Fałszywe życie"
   },
+  "4e1a5fbc-c9c1-4b83-b64f-27f025a2911a": {
+    "src": "869608639a41",
+    "pl": "Wytrwałość"
+  },
   "4e33ce0c-9147-46db-b8df-a29adcba6dd5": {
     "src": "032e543c8387",
     "pl": "Przywołanie pradawnego żywiołaka powietrza"
@@ -3111,9 +3827,21 @@
     "src": "2e9b220cd127",
     "pl": "Płaszcz os"
   },
+  "4e6a531f-ec00-47b5-8dab-cad43fdb9539": {
+    "src": "986c4e4cf628",
+    "pl": "Ciężki nadziak"
+  },
   "4e7a3966-86ff-48e4-a8f9-00c723b7b8b1": {
     "src": "86cf59c069d4",
     "pl": "Broń oddechowa (elektryczność)"
+  },
+  "4e8c5c7e-a567-4251-90a0-cad2bc9775db": {
+    "src": "73134ce12829",
+    "pl": "Rasa"
+  },
+  "4e8d8834-7015-4d9f-a731-fcb3ba577702": {
+    "src": "bd09ae8594cb",
+    "pl": "Ciężka tarcza"
   },
   "4e9f0e56-c852-43f2-9050-764a377945d1": {
     "src": "b1cb43327ac5",
@@ -3159,6 +3887,10 @@
     "src": "b7291063a1ad",
     "pl": "Biegłość w broni i pancerzu"
   },
+  "4feee078-3b79-466d-a272-89cd00b5fba7": {
+    "src": "4bf0a9edb350",
+    "pl": "Charakter dobry"
+  },
   "4ff7bbe6-8ff2-4202-8f9d-481c2a9a540b": {
     "src": "db7663502013",
     "pl": "Odporność nieumarłych"
@@ -3178,6 +3910,10 @@
   "504638cc-b0de-433e-ab1e-56b8742100f2": {
     "src": "10c89b363c46",
     "pl": "Nereida"
+  },
+  "5052f5e6-db83-477c-a9ec-a6b86f05e41d": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
   },
   "50537553-e2df-45d3-b475-004a449000e3": {
     "src": "c976693bb609",
@@ -3299,6 +4035,10 @@
     "src": "bf37191e8539",
     "pl": "Smilodon"
   },
+  "52657eea-cdc8-4c7f-9991-845d0fbdfb7d": {
+    "src": "526a40a447dd",
+    "pl": "Skradanie się"
+  },
   "5274526a-1749-4ffc-8a31-e3d15ff733a8": {
     "src": "0953e68a3e85",
     "pl": "Szaman"
@@ -3351,6 +4091,10 @@
     "src": "e4629276fed1",
     "pl": "Płomień umysłu"
   },
+  "542bd49d-09df-4db5-a293-f42049ae8ce3": {
+    "src": "c141faa80e43",
+    "pl": "Ogień"
+  },
   "54376f90-2c60-43ab-8628-9275b5229044": {
     "src": "58c141c96b01",
     "pl": "Taktyk — skoordynowana obrona"
@@ -3366,6 +4110,10 @@
   "54662c42-eff2-438b-b2fd-b6a000a0db4e": {
     "src": "afec38921de9",
     "pl": "Trucizna roju pająków"
+  },
+  "54730e4f-a0d0-4d1f-99e1-c577b9af5442": {
+    "src": "2e24eb8ac337",
+    "pl": "Wręcz"
   },
   "548b6bb4-8680-425a-a8df-53769875f3fd": {
     "src": "f890ecb812ff",
@@ -3414,6 +4162,10 @@
   "5589d3fb-c653-4b02-bb07-523de6dd8843": {
     "src": "1b82f98b80d3",
     "pl": "Większe skupienie na szkole magii"
+  },
+  "558cc122-ddc7-4d5f-a3c3-e5e442fad68a": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
   },
   "5591caa3-ab48-4f89-98c8-5b2fb9a71913": {
     "src": "361451bf4f64",
@@ -3471,13 +4223,25 @@
     "src": "825707b79cf1",
     "pl": "Napierśnik +5"
   },
+  "56ab14a7-4ab5-4b54-94e3-923480ad502e": {
+    "src": "d466bcf52eb6",
+    "pl": "Sen"
+  },
   "56d764cb-3bc3-45c0-ab94-2afc61f11710": {
     "src": "c1a8d6055683",
     "pl": "Błyskawiczny refleks"
   },
+  "56f12c7b-9ccc-4283-9072-8b6d1ce18d25": {
+    "src": "827d1a223580",
+    "pl": "Rapier"
+  },
   "5702652a-439d-4be8-976f-a534087b5630": {
     "src": "23f2659cc4bd",
     "pl": "Biegłość w broni (długa włócznia)"
+  },
+  "5705a5e0-a144-47a7-96b7-46e0a9096bc1": {
+    "src": "117d3c5bad0c",
+    "pl": "Podpalenie"
   },
   "5710201b-d0e0-4727-83c1-29a33ec7454a": {
     "src": "08e672414336",
@@ -3519,6 +4283,14 @@
     "src": "1b9ade0b7557",
     "pl": "Potężniejsze rozproszenie magii (cel)"
   },
+  "58b7b906-8e5d-46f3-99fd-ca3ee66ec65b": {
+    "src": "6e08fcb7cfb5",
+    "pl": "Lekka tarcza"
+  },
+  "58e48fa8-34a8-4a05-b0f8-aa00f72a2558": {
+    "src": "3e687de48a6a",
+    "pl": "Inicjatywa"
+  },
   "58f16642-27e6-4394-981a-585c858022bc": {
     "src": "4a8f3c257d31",
     "pl": "Większe skupienie na żywiole"
@@ -3558,6 +4330,10 @@
   "598d69aa-2206-4e5c-89d8-fbf559b3d70e": {
     "src": "69ad05c908eb",
     "pl": "Powrót do postaci"
+  },
+  "59aab138-41c5-4162-9d69-5644ee62221e": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
   },
   "59bae7d1-ee60-4d67-be2c-76ddcfb16e40": {
     "src": "4647ed88fce5",
@@ -3643,6 +4419,14 @@
     "src": "768d10263e2c",
     "pl": "Odporności wznoszącego się sukkuba"
   },
+  "5b9f2b94-3a7d-49be-acef-2eb0c6dfdccc": {
+    "src": "241c75409278",
+    "pl": "Kara"
+  },
+  "5bad1cca-f814-4c62-85be-5ce7ec5d17d0": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
+  },
   "5bc7e9c3-bb51-4a52-a45a-09a5e591f12f": {
     "src": "9e96f0d6441c",
     "pl": "Dobra — wytrwałość"
@@ -3691,6 +4475,14 @@
     "src": "14b4955bda35",
     "pl": "Sukkub"
   },
+  "5c8d5267-9f1b-4532-b305-cdccf5e5d00c": {
+    "src": "2e24eb8ac337",
+    "pl": "Wręcz"
+  },
+  "5c9ab814-7526-4587-949f-276c84fe4d87": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "5ca58285-9a22-43c8-be31-6cd7277b3e16": {
     "src": "c9f59773d1c8",
     "pl": "Polarna północ"
@@ -3707,6 +4499,10 @@
     "src": "f1991f955c1c",
     "pl": "Przebicie odporności na czary (mityczne)"
   },
+  "5cd86921-b72f-4414-ad23-1c9d544411ec": {
+    "src": "892b3e482474",
+    "pl": "Proca"
+  },
   "5ce9bd79-bc2c-461e-926f-213ab407c735": {
     "src": "0155e1061f7a",
     "pl": "Mściwe komety"
@@ -3714,6 +4510,10 @@
   "5cf88ff9-fe31-415a-b039-36d6e6ebf82e": {
     "src": "111a74afc067",
     "pl": "Magiczny pocisk"
+  },
+  "5cfebe2b-aad4-46c9-af98-e26227ede446": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
   },
   "5d23f3f4-77e8-480f-b53f-292ab2aa0238": {
     "src": "219a9379e2ba",
@@ -3727,13 +4527,29 @@
     "src": "debcda2edd80",
     "pl": "Ulepszone trafienie krytyczne (falchion)"
   },
+  "5d38bad4-7668-47e0-ab78-bb2d71991e58": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
+  },
+  "5d42dcc9-18ba-4de1-ba05-71bc672f6f17": {
+    "src": "a5e3aca72968",
+    "pl": "Odporność na czary"
+  },
   "5d59129b-3904-4237-af95-81979e0a1902": {
     "src": "63075a5a02bd",
     "pl": "Pazury zmiennokształtnego"
   },
+  "5d61a296-83f3-40dc-b91c-c170a433a317": {
+    "src": "117d3c5bad0c",
+    "pl": "Podpalenie"
+  },
   "5d6b53ed-d818-4f1a-9222-b8aa6edf1062": {
     "src": "500818512621",
     "pl": "Przytłaczająca obecność"
+  },
+  "5d728311-e9b0-497a-bce7-ee52aae6dba3": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "5db74496-1ff1-4dc8-bae1-6b2527626fac": {
     "src": "9af116ae6b2b",
@@ -3771,13 +4587,29 @@
     "src": "ec55d8945977",
     "pl": "Potężniejsza polimorfia (duży żywiołak wody)"
   },
+  "5e8a1fa0-b285-4d34-8ca3-09357e3cab35": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
+  },
+  "5ea15e9d-fb0f-46a2-a12b-a7f2f90611ae": {
+    "src": "5d6374be4013",
+    "pl": "Oplątanie"
+  },
   "5ed8c664-e096-43ff-814f-2705b668b178": {
     "src": "c53ecec92197",
     "pl": "Słowo chaosu"
   },
+  "5eee1f5b-4559-4314-9b95-9a5ac3bffd19": {
+    "src": "72e81feaa8a1",
+    "pl": "Pałka"
+  },
   "5f081f0f-3017-4f19-8e9f-26522596b16a": {
     "src": "8c40b4eb6298",
     "pl": "Infuzja"
+  },
+  "5f1e67d9-4b49-4e06-9aaf-714cf7540760": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
   },
   "5f247d0f-98db-438b-a77b-db7837542624": {
     "src": "453bcfe05ad1",
@@ -3790,6 +4622,10 @@
   "5f3059b0-d842-454e-ada5-a1fb25c7b45b": {
     "src": "147312221897",
     "pl": "Potężniejsza polimorfia"
+  },
+  "5f31c963-0712-4f2c-8217-13bbd3069553": {
+    "src": "6b27710dfaaf",
+    "pl": "Strategia"
   },
   "5f4132bf-ed18-4af3-bd3e-e65f141cc1b5": {
     "src": "afbd083caf0d",
@@ -3899,6 +4735,10 @@
     "src": "9a6a730af38f",
     "pl": "Rój żywiołaków: ogień"
   },
+  "614aa353-fcbd-49ab-a7d2-ba53a26ac038": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
+  },
   "614bc7b4-be29-4480-a58d-2d4c1662563c": {
     "src": "07dea9e6f1e8",
     "pl": "Brudna sztuczka — oplątanie"
@@ -3919,6 +4759,10 @@
     "src": "19c4ba74bc1e",
     "pl": "Aspekt wilka: podcięcie"
   },
+  "61cd4ff3-b512-40e1-8dfa-bb385b516055": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
+  },
   "6219b201-6b96-4305-a222-594c6f3c125a": {
     "src": "4c297e259d4c",
     "pl": "Podcięcie (mityczne)"
@@ -3934,6 +4778,18 @@
   "62761fbe-42ce-4474-ae10-14f9024f4c57": {
     "src": "89f88be527c0",
     "pl": "1 runda"
+  },
+  "628212fb-cff6-4cfc-a5ad-a143e4c3b7b1": {
+    "src": "070aa9c975a2",
+    "pl": "Krasnoludzki topór wojenny"
+  },
+  "628b9be1-a889-43ce-bb91-1b8fae89c2e4": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
+  "6297db56-fc46-44ef-905f-1110d513d19d": {
+    "src": "79622828d2d8",
+    "pl": "Anomalia"
   },
   "629cae79-c483-4d37-9ad5-95d71b110b39": {
     "src": "c2d31bc82e36",
@@ -3951,6 +4807,10 @@
     "src": "1df5edaac134",
     "pl": "Przywołanie potwora II (1k3 psy)"
   },
+  "6303c365-def0-4ad5-a847-701c36128bf2": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "630e8c57-7a27-4b76-b553-4d3449296576": {
     "src": "598848f4ad71",
     "pl": "Biegłość w broni (siangham)"
@@ -3962,6 +4822,14 @@
   "631d03b0-78c1-46e4-8113-217c29c966e0": {
     "src": "0281756d93ca",
     "pl": "Większy sztandar"
+  },
+  "632cbfb4-6ff6-4087-9d2b-6577ca047256": {
+    "src": "34ca0e766088",
+    "pl": "Grupa"
+  },
+  "632f82f6-1dfd-4d68-9988-d7978b77176f": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
   },
   "6335ca8c-1c61-4c4c-a932-e3d68d828cfa": {
     "src": "ca9bd3e4270b",
@@ -3982,6 +4850,10 @@
   "63a8af46-44c4-407c-b2a5-ce5a8831fba7": {
     "src": "f6b308875b5e",
     "pl": "Przywołanie średniego żywiołaka powietrza"
+  },
+  "63dd72f0-f673-48e7-9997-907c39c868fa": {
+    "src": "7d16eda386e1",
+    "pl": "Mdłości"
   },
   "63fe553b-c7ae-4604-8e29-a25056eeb0df": {
     "src": "ad84010cbfb2",
@@ -4019,6 +4891,10 @@
     "src": "170dcbafef5c",
     "pl": "Biegłość w broni (ciężka kusza powtarzalna)"
   },
+  "65198e0d-3e95-4dbf-9f9c-82f04a1a1c54": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
   "657a69c9-be15-4b3c-9be6-c844c82de62b": {
     "src": "a5297c10e6d7",
     "pl": "Potężniejszy zwierzęcy aspekt — małpa"
@@ -4027,13 +4903,25 @@
     "src": "71cc2b3b3890",
     "pl": "Redukcja obrażeń"
   },
+  "6595fba0-dc90-432b-9314-15b6ef71c6e9": {
+    "src": "827d1a223580",
+    "pl": "Rapier"
+  },
   "659a58dd-afd0-4e76-9057-6fd47ea76543": {
     "src": "909e5529a5fb",
     "pl": "Litania elokwencji"
   },
+  "660e00e1-7136-4891-b103-02ca0c9ba209": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "6610db28-8285-48f1-b49b-43362e238b83": {
     "src": "76b675e4e983",
     "pl": "Biegłość w broni (falcata)"
+  },
+  "661f2b2e-bef5-42a2-95a6-c491605a1c10": {
+    "src": "ed2881801d97",
+    "pl": "Długa włócznia"
   },
   "663dc4a6-f79d-45d9-a91a-917a3140dc51": {
     "src": "41b7590882c4",
@@ -4043,6 +4931,10 @@
     "src": "8d53ee53bef3",
     "pl": "Usprawnienie +1"
   },
+  "667e3199-fdd2-45b2-a229-4dc48f54f3cb": {
+    "src": "49073430a31e",
+    "pl": "Gozran"
+  },
   "668d5441-c46a-4d32-999e-48d5ec3a217f": {
     "src": "f8d2e3f30f5b",
     "pl": "Nawiedzone mgły"
@@ -4051,13 +4943,37 @@
     "src": "c2c7a2115c33",
     "pl": "Przerażający aspekt"
   },
+  "66964b11-1d3e-41b6-b976-bcf0cca3085e": {
+    "src": "c36d819e7bc6",
+    "pl": "Użyj"
+  },
   "66a8f53a-3c21-4119-acfe-1c059f63f50f": {
     "src": "d53895c6eb78",
     "pl": "Niewidzialność"
   },
+  "66a972cf-bd07-43e2-81d1-31a622a9fd56": {
+    "src": "f779ef2f92e2",
+    "pl": "Lekka buława"
+  },
+  "66b35efa-c786-49d0-81f0-0ec0a3564071": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "66d21e09-274e-4cd9-917b-2dcca656e01c": {
+    "src": "6bbf4b939fba",
+    "pl": "Popielna klątwa"
+  },
+  "66eaff7a-0b8c-471c-90f1-097ee17a004f": {
+    "src": "4b2bebbf33ae",
+    "pl": "Spowolnienie"
+  },
   "66eb7262-8576-4591-8c7d-52c6f683fc1a": {
     "src": "5973cefc3c34",
     "pl": "Modlitewki"
+  },
+  "67178a90-95db-4112-a83a-53ff0953f578": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "6718ea7a-560d-4fb7-89b6-691975607267": {
     "src": "7aeb785443a8",
@@ -4075,6 +4991,10 @@
     "src": "27cf1792f7bb",
     "pl": "Wyzwanie"
   },
+  "67751b07-6866-4a78-938b-2d3ee05c1443": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
+  },
   "678cc163-f674-4c3b-aa94-58e1df438388": {
     "src": "95bf0b8711b5",
     "pl": "Bogate doświadczenie"
@@ -4083,17 +5003,33 @@
     "src": "5fc5e4616c47",
     "pl": "Zmiana kształtu"
   },
+  "67943d73-a6d1-4ec0-baa4-248b2427c901": {
+    "src": "80d40c8d1f84",
+    "pl": "Ciężka kusza"
+  },
   "67c647aa-1d20-45d8-9726-ef1b27704839": {
     "src": "57ebabdb940e",
     "pl": "Skupienie na pancerzu (koszulka kolcza)"
+  },
+  "67e44787-eda2-4cd9-abaa-00179634782b": {
+    "src": "a51ee30495b3",
+    "pl": "Wyczerpanie"
   },
   "6802e801-581a-4d84-b2d4-56f952a9fb03": {
     "src": "0bd287f6ce17",
     "pl": "Roślina"
   },
+  "68181eb1-f479-430e-ae58-5896e61be5de": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "682eeae9-4e84-488a-a9d3-493681ed7afa": {
     "src": "55b469ac3159",
     "pl": "Błogosławieństwo szczęścia i determinacji"
+  },
+  "68344f07-ad1c-4fca-815e-e2f7c414ac7c": {
+    "src": "44bc3799892c",
+    "pl": "Leczenie"
   },
   "6834b93a-3b3d-4995-afee-e312b27f9b2b": {
     "src": "5020a70a25ea",
@@ -4134,6 +5070,10 @@
   "69114a7a-4421-4b6e-941e-c225ad1569e0": {
     "src": "3a1cb9640cf9",
     "pl": "Śnieżka — zachwianie"
+  },
+  "69310aa5-90c9-400d-881f-cf736f659a91": {
+    "src": "1c9ed3fbd6a2",
+    "pl": "Żądło"
   },
   "69393ff4-abe3-4e9a-967d-649268447662": {
     "src": "8935282eca0b",
@@ -4187,6 +5127,10 @@
     "src": "6b985aa277ed",
     "pl": "Diabelstwo"
   },
+  "69fef09e-8cde-404e-9898-c64a0db03d32": {
+    "src": "bfe7eb5a83c4",
+    "pl": "Skrzydło"
+  },
   "6a2ee800-3e99-4021-b949-989032930c2f": {
     "src": "8f20be188003",
     "pl": "Polarny promień"
@@ -4206,6 +5150,10 @@
   "6a8ffb6e-1293-4753-afc8-8e310479a875": {
     "src": "074c808f77c0",
     "pl": "Trening broni (zamknij)"
+  },
+  "6a9277fd-38b9-4fbd-9f44-176c5badb3bf": {
+    "src": "3ba02cd2a876",
+    "pl": "Macka"
   },
   "6a9d1923-0bc1-42a1-b603-4259b12498da": {
     "src": "c8fff05fd62d",
@@ -4275,6 +5223,10 @@
     "src": "a00e2bc3f67e",
     "pl": "Rozkaz — padnij"
   },
+  "6c59c9e0-3c68-45b4-bdd4-9cf3a672ce6f": {
+    "src": "63ee3a1b965a",
+    "pl": "Siła"
+  },
   "6c59ed31-d2f4-4612-af95-c075aea1e939": {
     "src": "d73d268a75c8",
     "pl": "Ochrona przed dźwiękiem — wspólnie"
@@ -4307,6 +5259,10 @@
     "src": "6f69e9c5e740",
     "pl": "Burza zarazy: oślepiająca choroba"
   },
+  "6cc39660-a510-4d69-a9fd-92935210ac1e": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "6ccc694c-5fbe-49b3-8bb8-d2615ce9caf8": {
     "src": "c3e4b7e184aa",
     "pl": "Opóźnienie trucizny"
@@ -4319,6 +5275,10 @@
     "src": "cb9aac729593",
     "pl": "Postać dżina: marid"
   },
+  "6d28a680-5ac7-475c-8a3e-66b1b2ea3686": {
+    "src": "24801e4a06fb",
+    "pl": "Rogi"
+  },
   "6d2f2545-d1e1-4add-8658-b19b91509da7": {
     "src": "d252c86a1955",
     "pl": "Większe skupienie na broni (ciężka kusza)"
@@ -4326,6 +5286,10 @@
   "6d3b4e1b-891e-459e-951f-a8840f627470": {
     "src": "45e23c61ff86",
     "pl": "Skórznia +4"
+  },
+  "6d716afd-16e5-4e6e-b72f-be93b33a92aa": {
+    "src": "e3f0e8afab72",
+    "pl": "Maczuga"
   },
   "6d7b2275-6ad3-46f8-9217-7935fd9189eb": {
     "src": "4ec4c7e5fcec",
@@ -4351,6 +5315,10 @@
     "src": "86f2fed30072",
     "pl": "Klątwa słabości"
   },
+  "6ded23ed-ce01-4487-95d4-6e97bc5477b3": {
+    "src": "f2b23cdca8d1",
+    "pl": "Zauroczenie"
+  },
   "6df539cd-16f3-46e6-b59e-018a391a5c54": {
     "src": "27ee811829c5",
     "pl": "Potworny humanoid"
@@ -4363,6 +5331,14 @@
     "src": "dc8d03f8af66",
     "pl": "Specjalizacja w broni (krótki miecz)"
   },
+  "6e33a430-1628-4fab-980f-7b73d23e205c": {
+    "src": "986c4e4cf628",
+    "pl": "Ciężki nadziak"
+  },
+  "6e563071-c337-4a7c-83c7-9e9c154d91de": {
+    "src": "bd09ae8594cb",
+    "pl": "Ciężka tarcza"
+  },
   "6e6636ce-8ea1-4524-8ec7-becdde15e9cf": {
     "src": "98c0557bb678",
     "pl": "Specjalizacja w broni (bomba)"
@@ -4370,6 +5346,10 @@
   "6ed42b72-f2f5-46ad-a59b-dc60984c08aa": {
     "src": "f862e551a64b",
     "pl": "Aura większej odwagi"
+  },
+  "6edc51da-d4af-4773-ae50-e88260faa53b": {
+    "src": "6b27710dfaaf",
+    "pl": "Strategia"
   },
   "6ee0e560-74a5-410d-8275-b909af9d5274": {
     "src": "ce572717837f",
@@ -4423,9 +5403,17 @@
     "src": "67dffe0bbc95",
     "pl": "Skupienie na broni (lekka buława)"
   },
+  "6fbf6695-3b84-4a82-a152-21fb1bbf3de2": {
+    "src": "362212fd8e9d",
+    "pl": "Wywoływanie"
+  },
   "6fc24cf6-8871-4ef8-b6a8-5acc467fc8c7": {
     "src": "3ed69cfd4593",
     "pl": "Żagiew"
+  },
+  "708f30ac-81eb-452e-8f51-8179cfe561de": {
+    "src": "241c75409278",
+    "pl": "Kara"
   },
   "70afd508-daad-451e-a531-a9f60f2193c2": {
     "src": "011c11aabe44",
@@ -4455,6 +5443,10 @@
     "src": "866369260694",
     "pl": "Uścisk zimy"
   },
+  "718c0715-d3fd-476e-8a04-1a42f5f18c92": {
+    "src": "bd4076f29ec7",
+    "pl": "Dyplomacja"
+  },
   "719ea806-7729-46d5-9254-f0a7a272c956": {
     "src": "3546d3e752ea",
     "pl": "Magiczny ogon (kitsune)"
@@ -4463,6 +5455,18 @@
     "src": "421acf13c1cb",
     "pl": "Uzdrowienie"
   },
+  "71b7331e-93f1-4043-9e54-3ab636370a0f": {
+    "src": "75079e97b3cc",
+    "pl": "Wstrząśnięcie"
+  },
+  "71c2a7ed-a4b1-4693-a59f-bd978c5c563f": {
+    "src": "4d99dff1fb96",
+    "pl": "Powalenie"
+  },
+  "71cce226-2845-4884-be2b-77011e7adb60": {
+    "src": "140262b32b0c",
+    "pl": "Strach"
+  },
   "71dbb1a1-3c47-4c96-b0e0-8469e6e9b61c": {
     "src": "05e67f3c02a4",
     "pl": "Stworzenie nieumarłego (zbroja strażnicza)"
@@ -4470,6 +5474,10 @@
   "720994c2-4d25-4a6a-8e3d-e8d599c60bce": {
     "src": "a356409a1fbe",
     "pl": "Wytrzymałość niedźwiedzia — zbiorowo"
+  },
+  "72152463-46c6-4436-8284-9e23dd6995f9": {
+    "src": "cde8a23f14ed",
+    "pl": "Estok"
   },
   "723e5553-b2be-45b3-8073-adbf0f89fd8d": {
     "src": "20869207b533",
@@ -4507,9 +5515,29 @@
     "src": "74f0fbabbbc2",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g}/poziom lub 1 runda"
   },
+  "72f52ecd-bedf-4091-bcb0-84fa41bba33a": {
+    "src": "eb829f2bfbb3",
+    "pl": "Ciężka buława"
+  },
   "732f70b6-d38a-450a-b7a2-ba7d0ac3484b": {
     "src": "e030ab1f6655",
     "pl": "Większy taktyk"
+  },
+  "7343da18-f92b-4572-bf49-12d4947458b6": {
+    "src": "869608639a41",
+    "pl": "Wytrwałość"
+  },
+  "7354818c-1909-49b3-8c26-02d58e2d5c62": {
+    "src": "dcd1d5223f73",
+    "pl": "Imię"
+  },
+  "7358f7b5-3cda-4adb-93d0-b381501d47e2": {
+    "src": "aafc7b0e9b9e",
+    "pl": "Broń"
+  },
+  "7363de45-0df1-4a54-b6f8-a493ec1bbc8c": {
+    "src": "cc172a7c8269",
+    "pl": "Promień"
   },
   "736d75f4-d11d-4fb5-9ab1-b892f6487f09": {
     "src": "99fa20c551fc",
@@ -4563,6 +5591,10 @@
     "src": "cbee70b800fb",
     "pl": "Harmoniczny czar"
   },
+  "74aee706-bebb-4711-b370-7c0fa131f7b9": {
+    "src": "ed2881801d97",
+    "pl": "Długa włócznia"
+  },
   "74b2af3d-a799-4e3e-8243-678dee087568": {
     "src": "4fc6f8dfe2d5",
     "pl": "Metamagia (uporczywy czar)"
@@ -4574,6 +5606,10 @@
   "74f4ede8-4f4e-4b95-92c4-dd53e1ad9fc2": {
     "src": "db98cf2826ab",
     "pl": "Odporność na kwas"
+  },
+  "7501d5c3-ac37-45e8-9e91-7ea3c78cd393": {
+    "src": "80fc40213320",
+    "pl": "Odkrycie"
   },
   "7539a340-1ac9-4f09-8750-f29b6dd3f837": {
     "src": "06a8de7c3c20",
@@ -4595,9 +5631,17 @@
     "src": "329136f5c895",
     "pl": "Kły jaskini"
   },
+  "75bac3a8-4732-492e-af79-d40caecb3af1": {
+    "src": "a0bba6381246",
+    "pl": "Pogoda"
+  },
   "75d0b165-60fb-4f52-b7cc-75d5acec0a3f": {
     "src": "b2523074a541",
     "pl": "Trening broni"
+  },
+  "75eea8e1-a064-43b3-90cc-f1e2416619af": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
   },
   "760d92e1-5863-4a71-8a8b-6b26eb16a529": {
     "src": "4cda850cfdfc",
@@ -4618,6 +5662,14 @@
   "76666564-9073-4a9b-8225-a8bc47e63cf0": {
     "src": "d3da0515555b",
     "pl": "Ulepszone trafienie krytyczne (dotyk dystansowy)"
+  },
+  "766ad9f5-db9c-4bca-89a1-9377b324f95f": {
+    "src": "9444f216899d",
+    "pl": "Unik"
+  },
+  "766b694f-44d2-46b2-87b2-d85294765afa": {
+    "src": "f2465f78e06e",
+    "pl": "Gracja"
   },
   "7684ec1a-93c8-4bc5-b51a-94dbd72f10f5": {
     "src": "98aabef8e95d",
@@ -4647,6 +5699,10 @@
     "src": "3b7b45d28e02",
     "pl": "Egida Desny"
   },
+  "76ccd733-fa60-4231-93b5-6eebee84f662": {
+    "src": "f151cd9e12c8",
+    "pl": "Zimno"
+  },
   "7704ca0a-1ac8-4d92-81c4-e6d0949980aa": {
     "src": "20605d122bac",
     "pl": "Zadawanie poważnych ran"
@@ -4670,6 +5726,10 @@
   "77a07d40-7622-4911-bdea-ed2ffbab0727": {
     "src": "b028e595cd75",
     "pl": "Potężniejsze fałszywe życie"
+  },
+  "77ad3c4a-1411-46de-a73a-205f64e09756": {
+    "src": "96e3bcc3bc03",
+    "pl": "Kłute"
   },
   "77b72a76-716c-4e50-92ee-237cc30de955": {
     "src": "eefac0ff23ee",
@@ -4699,9 +5759,21 @@
     "src": "bb6138050a07",
     "pl": "Oread"
   },
+  "782d1632-0b34-4fae-8cbc-6eba0635ef71": {
+    "src": "4cd548f3cc29",
+    "pl": "Atak"
+  },
   "783675f3-ec43-4ab6-b029-58ce22038246": {
     "src": "83ee7661cc5f",
     "pl": "Specjalizacja w broni (lekka kusza)"
+  },
+  "784a082b-1dc2-46f7-aae1-9950b3f8785b": {
+    "src": "6a45cdfbff0c",
+    "pl": "Kosa"
+  },
+  "784fdd44-6b25-410e-aa00-0d7c99216f0b": {
+    "src": "35de2da49504",
+    "pl": "Regeneracja"
   },
   "7855f342-4536-4cb9-ac8c-6e6711d97916": {
     "src": "d8422d8937eb",
@@ -4710,6 +5782,10 @@
   "787b5d59-f343-41af-ba85-0f6b83dfca6c": {
     "src": "0665820cee1b",
     "pl": "Sirocco"
+  },
+  "788d9e71-86dc-4555-8350-f46b200162bf": {
+    "src": "9d597870c4b3",
+    "pl": "Charakter"
   },
   "788f9058-f9a0-4f86-b258-14ec5d446d6c": {
     "src": "07a36ca11a38",
@@ -4779,6 +5855,14 @@
     "src": "09205b1dd12f",
     "pl": "Figlarz"
   },
+  "79ec53a2-0e49-4397-9f07-537dc0c060a0": {
+    "src": "63c5b77101f2",
+    "pl": "Czar"
+  },
+  "79eefc20-8027-4139-9d84-ff2f9a11d4b5": {
+    "src": "713166971d73",
+    "pl": "Rozkaz"
+  },
   "79f29538-eb2a-4ffb-af3f-b1f9d225d0ad": {
     "src": "d15ecdeb22e3",
     "pl": "W środku burzy"
@@ -4787,9 +5871,21 @@
     "src": "79df19c3d925",
     "pl": "Większe skupienie na rozproszeniu"
   },
+  "7a0246ab-a425-40f7-918e-46ceaea03d5b": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
+  "7a11fb90-fe96-4135-b357-e4e15388b953": {
+    "src": "382e766581df",
+    "pl": "Szczęście"
+  },
   "7a14c202-9be0-43a3-9b64-d7deddd3d5b0": {
     "src": "4064867eaeaa",
     "pl": "Przywołanie dużego żywiołaka ognia"
+  },
+  "7a1d20a2-2c65-45c8-80e1-d57b94c95ffa": {
+    "src": "ec75f79040af",
+    "pl": "Przywództwo"
   },
   "7a310617-a060-4fab-a503-c6bd0f621806": {
     "src": "7079a17ae5ea",
@@ -4799,9 +5895,17 @@
     "src": "8816c52bc587",
     "pl": "Czarodziej"
   },
+  "7a4fd9f0-b295-4e06-bc8a-c32b9b85f7a9": {
+    "src": "5d6374be4013",
+    "pl": "Oplątanie"
+  },
   "7a70bc70-dd8e-4d72-aadd-a6d0ac8b98fa": {
     "src": "d42ca1c79cd6",
     "pl": "Skupienie na pancerzu (półpłytówka)"
+  },
+  "7a7cac54-fe16-4975-aefc-13967b4731c6": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "7a988054-6c22-445e-80ff-5517a587dcab": {
     "src": "926c5b431404",
@@ -4814,6 +5918,10 @@
   "7ac9f1bb-ab14-4d64-8543-4c97a64a71bd": {
     "src": "323e23685e26",
     "pl": "Wola — neguje"
+  },
+  "7af41ab8-31af-4ca4-8c6f-f25e064e67e0": {
+    "src": "ae9c3bd11f76",
+    "pl": "Ogon"
   },
   "7b1b09b4-fefb-46eb-b9ce-521cb95343eb": {
     "src": "2b010601b803",
@@ -4843,6 +5951,14 @@
     "src": "ffcdc1b526f2",
     "pl": "Taktyk — mur tarcz"
   },
+  "7bb0881b-7960-47cd-aa23-1294e7fbdc91": {
+    "src": "ed1a5a81b812",
+    "pl": "Magia"
+  },
+  "7bb521a3-ace0-4aac-b18f-fa9e3bf68be2": {
+    "src": "359be5f85088",
+    "pl": "Bomba"
+  },
   "7bc14ba9-3b8a-49e9-aff0-5cb5a5da4d9f": {
     "src": "fbcec260af35",
     "pl": "Ochrona przed zimnem — wspólnie"
@@ -4850,6 +5966,10 @@
   "7bc3885f-e026-4cd9-93e0-a7f865c7fd92": {
     "src": "6b7573221b4f",
     "pl": "Usunięcie klątwy"
+  },
+  "7bcd54da-61e7-4b78-80a6-d5f1f50a81d6": {
+    "src": "9f4d6b987fe6",
+    "pl": "Dźwięk"
   },
   "7bceffcc-58f7-41a1-b114-ff9379bc2fb5": {
     "src": "d53895c6eb78",
@@ -4862,6 +5982,10 @@
   "7c1694cb-f8e2-4058-977b-8442104b36f0": {
     "src": "19422889e225",
     "pl": "Kroczący Rój"
+  },
+  "7c23a876-1907-490c-8fda-169aca2bb2ce": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
   },
   "7c39915d-51f2-47c8-a5d7-4c40dd21ba81": {
     "src": "bb49ed78de63",
@@ -4895,6 +6019,22 @@
     "src": "d1779fb543bb",
     "pl": "Szybki ruch"
   },
+  "7d11bcd4-c323-4a85-ae4a-5ccd27769a7e": {
+    "src": "ec75f79040af",
+    "pl": "Przywództwo"
+  },
+  "7d13ea71-a00c-44dc-8ced-cbc8db6b584f": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "7d1f7bce-850c-45b0-8ce2-7d3c5352cfc7": {
+    "src": "bd09ae8594cb",
+    "pl": "Ciężka tarcza"
+  },
+  "7d362b5f-7ce2-4764-aaba-944f9d4245c7": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "7d6c766e-40a6-4d24-ae4d-30553fa87939": {
     "src": "45fe07b35406",
     "pl": "Oplątanie"
@@ -4915,6 +6055,14 @@
     "src": "45fe07b35406",
     "pl": "Oplątanie"
   },
+  "7de1802d-0fd3-452c-bd29-b6d0c987e1a1": {
+    "src": "65dbf0ecdde3",
+    "pl": "Przebicie odporności na czary"
+  },
+  "7ded600a-3082-4876-98ff-23e9ffd7cf1f": {
+    "src": "8664d8a3721c",
+    "pl": "Atut"
+  },
   "7e215953-0e41-40c9-8662-d3cdbba85333": {
     "src": "7caf523f691b",
     "pl": "Licz"
@@ -4923,9 +6071,17 @@
     "src": "83bd77844403",
     "pl": "Demon"
   },
+  "7e2f10cf-ff18-48c4-9c61-4e8c19c97fce": {
+    "src": "a5e3aca72968",
+    "pl": "Odporność na czary"
+  },
   "7e41295b-ccb2-4e40-8647-9350aa57bc89": {
     "src": "cf2a63375a57",
     "pl": "Transformacja"
+  },
+  "7e4724d4-579e-4fd1-b4bc-d0016bac9911": {
+    "src": "c35070bce1f5",
+    "pl": "Odporność"
   },
   "7e4c36e0-c6ba-4914-a8a9-bcc050616123": {
     "src": "61e367c9373a",
@@ -4979,6 +6135,10 @@
     "src": "e5dd303e3208",
     "pl": "Walka konna"
   },
+  "7f366099-a41c-4fc2-a9df-ddb927199cb2": {
+    "src": "4fc52a3c4c55",
+    "pl": "Czas trwania"
+  },
   "7f3ba145-d2d7-44ed-a7ce-9858837ee8bf": {
     "src": "8ea005863732",
     "pl": "Słowo mocy: śmierć"
@@ -5015,6 +6175,14 @@
     "src": "48d608e25bf8",
     "pl": "Zwierzęcy aspekt — raptor"
   },
+  "7fd7a8d8-a066-454a-9069-61f89dd08fd4": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
+  },
+  "7fe7cfb1-d1ad-46f7-bd6b-6eb1cb8fff51": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
   "801420ca-c2b9-4579-8f07-3575b83ea25d": {
     "src": "75dd0de67dd4",
     "pl": "Cieniste wywoływanie"
@@ -5031,6 +6199,14 @@
     "src": "33da1a62be17",
     "pl": "Ulepszone trafienie krytyczne (rapier)"
   },
+  "80706cff-c306-44d6-8835-7999544af8bb": {
+    "src": "9507ad17d71f",
+    "pl": "Dezorientacja"
+  },
+  "807f6b6b-fccc-43ac-a009-9f25c1115cf1": {
+    "src": "c71c66ea7e4c",
+    "pl": "Włócznia"
+  },
   "80ab1a19-20b5-41bf-8f0f-956238ce7b0e": {
     "src": "8ecaf136d79f",
     "pl": "Przywołanie średniego żywiołaka ziemi"
@@ -5043,6 +6219,10 @@
     "src": "22984d924bf1",
     "pl": "Zwój: pełna synchronizacja"
   },
+  "81400c4c-b99b-4980-b5e0-bfa43a772a53": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
+  },
   "8153ca33-2c0e-4bd7-af0d-fae1751588ee": {
     "src": "ed9b9b7668df",
     "pl": "Ubodzenie"
@@ -5050,6 +6230,10 @@
   "81602db6-587c-456e-91ce-adf30c8b8ab8": {
     "src": "59c8e0a1cbfa",
     "pl": "Polimorfia (mały żywiołak ziemi)"
+  },
+  "816fa3a6-fa96-41da-9c47-05156d3aa8e8": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "817ec204-38a4-46dc-b909-084007643b40": {
     "src": "cf2a63375a57",
@@ -5067,6 +6251,10 @@
     "src": "b684c34d11ad",
     "pl": "Zbroja z surowej skóry +4"
   },
+  "81c029f7-e179-4c2a-a923-3c0498f9fffb": {
+    "src": "75079e97b3cc",
+    "pl": "Wstrząśnięcie"
+  },
   "81c065b6-c69c-44f2-a31b-4a0745f51415": {
     "src": "ae240e82a98d",
     "pl": "Skarb Nocnych Wysp (pakiet 3)"
@@ -5075,6 +6263,10 @@
     "src": "03f66a6aa2a2",
     "pl": "Skupienie na broni (włócznia)"
   },
+  "81eb2b00-6ff1-4089-b4fb-cd077c757218": {
+    "src": "2068b81b75d4",
+    "pl": "Zasięg"
+  },
   "81f64328-60f4-4be5-8186-5a5d9532a2f5": {
     "src": "09c089d301a9",
     "pl": "Styl okładania"
@@ -5082,6 +6274,10 @@
   "81f9e742-0646-4300-aeea-a99b6632446c": {
     "src": "df3e1402c169",
     "pl": "Mistrz wiedzy"
+  },
+  "822a4086-6fc4-4019-ae48-ee937e6ea0ce": {
+    "src": "3977fa4ab074",
+    "pl": "Zachwianie"
   },
   "824b92cb-1701-4120-945e-a3e89aec65c0": {
     "src": "9e8222e95037",
@@ -5119,6 +6315,10 @@
     "src": "8c40b4eb6298",
     "pl": "Infuzja"
   },
+  "82de6feb-2585-47dd-9ab1-5b9c310d0929": {
+    "src": "28e3e479e087",
+    "pl": "Cecha"
+  },
   "82e95ca1-6cc5-42ac-b26a-d7ccaa321612": {
     "src": "25ede0790e81",
     "pl": "Zabójczy cel (mityczne)"
@@ -5147,9 +6347,21 @@
     "src": "cf2a63375a57",
     "pl": "Transformacja"
   },
+  "8396e0b1-fffa-4329-a730-9f133e6a13b1": {
+    "src": "dcdb457a4c3c",
+    "pl": "Odrzucanie"
+  },
+  "83a0df4d-65b8-418a-b398-32f36a93ff77": {
+    "src": "3e687de48a6a",
+    "pl": "Inicjatywa"
+  },
   "83d4d8c6-7e96-43b3-b76e-acf1316748b5": {
     "src": "d61f43e8df35",
     "pl": "Ulepszone trafienie krytyczne (skrzydło)"
+  },
+  "83dec3d3-06fc-4950-b035-39ed078b4679": {
+    "src": "bc1b88907d3b",
+    "pl": "Dźwięk"
   },
   "8408e85f-ff0b-495f-a9e8-7eadf077c801": {
     "src": "8d53ee53bef3",
@@ -5166,6 +6378,10 @@
   "844a6288-134e-437b-b57f-2234ab00ed17": {
     "src": "f18fe90f0b94",
     "pl": "Złe spojrzenie"
+  },
+  "845397fa-eacb-4801-886e-0fc545acd136": {
+    "src": "ed1a5a81b812",
+    "pl": "Magia"
   },
   "84541678-b4ff-4104-a59b-81a917590e66": {
     "src": "7a97117d515e",
@@ -5186,6 +6402,10 @@
   "84fa2009-3007-47ce-942e-4e86aa3eb252": {
     "src": "469b5de45896",
     "pl": "Sztuczki"
+  },
+  "8515b99a-d810-4b37-8bea-584b3e7b5371": {
+    "src": "04135f433e3a",
+    "pl": "Młot bojowy"
   },
   "854a7071-d7cd-4a41-af78-22e9170aa125": {
     "src": "71cc2b3b3890",
@@ -5219,6 +6439,14 @@
     "src": "00888f2a58ab",
     "pl": "Dodatkowa arkana"
   },
+  "8593b9c1-dcb2-4ddb-9378-ce413cb421ce": {
+    "src": "ed1a5a81b812",
+    "pl": "Magia"
+  },
+  "85e30980-2ffa-46af-ba84-27e424fbdf21": {
+    "src": "140262b32b0c",
+    "pl": "Strach"
+  },
   "8629d2a3-b611-4117-8c5a-483ebaf2f7d2": {
     "src": "b2038cd41ae7",
     "pl": "Broń zakłócająca"
@@ -5234,6 +6462,10 @@
   "8630b47c-429a-4d35-9b7c-a1771e7d7e69": {
     "src": "b5a39987535f",
     "pl": "Pomniejsze ożywienie zmarłych"
+  },
+  "8680c2b9-103e-466c-b4b6-b3fb84eb401d": {
+    "src": "7caa0fa619e3",
+    "pl": "Wielki miecz"
   },
   "86a4b9bf-9bc7-4395-a4af-8625c3235425": {
     "src": "00922aee9925",
@@ -5259,9 +6491,17 @@
     "src": "670add6339bb",
     "pl": "Promień piekielnego ognia"
   },
+  "878e54c5-a36e-4a0e-aaf7-d8c2bdd5c151": {
+    "src": "6a0a0288ac6b",
+    "pl": "Czary"
+  },
   "878f7f57-94cd-47db-a58b-63459079f2b8": {
     "src": "051b87b64c41",
     "pl": "Biegłość w broni (ciężki korbacz)"
+  },
+  "87a174cf-2d90-4493-baef-2106ccb340c3": {
+    "src": "b4d41a3fea0e",
+    "pl": "Atak z zaskoczenia"
   },
   "87a5b77a-6b49-4d07-897c-a1cc77bfb2a0": {
     "src": "3439f5849c6c",
@@ -5279,9 +6519,21 @@
     "src": "e9737018aa31",
     "pl": "Polimorfia"
   },
+  "87fb6f43-a4b0-405d-b5b9-c5741e34df40": {
+    "src": "885b940d512c",
+    "pl": "Oszołomienie"
+  },
   "87ff7718-ad86-4900-a584-c25984dc0117": {
     "src": "6ba5233d2879",
     "pl": "Zbroja łuskowa +4"
+  },
+  "880cea75-f7ab-43d7-9a55-3053cdb94781": {
+    "src": "e0ab4adb01b2",
+    "pl": "Cechy"
+  },
+  "881d363e-e644-473d-82d4-cc4cbd0d590b": {
+    "src": "ae9c3bd11f76",
+    "pl": "Ogon"
   },
   "88289f95-d5af-4800-80b7-babe3c69d541": {
     "src": "eb0d854eff9d",
@@ -5387,6 +6639,10 @@
     "src": "2f1e98a71d7f",
     "pl": "Ucztujący na krwi (dhampir)"
   },
+  "8b09051c-cd70-4247-89b3-f86664ca906c": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
+  },
   "8b0a54da-db9e-431c-901f-7d47a13a16cf": {
     "src": "a37430e22cd0",
     "pl": "Mruganie"
@@ -5423,6 +6679,10 @@
     "src": "f18fe90f0b94",
     "pl": "Złe spojrzenie"
   },
+  "8bb4e76d-389b-417b-8aba-591e3c810a7a": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
+  },
   "8bcb8d26-74f5-4977-a0be-b805c78140f6": {
     "src": "0160733d2828",
     "pl": "Anioł"
@@ -5430,6 +6690,10 @@
   "8bfc7e7a-7c13-4ce5-99e8-395a4e155202": {
     "src": "56ab1fb1ce7f",
     "pl": "Broń oddechowa"
+  },
+  "8c0a4e26-0612-46b0-8376-342e11b985b1": {
+    "src": "359be5f85088",
+    "pl": "Bomba"
   },
   "8c247587-e393-4112-8345-0f0f871ded21": {
     "src": "493e55547480",
@@ -5447,6 +6711,18 @@
     "src": "509a1c681d6d",
     "pl": "Arkanista"
   },
+  "8c61c4ee-5821-4db7-b918-cf5676f36f65": {
+    "src": "8664d8a3721c",
+    "pl": "Atut"
+  },
+  "8c6ccbe5-6c8f-44ba-9e62-581385d81f1c": {
+    "src": "47564edb94d9",
+    "pl": "Krótki miecz"
+  },
+  "8c7c0027-e96a-4edb-b42d-c4c75d7a7787": {
+    "src": "9a140d319b0d",
+    "pl": "Toporek"
+  },
   "8c7e2cc2-1ed6-466d-9094-759155ab3f98": {
     "src": "c4d1eeddb1dc",
     "pl": "Skupienie na broni (lekka kusza)"
@@ -5454,6 +6730,10 @@
   "8c8fb624-018b-4a3b-a5ba-a63847914efd": {
     "src": "066f2bc3e7d3",
     "pl": "Przywołanie większego żywiołaka"
+  },
+  "8c937d95-7ea9-4893-abd7-7d8b6dfe3426": {
+    "src": "55c6d491cadd",
+    "pl": "Szpon"
   },
   "8cb71b55-81d4-4601-afdd-4a2da679a57b": {
     "src": "02c941ef6715",
@@ -5463,6 +6743,10 @@
     "src": "2ecd4f7fb5d9",
     "pl": "Ruchliwość w walce"
   },
+  "8cd056c6-ba09-490d-be12-bec1c756fa90": {
+    "src": "d466bcf52eb6",
+    "pl": "Sen"
+  },
   "8cfa78f4-4889-490b-801d-8965b5426e80": {
     "src": "e42fb6fe4ee7",
     "pl": "Zaklinacz"
@@ -5470,6 +6754,10 @@
   "8cfdad1a-5ceb-4896-adb7-603fcb8a3319": {
     "src": "b1daa3855b5e",
     "pl": "Zwierzęcy towarzysz"
+  },
+  "8cffe98f-1648-426e-a3a5-9881bc26a51e": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
   },
   "8d7233b3-b5a5-493f-b2c6-a905d566d265": {
     "src": "cdb11bf71b44",
@@ -5531,6 +6819,10 @@
     "src": "469b5de45896",
     "pl": "Sztuczki"
   },
+  "8e213d34-3a0c-4931-9d31-0ab904ead639": {
+    "src": "bfe7eb5a83c4",
+    "pl": "Skrzydło"
+  },
   "8e298498-6e6c-42d1-829a-1340f3761989": {
     "src": "7482e374b5bd",
     "pl": "Legenda"
@@ -5554,6 +6846,10 @@
   "8e6dc04c-38a3-43ef-abdd-3975dfeca020": {
     "src": "3487bcbd95d5",
     "pl": "Rezonujące słowo"
+  },
+  "8e901dc9-4388-4285-9f41-4b22f81da4f4": {
+    "src": "95726a924b58",
+    "pl": "Falchion"
   },
   "8e9e0711-1924-4f51-a02c-196f79757167": {
     "src": "b7c9b5ccd3e3",
@@ -5590,6 +6886,10 @@
   "8f48615e-6d23-469d-920e-e7d446568b0e": {
     "src": "9474e31ac36a",
     "pl": "Ulepszone elfie niewrażliwości"
+  },
+  "8f4d3591-cbdb-4565-811c-a698af96bebc": {
+    "src": "c939327ca16d",
+    "pl": "Dobro"
   },
   "8f55f67c-f789-496b-99a5-7af719c13749": {
     "src": "b4eb600e2bd2",
@@ -5695,6 +6995,10 @@
     "src": "eee8a35cddba",
     "pl": "Promień słońca"
   },
+  "911292ff-e720-4e89-9e07-cc958133393d": {
+    "src": "3331d5456d2d",
+    "pl": "Oszczep"
+  },
   "91136be7-67e3-4de7-87d9-3dff03501636": {
     "src": "21f2bb4bb4aa",
     "pl": "Błogosławieństwo salamandry"
@@ -5727,9 +7031,17 @@
     "src": "453339c8a3cf",
     "pl": "Skupienie na umiejętności"
   },
+  "91edf2a6-4a73-4b01-a2c1-048563d245a3": {
+    "src": "442d7a44db20",
+    "pl": "Proca drzewcowa"
+  },
   "91f0e301-534b-4f6c-9b05-7f58ae680832": {
     "src": "ed9b9b7668df",
     "pl": "Ubodzenie"
+  },
+  "91f1554a-2b6e-41c7-8177-c4a57b21c41f": {
+    "src": "9704d6063f0c",
+    "pl": "Dotykowa KP"
   },
   "92067cae-d1fb-4470-b06c-bd76cfd932b6": {
     "src": "cfaa7f388c88",
@@ -5755,6 +7067,10 @@
     "src": "bd13d5a0906b",
     "pl": "Podcięcie"
   },
+  "928b7456-a5ab-4ac8-9474-d32c2768f86d": {
+    "src": "20fefb5a5378",
+    "pl": "Rova"
+  },
   "928b928f-c5d9-455f-b04c-7fe05d323d03": {
     "src": "634b1ece3279",
     "pl": "Potężniejsze bohaterstwo"
@@ -5762,6 +7078,14 @@
   "92e8d8be-5ce4-4804-8be7-da22a228e30d": {
     "src": "9e17a3df909b",
     "pl": "Smocza postać III (niebieski)"
+  },
+  "92ebaf49-bcc9-4506-8ee4-67c55ce0d7a9": {
+    "src": "5679daa7c55d",
+    "pl": "Sztylet"
+  },
+  "93156ccc-9835-4569-bf23-ea0a2c0faab4": {
+    "src": "fbc7be683a2a",
+    "pl": "Szyki"
   },
   "93627872-d8f4-4aad-8067-c339125951cf": {
     "src": "67698a48e641",
@@ -5787,9 +7111,17 @@
     "src": "9f673984e2a6",
     "pl": "Metamagia (przyspieszenie czaru)"
   },
+  "93fe09a9-9607-4755-af87-882092790424": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
   "941d1b74-2894-4818-8920-b2ed463e9265": {
     "src": "b8b1293f82fa",
     "pl": "Alchemik"
+  },
+  "94303d21-4518-4d10-8def-5021a65788b2": {
+    "src": "e188d7831c07",
+    "pl": "Sejmitar"
   },
   "944a0978-89c3-46ce-9a19-91496c1f54a6": {
     "src": "2977f8480031",
@@ -5823,6 +7155,10 @@
     "src": "2c375591040f",
     "pl": "Zwierzęcy aspekt — szop"
   },
+  "94da3dbb-a895-4c73-a665-28a3a0d9f1a4": {
+    "src": "6cc4eb473ade",
+    "pl": "Paraliż"
+  },
   "95343318-0572-45bd-a6cd-a57c3185bda5": {
     "src": "53af2aa0172e",
     "pl": "Mistrzostwo pancerza"
@@ -5839,6 +7175,10 @@
     "src": "16a3bf389152",
     "pl": "Przywołanie małego żywiołaka ziemi"
   },
+  "958a39be-54fc-4494-89bb-cfead82d50c2": {
+    "src": "80d40c8d1f84",
+    "pl": "Ciężka kusza"
+  },
   "95ec67c2-7b41-497a-9b66-5d480ce62307": {
     "src": "6b7573221b4f",
     "pl": "Usunięcie klątwy"
@@ -5850,6 +7190,10 @@
   "961bb357-8bd5-4b28-a324-3237713ddda7": {
     "src": "5806c79980ac",
     "pl": "Niziołek"
+  },
+  "961ce856-81aa-4dcd-ba70-ba32bae8bbbc": {
+    "src": "05863ec2c378",
+    "pl": "Odpoczynek"
   },
   "962b5608-4643-46f6-8eaf-c80d8cbdbf04": {
     "src": "b24bae36f0e7",
@@ -5895,13 +7239,25 @@
     "src": "2bc6926a4e76",
     "pl": "Potężniejszy rozkaz — podejdź"
   },
+  "96df30d1-2783-4061-abf5-23a0a8d45cb5": {
+    "src": "98469a9f0831",
+    "pl": "Krótki łuk"
+  },
   "96e17145-673b-4ceb-8ee2-60c940abb6fb": {
     "src": "2175bf48f17e",
     "pl": "Przekazywanie energii pozytywnej — ranienie nieumarłych"
   },
+  "971b9b42-c55d-437f-939b-b09a23a3d9ec": {
+    "src": "ed077f3d8125",
+    "pl": "Otwórz"
+  },
   "973391c9-1372-4308-a08c-24e20eadfc31": {
     "src": "134e6f57a665",
     "pl": "Klątwa wątłego ciała"
+  },
+  "97465fcb-984c-4423-aab6-28b7470981b6": {
+    "src": "eb3b13b97e93",
+    "pl": "Kamuflaż"
   },
   "9763f55c-b72b-46e8-8a84-f4be6a353ef6": {
     "src": "4af081da5266",
@@ -5931,6 +7287,10 @@
     "src": "8b52bacb44e9",
     "pl": "Przywołanie pradawnego żywiołaka wody"
   },
+  "97f1b448-f097-4a25-bfec-7846967183f7": {
+    "src": "f27bf95a76b6",
+    "pl": "Odporność na energię"
+  },
   "98066030-bb72-4831-b8e4-8a5d336681d7": {
     "src": "b7c9b5ccd3e3",
     "pl": "Ziemia"
@@ -5959,9 +7319,25 @@
     "src": "5f02d5d73a4c",
     "pl": "Gadzi humanoid"
   },
+  "98699224-2e06-492a-b28f-b5526c8f57bd": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
+  },
+  "987ac7b7-a4c1-44c0-8d67-7220eacfa2f1": {
+    "src": "794a80237a28",
+    "pl": "Finnean"
+  },
   "987e6236-b1e4-4aff-8d85-d4de766a0c4e": {
     "src": "c83bec1f0284",
     "pl": "Zmęczenie"
+  },
+  "989316f7-1759-4602-80ff-c1f31dc5b6ad": {
+    "src": "e49ca2fda022",
+    "pl": "Sprowadzanie"
+  },
+  "98a2cdaa-2880-4aef-b5be-9e4b2ff88803": {
+    "src": "b4d1bff03212",
+    "pl": "Użytkowe"
   },
   "98a7a188-49bc-48a4-80de-0e4c19206cf9": {
     "src": "7f9eb86216eb",
@@ -6019,6 +7395,10 @@
     "src": "aeff507f309a",
     "pl": "Zwój: boska moc"
   },
+  "9987a727-0eaf-4975-b7cc-4131f679c597": {
+    "src": "37c8a608dd74",
+    "pl": "Punkty kryzysu"
+  },
   "99bc43a3-417d-46e5-b26b-154d94512cd8": {
     "src": "910bb2d73e4c",
     "pl": "Naturalny rytm"
@@ -6026,6 +7406,10 @@
   "99d7d334-4896-4939-bef3-226bec9a34dc": {
     "src": "9b515a7bb5d6",
     "pl": "Większe skupienie na żywiole — kwas"
+  },
+  "99ecacc3-96ce-4e77-94ca-9776458e6ff3": {
+    "src": "cfda1755ffb1",
+    "pl": "Moc"
   },
   "9a01e724-bc03-44a9-acd6-8d36e7921134": {
     "src": "173f03da7aee",
@@ -6051,6 +7435,10 @@
     "src": "d0d672970a87",
     "pl": "Klasa pancerza (kP)"
   },
+  "9a63cdca-22c2-456c-9f72-a2befc39d111": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "9a9167b1-cc62-4216-a80e-5b2bca21ab3a": {
     "src": "5469994ee422",
     "pl": "Huraganowy łuk"
@@ -6071,9 +7459,17 @@
     "src": "8eaa4fbfbbfa",
     "pl": "Porażający uścisk"
   },
+  "9ad23664-f30c-4db8-9805-67aba5d7a281": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "9af17939-9a18-4bcf-9161-cc7031106cab": {
     "src": "112e037c8321",
     "pl": "Biegłość w broni (miecz dwuostrzowy)"
+  },
+  "9af8dd49-cb0d-4137-8d2e-a0fccdeeca0c": {
+    "src": "233259128db1",
+    "pl": "Zadanie"
   },
   "9afccbd2-3c40-44ec-b6fe-b0f444d247e8": {
     "src": "0e7ee3a5f4b3",
@@ -6102,6 +7498,14 @@
   "9b8c3580-ba6d-473f-8cee-f4704d79212e": {
     "src": "bfbb9cdeb29c",
     "pl": "Zaraza: oślepiająca choroba"
+  },
+  "9b9890a5-1deb-4b74-8b18-280c74fcd66d": {
+    "src": "1af851907331",
+    "pl": "Rozmiar"
+  },
+  "9bbe6b50-a6f8-4824-9213-11b65efb6a98": {
+    "src": "3977fa4ab074",
+    "pl": "Zachwianie"
   },
   "9bc64923-72dd-49a9-9e7e-91c1076d8502": {
     "src": "51e63b49dfce",
@@ -6167,9 +7571,21 @@
     "src": "aa433e0ea3c6",
     "pl": "Ochrona przed dobrem"
   },
+  "9d4a6d04-92c7-4169-8ba1-027feb629036": {
+    "src": "6f9e89b67d77",
+    "pl": "Ogłuszenie"
+  },
   "9d5623a7-f1c6-4d36-81e2-6bea980ce19a": {
     "src": "bf8a5e3a64c8",
     "pl": "Przywołanie sojusznika natury V (mantykora)"
+  },
+  "9d57a71c-033d-4879-b6bf-d5eee7a6a7b5": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
+  },
+  "9d6f7687-6c0a-4ab5-bb49-2701d410ce2e": {
+    "src": "dbcd5e7bb7a0",
+    "pl": "Światło"
   },
   "9d77449b-be09-42bd-9a4b-65453daccce1": {
     "src": "2fc0354b6876",
@@ -6182,6 +7598,10 @@
   "9dbe6812-449c-4f67-a27a-49af7d60e912": {
     "src": "3a2ecb3be482",
     "pl": "Przywołanie potwora V"
+  },
+  "9e05160d-a890-40a0-b281-c2daef0bde85": {
+    "src": "03494b0d1f80",
+    "pl": "Kamera"
   },
   "9e255724-7056-495c-9358-23e477e005b6": {
     "src": "92abde37050a",
@@ -6199,6 +7619,18 @@
     "src": "660634ebab89",
     "pl": "Biegłość w broni (sai)"
   },
+  "9e5b394b-7db2-46ef-9861-87f524720148": {
+    "src": "bd4076f29ec7",
+    "pl": "Dyplomacja"
+  },
+  "9e6b7374-7afa-452e-a625-49db96d8caee": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "9e6cba4a-67f4-4ba3-a993-7a72406ae8cb": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "9e813e73-df81-4423-b8e7-9a47f13eccbe": {
     "src": "939623b944aa",
     "pl": "Duży żywiołak ognia"
@@ -6210,6 +7642,10 @@
   "9ebaef57-c2c2-4f4a-baf5-b43016ba156c": {
     "src": "ec885a135b48",
     "pl": "Kwasowa mgła"
+  },
+  "9ec74600-e33c-4eed-a442-76123152d14d": {
+    "src": "6d5cd9b9dc38",
+    "pl": "Kolec"
   },
   "9ed3f157-8f6b-4118-817f-58483ef27f9c": {
     "src": "0db8cc8a77c7",
@@ -6251,9 +7687,17 @@
     "src": "2d661c80f374",
     "pl": "Biegłość w broni (pałka)"
   },
+  "9fca44cd-c7cf-432c-a4a8-8c796106b46b": {
+    "src": "ec75f79040af",
+    "pl": "Przywództwo"
+  },
   "9fdba1bc-2740-4adc-801e-5a0fd8e8517c": {
     "src": "dc7620ebfc35",
     "pl": "Wyrocznia"
+  },
+  "9fdeb4c6-f110-4bba-9c2a-1d795be7d379": {
+    "src": "69032c11a977",
+    "pl": "Krótka włócznia"
   },
   "9ff810dd-425f-4b72-b96b-b2ebb82aea70": {
     "src": "9d328997de3d",
@@ -6287,6 +7731,14 @@
     "src": "469b5de45896",
     "pl": "Sztuczki"
   },
+  "a0a78ba8-656c-46df-b0b5-c9c2261d3b06": {
+    "src": "b08648dbd62b",
+    "pl": "Akcesoria"
+  },
+  "a0b12e2b-3afd-48e1-8672-9bd9e7611f24": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
+  },
   "a0d1a48d-7120-4875-8a17-b42db4e7c1f1": {
     "src": "356e7e8add97",
     "pl": "Kapłan"
@@ -6303,6 +7755,10 @@
     "src": "81ef2ed36415",
     "pl": "Płonące dłonie (zimno)"
   },
+  "a11f59de-daf8-4c6f-ad92-4065e70b8df2": {
+    "src": "acd0e18f846d",
+    "pl": "Punkty budowy"
+  },
   "a12319d6-a6fa-4cd0-bc62-f34c3ccd772c": {
     "src": "5796dd75adff",
     "pl": "Zaraza: płomień umysłu"
@@ -6310,6 +7766,10 @@
   "a125f0fe-d1de-4ed9-815e-9c155a6a87b4": {
     "src": "8191dcc1cf8a",
     "pl": "Obłęd"
+  },
+  "a13bdd59-ebc1-45c6-bca5-200b0eec3a6b": {
+    "src": "e5567f841f43",
+    "pl": "Parowanie"
   },
   "a154f1d5-a10d-4a9e-a3ad-4bd0b44c86dd": {
     "src": "141cd5027d55",
@@ -6326,6 +7786,10 @@
   "a17178ff-5376-4e2a-82a3-ea72fd283a7e": {
     "src": "fef514ad17fa",
     "pl": "Brudna sztuczka"
+  },
+  "a1776485-7a47-462f-969c-9c4d47bcaab6": {
+    "src": "ee0fda250862",
+    "pl": "Tongi"
   },
   "a17b7ebe-d8fc-46fe-8070-3c9750c3a9bf": {
     "src": "bd4aa54aa94f",
@@ -6367,6 +7831,10 @@
     "src": "1f61810ac32f",
     "pl": "Odporność na kwas — wspólnie"
   },
+  "a20b3570-83f6-4bb3-842a-42c17fe66e69": {
+    "src": "16decd987890",
+    "pl": "Kopyto"
+  },
   "a210d72d-1035-472a-83f4-1d692f5f0989": {
     "src": "d133fef243c1",
     "pl": "Zwierzęcy aspekt"
@@ -6378,6 +7846,10 @@
   "a2652641-ae81-402c-bed2-391fe6d3b56a": {
     "src": "7732e4ded2fc",
     "pl": "Zaraźliwy śmiech"
+  },
+  "a273125b-4a7b-439d-9294-fe1e741e36dd": {
+    "src": "c141faa80e43",
+    "pl": "Ogień"
   },
   "a27a81c1-92d7-4614-a334-79a84ef70902": {
     "src": "b7d39cc9cdb0",
@@ -6399,6 +7871,14 @@
     "src": "b4046e027d6b",
     "pl": "Półpłytówka +1"
   },
+  "a303bd5a-06d8-418c-af28-2e06519d2361": {
+    "src": "19714619921d",
+    "pl": "Atut współpracy"
+  },
+  "a31d4658-a331-473c-9945-75ae35468552": {
+    "src": "ee0fda250862",
+    "pl": "Tongi"
+  },
   "a3694a8b-d893-473a-adc6-3df427da0510": {
     "src": "1eedce629b60",
     "pl": "Przywołanie większego żywiołaka powietrza"
@@ -6406,6 +7886,10 @@
   "a3797752-830c-42d0-9c9d-086eed707dfb": {
     "src": "74855700d204",
     "pl": "Krok kameleona"
+  },
+  "a3872339-a0ee-4bb2-836a-917cfd87fee5": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
   },
   "a391d104-c480-4fc1-97c7-63d7df2b85a0": {
     "src": "8c5594d4bc86",
@@ -6415,6 +7899,10 @@
     "src": "b2038cd41ae7",
     "pl": "Broń zakłócająca"
   },
+  "a3b96b2a-71da-46bb-a754-a17ed088371c": {
+    "src": "6e08fcb7cfb5",
+    "pl": "Lekka tarcza"
+  },
   "a3c0a1d9-c732-439c-b326-f947b7e9f0e8": {
     "src": "5fcbabef6cbe",
     "pl": "Zakończenie czaru"
@@ -6422,6 +7910,10 @@
   "a3c5b48f-9d8c-4535-ae01-9e35b187d669": {
     "src": "469b5de45896",
     "pl": "Sztuczki"
+  },
+  "a3caa1e5-9f93-41f0-9a1d-9dc526d6bfbf": {
+    "src": "3e687de48a6a",
+    "pl": "Inicjatywa"
   },
   "a3e14ff0-7db4-4921-8477-2eac4756d8c8": {
     "src": "b98b9b091adf",
@@ -6471,6 +7963,10 @@
     "src": "9b1ced8bedd7",
     "pl": "Bomba ognia"
   },
+  "a4d7da59-160d-4cb0-88f0-fc17da705a34": {
+    "src": "272ec1acd3f7",
+    "pl": "Kama"
+  },
   "a4d860e3-fa6f-4b9b-9351-23e5fbae3069": {
     "src": "8d301537ac44",
     "pl": "Styl żurawia — efekt podstawowy"
@@ -6482,6 +7978,10 @@
   "a4dd151f-7b3e-420c-829f-08b33d83e06b": {
     "src": "fe5b48644212",
     "pl": "Wojownik"
+  },
+  "a4e3666b-7ba3-4028-a016-f14b7f087235": {
+    "src": "ca1844969742",
+    "pl": "Niedostępne"
   },
   "a4f4c6d4-de39-4cd0-aa97-d737b13423e2": {
     "src": "0c081f92ac10",
@@ -6503,17 +8003,37 @@
     "src": "6cb963bc97e3",
     "pl": "Osłabienie energii"
   },
+  "a5c23f13-5373-4748-84e8-2fe2f9bb4bd4": {
+    "src": "19714619921d",
+    "pl": "Atut współpracy"
+  },
   "a5e2b63b-6185-4541-b543-07dea4fe2b6d": {
     "src": "a5bb60663911",
     "pl": "Nieumarły"
+  },
+  "a5ea36e4-8cc0-4141-9805-2b6e79da3812": {
+    "src": "b851ccaba2df",
+    "pl": "Choroby"
   },
   "a600343b-a9b2-4510-b111-c4916f360a07": {
     "src": "d0dcf17e95ea",
     "pl": "Pojętny uczeń"
   },
+  "a60dc495-fc08-427c-8d09-fdadbbf1eaf9": {
+    "src": "4f3a9bd00397",
+    "pl": "Klasa"
+  },
   "a6285b38-224f-4cab-ae99-2adfc35fccb1": {
     "src": "6255f87261fe",
     "pl": "Kształt bestii III"
+  },
+  "a62c11b3-49f9-422d-a138-361cba846b53": {
+    "src": "e188d7831c07",
+    "pl": "Sejmitar"
+  },
+  "a65a1c7f-661a-4027-9f06-05f340d0ef65": {
+    "src": "954bcbadd535",
+    "pl": "Gwiezdny nóż"
   },
   "a6852cb1-1c6f-4f7e-bf87-da9e337dfcb5": {
     "src": "51e63b49dfce",
@@ -6535,9 +8055,17 @@
     "src": "9a1827691cb0",
     "pl": "Większa specjalizacja w broni (dotyk wręcz)"
   },
+  "a72de515-1e5d-4762-bedb-832cee89640a": {
+    "src": "480d4be7d61f",
+    "pl": "Tarcza"
+  },
   "a734c4d7-0d61-4334-805f-98359e4599d8": {
     "src": "ae240e82a98d",
     "pl": "Skarb Nocnych Wysp (pakiet 3)"
+  },
+  "a740c661-96ea-47de-a7c6-c92ae6595d0e": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
   },
   "a7427ace-9fbc-4e88-b234-a08ff1a96333": {
     "src": "382b747ea33e",
@@ -6555,6 +8083,10 @@
     "src": "fc7c1f4d2012",
     "pl": "Ostrożny wojownik"
   },
+  "a78c9d76-5428-4c1d-b2d0-225d45b9cd3f": {
+    "src": "91eb2681ef61",
+    "pl": "Skamienienie"
+  },
   "a79a863a-6f49-4b84-a80c-d7318fb1b4d9": {
     "src": "34eec9b0ca3b",
     "pl": "Historia grozy"
@@ -6566,6 +8098,10 @@
   "a7d3be4d-18ee-4f8c-a540-c3940b2274e9": {
     "src": "fef514ad17fa",
     "pl": "Brudna sztuczka"
+  },
+  "a7e71c3b-ddb3-4ad8-b040-24c4e48c1a5b": {
+    "src": "d5fbfac57b5d",
+    "pl": "Łamacz ziemi"
   },
   "a80263b2-d035-470e-b066-40c95e172db6": {
     "src": "96850b2f4bd2",
@@ -6595,6 +8131,10 @@
     "src": "b8b1293f82fa",
     "pl": "Alchemik"
   },
+  "a8cec075-5c43-40d6-b3c7-8035c389950b": {
+    "src": "ed1a5a81b812",
+    "pl": "Magia"
+  },
   "a8e34673-829b-42cd-9c24-73a181242aad": {
     "src": "b021abf8f0dd",
     "pl": "Czary spontaniczne"
@@ -6606,6 +8146,10 @@
   "a8f5f5bb-ba16-4c26-80b5-cbbb84e8e3c5": {
     "src": "e9721f35781b",
     "pl": "Odporność — zimno"
+  },
+  "a94d4c9a-790e-442a-acd1-6891ae4359d9": {
+    "src": "359be5f85088",
+    "pl": "Bomba"
   },
   "a94f3f7f-8696-4e9e-8561-b9646e6ea910": {
     "src": "6a0ae9ba54f1",
@@ -6619,6 +8163,14 @@
     "src": "c0912b824519",
     "pl": "Brudna sztuczka (mityczne)"
   },
+  "a97853b9-0aee-4f30-99a4-7ea3b8df1e57": {
+    "src": "5679daa7c55d",
+    "pl": "Sztylet"
+  },
+  "a99df763-60b5-4c02-9e05-e3b135b4f243": {
+    "src": "31998288e2a3",
+    "pl": "Arodus"
+  },
   "a9cdfd29-9b5d-46f6-993a-faa69eb772d4": {
     "src": "6294ed9695d2",
     "pl": "Stworzenie nieumarłego"
@@ -6630,6 +8182,10 @@
   "a9ead7bf-b7ad-4106-baf3-1d995901345d": {
     "src": "eb83a853e06b",
     "pl": "Specjalizacja w broni (macka)"
+  },
+  "a9f44004-1f83-44b1-99b2-e776ec2f987c": {
+    "src": "0eb2ddee6f02",
+    "pl": "Refleks"
   },
   "aa09a926-e019-4268-b596-0106d9f7e244": {
     "src": "c83bec1f0284",
@@ -6647,6 +8203,10 @@
     "src": "b7fd6e878525",
     "pl": "Finezja w broni (mityczne)"
   },
+  "aa80d7fc-3a60-4dbb-b613-fa211f1eb9f7": {
+    "src": "54cd635db51c",
+    "pl": "Mityczne"
+  },
   "aaace282-2bc9-432f-b914-4fffafd1dad5": {
     "src": "79b24bdfbc19",
     "pl": "Nieprawdopodobny unik"
@@ -6654,6 +8214,10 @@
   "aaad080c-e1e5-4db4-89d3-97d6e17de994": {
     "src": "e8780cac3b34",
     "pl": "Ciało żywiołu I"
+  },
+  "aab10bf2-1f86-4847-8836-ac2eff8b1a77": {
+    "src": "a51ee30495b3",
+    "pl": "Wyczerpanie"
   },
   "aab18614-1560-414c-b697-225567619e7c": {
     "src": "7079a17ae5ea",
@@ -6666,6 +8230,10 @@
   "aae66e11-1ee8-47ad-a2cb-47531b5b57ec": {
     "src": "4245786fa476",
     "pl": "Podmuch życia"
+  },
+  "aae6b19e-bf31-473a-a963-a37da4e7a9b7": {
+    "src": "5d6374be4013",
+    "pl": "Oplątanie"
   },
   "aae8fb7e-3ba0-4b8b-87b1-b07271c9f696": {
     "src": "326ab7729c0d",
@@ -6698,6 +8266,10 @@
   "ab6aeb0a-2b9a-4b4b-a650-a9adfea030f3": {
     "src": "1ab9015077f5",
     "pl": "Naładowany dziki kształt — zimno"
+  },
+  "ab839246-36b0-4338-aa8e-a526ade879fb": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
   },
   "ab9f218d-9d4e-43f3-b8f0-a31714f4a073": {
     "src": "ef5d69af8942",
@@ -6739,6 +8311,10 @@
     "src": "5baaf8915ec3",
     "pl": "Boska łaska"
   },
+  "acf60657-4cc4-4b22-a7f4-3d7bb9f0644f": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
   "ad247e0d-2342-4b70-9cb1-50f14c91b1d6": {
     "src": "378e3490b796",
     "pl": "Unik (mityczne)"
@@ -6746,6 +8322,10 @@
   "ad3c9d7d-0b45-491d-89a4-1208f60e0c83": {
     "src": "5688d0205e75",
     "pl": "Kształt bestii IV (powłóczący kopiec)"
+  },
+  "ad583cbd-daf5-4c51-93c2-b57ccf4dbe02": {
+    "src": "851048823b87",
+    "pl": "Spowolnienie"
   },
   "ad741874-5f1d-414d-a353-82ba7e2acbc0": {
     "src": "3439f5849c6c",
@@ -6759,21 +8339,41 @@
     "src": "9ec99faabcfb",
     "pl": "Zbroja paskowa"
   },
+  "ad8d0edd-81fb-4762-9b5b-93ad2a3f9d32": {
+    "src": "e68b3b94586d",
+    "pl": "Teleportuj"
+  },
   "adbd4cc9-ac30-4b5f-9eb3-f6b255fc5f40": {
     "src": "6a868b049f8c",
     "pl": "Wyczerpujący krytyk (pazur)"
+  },
+  "ade1bdb2-e545-4c63-bf9e-a3d8b2f0071d": {
+    "src": "c81c3fb67315",
+    "pl": "Pułapki"
   },
   "ae0c6e33-500d-490a-bb9e-a6b0ae462dac": {
     "src": "51dc980a554c",
     "pl": "Mistrz tarczy"
   },
+  "ae138bea-7f8f-4ed5-9895-11c649e1aeef": {
+    "src": "dc8659db6d41",
+    "pl": "Wejdź"
+  },
   "ae172e0b-e70e-46f9-a6a0-34e5d41800fb": {
     "src": "e8780cac3b34",
     "pl": "Ciało żywiołu I"
   },
+  "ae18ee21-dc81-4012-910e-e4a2a367a6bd": {
+    "src": "c2cfec66629a",
+    "pl": "Koncentracja"
+  },
   "ae1abd77-3224-4cd3-9456-436d49009c5f": {
     "src": "f28854498a03",
     "pl": "Wiedźma"
+  },
+  "ae2c0f80-aa28-45f5-847c-9744df532a95": {
+    "src": "e52817818a06",
+    "pl": "Pułapka"
   },
   "ae3dec25-fcbd-4b9e-b363-f4f815d7fe59": {
     "src": "4fee8d3335e8",
@@ -6827,6 +8427,10 @@
     "src": "c5bc0641b1a8",
     "pl": "Smocza postać I"
   },
+  "af5e6d4c-cd1b-4265-8932-be024b17f732": {
+    "src": "199e60bb991b",
+    "pl": "Topór bojowy"
+  },
   "af65b25d-4da0-49b4-a642-20bbe1933b6a": {
     "src": "1ee8e4febebe",
     "pl": "Skórznia +1"
@@ -6859,9 +8463,25 @@
     "src": "5b595b9abadb",
     "pl": "Rozproszenie magii — cel (sojusznik)"
   },
+  "afeaf64b-7e76-4faf-ae9f-ff1ed52200b7": {
+    "src": "c9b3c38247f7",
+    "pl": "Razem"
+  },
+  "b0405954-651e-4868-9392-123e50789c4d": {
+    "src": "be1a88f142f9",
+    "pl": "Kości wytrzymałości"
+  },
   "b048640a-9913-46ee-9660-b930a3f06deb": {
     "src": "19cd2c1eecf1",
     "pl": "Twardość"
+  },
+  "b055f9b0-c478-4d74-bbc9-1e5222968e86": {
+    "src": "442d7a44db20",
+    "pl": "Proca drzewcowa"
+  },
+  "b0615acf-5199-45e7-974d-84b39f27ccbf": {
+    "src": "4cd548f3cc29",
+    "pl": "Atak"
   },
   "b0778136-c0ae-433d-8b17-ad06f4f9fb91": {
     "src": "18f61ae89eea",
@@ -6871,6 +8491,10 @@
     "src": "d3a3147ce4a2",
     "pl": "Sekret dokonań"
   },
+  "b08e2ab0-f27d-453e-93df-64686ac35032": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "b0e65917-ab94-4759-a212-212b4aada2a3": {
     "src": "f6a3d7ef65a5",
     "pl": "Skupienie na broni (sierp)"
@@ -6879,9 +8503,17 @@
     "src": "d372e7459f29",
     "pl": "Święty miecz"
   },
+  "b1045e55-73c5-4f9e-b662-d5fcd9f2d1a6": {
+    "src": "79fa33618d8e",
+    "pl": "Domena"
+  },
   "b11a0ebe-e29b-4c96-bbd6-b7c6c8e0bad8": {
     "src": "f1995ca91222",
     "pl": "Kitsune"
+  },
+  "b137d9c8-b1a0-409e-acc3-1c6a8e452842": {
+    "src": "95726a924b58",
+    "pl": "Falchion"
   },
   "b156e9f4-a7cc-4566-a2b0-c33229b88083": {
     "src": "3481451452a8",
@@ -6995,13 +8627,33 @@
     "src": "5aa36efaf6b1",
     "pl": "Ciało żywiołu IV"
   },
+  "b3f7c8ff-e315-4f40-8b22-abd43fbafedd": {
+    "src": "480d4be7d61f",
+    "pl": "Tarcza"
+  },
+  "b4166d7c-81b2-482b-9c83-bfe6995e9989": {
+    "src": "54cd635db51c",
+    "pl": "Mityczne"
+  },
+  "b42c7eb7-e670-41bc-a162-658195a80eb9": {
+    "src": "65e23bf7b841",
+    "pl": "Charakter chaotyczny"
+  },
   "b43799ee-6f63-4fb6-b5ad-62887123c863": {
     "src": "05e00081e053",
     "pl": "Trening pancerza"
   },
+  "b43922c2-5435-45eb-bdf9-6e33e6bef0ae": {
+    "src": "a592855d0508",
+    "pl": "Pancerz"
+  },
   "b46c1cf8-17d4-4d2d-9537-b285847f7922": {
     "src": "697ecd30e860",
     "pl": "Sekret ujarzmiania"
+  },
+  "b4769be2-0ae0-4b0d-8717-691a6aa8ffe3": {
+    "src": "dc937b598926",
+    "pl": "Brak"
   },
   "b47adb68-7d7f-4a52-9219-25c9f79cd9da": {
     "src": "e4cdb559c417",
@@ -7022,6 +8674,10 @@
   "b4bc069a-8f3b-4e1c-b07f-f3ac1bd4b80d": {
     "src": "0622f44b2a2c",
     "pl": "Euforyczny spokój"
+  },
+  "b4c519ca-201e-4c28-bbe7-7e01e11b8ffc": {
+    "src": "4326f767cd60",
+    "pl": "Kulenie się ze strachu"
   },
   "b4ce6430-a99e-4c3a-9149-8840b1067035": {
     "src": "329136f5c895",
@@ -7063,6 +8719,10 @@
     "src": "396438f42987",
     "pl": "Rozmiar: mały"
   },
+  "b603685f-2df4-4fad-93e4-ffce5f653b00": {
+    "src": "b39799e883f4",
+    "pl": "Wyssanie Roztropności"
+  },
   "b606a282-d9ed-4c6b-b23d-801dee3e1d9c": {
     "src": "9536f25f685d",
     "pl": "Praworządna — wytrwałość"
@@ -7070,6 +8730,10 @@
   "b61cf75c-14c5-42e8-83c6-2398dd4c574e": {
     "src": "d3f5de48c86c",
     "pl": "Przerażająca obecność"
+  },
+  "b668b70c-f6ac-4f62-beb1-7e2ac0e6645a": {
+    "src": "0c874f581a45",
+    "pl": "Obrażenia"
   },
   "b669bb09-4b18-429b-8e4c-a66cb418d9e5": {
     "src": "c428c2ee809b",
@@ -7099,6 +8763,10 @@
     "src": "ccc1ce142f34",
     "pl": "Kij przemiany"
   },
+  "b73ec648-7fe6-4dc3-ba21-2a669ebfdf9e": {
+    "src": "3f0b51a2492f",
+    "pl": "Dystansowy"
+  },
   "b74522aa-b666-414b-827e-6ca3b3dbbda2": {
     "src": "3c4781eefeb8",
     "pl": "2k4 rund"
@@ -7114,6 +8782,10 @@
   "b757c157-f0ec-4311-baad-e693566c3b40": {
     "src": "1e5ee5d5e923",
     "pl": "Pułapka z pnączy"
+  },
+  "b768aace-3408-47fb-b01b-5fc7914a5b39": {
+    "src": "ff9f88ce353a",
+    "pl": "Szarża"
   },
   "b779d799-f398-4adc-b81b-eed1f0c9e564": {
     "src": "b12dddcdbe69",
@@ -7147,6 +8819,10 @@
     "src": "953f8eaaabb1",
     "pl": "Rzeźbienie rzeki"
   },
+  "b903db83-6eef-40ee-b331-aa9a51bf6eae": {
+    "src": "9507ad17d71f",
+    "pl": "Dezorientacja"
+  },
   "b907defe-bb18-422c-9f35-36f8bd5e9701": {
     "src": "926878083e1c",
     "pl": "Klątwa negacji magii"
@@ -7159,9 +8835,17 @@
     "src": "cc69e9fdd8b9",
     "pl": "Powoli, lecz pewnie"
   },
+  "b95e26fc-5834-475a-aa96-3e09ea6ef7cb": {
+    "src": "71c095b134e2",
+    "pl": "Trójząb"
+  },
   "b97d7a1d-d3e2-4649-be6e-e106b29a5ba8": {
     "src": "fd5df8ad3982",
     "pl": "Dodatkowe przekazywanie energii (kapłan)"
+  },
+  "b97e5280-bcc7-4aa3-88fb-8bf2c7b7bd86": {
+    "src": "f151cd9e12c8",
+    "pl": "Zimno"
   },
   "b99954fe-901c-44a7-beec-a40284b02e9a": {
     "src": "bf3ec215173e",
@@ -7195,6 +8879,10 @@
     "src": "7ca1752c02bf",
     "pl": "Leczenie średnich ran"
   },
+  "ba7549b9-78f4-4502-af07-2ad47ce70bab": {
+    "src": "359be5f85088",
+    "pl": "Bomba"
+  },
   "ba8439d3-8b76-4a25-b938-f0bb44117279": {
     "src": "fcca81ac9110",
     "pl": "Ciężka tarcza +1"
@@ -7206,6 +8894,10 @@
   "ba970100-e932-49fa-a9ae-c381dced17d5": {
     "src": "932e369263a9",
     "pl": "Ćwiekowana skórznia +5"
+  },
+  "baa35fad-d093-4555-94d6-2db8da62a02b": {
+    "src": "b877561c477a",
+    "pl": "Ślepota"
   },
   "baa82b52-3946-48d0-a40c-337e23658c6b": {
     "src": "5b88fd135310",
@@ -7239,6 +8931,14 @@
     "src": "897895881182",
     "pl": "Magus"
   },
+  "bb3dd33e-13de-454a-af30-c7cf0a104769": {
+    "src": "75868d6d733e",
+    "pl": "Cios bez broni"
+  },
+  "bb3e1a7f-0c0c-4e7a-a779-8b818fa5f00e": {
+    "src": "b9e6a0624113",
+    "pl": "Rzut obronny"
+  },
   "bb5c98b5-7dd0-4412-8e77-b1bbf10e4cfb": {
     "src": "0148848baaec",
     "pl": "Ulubiona metamagia — umocniony"
@@ -7247,9 +8947,17 @@
     "src": "111a74afc067",
     "pl": "Magiczny pocisk"
   },
+  "bb808a37-b8ca-4a47-9770-f4cb1a7a90c8": {
+    "src": "767f1fab1f97",
+    "pl": "Biegłość w puklerzach"
+  },
   "bba798f1-b9cd-42c1-948b-abcbc69c74bb": {
     "src": "268e791f5e7e",
     "pl": "Skupienie na broni (ugryzienie)"
+  },
+  "bbb83294-9835-40e1-b89b-32e1e99aec8e": {
+    "src": "ff9f88ce353a",
+    "pl": "Szarża"
   },
   "bbe13133-5887-4ce1-81f7-6a9ccf31c028": {
     "src": "7aeb785443a8",
@@ -7275,6 +8983,14 @@
     "src": "6b985aa277ed",
     "pl": "Diabelstwo"
   },
+  "bc85f77c-195d-45ec-9667-bdbfa6d07061": {
+    "src": "dc937b598926",
+    "pl": "Brak"
+  },
+  "bc90225a-beab-445a-ad9e-2a5b905087cf": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
+  },
   "bc92fd35-1b19-4cbb-b772-f5d09e16293b": {
     "src": "a2dca4b47cb8",
     "pl": "Bolesna deformacja"
@@ -7290,6 +9006,10 @@
   "bce8e1cc-d37a-4217-b411-27f0f016d716": {
     "src": "7c842f2c9eb0",
     "pl": "Nastraszenie"
+  },
+  "bd16eb61-d7d2-4f83-b54f-0bdd180d1d06": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
   },
   "bd20545b-6fe2-47c0-a893-b17ce3516a61": {
     "src": "be003a6afada",
@@ -7334,6 +9054,14 @@
   "be24355d-6b4e-491e-8729-48c8d64e0c50": {
     "src": "b944f2361334",
     "pl": "Przekazywanie energii negatywnej"
+  },
+  "be3363e0-2952-4b21-bc7f-d23d40769464": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "be441afd-79f8-4ae4-b6fe-2d4a3b06fbe1": {
+    "src": "f151cd9e12c8",
+    "pl": "Zimno"
   },
   "be78c5a6-1f97-43c4-a6db-04d0060ca10f": {
     "src": "e42fb6fe4ee7",
@@ -7407,9 +9135,17 @@
     "src": "7079a17ae5ea",
     "pl": "Dodatkowe atuty"
   },
+  "bfbace46-15e1-4e4c-88e2-c0566c56be86": {
+    "src": "b9e6a0624113",
+    "pl": "Rzut obronny"
+  },
   "bfc270b9-38e6-4a3b-86ba-a82ad7736b49": {
     "src": "cba1f1cdccf7",
     "pl": "Władca niczego (pakiet 2)"
+  },
+  "bfe9fc0e-8460-48bd-8ac7-e40f3e23f41b": {
+    "src": "6e08fcb7cfb5",
+    "pl": "Lekka tarcza"
   },
   "c007fb04-c13c-4f8b-a84f-29acde806a19": {
     "src": "3256e1620fb8",
@@ -7419,6 +9155,22 @@
     "src": "7caf523f691b",
     "pl": "Licz"
   },
+  "c042e157-7761-45aa-adec-ca7579a263c7": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "c05a4186-3481-4d8e-93a6-4f6118c1e203": {
+    "src": "30e1c98940d2",
+    "pl": "Nie można ograbić"
+  },
+  "c05d9a6f-255f-4f2e-9125-3880762df26f": {
+    "src": "3331d5456d2d",
+    "pl": "Oszczep"
+  },
+  "c068a871-a482-4e87-8c22-f3406a9d4a84": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "c073ee60-0699-4bf9-a96b-6fa1ae8ca146": {
     "src": "8e7e9a856d39",
     "pl": "Żarliwość"
@@ -7426,6 +9178,10 @@
   "c07b433c-51ff-43de-9ff9-91e1498578e7": {
     "src": "ab06c0b65060",
     "pl": "Heroiczna inwokacja"
+  },
+  "c0c46927-e528-42b2-bf8d-af862561f552": {
+    "src": "ed1a5a81b812",
+    "pl": "Magia"
   },
   "c0d7c4ee-1a3c-4253-a61e-6c5e33300670": {
     "src": "a8b41baa4cf7",
@@ -7483,6 +9239,10 @@
     "src": "bd1ea55f1560",
     "pl": "Waran"
   },
+  "c21b26d1-276a-4d80-9744-919a42ef3710": {
+    "src": "49fcf2c78b50",
+    "pl": "Walka"
+  },
   "c22be06b-19be-4d1d-b0df-6cf23df3acb6": {
     "src": "aa20e0faa793",
     "pl": "Miażdżąca rozpacz"
@@ -7491,9 +9251,17 @@
     "src": "d6a82f46dc64",
     "pl": "Większe skupienie na szkole magii — przemiany"
   },
+  "c24b2853-85ad-4e8e-bde2-ff865e8f0f0e": {
+    "src": "c36d819e7bc6",
+    "pl": "Użyj"
+  },
   "c259a5cf-4536-4d56-9205-b8639937a123": {
     "src": "25173bec0127",
     "pl": "Strzaskanie obrony"
+  },
+  "c27585b7-59ec-4a49-a496-b100643a9cd1": {
+    "src": "66d0f523a379",
+    "pl": "Umiejętności"
   },
   "c2a8a79a-8924-44c8-9b00-9b6cff2ebfbe": {
     "src": "69a882440bb7",
@@ -7502,6 +9270,10 @@
   "c2b2c323-0f5b-4b23-a046-933b454b2cc0": {
     "src": "47f0e49cb8ba",
     "pl": "Ogłuszający krytyk"
+  },
+  "c2be184c-c6a0-480c-8c1e-7628ee18799a": {
+    "src": "d0f5b4f9ec0c",
+    "pl": "Umiejętności klasowe"
   },
   "c2f08183-5a92-407e-b1c3-66ec8416cf88": {
     "src": "2975104784a4",
@@ -7514,6 +9286,14 @@
   "c32d0995-ed56-48ae-a057-9db5c4a45f29": {
     "src": "1868a18e8c35",
     "pl": "Ulepszony szybki strzał"
+  },
+  "c32d99d6-8290-4aeb-894a-a53fe397bf60": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
+  },
+  "c37d60a9-b77c-4ad3-9ce9-36d138d405fa": {
+    "src": "ce7f8443b911",
+    "pl": "Zniekształcenie anomalii"
   },
   "c37f3133-73ab-4f86-8e33-680b5829eae8": {
     "src": "e445d1b354e5",
@@ -7627,6 +9407,10 @@
     "src": "afec38921de9",
     "pl": "Trucizna roju pająków"
   },
+  "c58950db-269e-4aa9-b984-f05e1ef31302": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "c5fe8537-2583-436e-91c8-59861a2fb194": {
     "src": "4fa9d9ab7b16",
     "pl": "Gromy burzy"
@@ -7634,6 +9418,10 @@
   "c60420cb-24c5-4ad0-a481-3164ff49842b": {
     "src": "1be1b5cba8d0",
     "pl": "Skrzydło żurawia"
+  },
+  "c61538ff-b5bf-484f-8c0f-d3673ec8cfc5": {
+    "src": "16decd987890",
+    "pl": "Kopyto"
   },
   "c6448673-d333-41f3-aea5-f4e6566ee363": {
     "src": "b72311aa4b5d",
@@ -7646,6 +9434,10 @@
   "c67919ea-a7ab-4031-acbd-f50ee7a7ac2c": {
     "src": "f90e8fae3ddf",
     "pl": "Miecz dwuostrzowy"
+  },
+  "c6bf06f9-9802-4d2c-a392-35240f4f8e89": {
+    "src": "55c6d491cadd",
+    "pl": "Szpon"
   },
   "c6c04089-7724-400c-9ac2-25237e7919f2": {
     "src": "29cbf302040a",
@@ -7682,6 +9474,10 @@
   "c749c0a9-2975-4787-8cf1-bf890a7c6eb6": {
     "src": "dcaabf8694c2",
     "pl": "Fałszywa ochrona przed złem"
+  },
+  "c755186a-fed8-42a8-be1f-231968f6c1ba": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
   },
   "c75b0ca8-f5e9-4f68-b6aa-156c7619ffb3": {
     "src": "3cabe9ea54b0",
@@ -7723,6 +9519,10 @@
     "src": "84efb3405723",
     "pl": "Krzywda"
   },
+  "c7e2893d-dcb5-4c8c-8415-a908b048b329": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "c7e55d78-208c-42aa-b178-8697ec1d7cd0": {
     "src": "d4187e17a71b",
     "pl": "Większa specjalizacja w broni (wielki topór)"
@@ -7730,6 +9530,10 @@
   "c7f549d5-c090-46cb-ad37-d98a1c4945d7": {
     "src": "e8f498a8b5f5",
     "pl": "Mistrzostwo broni"
+  },
+  "c84cf3eb-6085-418b-aa04-93607e0ea9d0": {
+    "src": "28851d791ef2",
+    "pl": "Nekromancja"
   },
   "c85a8722-5d60-4dae-90ef-7e7fe4892bad": {
     "src": "22cd189987e0",
@@ -7799,6 +9603,10 @@
     "src": "ed0f13ff1ace",
     "pl": "Skupienie na żywiole — woda"
   },
+  "c9c747f2-c75e-4fc2-baae-1a45c3aa394f": {
+    "src": "eeebd533ebee",
+    "pl": "Pas"
+  },
   "c9e8c2d2-29d1-48f4-b696-28475e44ae75": {
     "src": "ff01adba9da5",
     "pl": "Taktyk — precyzyjny cios"
@@ -7806,6 +9614,10 @@
   "c9fdf4ab-bcab-4c91-a109-0d7099fc22cd": {
     "src": "9fbfaf8bddcf",
     "pl": "Powłóczący kopiec"
+  },
+  "ca071da8-670b-4467-9d1f-7b6f09c7104c": {
+    "src": "9760e90581ce",
+    "pl": "Miecz półtoraręczny"
   },
   "ca20e3b0-85bc-411d-8287-aacf93065648": {
     "src": "da894a016a37",
@@ -7923,6 +9735,10 @@
     "src": "d004ff3c3b43",
     "pl": "Rozproszenie magii"
   },
+  "ccd1bcfc-a3a2-4c75-b30b-1ddeb2439689": {
+    "src": "b96da71c6bdc",
+    "pl": "Wojskowość"
+  },
   "cce0351a-c1be-4585-a3a9-c83c5475c551": {
     "src": "3c45bc008c04",
     "pl": "Lekka tarcza +4"
@@ -7942,6 +9758,10 @@
   "cd694a79-758b-4bd1-9fbe-995a21948b95": {
     "src": "3c05386dd577",
     "pl": "Doskonałe ustawienie"
+  },
+  "cdd28339-8174-4785-8000-decc477f2310": {
+    "src": "1af851907331",
+    "pl": "Rozmiar"
   },
   "cdd4a667-3d38-4347-b1d0-8e512158dd84": {
     "src": "5f5c1f0ebcf1",
@@ -7967,6 +9787,14 @@
     "src": "2b086034adad",
     "pl": "Większy przebijający cios"
   },
+  "ce57b3bb-9c00-4a28-bfff-05282abc8a55": {
+    "src": "72e81feaa8a1",
+    "pl": "Pałka"
+  },
+  "ce5acbc8-666a-445b-b411-a4a003f0ca42": {
+    "src": "6a45cdfbff0c",
+    "pl": "Kosa"
+  },
   "ce5e3900-3881-49bf-a407-aebd9e7e37b1": {
     "src": "35f3f46a2ad9",
     "pl": "Fałszywa ochrona przed energią"
@@ -7975,6 +9803,14 @@
     "src": "072c9fd167e2",
     "pl": "Kotwica wymiarowa"
   },
+  "cea2f4e0-8683-49fb-a577-fde98221c041": {
+    "src": "0712f1ef1eae",
+    "pl": "Charakter zły"
+  },
+  "cebdfc12-0803-432d-bde0-ef249dcaa557": {
+    "src": "ead5e07daae4",
+    "pl": "Moce odłamków"
+  },
   "cee9159d-cbbb-471d-8ca8-8c45fafaa4ab": {
     "src": "a07c74d0bd63",
     "pl": "Skupienie na umiejętności — znawstwo (religia)"
@@ -7982,6 +9818,10 @@
   "cefb7f66-499f-4b49-907a-07712f359683": {
     "src": "becb0efd27a4",
     "pl": "Ochrona przed strzałami"
+  },
+  "cefc0f05-7a69-47ab-a9f3-9b46951781ce": {
+    "src": "19714619921d",
+    "pl": "Atut współpracy"
   },
   "cf3284a6-bb7b-4904-972e-f83f571011fc": {
     "src": "cb4663c44e8a",
@@ -8019,6 +9859,14 @@
     "src": "0ebf5d698991",
     "pl": "Usprawnienie +5"
   },
+  "d02139e5-59ad-4c69-a66c-982f7b16e459": {
+    "src": "9d3cab2b5efe",
+    "pl": "Skupienie"
+  },
+  "d03e9fab-5473-4584-9dec-289c813b826c": {
+    "src": "bd09ae8594cb",
+    "pl": "Ciężka tarcza"
+  },
   "d043a54d-74d1-4e9d-a77f-d56bb9727b32": {
     "src": "3faa4ef5b184",
     "pl": "Skupienie na żywiole — ziemia"
@@ -8043,6 +9891,14 @@
     "src": "c0d918f2c28e",
     "pl": "Odporność na czary — odrzucanie"
   },
+  "d0c01e0d-d13b-47f1-9da3-d1f8dba88f3c": {
+    "src": "6f9e89b67d77",
+    "pl": "Ogłuszenie"
+  },
+  "d0c0da13-9798-4b7f-925f-90ac9a34e81a": {
+    "src": "480d4be7d61f",
+    "pl": "Tarcza"
+  },
   "d0c7e9de-0e83-448c-bca4-3e1625c5efaf": {
     "src": "40d9fb55f08a",
     "pl": "Ochrona przed prawem"
@@ -8066,6 +9922,14 @@
   "d1888b97-5e13-48d0-a3a9-42ff7fa483f2": {
     "src": "887d8b5db580",
     "pl": "Trening obronny — olbrzymi"
+  },
+  "d18ae69d-d067-406e-b51e-6a310678dfb7": {
+    "src": "225ce8e92826",
+    "pl": "Desnus"
+  },
+  "d1a0fb27-f386-4b60-9e33-809c6977391e": {
+    "src": "75613f4f9f8a",
+    "pl": "Miecz pojedynkowy"
   },
   "d1a8490d-9eab-4ade-98e4-5c7900e98a38": {
     "src": "c78a5f98a211",
@@ -8119,6 +9983,10 @@
     "src": "70016bb2cbea",
     "pl": "Wezwanie burzy z piorunami"
   },
+  "d301d79c-a2d4-4070-a29a-11d975876e76": {
+    "src": "827d1a223580",
+    "pl": "Rapier"
+  },
   "d31138db-a6c1-477b-8030-68563917953a": {
     "src": "2f7394c926f3",
     "pl": "Zwój: regeneracja Otchłani"
@@ -8130,6 +9998,10 @@
   "d3409456-064e-450d-b39d-b201b5fd6a81": {
     "src": "ea56b21f14da",
     "pl": "Siła byka"
+  },
+  "d354e421-0a40-401f-9082-fea9c774482f": {
+    "src": "1af851907331",
+    "pl": "Rozmiar"
   },
   "d356cb64-0564-4d20-aa67-f9902b2007e4": {
     "src": "e12575f28861",
@@ -8158,6 +10030,10 @@
   "d39dfbf4-9157-4cb1-985c-5e2f0dfbfa1e": {
     "src": "793cf36e92fe",
     "pl": "Kształt bestii IV"
+  },
+  "d3a7c30a-bf21-4908-8924-3e09394d6952": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
   },
   "d3adc04c-95d2-4d3e-882f-36cf8cc87161": {
     "src": "0fc10307f93b",
@@ -8194,6 +10070,14 @@
   "d43e8eac-16b1-49c3-b236-4453418a0b57": {
     "src": "d9607a5345f7",
     "pl": "Tłuszcz"
+  },
+  "d4481bca-2edd-4de5-9892-9a67b05e3409": {
+    "src": "50bf80da81cf",
+    "pl": "Zło"
+  },
+  "d449fb49-8040-4cbb-be3b-bed224ca1c6c": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
   },
   "d47299a3-2f17-4e60-8199-65545e148a89": {
     "src": "1cc8945f1df8",
@@ -8235,13 +10119,29 @@
     "src": "36951c674a8d",
     "pl": "Łańcuch błyskawic"
   },
+  "d50ff7f8-4197-4baf-b9b7-cf674a03ad2d": {
+    "src": "6e08fcb7cfb5",
+    "pl": "Lekka tarcza"
+  },
   "d51e941b-c71e-4046-bd6d-de410e721eee": {
     "src": "d0c1741501ca",
     "pl": "Przywołanie potwora VIII"
   },
+  "d52d5069-878b-4a88-ad81-8524714f6b05": {
+    "src": "cc5da43f6911",
+    "pl": "Lekki młot"
+  },
   "d53c34b8-9a4c-4df4-83ce-31fa01ab2106": {
     "src": "67e7c6e28e54",
     "pl": "Konstrukt"
+  },
+  "d54bedbd-e175-4ebe-9bd6-d074d544da02": {
+    "src": "a5e3aca72968",
+    "pl": "Odporność na czary"
+  },
+  "d55755d5-65ba-4ef7-9c7e-f36cee9d25a7": {
+    "src": "526a40a447dd",
+    "pl": "Skradanie się"
   },
   "d56bd76d-dd7c-4b08-94da-59669dd1d31e": {
     "src": "afec38921de9",
@@ -8279,6 +10179,14 @@
     "src": "451e5c80b70d",
     "pl": "Trening broni (naturalna)"
   },
+  "d5bdcbfb-49f6-4de8-8403-abc728f511ff": {
+    "src": "441e062b83e6",
+    "pl": "Zamroczenie"
+  },
+  "d5bf72fa-2f45-487a-8cac-d40cd69b17f0": {
+    "src": "90d8d6de638c",
+    "pl": "Lekka kusza"
+  },
   "d5c13f0e-995d-44ed-8b30-966e7205c983": {
     "src": "be2e060d4ceb",
     "pl": "Ulepszone trafienie krytyczne (ugryzienie)"
@@ -8291,9 +10199,21 @@
     "src": "5b247e6e93ba",
     "pl": "Ochrona przed charakterem — wspólnie"
   },
+  "d65007b3-764c-4509-9e00-5f12e20e4b4a": {
+    "src": "0c874f581a45",
+    "pl": "Obrażenia"
+  },
   "d653bdd5-1358-48f8-b209-21ea8a8f1705": {
     "src": "e69ee6168fa8",
     "pl": "Unieruchomienie potwora"
+  },
+  "d6605517-9d28-4fd3-a048-52fcb30aa4b1": {
+    "src": "7088a9561b9e",
+    "pl": "Kij"
+  },
+  "d67212d7-5306-4cb9-8d03-6312f60f60c8": {
+    "src": "6ac39a693821",
+    "pl": "Przerażenie"
   },
   "d67d9448-19c4-451b-989f-5846b558c97d": {
     "src": "d5848583c07b",
@@ -8307,6 +10227,10 @@
     "src": "2cecea4087af",
     "pl": "Palący promień"
   },
+  "d6edf38b-96b7-4077-81f3-844714fa55e0": {
+    "src": "69f689509987",
+    "pl": "Dotyk"
+  },
   "d6fb514d-d322-487f-aac3-a5cf20addbed": {
     "src": "b944f2361334",
     "pl": "Przekazywanie energii negatywnej"
@@ -8314,6 +10238,10 @@
   "d71c8430-56cd-45f8-b2d2-8e0ad4b0b13f": {
     "src": "27077d96fc3b",
     "pl": "Dodatkowe miłosierdzie"
+  },
+  "d738eae7-4f13-43b8-b00a-3e60bd0e6388": {
+    "src": "30da8f2c9292",
+    "pl": "Zwoje"
   },
   "d73e55b1-24a3-4fb5-843f-8d9c612238d1": {
     "src": "ef62f88903cc",
@@ -8339,6 +10267,14 @@
     "src": "0953e68a3e85",
     "pl": "Szaman"
   },
+  "d7d881ab-4bfd-48be-bf1e-c033e36203b7": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "d7f35120-78b5-4656-b045-17b9b6b3635c": {
+    "src": "0449aa195af9",
+    "pl": "Rozbrojenie"
+  },
   "d8183fe3-0f56-425f-928f-8811a6afc49a": {
     "src": "980e271eac90",
     "pl": "Głodny dół"
@@ -8355,6 +10291,10 @@
     "src": "eda76772afc5",
     "pl": "Brudna sztuczka — zamroczenie"
   },
+  "d82bb902-bdf8-4070-aaae-008b93f1da11": {
+    "src": "31b2fb624d36",
+    "pl": "Długi łuk"
+  },
   "d84b8c46-f88f-47e9-9bd8-85b3f726aee7": {
     "src": "6d4d3ceab90d",
     "pl": "Większe skupienie na żywiole — elektryczność"
@@ -8370,6 +10310,10 @@
   "d883c99c-4fef-415c-a7b2-c4b8c3c82402": {
     "src": "2cfee12ec1b0",
     "pl": "Taktyk — skoordynowane manewry"
+  },
+  "d88e3d74-546c-4c35-b59f-f27ce816a688": {
+    "src": "b53bf477f415",
+    "pl": "Falcata"
   },
   "d8c05fcc-326d-421c-a718-756cb00d583d": {
     "src": "74d3a88921d4",
@@ -8391,9 +10335,17 @@
     "src": "a7d973a732d0",
     "pl": "Paladyn"
   },
+  "d8dc8de2-9b3b-4dce-8c5f-4dccc6b77696": {
+    "src": "05863ec2c378",
+    "pl": "Odpoczynek"
+  },
   "d8ef2937-4078-492d-99ea-6fedd7ce07b4": {
     "src": "bbe963c645f0",
     "pl": "Smok"
+  },
+  "d8f66d00-43a3-45e5-8d36-c8c06b75f0a0": {
+    "src": "2d204a36cbd7",
+    "pl": "Berdysz"
   },
   "d906bd02-8976-469a-ae9c-da3b8f0bf905": {
     "src": "e8f498a8b5f5",
@@ -8414,6 +10366,10 @@
   "d936d3f4-7d3c-4a4a-8420-cfd808c1b902": {
     "src": "43727562f029",
     "pl": "Mistrz bliskiego strzału (kolec)"
+  },
+  "d95a9d29-77c3-4c16-b5a7-25d0901fd052": {
+    "src": "67845339d2b9",
+    "pl": "Podmuch kinetyczny"
   },
   "d966e581-7eaf-434e-b04a-326410c25558": {
     "src": "56ab1fb1ce7f",
@@ -8447,6 +10403,10 @@
     "src": "159c05b2129b",
     "pl": "Fale ekstazy"
   },
+  "d9d01697-137d-4227-86e0-5eba22ca8a42": {
+    "src": "5b180dc7cc32",
+    "pl": "Grzmotnięcie"
+  },
   "da07895a-018e-4124-8666-ece305c9f6f2": {
     "src": "7b017f4e2ed9",
     "pl": "Aspekt jelenia"
@@ -8479,6 +10439,10 @@
     "src": "5f4a6c1f5193",
     "pl": "Neutralny — wytrwałość"
   },
+  "dacc2d05-c7ee-4970-bafd-25053a96e767": {
+    "src": "3aa438140741",
+    "pl": "Wielki topór"
+  },
   "dad10761-c065-41e8-a68b-9b20130628f3": {
     "src": "e8f498a8b5f5",
     "pl": "Mistrzostwo broni"
@@ -8494,6 +10458,10 @@
   "db33eac8-d675-4fc4-b776-e5af64ea0d4c": {
     "src": "5feb1eda455c",
     "pl": "Zadawanie poważnych ran — zbiorowo"
+  },
+  "db4db3f3-9299-47f1-9e35-0cf58feac009": {
+    "src": "c2cfec66629a",
+    "pl": "Koncentracja"
   },
   "db5331c9-809a-4b52-84d3-4cc30a7ec249": {
     "src": "a3161508fd46",
@@ -8514,6 +10482,10 @@
   "db6ea0e9-f8cf-45f6-a8e7-88e68ff2c12a": {
     "src": "637227a518f4",
     "pl": "Chaotyczna — wytrwałość"
+  },
+  "db77c10d-7f79-4f8f-9827-1d0381679103": {
+    "src": "68e8bec93dd1",
+    "pl": "Katar"
   },
   "db89b2a4-02ba-4e39-b48f-d4d539de7820": {
     "src": "59058e0f9e9b",
@@ -8567,6 +10539,10 @@
     "src": "d173659fcb0e",
     "pl": "Ochrona przed elektrycznością — wspólnie"
   },
+  "dcfcd142-39e8-47bc-ad6f-574e5ea32c81": {
+    "src": "9760e90581ce",
+    "pl": "Miecz półtoraręczny"
+  },
   "dd1f4a08-dff1-48fe-ab26-77b5ecb02228": {
     "src": "67e7c6e28e54",
     "pl": "Konstrukt"
@@ -8602,6 +10578,10 @@
   "de0c2ef9-21b6-497f-8314-ce1446eb7889": {
     "src": "78187681a3df",
     "pl": "Obdarzenie łaską czempiona"
+  },
+  "de28263a-4528-4b53-9a5d-cc49ec1ef044": {
+    "src": "35de2da49504",
+    "pl": "Regeneracja"
   },
   "de2e5c59-c022-4d99-9ca9-d0f4b5d71a10": {
     "src": "82815aa03c92",
@@ -8655,13 +10635,25 @@
     "src": "6b146382d9e8",
     "pl": "Męczennik"
   },
+  "dfa95469-ed91-4fc6-b5ef-89a466c50d71": {
+    "src": "480d4be7d61f",
+    "pl": "Tarcza"
+  },
   "dfb50e2d-00e2-4f00-ba34-81cc63ab2c41": {
     "src": "bc7011241c89",
     "pl": "Dziedzictwo dhampira"
   },
+  "dfbdf052-7025-46e9-8e3e-f48a321a9f48": {
+    "src": "47564edb94d9",
+    "pl": "Krótki miecz"
+  },
   "dfc876e1-e274-4345-841c-7f02444ec4f9": {
     "src": "a23acde52854",
     "pl": "Błogosławieństwo broni"
+  },
+  "dfdd5d59-3c0b-4fe7-b40b-fde86a5e8264": {
+    "src": "f2cb5e5fe531",
+    "pl": "Awans"
   },
   "dfe36923-827b-4178-ab57-9d4ace7379e6": {
     "src": "86c4180f9501",
@@ -8670,6 +10662,10 @@
   "dffbf992-bf7d-409d-9beb-957c725b1982": {
     "src": "e36db2eb5295",
     "pl": "Biegłość w broni (toporek)"
+  },
+  "e02630a6-1d74-4749-b729-7d6ebf1f0ce0": {
+    "src": "e52817818a06",
+    "pl": "Pułapka"
   },
   "e0350013-7298-4765-96f5-04efc4ef49ee": {
     "src": "e4629276fed1",
@@ -8743,6 +10739,10 @@
     "src": "053845d0f2c1",
     "pl": "{g|Encyclopedia:Saving_Throw}Refleks{/g} — połowa {g|Encyclopedia:Damage}obrażeń{/g} od rozbryzgu"
   },
+  "e21ffa31-a729-4c67-ae73-3847a5a8ec3c": {
+    "src": "0c874f581a45",
+    "pl": "Obrażenia"
+  },
   "e22c13c9-f158-4cab-a40e-e1166a8361e6": {
     "src": "196867cdd24a",
     "pl": "Okrzyk"
@@ -8815,6 +10815,18 @@
     "src": "d912cfb01b34",
     "pl": "Naglące wyzwanie"
   },
+  "e38d0d15-54ba-4506-819d-318a06d9b5dd": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
+  "e3a6139a-2661-4171-8987-7e12e217bfec": {
+    "src": "5a5c3f75ebce",
+    "pl": "Strzałka"
+  },
+  "e3b1f1ca-01bd-4eb3-9558-36b97b08288a": {
+    "src": "7d16eda386e1",
+    "pl": "Mdłości"
+  },
   "e3bee0b3-dc23-482b-b8d9-48dcafbe6925": {
     "src": "0aa37452101a",
     "pl": "Skupienie na szkole magii — poznanie"
@@ -8830,6 +10842,10 @@
   "e3e8e2de-e087-4ceb-bd1d-99f9591f2b14": {
     "src": "2b529ca5725b",
     "pl": "Rany stóp"
+  },
+  "e3fa23a4-0ec8-472e-a2a0-0d02ed70a73a": {
+    "src": "b53bf477f415",
+    "pl": "Falcata"
   },
   "e47e5702-81ab-4174-a946-eb45b43062ea": {
     "src": "dba0bb546f9b",
@@ -8862,6 +10878,10 @@
   "e4cad700-cda6-487a-9967-8c74552c9a88": {
     "src": "35dc00703dc4",
     "pl": "Płonące dłonie"
+  },
+  "e4e18b0e-36c7-4174-b42e-02b2ced5a536": {
+    "src": "44bc3799892c",
+    "pl": "Leczenie"
   },
   "e4f71e5c-403a-4883-b8ab-b0cefc034e89": {
     "src": "e42fb6fe4ee7",
@@ -8915,6 +10935,10 @@
     "src": "f750eeba9283",
     "pl": "Doskonała forma"
   },
+  "e5ad3953-f3ea-435f-bd9b-da3b4af133e3": {
+    "src": "49fcf2c78b50",
+    "pl": "Walka"
+  },
   "e5aed15a-060e-4a0f-ab21-b12e20d34d31": {
     "src": "8502158afffd",
     "pl": "Mgła zasłaniająca"
@@ -8955,6 +10979,14 @@
     "src": "c53ecec92197",
     "pl": "Słowo chaosu"
   },
+  "e67e3c96-278c-4b81-8b80-8a0d660b0d33": {
+    "src": "c35070bce1f5",
+    "pl": "Odporność"
+  },
+  "e6a3555c-3331-416f-b542-9a621ca980ca": {
+    "src": "50bf80da81cf",
+    "pl": "Zło"
+  },
   "e6aebcab-cbb5-4311-ba46-44fbad192f3f": {
     "src": "57e8bfdd08ec",
     "pl": "Zbroja z surowej skóry +2"
@@ -8979,6 +11011,10 @@
     "src": "cf9741756f24",
     "pl": "Usunięcie ślepoty"
   },
+  "e777545d-ba2d-4977-b08d-014954c58390": {
+    "src": "fc4054904726",
+    "pl": "Lekki nadziak"
+  },
   "e7841e49-9ae1-4f30-bf87-0c8c4e161fed": {
     "src": "32fb6196ff8a",
     "pl": "Inkwizytor"
@@ -8990,6 +11026,10 @@
   "e7ad2fbc-854c-4f96-b41a-8b8bc85dfe61": {
     "src": "27737431744e",
     "pl": "Mistrz bliskiego strzału (bomba)"
+  },
+  "e7bdba4e-b1e1-4be4-8c81-075dbc4d82ef": {
+    "src": "954bcbadd535",
+    "pl": "Gwiezdny nóż"
   },
   "e7f6797e-a903-4323-9e62-bf70f9683eaa": {
     "src": "ca9bd3e4270b",
@@ -9063,6 +11103,10 @@
     "src": "cff6ac49ea32",
     "pl": "Upadek furii"
   },
+  "e9bead99-8a7c-4877-ad1d-457d50bfd50d": {
+    "src": "35de2da49504",
+    "pl": "Regeneracja"
+  },
   "e9cafd41-d15c-44a3-bc89-df6b1e5a8149": {
     "src": "bb01462b8fc0",
     "pl": "Większe skupienie na broni (szpon)"
@@ -9091,6 +11135,14 @@
     "src": "ed88a13882d3",
     "pl": "Punkty wytrzymałości (pW)"
   },
+  "ea40c068-a5c6-47dd-b3bd-5c4cb4189790": {
+    "src": "b68beafc96ed",
+    "pl": "Glewia"
+  },
+  "ea43efdb-e0eb-44b1-a0dd-be38f9c04b66": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "ea591979-cba3-41f6-96be-376d89af7dc3": {
     "src": "c6be8eea2753",
     "pl": "Ciało żywiołu II"
@@ -9103,9 +11155,17 @@
     "src": "36fcf3286e61",
     "pl": "Większa klątwa wyniszczenia"
   },
+  "ea76d91e-03f4-4b75-b726-3a75f9caf646": {
+    "src": "06d375c77047",
+    "pl": "Tratowanie"
+  },
   "eab1c532-7f48-4919-b2a2-c5f841d080a7": {
     "src": "6af2bad77d57",
     "pl": "Leczenie lekkich ran"
+  },
+  "eaef738f-89d2-43a1-a7a5-dfc7541a541b": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "eb01f5d9-638a-43e6-80ad-a1abc4fa4e2b": {
     "src": "2cecea4087af",
@@ -9123,9 +11183,17 @@
     "src": "6465a717ef6c",
     "pl": "Zbroja łuskowa"
   },
+  "eb25e5f2-2e4d-41a7-b994-38aa2a900371": {
+    "src": "75079e97b3cc",
+    "pl": "Wstrząśnięcie"
+  },
   "eb465513-9572-438e-acb5-dc7ebc9adc66": {
     "src": "cf2a63375a57",
     "pl": "Transformacja"
+  },
+  "eb574e76-a8a7-476e-a01a-81a40e6cc99b": {
+    "src": "80fc40213320",
+    "pl": "Odkrycie"
   },
   "eb699a40-f780-4042-ae8b-1c231a7bf992": {
     "src": "e5bc99278849",
@@ -9142,6 +11210,22 @@
   "ebaaadfc-04e2-44cf-b76b-2f6f44a9f955": {
     "src": "9ad615efe1a8",
     "pl": "Wielka żaba"
+  },
+  "ebb2c9f6-451b-42df-b923-e723fce0fc03": {
+    "src": "4d99dff1fb96",
+    "pl": "Powalenie"
+  },
+  "ec07d8b6-9fca-4ba2-82b6-053e84ca9875": {
+    "src": "eeebd533ebee",
+    "pl": "Pas"
+  },
+  "ec16740c-356a-4459-a59e-f72c0cc72b20": {
+    "src": "6cc4eb473ade",
+    "pl": "Paraliż"
+  },
+  "ec1cf0fd-0aff-4b17-a31d-35b4f4f74a54": {
+    "src": "b68beafc96ed",
+    "pl": "Glewia"
   },
   "ec238bc2-329b-46bd-b7b7-a4badc41a1e6": {
     "src": "3397514e1f1c",
@@ -9183,6 +11267,18 @@
     "src": "7d360589fa0b",
     "pl": "Przepowiednia porażki"
   },
+  "edba4a5a-a549-4b4e-bb5a-95683da8ee72": {
+    "src": "4b2bebbf33ae",
+    "pl": "Spowolnienie"
+  },
+  "edfa64db-a69d-4263-bd5e-a7172558defe": {
+    "src": "c0662085d5ca",
+    "pl": "Fauchard"
+  },
+  "ee0396b5-cfb5-4312-b842-a6686763fb97": {
+    "src": "49fcf2c78b50",
+    "pl": "Walka"
+  },
   "ee04971c-1e08-44ab-ac5b-9f45974ea08c": {
     "src": "b028e595cd75",
     "pl": "Potężniejsze fałszywe życie"
@@ -9199,6 +11295,10 @@
     "src": "8801d395ba1a",
     "pl": "Skupienie na pancerzu (napierśnik)"
   },
+  "ee4be1ac-b3f8-46ea-8da6-9844d6293cde": {
+    "src": "71c095b134e2",
+    "pl": "Trójząb"
+  },
   "ee5b5957-2d33-46a4-9df4-29c81ed06d55": {
     "src": "eceaa44320e4",
     "pl": "Istota baśniowa"
@@ -9210,6 +11310,14 @@
   "ee75f28d-247d-4d61-ac8a-7cce20ba3688": {
     "src": "a5501acefbb9",
     "pl": "Biegłość w broni egzotycznej"
+  },
+  "ee77d987-6276-423e-a656-8053adeba924": {
+    "src": "cfda1755ffb1",
+    "pl": "Moc"
+  },
+  "ee7c487b-9263-44b1-a027-15cf09da7474": {
+    "src": "e188d7831c07",
+    "pl": "Sejmitar"
   },
   "ee80d5e4-4f06-41a2-b41e-db395c35e2e6": {
     "src": "076697c51653",
@@ -9227,9 +11335,17 @@
     "src": "ccc1ce142f34",
     "pl": "Kij przemiany"
   },
+  "eefe4723-a26a-4510-b839-62199f8c490e": {
+    "src": "6f53448f016e",
+    "pl": "Fuzja magii"
+  },
   "ef5e656d-9287-4926-a6b8-bba79f4fccb3": {
     "src": "ddfc8996b5fa",
     "pl": "Powiększenie osoby"
+  },
+  "efa4b7c1-d963-4600-8425-8d9fb124b72a": {
+    "src": "95726a924b58",
+    "pl": "Falchion"
   },
   "f0099ffd-5190-4de2-9c49-7a5bd3cd87de": {
     "src": "5354553b11bb",
@@ -9243,9 +11359,21 @@
     "src": "7b6ad261f575",
     "pl": "Dodatkowe czary"
   },
+  "f043e2be-a6cf-47ac-9b3e-82289adfd90a": {
+    "src": "f99ffd4a0790",
+    "pl": "Oskrzydlanie"
+  },
   "f0443a20-a99e-4078-ad46-333c6a0a1f5f": {
     "src": "26e53d2410e1",
     "pl": "Kamień w ciało"
+  },
+  "f04a23b7-80d1-4bac-935e-3f04f4a266da": {
+    "src": "fc6e4a408d56",
+    "pl": "Wyjdź"
+  },
+  "f04ea3f2-ac0a-4096-bad8-b6cb73eb1d30": {
+    "src": "794a80237a28",
+    "pl": "Finnean"
   },
   "f0533a43-6732-45f9-bb4b-b369359a7f95": {
     "src": "27cf1792f7bb",
@@ -9254,6 +11382,18 @@
   "f05b9eb0-33b2-4c47-ae45-7f089193c54a": {
     "src": "e432bfc393e0",
     "pl": "Taktyk (szybka akcja)"
+  },
+  "f070bb6b-964b-4990-89a4-8fb414b331a4": {
+    "src": "36947574061e",
+    "pl": "Rozpocznij wydarzenie"
+  },
+  "f0803976-0716-4a8b-a66f-f29831fa96f7": {
+    "src": "d2b98fb53714",
+    "pl": "Podróż"
+  },
+  "f09664ca-b66f-488c-9c5a-d4d5dba208fb": {
+    "src": "ecf783a585cb",
+    "pl": "Metalowa"
   },
   "f09a265f-f749-44f9-a88f-7d65eb9e3a03": {
     "src": "c4ff316935c9",
@@ -9282,6 +11422,10 @@
   "f131adb5-09ac-4294-a63c-ff8a85d8136c": {
     "src": "9b87db4fffaa",
     "pl": "Kolczuga +5"
+  },
+  "f13318d2-f726-4c6a-89cc-68befbbce12e": {
+    "src": "587cfbbbcd42",
+    "pl": "Pazur"
   },
   "f159669e-1b18-46bd-8b2f-36c3cdcd2e1e": {
     "src": "0b8cdd9ec4e4",
@@ -9443,6 +11587,14 @@
     "src": "ae1c32802c31",
     "pl": "Zapłon"
   },
+  "f5291042-eb42-4bcb-aade-69a8d7a84372": {
+    "src": "0eb2ddee6f02",
+    "pl": "Refleks"
+  },
+  "f5573d9c-9343-4b9e-8dd0-e6569f8e997d": {
+    "src": "196fbdc5f182",
+    "pl": "Perswazja"
+  },
   "f57006c8-c4eb-42cb-88ae-1965de60dbdc": {
     "src": "968562b9f9be",
     "pl": "Cios piranii (mityczne)"
@@ -9451,13 +11603,25 @@
     "src": "734bcd0e148e",
     "pl": "Aspekt sokoła"
   },
+  "f59ea990-9dbe-4952-baf0-a9ab26fa148a": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
+  },
   "f5a134c0-31b3-48d2-a550-43b9dbf897f9": {
     "src": "b620e726e48b",
     "pl": "{g|Encyclopedia:Saving_Throw}Wola{/g} — neguje (zobacz opis)"
   },
+  "f5b32469-c82a-4abe-8674-063e168a1207": {
+    "src": "63c5b77101f2",
+    "pl": "Czar"
+  },
   "f5bee720-1249-4e31-b2fc-905c92efd73d": {
     "src": "3b04fbe402d4",
     "pl": "Dyktum"
+  },
+  "f5da8d0e-df25-4ee6-a2d1-126a9dea74c5": {
+    "src": "5819adc86819",
+    "pl": "Nunczako"
   },
   "f5f08d53-da6c-4eb1-b242-423a1cd2a397": {
     "src": "869a61766000",
@@ -9475,6 +11639,10 @@
     "src": "4f5fcbfd0f92",
     "pl": "Większa specjalizacja w broni (bomba)"
   },
+  "f66a20d0-6ab0-4fdc-bb52-fcd561d13e3a": {
+    "src": "0504ee6647fc",
+    "pl": "Negatywny poziom"
+  },
   "f66a5e7e-f0a7-473b-bf7f-715bdd75f942": {
     "src": "793399f939ed",
     "pl": "Skupienie na pancerzu (zbroja z surowej skóry)"
@@ -9482,6 +11650,10 @@
   "f6846e27-9552-431b-90a0-b892f782320c": {
     "src": "e5dd303e3208",
     "pl": "Walka konna"
+  },
+  "f6936d35-9470-4521-a91d-9092c8694e17": {
+    "src": "f779ef2f92e2",
+    "pl": "Lekka buława"
   },
   "f6b7798a-1af4-4b90-9e8d-05df15fc735a": {
     "src": "62e7b7038616",
@@ -9507,13 +11679,33 @@
     "src": "e03ae5f623c0",
     "pl": "Przywołanie sojusznika natury VII (mastodont)"
   },
+  "f7b70abd-8c0d-4d88-a35f-ea05011bd0ff": {
+    "src": "19fa2a1abae9",
+    "pl": "Przemiany"
+  },
   "f7ea16b3-f51e-4d65-af04-0d35247c2a93": {
     "src": "b80a84b5fa20",
     "pl": "Biegłość w pancerzu"
   },
+  "f7f0c538-dac0-44b0-849c-d4fd13cc7bff": {
+    "src": "c372fee9b456",
+    "pl": "Szybkość"
+  },
+  "f7ff6f7d-0cf6-44d4-a9d6-de171f5bf8de": {
+    "src": "6a5c7d9b6ad3",
+    "pl": "Punkty atrybutów"
+  },
   "f8133003-15a1-45da-8c79-c48eb1aaf74b": {
     "src": "bb6138050a07",
     "pl": "Oread"
+  },
+  "f8379ab4-a39e-4693-8ea7-829d08e23d01": {
+    "src": "d2b98fb53714",
+    "pl": "Podróżuj"
+  },
+  "f8404ce9-9fb7-436f-a08f-92c897ff1c6f": {
+    "src": "7879eb29f5ce",
+    "pl": "Zastraszanie"
   },
   "f84de1ec-17bc-4f64-9f60-f5d444e25917": {
     "src": "bd1cbd171fab",
@@ -9531,9 +11723,17 @@
     "src": "4faaa498f1b3",
     "pl": "Zadawanie średnich ran"
   },
+  "f88483a7-72dd-4b78-8e14-032c19232901": {
+    "src": "4fc52a3c4c55",
+    "pl": "Czas trwania"
+  },
   "f888748f-7444-46b7-b78f-762178a224b1": {
     "src": "0425f97f5e09",
     "pl": "Potężniejsza polimorfia (wiwerna)"
+  },
+  "f88d419b-7d1c-401d-be8f-8f04c685ab7a": {
+    "src": "d466bcf52eb6",
+    "pl": "Sen"
   },
   "f8adb2b2-af4c-445a-a502-727ab09da193": {
     "src": "dc8f8248701e",
@@ -9559,9 +11759,17 @@
     "src": "d004ff3c3b43",
     "pl": "Rozproszenie magii"
   },
+  "f94b52ff-3647-468b-9950-8fa4f341bc06": {
+    "src": "c0662085d5ca",
+    "pl": "Fauchard"
+  },
   "f9618d1d-c7ae-42fd-a8f7-7ba03ef74535": {
     "src": "18c1e01b901c",
     "pl": "Mistyczny figlarz"
+  },
+  "f969206c-c2c7-45c4-a6e0-0630f73a251d": {
+    "src": "d5a78b996fe6",
+    "pl": "Trucizna"
   },
   "f98a39a9-587a-438d-8a0d-d6eec0b09131": {
     "src": "b6f04ae8537c",
@@ -9591,6 +11799,10 @@
     "src": "67c65654011e",
     "pl": "Przyspieszona tarcza"
   },
+  "fa5be50d-d7f0-4159-b7c2-ed2a85d41513": {
+    "src": "5de74a81b192",
+    "pl": "Zasięg"
+  },
   "fa5fa817-2741-460a-952b-89c0586a5f93": {
     "src": "f3063d84814c",
     "pl": "Furiat krwi"
@@ -9611,6 +11823,10 @@
     "src": "2fabd8091e1d",
     "pl": "Osłabienie"
   },
+  "fadda2b8-1c46-463a-b73c-f570b006c855": {
+    "src": "f13d49f99db3",
+    "pl": "Pharast"
+  },
   "fb12e2d2-78ca-413b-a481-50d8bd06f489": {
     "src": "369df76ae90b",
     "pl": "Skupienie na lekkim pancerzu"
@@ -9618,6 +11834,10 @@
   "fb1c59a0-fab8-40c9-bde5-40b0f2ee1657": {
     "src": "edd886e2bdfc",
     "pl": "Gniew Carrocka"
+  },
+  "fb2d7868-e15c-4531-bb9e-c61b3624155d": {
+    "src": "9194ccf56b9c",
+    "pl": "Atuty"
   },
   "fb3be6de-be37-4175-bd50-4a2bef6e6539": {
     "src": "45f3b27f0f45",
@@ -9659,6 +11879,10 @@
     "src": "6c0bfafbb038",
     "pl": "Skupienie na broni (kopyto)"
   },
+  "fc1d9a7e-ea2f-4489-a6aa-7955b07cd32c": {
+    "src": "9f4d6b987fe6",
+    "pl": "Dźwięk"
+  },
   "fc1ffd3d-d343-4dfe-8441-118b33c8026a": {
     "src": "6d37d09b269c",
     "pl": "Wytrwałość — połowa"
@@ -9670,6 +11894,10 @@
   "fc454877-047c-475c-987e-f1b34b072a9f": {
     "src": "6cb2ec3b1695",
     "pl": "Szepty ziemi"
+  },
+  "fc48a950-a279-42c6-a8fc-1714f60c4674": {
+    "src": "759c22624630",
+    "pl": "Przywołanie"
   },
   "fc6057b3-58f1-471f-acc7-7da337487411": {
     "src": "776fbe2fdccb",
@@ -9703,6 +11931,10 @@
     "src": "263bc44ae6ee",
     "pl": "Odporność na zimno"
   },
+  "fd428ed5-beb2-4986-832b-5193f7424f9f": {
+    "src": "14e0824a08b0",
+    "pl": "Rozbicie pancerza"
+  },
   "fd44249b-84cf-4494-87cb-050e93f7c3f3": {
     "src": "a0819c639f63",
     "pl": "Przywołanie sojusznika natury V (1k4+1 lamparty)"
@@ -9710,6 +11942,10 @@
   "fd4912d9-3dcf-4cd5-a803-949c4356a316": {
     "src": "f992902bfc48",
     "pl": "Gra cieni"
+  },
+  "fd6b9f47-480b-48ab-aa10-cc5a4c923275": {
+    "src": "fc4054904726",
+    "pl": "Lekki nadziak"
   },
   "fda9a298-7880-43ef-9444-fad54c1b2854": {
     "src": "39dce12b6b7b",
@@ -9751,9 +11987,17 @@
     "src": "d9fe39ac23eb",
     "pl": "Potężniejsze przywrócenie"
   },
+  "fe43f930-15b2-4a78-8829-d94217f7c9f3": {
+    "src": "cc172a7c8269",
+    "pl": "Promień"
+  },
   "fe6580f9-6331-46c0-aca0-f54dabbaab71": {
     "src": "680ce38047bf",
     "pl": "Myśliwy"
+  },
+  "fe828342-97b9-4b46-a4e8-6baabc121ce5": {
+    "src": "daf064fe39bd",
+    "pl": "Nieprzytomność"
   },
   "fe8c05bd-ebcc-4bd8-ad0d-c7481bdb76b1": {
     "src": "49f82d8b746b",
@@ -9787,6 +12031,10 @@
     "src": "c90babe6da93",
     "pl": "Biegłość w broni (nunczako)"
   },
+  "ff4733e7-56f5-4942-a453-965cdc9b92f0": {
+    "src": "869608639a41",
+    "pl": "Wytrwałość"
+  },
   "ff7c22e3-48ef-498b-aee9-b7a4203a7c17": {
     "src": "dba79153a0e6",
     "pl": "Skupienie na broni (ciężka kusza)"
@@ -9802,6 +12050,10 @@
   "ff900f50-36fb-4b0b-ac56-a34b95b9e3e0": {
     "src": "0dcc73bc5db7",
     "pl": "Ciało żywiołu II (ziemia)"
+  },
+  "ff926f3b-ed84-4d08-8f99-d2aeab07f099": {
+    "src": "6e5597953e98",
+    "pl": "Ugryzienie"
   },
   "ffc6d11e-b667-4902-b182-034023ad2001": {
     "src": "8bd879cb5a85",
