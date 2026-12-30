@@ -311,6 +311,10 @@
     "src": "cf2a63375a57",
     "pl": "Transformacja"
   },
+  "0627c608-4d55-49f3-8dbd-c844bae7d668": {
+    "src": "3b2750e9bc6f",
+    "pl": "Sidła na niedźwiedzie"
+  },
   "06323fda-b108-4e94-98ed-08d327d2093e": {
     "src": "69032c11a977",
     "pl": "Krótka włócznia"
@@ -1182,6 +1186,10 @@
   "1649223a-50d3-4c1a-8af2-8991ca57e55e": {
     "src": "018c5dc794a0",
     "pl": "Złoty smok"
+  },
+  "1654244e-c16c-4e62-b68c-47af4f844066": {
+    "src": "41fa9d18799b",
+    "pl": "Obrażenia atrybutów"
   },
   "1657a2a8-ff64-4987-a940-eaf52048b3eb": {
     "src": "670add6339bb",
@@ -2987,6 +2995,10 @@
     "src": "3643dd816bb8",
     "pl": "Uchylanie się"
   },
+  "3cd8452e-eef3-4fce-9c91-d4db8e37cd48": {
+    "src": "ea41abe045db",
+    "pl": "Dezorientacja"
+  },
   "3ce26595-d7e9-4fce-b8e0-16e4440e32c4": {
     "src": "2c6c1e3cc87e",
     "pl": "Przeszywanica +4"
@@ -3419,6 +3431,10 @@
     "src": "82815aa03c92",
     "pl": "Dotyk śluzu"
   },
+  "452acf33-e8d3-4ce4-b48e-1995f6c31276": {
+    "src": "4a16c1aaae81",
+    "pl": "Mityczna księga czarów"
+  },
   "453a0dad-a0cd-4856-92e8-f29081393b6a": {
     "src": "fc931bd38a18",
     "pl": "Specjalizacja w broni (włócznia)"
@@ -3758,6 +3774,10 @@
   "4ca2eaec-f307-44a2-b882-2fa035cd1424": {
     "src": "081ecd83abd1",
     "pl": "Dręczący promień"
+  },
+  "4cbcb797-8392-48fa-b848-088901bb5840": {
+    "src": "15eadbedbf23",
+    "pl": "Powolność"
   },
   "4ccf030f-da13-4bd5-87b4-ead3c0c9d745": {
     "src": "665a2ec113a3",
@@ -4651,6 +4671,10 @@
     "src": "8721d954d856",
     "pl": "Dodatkowa pula magii"
   },
+  "5f9ca270-383e-46fd-bc1e-444ec15f0831": {
+    "src": "7450b785952a",
+    "pl": "Wszechstronność"
+  },
   "5fa72d48-fe2f-47de-b97c-a2162539c024": {
     "src": "e3575a3d50b2",
     "pl": "Przywołanie potwora IX"
@@ -4763,6 +4787,10 @@
     "src": "b877561c477a",
     "pl": "Ślepota"
   },
+  "61e7ffa1-00a0-4f01-9271-0135ec5184f4": {
+    "src": "ea41abe045db",
+    "pl": "Dezorientacja"
+  },
   "6219b201-6b96-4305-a222-594c6f3c125a": {
     "src": "4c297e259d4c",
     "pl": "Podcięcie (mityczne)"
@@ -4850,6 +4878,10 @@
   "63a8af46-44c4-407c-b2a5-ce5a8831fba7": {
     "src": "f6b308875b5e",
     "pl": "Przywołanie średniego żywiołaka powietrza"
+  },
+  "63c28ee0-1702-4fcf-a48b-2d4f9f94d5d4": {
+    "src": "41fa9d18799b",
+    "pl": "Obrażenia atrybutów"
   },
   "63dd72f0-f673-48e7-9997-907c39c868fa": {
     "src": "7d16eda386e1",
@@ -4990,6 +5022,10 @@
   "674efc0d-ac80-4a79-95c3-11b042daa55c": {
     "src": "27cf1792f7bb",
     "pl": "Wyzwanie"
+  },
+  "676df1f5-fb95-40e2-99ef-e754770eb4cb": {
+    "src": "ab4ab0421d60",
+    "pl": "Zmiana kształtu"
   },
   "67751b07-6866-4a78-938b-2d3ee05c1443": {
     "src": "b877561c477a",
@@ -5331,6 +5367,10 @@
     "src": "dc8d03f8af66",
     "pl": "Specjalizacja w broni (krótki miecz)"
   },
+  "6e2f9198-bab2-4c2b-b3ab-3b0dc1412380": {
+    "src": "5b544f484152",
+    "pl": "Zwinność"
+  },
   "6e33a430-1628-4fab-980f-7b73d23e205c": {
     "src": "986c4e4cf628",
     "pl": "Ciężki nadziak"
@@ -5594,6 +5634,10 @@
   "74aee706-bebb-4711-b370-7c0fa131f7b9": {
     "src": "ed2881801d97",
     "pl": "Długa włócznia"
+  },
+  "74b0dde0-7063-45a0-a824-6ef951560155": {
+    "src": "ab4ab0421d60",
+    "pl": "Zmiana kształtu"
   },
   "74b2af3d-a799-4e3e-8243-678dee087568": {
     "src": "4fc6f8dfe2d5",
@@ -6110,6 +6154,10 @@
   "7ec303be-ad91-4f1e-a895-72899bbd3ae8": {
     "src": "42e2e7adf1cc",
     "pl": "Oślepiająca choroba"
+  },
+  "7ec87dcb-5f88-4081-b1b4-7ee2a44a39d8": {
+    "src": "bf019a6dc0e6",
+    "pl": "Nieustraszoność"
   },
   "7ed40c47-aa5d-46b4-8d93-513759c7387c": {
     "src": "d729a2b1ef73",
@@ -9043,6 +9091,10 @@
     "src": "5f316c451793",
     "pl": "Ochrona przed śmiercią"
   },
+  "bdd85da8-a788-4b9f-8c02-1db73dae1f7e": {
+    "src": "5b544f484152",
+    "pl": "Zwinność"
+  },
   "bdfdfa3b-8d76-470b-8cb3-5c4df14d7139": {
     "src": "cdd0485c0ecb",
     "pl": "Specjalizacja w broni (długi łuk)"
@@ -9194,6 +9246,10 @@
   "c0f18198-af31-41c7-b779-b1036971f9f2": {
     "src": "48283a3dbfbc",
     "pl": "Kałuża smoły"
+  },
+  "c0fae530-a2cb-488f-9b16-af249c81b60b": {
+    "src": "4a16c1aaae81",
+    "pl": "Mityczna księga czarów"
   },
   "c1041179-1560-4cd9-88a3-c447aa9cc8f5": {
     "src": "35e747cec25c",
@@ -9466,6 +9522,10 @@
   "c721ac29-af8f-4b9a-a5df-b4de2d88ac03": {
     "src": "be7ae8ccfd29",
     "pl": "Pęd zmiennokształtnego"
+  },
+  "c73bcb3f-5031-40ec-9e11-fc3fd7ced69e": {
+    "src": "3742372c9fdb",
+    "pl": "Mityczny Bohater"
   },
   "c7473fb6-e42d-4c1f-8119-14af0e896f0e": {
     "src": "768e6d116b0b",
@@ -11854,6 +11914,10 @@
   "fba35126-26f5-4e71-90ec-0e0b1e06f426": {
     "src": "c4ed78de2d15",
     "pl": "Przywołanie potwora VII"
+  },
+  "fba5e4e6-312a-4411-a5f6-bd3bab94a1ed": {
+    "src": "a46d6eb99900",
+    "pl": "Pułapka uruchomiona!"
   },
   "fbd2c928-9963-4b93-be92-9bf13b4e13f2": {
     "src": "fd94aaf4c6f4",

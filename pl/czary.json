@@ -1449,7 +1449,7 @@
   },
   "62b0cd39-94fb-4f78-8e19-85fa41f0ae10": {
     "src": "770c8cdcf1be",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsBeastShapeIII}postać bestii III{/g}, ale zmienia wszystkich sojuszników na obszarze o promieniu 10 stóp w {g|Encyclopedia:Size}duże{/g} niedźwiedzie."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsBeastShapeIII}kształt bestii III{/g}, ale zmienia wszystkich sojuszników na obszarze o promieniu 10 stóp w {g|Encyclopedia:Size}duże{/g} niedźwiedzie."
   },
   "6339e306-315c-4df9-a64d-001b889876b6": {
     "src": "af7a6b172ae1",
@@ -2169,7 +2169,7 @@
   },
   "9c77d01b-19ca-4a8b-9aa6-d097c0e236e6": {
     "src": "ef77f52c7256",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} pozwala ci przybierać postać najróżniejszych stworzeń. Zależnie od postaci może działać jak {g|SpellsBeastShapeIV}postać bestii IV{/g}, {g|SpellsElementalBodyIV}ciało żywiołaka IV{/g} lub {g|SpellsDragonkindIII}smocza postać III{/g}. Raz na {g|Encyclopedia:Combat_Round}rundę{/g} możesz zmienić postać w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}. Przemiana następuje tuż przed twoją zwykłą {g|Encyclopedia:CA_Types}akcją{/g} lub tuż po niej, ale nie w jej trakcie."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} pozwala ci przybierać postać najróżniejszych stworzeń. Zależnie od postaci może działać jak {g|SpellsBeastShapeIV}kształt bestii IV{/g}, {g|SpellsElementalBodyIV}ciało żywiołu IV{/g} lub {g|SpellsDragonkindIII}smocza postać III{/g}. Raz na {g|Encyclopedia:Combat_Round}rundę{/g} możesz zmienić postać w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}. Przemiana następuje tuż przed twoją zwykłą {g|Encyclopedia:CA_Types}akcją{/g} lub tuż po niej, ale nie w jej trakcie."
   },
   "9c8a8f72-e66f-40a9-839a-c67fa952edc4": {
     "src": "e2d11a62f866",
@@ -2569,7 +2569,7 @@
   },
   "b962baf9-88c5-4a4f-8f3c-482d8c181dd4": {
     "src": "e466349a3fa4",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsShadowEvocation}cieniste wywoływanie{/g}, ale pozwala stworzyć częściowo rzeczywistą, iluzoryczną wersję czaru {g|SpellsChainLightning}łańcuch błyskawic{/g}, {g|SpellsColdIceStrike}lodowe uderzenie{/g}, {g|SpellsKiShout}okrzyk ki{/g}, {g|SpellsSirocco}sirocco{/g}, {g|SpellsCausticEruption}żrąca erupcja{/g} lub {g|SpellsElementalAssessor}żywiołowy asesor{/g}. Czar zadający obrażenia, rozpoznany jako potężniejsze cieniste wywoływanie, zadaje tylko trzy piąte (60%) {g|Encyclopedia:Damage}obrażeń{/g}."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsShadowEvocation}cieniste wywoływanie{/g}, ale pozwala stworzyć częściowo rzeczywistą, iluzoryczną wersję czaru {g|SpellsChainLightning}łańcuch błyskawic{/g}, {g|SpellsColdIceStrike}uderzenie mroźnego lodu{/g}, {g|SpellsKiShout}okrzyk ki{/g}, {g|SpellsSirocco}sirocco{/g}, {g|SpellsCausticEruption}żrąca erupcja{/g} lub {g|SpellsElementalAssessor}żywiołowy rzeczoznawca{/g}. Czar zadający obrażenia, rozpoznany jako potężniejsze cieniste wywoływanie, zadaje tylko trzy piąte (60%) {g|Encyclopedia:Damage}obrażeń{/g}."
   },
   "b9d3b0a3-5a70-4b0d-85dc-f7a04651b67f": {
     "src": "1176faa6ea2f",
@@ -2817,7 +2817,7 @@
   },
   "c95a742a-1aac-44a3-a415-a59874b268f9": {
     "src": "d87c35a186c7",
-    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nPotężniejsza klątwa słabego ciała — cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nPotężniejsza klątwa słabości — cel otrzymuje karę –12 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nPotężniejsza klątwa idiotyzmu — cel otrzymuje karę –12 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nPotężniejsza klątwa zniszczenia — cel otrzymuje karę –8 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
+    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nWiększa klątwa wątłego ciała — cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nWiększa klątwa słabości — cel otrzymuje karę –12 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nWiększa klątwa idiotyzmu — cel otrzymuje karę –12 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nWiększa klątwa wyniszczenia — cel otrzymuje karę –8 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
   },
   "c97c589d-cd96-4704-9fc2-2f9b77150888": {
     "src": "c53c4dd764a4",

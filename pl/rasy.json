@@ -1,0 +1,750 @@
+{
+  "013eb6d2-7ee9-47bc-b0eb-669789a6e56e": {
+    "src": "20986bc55a61",
+    "pl": "Bystre kitsune słyną ze sprytu i przebiegłości, a często kryje się w nich dużo więcej, niż się wydaje. Otrzymują +2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i –2 do {g|Encyclopedia:Strength}Siły{/g}. Ta {g|Encyclopedia:Trait}cecha{/g} rasowa zmienia modyfikatory {g|Encyclopedia:Ability_Scores}atrybutów{/g} kitsune."
+  },
+  "01d87e44-2289-4d03-89b6-045bd1d6088d": {
+    "src": "032319396c25",
+    "pl": "Krasnolud kurhanów"
+  },
+  "06d8f540-5e47-4b3d-94a0-2d69c207621c": {
+    "src": "7186a18ac88c",
+    "pl": "Zrodzony w kajdanach (pomiot kytona)"
+  },
+  "086297f2-e5b7-44b2-ac05-8b2a6030e749": {
+    "src": "30b716832054",
+    "pl": "Odporność na iluzje"
+  },
+  "0b5bb6f9-77f3-49dd-b93a-34df73cf5154": {
+    "src": "0588d7bf13c3",
+    "pl": "Rozżarzony piec"
+  },
+  "0ce447f5-e50e-4aab-836a-e0073055fedc": {
+    "src": "ffcd3d01cb33",
+    "pl": "Wrodzona zazdrość i czysta złośliwość każą pomiotowi zawiści szerzyć nieszczęście i rozpacz. Sam nie potrafi odczuwać radości, więc poświęca życie rozsiewaniu smutku i cały czas ukrywa nienawiść, która czai się w głębi jego duszy.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsSoundBurst}wybuch dźwięku{/g}. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko rzucanym przez nie czarom zauroczenia rośnie o 1."
+  },
+  "117010ea-0343-4a02-b77a-7295ded0a062": {
+    "src": "15eadbedbf23",
+    "pl": "Powolność"
+  },
+  "12a8f8a2-476a-4aad-b7ff-8bbef801f0f2": {
+    "src": "7b3282d26a8e",
+    "pl": "Elfy potrafią posługiwać się długimi łukami (także kompozytowymi), długimi mieczami, rapierami i krótkimi łukami (także kompozytowymi), a każdą broń ze słowem „elfi” w nazwie traktują jak {g|Encyclopedia:Weapon_Proficiency}broń żołnierską{/g}."
+  },
+  "1399cbe0-79c5-4742-bfbd-b47a5ba2509a": {
+    "src": "51749350f1df",
+    "pl": "Niepowstrzymany krasnolud traci wyostrzone zmysły, stabilność i trening obronny, ale zyskuje atut Wytrzymałość i {g|Encyclopedia:Bonus}premię{/g} rasową +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}."
+  },
+  "13de15fc-fd80-417a-a925-18abf3533923": {
+    "src": "a3626b23d92b",
+    "pl": "Plumekithów można natychmiast rozpoznać po lśniących ptasich cechach. Choć potrafią działać pochopnie, nigdy nie uchylają się od obowiązku, którego się podjęli.\nAasimarowie krwi garud mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Athletics}Atletyki{/g}. Mogą raz dziennie użyć czaru {g|SpellsInvisibility}niewidzialność{/g}."
+  },
+  "14f82647-1ef3-4810-ba99-115c45f4e03e": {
+    "src": "a64152079269",
+    "pl": "Wychowany wśród swoich"
+  },
+  "1656d621-d4bd-415e-9bda-b6941daa22e2": {
+    "src": "2f79b04cbe0a",
+    "pl": "Magia gnomów"
+  },
+  "177b252f-946d-49b7-8a95-8cf8569bdd6e": {
+    "src": "d1d33fe8dd8d",
+    "pl": "Bestialskie potomstwo (pomiot rakszasy)"
+  },
+  "17d74a46-46a5-4364-bebc-391b4e2a4d8b": {
+    "src": "b9a8d983d8fc",
+    "pl": "Ludzie otrzymują na 1. poziomie dodatkową rangę {g|Encyclopedia:Skills}umiejętności{/g} i kolejną przy każdym awansie na wyższy poziom."
+  },
+  "19191ac5-d733-4fc7-92f8-7d7adf676de7": {
+    "src": "a26cf0d6e16e",
+    "pl": "Oready mają podstawową {g|Encyclopedia:Speed}szybkość{/g} 20 stóp, ale pancerz ani obciążenie nigdy jej nie zmieniają."
+  },
+  "1989880f-8474-4128-9621-b7e67a438489": {
+    "src": "50aa02cdd986",
+    "pl": "Pomiot zawiści (pomiot diva)"
+  },
+  "1b811e89-f382-4a4c-8585-578674b0fda0": {
+    "src": "ee28d67ee23d",
+    "pl": "Na 1. poziomie półelfy otrzymują dodatkowy {g|Encyclopedia:Feat}atut{/g} Skupienie na umiejętności."
+  },
+  "1bf83dfb-39c9-4c51-8cc9-60ad85e3abea": {
+    "src": "2c822c8ff9d3",
+    "pl": "Magia elfów"
+  },
+  "1cd72b96-a286-4aab-a655-be07bc9bf4cb": {
+    "src": "f32f01a86f6d",
+    "pl": "Idyllkin (krew agationów)"
+  },
+  "1cd72df1-fb19-4695-bcab-8a1435a8f689": {
+    "src": "e1b597f020b1",
+    "pl": "Twoja postać {t|TargetUnit} otrzymuje {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}. {g|Encyclopedia:Bonus}Premia{/g} z tego atrybutu jest mniejsza."
+  },
+  "21044356-a9e3-4d31-968c-95fe75cf564d": {
+    "src": "068879a02a5e",
+    "pl": "Kanerah dostraja się do Planu Ognia. Gdy następnym razem użyje podmuchu ognia lub podmuchu błękitnego płomienia, zada on {g|Encyclopedia:Damage}obrażenia{/g} tak, jakby miała o 4 poziomy kinetyka więcej."
+  },
+  "236d9a6f-4bd3-46f0-a899-e4c856323616": {
+    "src": "3eea9b24b43e",
+    "pl": "Gdy {g|Encyclopedia:HP}punkty wytrzymałości{/g} półorka spadną poniżej 0, ale nie zginie on, może walczyć jeszcze przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}, jakby był unieszkodliwiony. Jeśli do końca swojej następnej tury nie będzie mieć więcej niż 0 punktów wytrzymałości, natychmiast traci {g|Encyclopedia:Injury_Death}przytomność{/g}."
+  },
+  "247ede6e-a0ec-455d-a47e-230c620c0fb8": {
+    "src": "bf11c66c88fb",
+    "pl": "Bystre kitsune"
+  },
+  "24beee31-1048-43c1-86b5-61d5e7c25c79": {
+    "src": "d7ed8be43961",
+    "pl": "Zdolność adaptacji"
+  },
+  "2599954a-d0de-4f0e-b70c-e06464c15101": {
+    "src": "a439863df1f8",
+    "pl": "Podróżnik"
+  },
+  "259fea99-5f83-4b35-ab34-4a6f4491c7bc": {
+    "src": "d040bc47856c",
+    "pl": "Powolność (krew krasnoludów)"
+  },
+  "280abe4e-9a53-43fd-90d5-344a4bd95175": {
+    "src": "23e32eb8ff71",
+    "pl": "Otaczasz się zasłoną nadnaturalnych, szalejących wichrów o sile tornada. Zapewniają ci one {g|Encyclopedia:Speed}szybkość{/g} latania 60 stóp i doskonałą zwrotność. Pancerz ani obciążenie nie wpływają na tę szybkość. Wichry osłaniają cię przed innymi efektami wiatru i tworzą wokół ciebie powłokę powietrza, którym możesz oddychać, więc możesz latać i oddychać pod wodą lub w przestrzeni kosmicznej.\nMasz całkowite {g|Encyclopedia:Concealment}ukrycie{/g} przed {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}. Gazy i większość gazowych zionięć nie przenika przez wichry.\nPonadto gdy stworzenie trafi cię {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, możesz w ramach natychmiastowej {g|Encyclopedia:CA_Types}akcji{/g} skierować na nie wichry. Stworzenie musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej otrzyma {g|Encyclopedia:Dice}5k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} i zostanie {g|ConditionProne}powalone{/g} (jeśli stoi na ziemi). Po nieudanym rzucie {g|Encyclopedia:Size}ogromne{/g} latające stworzenia zostają zatrzymane, a duże i mniejsze latające stworzenia zamiast się przewrócić, zostają zdmuchnięte.\nPo udanym rzucie stworzenie otrzymuje połowę {g|Encyclopedia:Damage}obrażeń{/g} i nie zostaje powalone (ani zatrzymane lub zdmuchnięte)."
+  },
+  "2827b6ad-fde5-4be2-b0cd-dafac2a377d4": {
+    "src": "7aebb6329f51",
+    "pl": "Choć wiele diabelstw odpowiada typowemu wizerunkowi, wiele innych zupełnie od niego odbiega. Te z innych linii mogą zupełnie inaczej przejawiać swoje dziedzictwo, zarówno w wyglądzie, jak i w zdolnościach. Inne mają szczególnie silne dziedzictwo związane z konkretnymi czarcimi rasami."
+  },
+  "2964d99c-c6c0-457b-ab8f-70f57d9af3a7": {
+    "src": "c6bc3455c12c",
+    "pl": "Oready to ludzie, w których rodowodzie znalazła się istota żywiołu ziemi, często dżinn szajtan. Ta stoicka i skłonna do zadumy {g|Encyclopedia:Race}rasa{/g} niełatwo daje się poruszyć, ale gdy już zacznie działać, prawie nic jej nie zatrzyma. Oready żyją w odosobnieniu, więc dla większości świata pozostają tajemnicą. Kto jednak odnajdzie je w ustronnych górskich kryjówkach, pozna istoty ciche, godne zaufania i opiekuńcze wobec przyjaciół.\nOready mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} oraz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g}. Mogą raz dziennie użyć czaru {g|SpellsStoneFist}kamienna pięść{/g}."
+  },
+  "2b2aa676-a1c3-4c0e-8a27-9fb92d19e5d2": {
+    "src": "41fa9d18799b",
+    "pl": "Obrażenia atrybutów"
+  },
+  "2f7e190c-f43d-4d47-815b-40da9349993c": {
+    "src": "33b809e23324",
+    "pl": "Niziołki otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko strachowi. Kumuluje się ona z premią, którą zapewnia szczęście niziołków."
+  },
+  "2fb58477-4059-4bd0-a0b0-c9294fdbc7bf": {
+    "src": "857a255ee2cf",
+    "pl": "Masz teraz pierwszą rangę mityczną jako Mityczny Bohater. Rozpoczyna to zupełnie nową ścieżkę rozwoju, niezależną od poziomów klasowych. Z każdym wzrostem rangi mitycznej ty i twoi towarzysze zyskacie nowe zdolności lub {g|Encyclopedia:Feat}atuty{/g} mityczne. Ranga mityczna będzie rosnąć wraz z postępem fabuły."
+  },
+  "3196aa7a-7cc4-4748-ab52-f13185efdf83": {
+    "src": "f8d4f70eb778",
+    "pl": "Piekielny pomiot (pomiot diabła)"
+  },
+  "322fc29f-b05d-4f06-a781-f20204d31f07": {
+    "src": "dd74974dd9d8",
+    "pl": "Jesteś typowym przedstawicielem swojej {g|Encyclopedia:Race}rasy{/g}."
+  },
+  "330fc7bf-11cc-4ba2-8a7a-070e6dee003e": {
+    "src": "1b0cbc73e2be",
+    "pl": "Elf zrodzony ze skażenia traci niewrażliwości elfów i magię elfów, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} ze szkoły nekromancji oraz czarom i zdolnościom czaropodobnym z deskryptorem klątwa, a także premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko przybyszom o podtypie demon."
+  },
+  "36f82968-a6e9-43d0-b59b-1cb04065614b": {
+    "src": "f2428560a467",
+    "pl": "Mityczna {g|Encyclopedia:Spell}księga czarów{/g} ma dwie ważne właściwości. Po pierwsze, dla tej księgi {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} zawsze jest równy podwojonej randze mitycznej postaci. Po drugie, ranga mityczna pełni funkcję atrybutu rzucania czarów. Dzięki temu postać dowolnej klasy, nawet wojownik lub barbarzyńca, może skutecznie rzucać czary z tej księgi.\n{br}Anioł i Licz mają wyjątkową możliwość połączenia klasowej i mitycznej księgi czarów. Anioł musi mieć w tym celu poziomy kapłana lub wyroczni, a Licz poziomy arkanisty, wiedźmy, zaklinacza lub czarodzieja (jeśli postać ma poziomy w kilku klasach, wybiera do połączenia jedną z pasujących ksiąg). Rzucając czary z połączonej księgi, postać dodaje rangę mityczną do atrybutu rzucania czarów, a podwojoną rangę mityczną do poziomu rzucającego. Staje się dzięki temu niezrównana w rzucaniu czarów i ma dostęp do wielu zaklęć, którym niezwykle trudno się oprzeć."
+  },
+  "380e204d-93ac-4ab6-88f3-1c6d4f6325bd": {
+    "src": "3af9a0341a18",
+    "pl": "Aasimarowie mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5, odporność na zimno 5 i odporność na elektryczność 5."
+  },
+  "3a4ef611-a026-401a-bc4f-2a0a5f7020ab": {
+    "src": "5b544f484152",
+    "pl": "Zwinność"
+  },
+  "3bbd2b7e-32ca-403f-81ad-f4d4df783e26": {
+    "src": "bb2338eefa87",
+    "pl": "Żelazna dusza (metalowy oread)"
+  },
+  "3d4376b1-048b-4d55-9df9-6e909582cff5": {
+    "src": "c618b56ff2ec",
+    "pl": "Idyllkini mają zwierzęce cechy i spokojne usposobienie. Często są pokojowymi pośrednikami między {g|Encyclopedia:Alignment}praworządnymi i chaotycznymi{/g} sługami dobra.\nAasimarowie krwi agationów mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g} i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsSummonNaturesAllyIII}przywołanie sojusznika natury III{/g}."
+  },
+  "3d7f12ba-fa00-42ca-9994-f066799ba4ec": {
+    "src": "accd32b810e4",
+    "pl": "Pospieszny niziołek traci pewny krok i nieustraszoność, ale jego podstawowa {g|Encyclopedia:Speed}szybkość{/g} wynosi 30 stóp, a do {g|Encyclopedia:Dice}rzutów{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g} otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2."
+  },
+  "4154006d-8497-4520-938c-acf4a701cf0d": {
+    "src": "424131ebdcb3",
+    "pl": "Piroman"
+  },
+  "459e2540-9615-415e-bfc2-024de79bbbff": {
+    "src": "94fc4bbeb497",
+    "pl": "Dhampir ma niewrażliwość na efekty wyssania energii."
+  },
+  "4b5e66a8-4580-48d9-b956-1046adddef4e": {
+    "src": "1ca162ac6dd5",
+    "pl": "Krasnolud kurhanów traci wyostrzone zmysły, trening obronny i nienawiść, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i premię +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko nieumarłym oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g}."
+  },
+  "4c32b2ad-562b-429a-85e4-f55763e3e557": {
+    "src": "b2333ba42277",
+    "pl": "Emberkini, mistrzowie magii ognia, czują w sobie zarówno wpływ przodka peri, jak i upadłego anioła z dalszych pokoleń. Zmagają się z pokusami czynienia dobra i zła.\nAasimarowie krwi peri mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g}. Mogą raz dziennie użyć czaru {g|SpellsBurningArc}płonący łuk{/g}."
+  },
+  "4d3d0ced-5b6b-475f-a9ab-479bcb41f5e6": {
+    "src": "36fa9742164b",
+    "pl": "Choroby, trucizny, {g|Encyclopedia:Spell}czary{/g} i niektóre inne efekty zadają {g|Encyclopedia:AbilityDamage}obrażenia{/g} nie {g|Encyclopedia:HP}zdrowiu{/g} postaci, lecz jej {g|Encyclopedia:Ability_Scores}atrybutom{/g}, i zmniejszają {g|Encyclopedia:Bonus}premię{/g}, którą one dają. Każde 2 punkty obrażeń nakładają {g|Encyclopedia:Penalty}karę{/g} –1 do wszystkich {g|Encyclopedia:Skills}umiejętności{/g} i cech zależnych od danego atrybutu. Zanim spróbujesz {g|Encyclopedia:Healing}wyleczyć{/g} te obrażenia, usuń ich źródło: upewnij się, że choroba lub trucizna już nie działa na postać."
+  },
+  "4e63ee05-b81d-47bb-901a-68b387f36ccc": {
+    "src": "9434fa897360",
+    "pl": "Nasienie głodu (pomiot oni)"
+  },
+  "4f0fef2c-3a85-4dfc-85b3-563fa94058df": {
+    "src": "a63270d77b0f",
+    "pl": "Obsesyjność"
+  },
+  "51143984-a15d-427b-8021-4942439afd74": {
+    "src": "5c76ab661e88",
+    "pl": "Dhampiry wywodzące się od moroi nazywa się svetocherami. Dziedziczą one wiele z nienaturalnego uroku i piękna swoich wampirzych przodków. Zwykle łatwiej niż innym dhampirom przychodzą im kontakty ze śmiertelnikami, choć muszą uważać, aby ich dość swobodne obyczaje nie budziły zazdrości, urazy lub pogardy. Poluje się na nie raczej z zawiści lub na złość niż z powodu zwykłych uprzedzeń. Dlatego zazwyczaj rozwijają umiejętności towarzyskie, które pozwalają im łagodzić skutki przypadkowych afrontów i nieostrożnych czynów.\nSvetochery mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+  },
+  "516856c4-cc18-427f-a43f-9b34888a9137": {
+    "src": "52f4bf94735d",
+    "pl": "Pomiot plugastwa (pomiot demodanda)"
+  },
+  "51d63dfd-088c-4d4e-849c-9073f38b2422": {
+    "src": "3b196a8ef7ee",
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} zauroczenia rzucanym przez kitsune rośnie o 1. Kitsune o {g|Encyclopedia:Charisma}Charyzmie{/g} co najmniej 11 (dla bystrych kitsune liczy się {g|Encyclopedia:Intelligence}Inteligencja{/g} zamiast Charyzmy) zyskują {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g} światło, której mogą używać 3 razy dziennie ({g|Encyclopedia:Caster_Level}poziom rzucającego{/g} jest równy poziomowi kitsune)."
+  },
+  "52c80c54-ff4f-49ff-80be-7d35df0a816c": {
+    "src": "3b2750e9bc6f",
+    "pl": "Sidła na niedźwiedzie"
+  },
+  "54d93b76-b08d-42b7-877e-85eac4f39efe": {
+    "src": "6f44f432fab2",
+    "pl": "Prawodawca (krew archonów)"
+  },
+  "56a1ac55-ca8a-4f4e-9141-dd8c33e3b895": {
+    "src": "d428e188cfbd",
+    "pl": "Krasnoludy i gnomy otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko potworom o podtypie gigant."
+  },
+  "57bb341c-14ce-4f69-924f-a7ee685ae30b": {
+    "src": "369fb67b5200",
+    "pl": "Niziołki mają podstawową {g|Encyclopedia:Speed}szybkość{/g} 20 stóp."
+  },
+  "57cbc383-cbba-455a-8555-79ae97315ea9": {
+    "src": "8cfe5cc61660",
+    "pl": "Dotknięci przez muzy są uosobieniem wolności i radości. Wędrują po świecie, aby wyzwalać tych, którym los mniej sprzyjał.\nAasimarowie krwi azat mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} i {g|Encyclopedia:Mobility}Mobilności{/g}. Mogą raz dziennie użyć czaru {g|SpellsGlitterdust}błyszczący pył{/g}."
+  },
+  "5933759d-7250-4829-beb3-260d7228e41a": {
+    "src": "f46d16c024ca",
+    "pl": "Niepowstrzymany krasnolud"
+  },
+  "5aa432a2-fbd9-48c4-a0c1-c8bd29619bc9": {
+    "src": "27d3c41174f2",
+    "pl": "Prostacki i grubiański pomiot plugastwa znajduje szczególną przyjemność w obrażaniu i gorszeniu dobrego towarzystwa. Łamanie tabu cieszy go nawet bardziej niż łamanie prawa, zwłaszcza jeśli może przy tym poniżyć lub wzbudzić odrazę w kimś niewinnym.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie). Mogą raz dziennie użyć czaru {g|SpellsCacophonousCall}kakofoniczne wezwanie{/g}. Otrzymują premię rasową +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko kapłanom, inkwizytorom i paladynom."
+  },
+  "5cd54841-1e87-411a-b975-e139f1756151": {
+    "src": "8caa890a5885",
+    "pl": "Dziecko jiang-shi, zwane też ru-shi, jest zwykle owocem ohydnego rytuału lub magicznego opętania ojca, a nie bezpośredniego związku człowieka z jiang-shi. Istoty te nie odczuwają naturalnej potrzeby fizycznego kontaktu ani rozmnażania, a z powodu gnijących narządów wewnętrznych większość nie może począć potomstwa.\nRu-shi mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+  },
+  "5d494b58-3e26-4e3f-aae2-73115cf10728": {
+    "src": "5a4e1a8ae721",
+    "pl": "Angelkini to śmiertelne wzorce wyjątkowego piękna. Są ucieleśnieniem dobra i światła bez względu na to, jaką z niezliczonych postaci przybiorą.\nAasimarowie krwi aniołów mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}. Mogą raz dziennie użyć czaru {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g}."
+  },
+  "5e2f0116-39a0-4c9c-a5dc-ffda7a021794": {
+    "src": "5d2b8233a462",
+    "pl": "Plemienny"
+  },
+  "5e89ecf1-609e-4269-b0cc-ed229351b8d5": {
+    "src": "3742372c9fdb",
+    "pl": "Mityczny Bohater"
+  },
+  "6223220b-7872-4953-93a3-cf830b396803": {
+    "src": "5fcf21a0d6ec",
+    "pl": "Elf będący mistrzem wiedzy traci magię elfów i wyostrzone zmysły, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}."
+  },
+  "644006fe-885d-4f77-a3a5-2210ab17bdcd": {
+    "src": "f5930ddcd5a2",
+    "pl": "Krasnoludy potrafią posługiwać się toporami bojowymi, ciężkimi kilofami i młotami bojowymi, a każdą broń ze słowem „krasnoludzki” w nazwie traktują jak {g|Encyclopedia:Weapon_Proficiency}broń żołnierską{/g}."
+  },
+  "64ebba9b-ae35-4897-95c5-10712435a971": {
+    "src": "24b2f10c3b05",
+    "pl": "Oready o klejnotowych duszach mają olśniewającą osobowość, która dorównuje ich urzekającemu wyglądowi. Przyciągają uwagę i bardzo to lubią. Mają zwykle duże mniemanie o sobie i są ostentacyjne w relacjach. Ciągnie je do sztuki, najczęściej scenicznej, choć mają też bogatą tradycję symetrycznej poezji. Wolą mieszkać wśród barwnych społeczności, w miejscach, w których mogą wnieść coś od siebie, oraz w krajach ceniących wyrafinowane piękno. Zazwyczaj mają olśniewającą, fasetowaną skórę, skupiska kryształów zamiast włosów i oczy bez źrenic o żywych barwach. Niektóre lubią tatuaże o złożonych, rozgałęzionych geometrycznych kształtach. Często noszą jedwabie lub jaskrawo barwione płótno, które kontrastują z ich cerą.\nOready o klejnotowych duszach mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g} oraz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g}. Mogą raz dziennie użyć czaru {g|SpellsColorSpray}feeria barw{/g}."
+  },
+  "6513cd4f-34a4-4d9e-b5eb-6eddf86a00c8": {
+    "src": "9c7f39a46601",
+    "pl": "Dotknięty przez muzy (krew azat)"
+  },
+  "6b7f744c-f4ce-4062-b264-0de67a240ad0": {
+    "src": "184bf2f2abe8",
+    "pl": "Różne miejsca i warunki życia tworzą podrasy, które różnią się od swoich pobratymców. Zyskują one wyjątkowe {g|Encyclopedia:Trait}cechy{/g} rasowe, ale tracą niektóre typowe."
+  },
+  "6b88263b-d76e-4ae1-8c99-3638a42c77c3": {
+    "src": "a220f585e1d4",
+    "pl": "Niziołki otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +1 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}."
+  },
+  "6bd68f88-6708-4855-9f7d-edde1c8a9899": {
+    "src": "48ebfad63b71",
+    "pl": "Dla {g|Encyclopedia:Race}rasy{/g} kitsune można wybrać następujące alternatywne dziedzictwa."
+  },
+  "6bf569ce-a8d2-498a-8e05-fb2c8f462e52": {
+    "src": "0016f85e49b0",
+    "pl": "Dhampiry wywodzące się od Króla Wampirów to największa rzadkość. Te niewiarygodnie piękne, lecz uderzająco ponure cienie balansują na granicy między ludźmi i wampirami. Dhampiry świętego rodowodu są często samotnikami, których bez reszty pochłania jeden cel.\nDhampiry świętego rodowodu mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+  },
+  "6d2db67c-192d-4021-ba1c-5157be93ad3d": {
+    "src": "3971c37e35d5",
+    "pl": "Aby pozbyć się tych {g|Encyclopedia:Damage}obrażeń{/g}, musisz {g|Encyclopedia:Rest}odpoczywać{/g} aż do całkowitego {g|Encyclopedia:Healing}wyleczenia{/g} lub użyć {g|Encyclopedia:Spell}czarów{/g}, na przykład {g|SpellsHeal}uzdrowienia{/g} lub {g|SpellsRestorationLesser}pomniejszego przywrócenia{/g}."
+  },
+  "6fb7abae-ae8d-4c6f-a78c-856978d04260": {
+    "src": "09f82e553ab4",
+    "pl": "Potomek vetali (ajibachana)"
+  },
+  "70803805-e211-40a6-b954-ede53a00551f": {
+    "src": "f948fecb27db",
+    "pl": "Jęcząca brama"
+  },
+  "71674f10-1659-4548-9fc0-b7c194861775": {
+    "src": "0e35f6e9742e",
+    "pl": "Podstawowe"
+  },
+  "717cbd25-31cb-45b2-86e5-8cf7098a805b": {
+    "src": "2130883bc9fa",
+    "pl": "Dhampiry o niepewnym dziedzictwie mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) i {g|Encyclopedia:Perception}Percepcji{/g}."
+  },
+  "7184c2dc-d628-4217-bd1d-27378f940b97": {
+    "src": "942be68c56d6",
+    "pl": "Zrodzonych w kajdanach fascynują okaleczenia i tortury. Choć wolą uprawiać swoją okrutną sztukę na innych, godzą się z tym, że czasem koło musi się obrócić, i z dziwnym spokojem witają własne chwile udręki i niewoli.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie). Mogą raz dziennie użyć czaru {g|SpellsWeb}sieć{/g}. Otrzymują premię +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "733ff883-fc97-46a2-a546-9b3668e7d2cd": {
+    "src": "a7bbf381c7bc",
+    "pl": "Powinowactwo z kwasem"
+  },
+  "739f8105-4d49-4611-943e-10b226e4691a": {
+    "src": "1f42ea9579d7",
+    "pl": "Ponury i pesymistyczny pomiot mroku jest tak zafascynowany śmiercią, chorobami i rozkładem, że często poświęca się odbieraniu życia zza kulis jako makabryczny sabotażysta.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (blef). Mogą raz dziennie użyć czaru {g|SpellsFrigidTouch}lodowaty dotyk{/g}. Mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5."
+  },
+  "73c35918-2ac0-45be-ad7d-9a25ae7438ee": {
+    "src": "82c8396c944e",
+    "pl": "Z czubka twojego palca wystrzeliwuje pocisk magicznej energii, który trafia w cel i zadaje {g|Encyclopedia:Dice}1k4{/g}+1 punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g}.\nPocisk trafia niezawodnie, nawet jeśli cel walczy wręcz, o ile nie ma on całkowitej osłony ani całkowitego {g|Encyclopedia:Concealment}ukrycia{/g}.\nZa każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} powyżej 1. zyskujesz dodatkowy pocisk: dwa na 3. poziomie, trzy na 5., cztery na 7. i maksymalnie pięć pocisków na 9. poziomie lub wyższym."
+  },
+  "7694442c-e1bf-4a2f-8c90-ec4f73e7be0c": {
+    "src": "144e9500fef5",
+    "pl": "Angelkin (krew aniołów)"
+  },
+  "779f73c5-6993-43e8-93a4-8a95a212326f": {
+    "src": "bf019a6dc0e6",
+    "pl": "Nieustraszoność"
+  },
+  "79f0f41c-9c64-4da0-a2c9-08aa59bb34c4": {
+    "src": "5809a69a9e78",
+    "pl": "Krasnoludy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom, {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g}."
+  },
+  "7a57a285-62ed-4d67-ae62-af0b871ed74f": {
+    "src": "676eecebb3b8",
+    "pl": "Choć wiele diabelstw odpowiada typowemu wizerunkowi, wiele innych zupełnie od niego odbiega. Te z innych linii mogą zupełnie inaczej przejawiać swoje dziedzictwo, zarówno w wyglądzie, jak i w zdolnościach.\nDiabelstwa o niepewnym dziedzictwie mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) i {g|Encyclopedia:Stealth}Skradania się{/g}. Mogą raz dziennie użyć czaru {g|SpellsResistEnergy}odporność na energię{/g}. Nie otrzymują kary do Charyzmy, jeśli mają poziomy zaklinacza lub nadprzyrodzonego potomka z rodowodem Otchłani lub piekielnym."
+  },
+  "7b4264fb-33f0-428d-b3e4-fc047967cde1": {
+    "src": "0714fbc98303",
+    "pl": "Choć dhampir żyje, reaguje na energię pozytywną i negatywną jak nieumarły: energia pozytywna go rani, a negatywna {g|Encyclopedia:Healing}leczy{/g}."
+  },
+  "7b6f8e08-259e-47e8-9df9-825d5e3e2d27": {
+    "src": "100fb0a2394b",
+    "pl": "Androidy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g}."
+  },
+  "7bf3609d-76b9-4032-b843-bf213abb2c6f": {
+    "src": "c153b131198d",
+    "pl": "Gnomy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+  },
+  "7dbd7859-7dc1-4120-a292-064d913232f1": {
+    "src": "fbaa36443d12",
+    "pl": "Wznosząca się sukkub może raz dziennie użyć czaru {g|SpellsVampiricTouch}dotyk wampira{/g} jako {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}."
+  },
+  "7e4ca819-0b7e-48d2-a99e-994c0ed95b9d": {
+    "src": "7f1f5e47c370",
+    "pl": "Pomiot skazy nie ma w sobie empatii ani litości i często brzydzi się każdym stylem życia poza własnym. Zadaje innym dotkliwy ból duchowy i fizyczny, a potem bez końca rozdrapuje powstałe rany psychiczne.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsHideousLaughter}upiorny śmiech{/g}. Otrzymują premię rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom zauroczenia."
+  },
+  "7eb62084-2bb7-41c7-8c91-7ecbc4d26001": {
+    "src": "9c7777c3187f",
+    "pl": "Przedstawiono tu odmiany dhampirów wywodzących się od konkretnych gatunków wampirów. Gracz może wybrać dla swojego dhampira jedno z tych dziedzictw zamiast tradycyjnych cech rasowych dhampira (które przypisuje się dziedzictwu mniej czystemu lub mieszanemu)."
+  },
+  "7eed4a11-307a-4929-a5f1-2a180be4d055": {
+    "src": "3c5c9d42b465",
+    "pl": "Gnom podróżnik traci nienawiść i trening obronny, ale jego podstawowa {g|Encyclopedia:Speed}szybkość{/g} wynosi 30 stóp, a do {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g} otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2."
+  },
+  "7f2a4cf1-e322-48a8-820d-634eada5b23f": {
+    "src": "c3bef4006d21",
+    "pl": "Zrodzony ze skażenia"
+  },
+  "7fc4f587-c4ec-4d44-ad87-4eeb94878a71": {
+    "src": "2a3ddb7323c8",
+    "pl": "Rzucając ten {g|Encyclopedia:Spell}czar{/g}, wydajesz straszliwy, przeszywający duszę krzyk, który może zabić stworzenia, które go usłyszą (poza tobą), i zadaje 10 punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
+  },
+  "8201c42e-ffcf-4f44-b953-8a440330907d": {
+    "src": "7533482e7984",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsPhantasmalKiller}widmowy zabójca{/g}, ale może wpływać na więcej niż jedno stworzenie. Tylko jego ofiary widzą atakujące je widma, ale ty dostrzegasz napastników jako mroczne kształty.\nJeśli celowi powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, i tak otrzymuje {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} i jest {g|ConditionStunned}ogłuszony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Cel otrzymuje też 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}."
+  },
+  "8548dae9-56de-40a6-8136-2dd4ae429488": {
+    "src": "b4bf5d40b906",
+    "pl": "Emberkin (krew peri)"
+  },
+  "88ad39b0-1837-450e-995d-ea04b94c9464": {
+    "src": "1475298c7135",
+    "pl": "Większość aasimarów nie wie dokładnie, skąd pochodzą ich niebiańskie moce, a podobieństwo wielu istot dotkniętych przez niebiosa wskazuje na dość nieokreśloną lub wszechogarniającą niebiańską siłę w ich rodowodzie.\nAasimarowie o niepewnym dziedzictwie mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsSearingLight}palące światło{/g}."
+  },
+  "88f2ef49-7e50-406a-8149-1793f2e22776": {
+    "src": "44a57b22e03d",
+    "pl": "Czujność"
+  },
+  "8ef9b5ad-d2ad-4981-a914-1f04ef520a38": {
+    "src": "72ee49bfcf12",
+    "pl": "Znajomość orkowej broni"
+  },
+  "90cd64cc-88b5-408b-9d68-202fd3823b98": {
+    "src": "235e807e6788",
+    "pl": "Wybór ścieżki mitycznej"
+  },
+  "918e844c-5344-491b-a87f-45147c8b3f97": {
+    "src": "20d32c75fee4",
+    "pl": "Gnomy otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko potworom o podtypie gigant."
+  },
+  "91e7ad72-7d3c-4558-b99f-40d98a0279e5": {
+    "src": "e50762640e7d",
+    "pl": "Gnomy mają podstawową {g|Encyclopedia:Speed}szybkość{/g} 20 stóp."
+  },
+  "951ac25c-df21-457b-8b43-3eba7eed51a5": {
+    "src": "9d0faed04e7d",
+    "pl": "Niewzruszone i nieugięte oready o żelaznych duszach z niezachwianą determinacją podejmują się wielkich dzieł, zarówno materialnych, jak i tych z dziedziny idei. Są cierpliwe i wierzą w doskonalenie się przez zmagania, a swój rodowód wyrażają nieustannym, wytrwałym dążeniem do poprawy. Najlepiej czują się tam, gdzie panuje podobny duch celowego i świadomego rozwoju, i najlepiej działają w ramach istniejących, formalnych struktur. Żywiołowe dziedzictwo widać na ich skórze, która u większości ma metaliczny połysk. Jej kolor bywa różny: od złota i srebra po miedzianą zieleń i matową szarość tlenku.\nOready o żelaznych duszach mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} oraz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}. Mogą raz dziennie użyć czaru {g|SpellsLeadBlades}ołowiane ostrza{/g}."
+  },
+  "963ab43a-dcd7-4bc2-b325-d2b70796b0ed": {
+    "src": "093478d67626",
+    "pl": "Diabelstwa mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 5, odporność na elektryczność 5 i odporność na ogień 5."
+  },
+  "9690b90b-70ec-4a58-8cec-12dcae0987cc": {
+    "src": "8cace68f49ba",
+    "pl": "Potomkowie dżinnów wywodzą swój ród od istot z różnych Planów Żywiołów. Choć ich przodkami są zwykle dżinny, mogły to być dowolne istoty żywiołów. Co więcej, nawet ci, którzy mają w rodowodzie wyłącznie dżinny, mogą przejawiać żywiołowe dziedzictwo w nietypowy sposób."
+  },
+  "97d083c4-6627-4143-9e39-eea28020bfa6": {
+    "src": "f98920cc7edc",
+    "pl": "Kitsune otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g}."
+  },
+  "9b16ffce-8c28-48f2-91c2-7463f9099fcc": {
+    "src": "51c1dde56b70",
+    "pl": "Aby wyleczyć {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}, użyj {g|Encyclopedia:Spell}czaru{/g} (lub zwoju z czarem), na przykład {g|SpellsHeal}uzdrowienia{/g} lub {g|SpellsRestorationLesser}pomniejszego przywrócenia{/g}."
+  },
+  "9f2e16b0-0e98-4a2c-a235-1e2a4216290b": {
+    "src": "1f23eb307929",
+    "pl": "Półelf wychowany wśród swoich traci wyostrzone zmysły, zdolność adaptacji i niewrażliwości elfów, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "a0593df2-9290-42bd-a8b0-7ab8ad912c93": {
+    "src": "9322fc22ad44",
+    "pl": "Sukkuby mogą raz dziennie użyć czaru {g|SpellsVampiricTouch}dotyk wampira{/g} jako {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}."
+  },
+  "a10601ad-7e5a-4f59-a65b-589df0417483": {
+    "src": "2e846a484b5b",
+    "pl": "Dzięki specjalnemu szkoleniu przeciwko tym znienawidzonym wrogom krasnoludy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko humanoidom o podtypach ork i goblinoid."
+  },
+  "a2abf5bb-3833-4a6d-a099-ca5e6540aede": {
+    "src": "5cf16f5bcaa8",
+    "pl": "Magia kitsune"
+  },
+  "a2c321f3-1a20-441b-be0d-f46ac5a947bc": {
+    "src": "5e00d7c62260",
+    "pl": "To błogosławieństwo pozwala postaci uniknąć {g|Encyclopedia:Injury_Death}śmierci{/g} od śmiertelnych ran i zabójczych efektów, bo teleportuje ją w bezpieczne miejsce."
+  },
+  "a3040d47-5109-491a-91a5-758de3885189": {
+    "src": "a97ca7ec72a0",
+    "pl": "Odłamki duszy Sithhuda"
+  },
+  "a592f377-51cf-4455-a586-e10ce30a7053": {
+    "src": "a390012cf48a",
+    "pl": "Dziedzictwo kitsune"
+  },
+  "a6bbbf07-61ce-48da-8fc6-e054c65d8dcf": {
+    "src": "171ce73b6f82",
+    "pl": "Wyssanie atrybutu to cięższa postać {g|Encyclopedia:AbilityDamage}obrażeń atrybutów{/g}. Dopóki trwa, modyfikatory atrybutu są mniejsze."
+  },
+  "a736df93-72c6-477e-b70b-b109fbc29e09": {
+    "src": "a8c69d10ddc0",
+    "pl": "Tchórzliwy niziołek traci szczęście niziołków i nieustraszoność oraz otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko strachowi, ale zyskuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do rzutów obronnych na Refleks, a gdy ma zostać {g|ConditionFrightened}przerażony{/g}, jest tylko {g|ConditionShaken}wstrząśnięty{/g}."
+  },
+  "a7f3dafd-2a26-4b10-a5f6-fe1ebb0d0c3f": {
+    "src": "f7a00f3f017b",
+    "pl": "Półorki potrafią posługiwać się wielkimi toporami i falchionami, a każdą broń ze słowem „orkowy” w nazwie traktują jak {g|Encyclopedia:Weapon_Proficiency}broń żołnierską{/g}."
+  },
+  "a8f20dd2-2a3e-4974-82d8-7dd5f4bece1c": {
+    "src": "58aae3ceb717",
+    "pl": "Plumekith (krew garud)"
+  },
+  "a9aea1a8-6588-4fad-9059-eee198c492e2": {
+    "src": "2cf4dfafa028",
+    "pl": "Większość aasimarów nie wie dokładnie, skąd pochodzą ich niebiańskie moce, a podobieństwo wielu istot dotkniętych przez niebiosa wskazuje na dość nieokreśloną lub wszechogarniającą niebiańską siłę w ich rodowodzie. Niektórzy mają jednak bardziej wyjątkowe cechy i zdolności odziedziczone po nadziemskich przodkach. Wskazują one, jaka dokładnie niebiańska istota wpłynęła na ich ród."
+  },
+  "aa3a7798-8020-4232-be8f-d144c1551c4f": {
+    "src": "07704651972b",
+    "pl": "Zaklęty róg"
+  },
+  "abc1bc03-801c-4f8e-ab2d-99c8db1a323d": {
+    "src": "42085ac35fa6",
+    "pl": "Tę pułapkę można rozbroić w innym miejscu"
+  },
+  "ac9fe248-4e53-4d57-b525-0bf029a293ee": {
+    "src": "a46d6eb99900",
+    "pl": "Pułapka uruchomiona!"
+  },
+  "aea1b3e5-9754-4f9c-8318-c9da73b15fbc": {
+    "src": "44c85a3389d4",
+    "pl": "Kamienna głowa węża"
+  },
+  "af297c5a-25ad-4788-8bba-ab8224f7af0c": {
+    "src": "18013fe62148",
+    "pl": "Pomiot mroku (pomiot daemona)"
+  },
+  "af4eef82-ffd4-45da-b888-bc00e3c2c422": {
+    "src": "64046e3025da",
+    "pl": "Sukkuby mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 5, odporność na kwas 5, odporność na ogień 10 i odporność na elektryczność 10. Ponadto mają {g|Encyclopedia:Damage_Reduction}RO{/g} 5/zimne żelazo lub {g|Encyclopedia:Alignment}dobro{/g}."
+  },
+  "afb656bf-6500-4ad2-9506-1cc1525e519f": {
+    "src": "b0595d66ce8f",
+    "pl": "Klejnotowa dusza (kryształowy oread)"
+  },
+  "b06af7b6-e0cd-4bdd-97f7-41fc9c3f2945": {
+    "src": "0f6416d217e6",
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} iluzji rzucanym przez gnomy rośnie o 1."
+  },
+  "b0a80ba7-eed8-4ef2-8a5d-d766d9f25612": {
+    "src": "82fb363ab3d4",
+    "pl": "Zrodzeni z czeluści uwielbiają niszczyć, a zwłaszcza siać spustoszenie wśród tego, co inni uważają za cenne lub drogie. Być może przez tę wybuchowość inni zwykle im ustępują, co często zapewnia im upragnioną dominację.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsStoneCall}kamienny deszcz{/g}. Otrzymują premię rasową +2 do wszystkich {g|Encyclopedia:Dice}rzutów{/g} na potwierdzenie {g|Encyclopedia:Critical}trafień krytycznych{/g}."
+  },
+  "b3251c85-3309-49ed-b56c-eda4b710bfab": {
+    "src": "2e8eabff05ec",
+    "pl": "Bestialskie potomstwo uważa, że zasługuje na podziw i przepych. Podstępem i samą siłą woli często zdobywa uprzywilejowaną pozycję w społeczeństwie.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (blef). Mogą raz dziennie użyć czaru {g|SpellsBlindness}ślepota{/g}. Zyskują {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 2/{g|Encyclopedia:Damage_Type}kłute{/g}."
+  },
+  "b329944d-43b9-4d0c-a94e-3fe87c7741c7": {
+    "src": "73eb8e3ad35b",
+    "pl": "Związek, z którego rodzi się pradawny, jest zbyt potworny, by większość mogła go sobie wyobrazić. Nosferatu nawet za względnej młodości wygląda tak strasznie, że każde takie zbliżenie musi być skutkiem magicznej manipulacji lub szaleństwa. Nienawiść pradawnych do ludzkości widać w ich wyglądzie: od urodzenia są zniekształceni, ziemiści i boleśnie chudzi. Są fizycznie słabi, więc znęcanie się przez pełnych odrazy rówieśników zostawia na ich skórze głębokie ślady. Nie mają daru nieśmiertelności, który równoważyłby wyniszczające działanie klątwy, z jaką się rodzą. Ich kredowa cera łatwo pokrywa się bliznami i siniakami jak przejrzała brzoskwinia.\nPotomkowie nosferatu mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Athletics}Atletyki{/g} i {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}."
+  },
+  "b92361a9-087f-4b4f-9aed-b29a4470e3c1": {
+    "src": "427ccc758427",
+    "pl": "Gnomy są małymi stworzeniami, więc otrzymują {g|Encyclopedia:Bonus}premię{/g} +1 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, premię +1 z rozmiaru do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:CMB}premii do manewrów bojowych{/g} i {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} oraz premię +4 z rozmiaru do {g|Encyclopedia:Stealth}testów Skradania się{/g}."
+  },
+  "bcdf0d42-bff9-4652-906e-e14320b733c9": {
+    "src": "4f269bcda3aa",
+    "pl": "Krasnoludy mają podstawową {g|Encyclopedia:Speed}szybkość{/g} 20 stóp, ale pancerz ani obciążenie nigdy jej nie zmieniają."
+  },
+  "be9a1814-6feb-46a7-b9cc-c7f4354a4148": {
+    "src": "777aa4559875",
+    "pl": "Zrodzony z czeluści (pomiot demona)"
+  },
+  "c09488eb-243b-4e04-ba56-f71476808702": {
+    "src": "b469f4f5cb43",
+    "pl": "Krasnoludy, elfy, gnomy, półelfy, półorki, niziołki, kitsune i oready otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g}."
+  },
+  "c0aaab8d-9c70-4cb1-89b6-c25496bd96aa": {
+    "src": "32f885b84277",
+    "pl": "Czarcia odporność"
+  },
+  "c0c50539-86fe-4c20-bd70-1f9de586c67f": {
+    "src": "7e118117c069",
+    "pl": "Półork wychowany przez ludzi traci zaciekłość i znajomość orkowej broni, ale zyskuje jeden dodatkowy punkt {g|Encyclopedia:Skills}umiejętności{/g} na poziom."
+  },
+  "c3116ffc-bea9-475a-b5c1-b0954527f558": {
+    "src": "2d117d9fe8fd",
+    "pl": "Dhampirze potomstwo vetali jest częściej owocem ciekawości lub eksperymentów niż miłości. Rodzi się z bystrym umysłem i skłonnością do zadawania pytań. Zwane ajibachana, jest władcze i rozwinięte ponad wiek, ale odraza przodków do pobożnych przejawia się w nim słabością w pobliżu miejsc świętych i bluźnierczych. Podobnie jak wampirzy rodzice, ajibachana łakną wiedzy i często oddają się nauce, ale śmiertelność każe im pracować ciężej i uczyć się szybciej. W ciągu kilku krótkich dekad mogą lepiej zrozumieć siebie i zgromadzoną wiedzę, niż udałoby się to kiedykolwiek ich wiecznie dziecinnym rodzicom.\nAjibachana mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g} i {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}."
+  },
+  "c3afe2d4-25d3-4718-b1f2-21e8f43becf0": {
+    "src": "323e04f954d5",
+    "pl": "Dziedzictwo oreadów"
+  },
+  "c516299e-5d64-4a89-b6ed-9c384ed7531d": {
+    "src": "76f110c90f32",
+    "pl": "Potomek moroi (svetocher)"
+  },
+  "c9ee3bf5-bb38-4dea-9584-1c476ddf74ed": {
+    "src": "f4eb6fb48934",
+    "pl": "Dhampiry otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom i efektom wpływającym na umysł."
+  },
+  "ca3249f5-049c-4bcb-b366-a340584ed482": {
+    "src": "70d6d631b577",
+    "pl": "Obdarzone potężnymi mięśniami i grubymi kośćmi nasienie głodu zawsze wydaje się gotowe wybuchnąć i przybrać większą, potężniejszą postać. Ma też niepohamowany apetyt na zmysłowe przyjemności i cielesne rozkosze.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g}. Mogą raz dziennie użyć czaru {g|SpellsInvisibility}niewidzialność{/g}. Otrzymują premię rasową +2 do testów {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g}."
+  },
+  "cacf77ad-fac0-40a8-aba5-226d0eb20629": {
+    "src": "1275c7d11983",
+    "pl": "Pozbawiony matki (pomiot qlippotha)"
+  },
+  "cdfa9c7d-2deb-41e8-a54a-1f40691082b9": {
+    "src": "26cb5d8fb458",
+    "pl": "Plemienny półork traci zaciekłość orków i wyostrzone zmysły, ale dzięki świętym tatuażom otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 ze szczęścia do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}."
+  },
+  "ce848637-a7e1-45b4-ab38-0a799eedbfdb": {
+    "src": "4a16c1aaae81",
+    "pl": "Mityczna księga czarów"
+  },
+  "ceff9e5b-94bc-45b5-a1b3-f5d983851cd4": {
+    "src": "d7008cd8b669",
+    "pl": "Szczęście niziołków"
+  },
+  "cf07fa7c-bc6d-42f0-acca-3a3870733310": {
+    "src": "a07f727d3f06",
+    "pl": "Pospieszność"
+  },
+  "cf94bf43-76dc-4def-9919-d6d6e3f2978d": {
+    "src": "3865314d04ec",
+    "pl": "Tchórzliwość"
+  },
+  "d0e427d8-5624-4dd7-8e21-7830e84aff1d": {
+    "src": "62f6563aa1c1",
+    "pl": "Elfy mają niewrażliwość na efekty magicznego snu i otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i efektom zauroczenia."
+  },
+  "d13b2458-a4eb-4295-b604-0572c9cb43aa": {
+    "src": "ab4ab0421d60",
+    "pl": "Zmiana kształtu"
+  },
+  "d2051a24-0ef8-48bf-9f5a-f0b910edf67a": {
+    "src": "8d03c4632a96",
+    "pl": "Nienawiść: gadzie humanoidy"
+  },
+  "d3469e55-3ef7-4746-b3ac-6d1770c955f9": {
+    "src": "1a7ca74d7e6e",
+    "pl": "Pomiot skazy (pomiot asury)"
+  },
+  "d4270732-4f06-4618-83e4-a802e263ba35": {
+    "src": "c05b03a1ea50",
+    "pl": "Niziołki otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Athletics}Atletyki{/g} i {g|Encyclopedia:Mobility}Mobilności{/g}."
+  },
+  "d4a93093-03cd-4f7c-a809-dc87e88e47ee": {
+    "src": "26d57493f41b",
+    "pl": "Gdy oread rzuca {g|Encyclopedia:Spell}czar{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} kwas, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko niemu rośnie o 1."
+  },
+  "d62258e5-12d7-42c1-9a33-ac98f1e8401e": {
+    "src": "5824d6c08d16",
+    "pl": "Krasnoludy stojące na ziemi otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} podczas odpierania szarży byka lub podcięcia."
+  },
+  "d6a52656-4ae7-4728-a29a-b003c3a98f35": {
+    "src": "020e7257a7fc",
+    "pl": "Zmiana kształtu (kitsune)"
+  },
+  "d7cb2411-bd6e-4b59-a72d-43ea018de978": {
+    "src": "78e814475875",
+    "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g}/poziom, {g|Encyclopedia:Saving_Throw}rzut obronny{/g} co rundę"
+  },
+  "d887c4ee-6219-4732-83f5-c2ac5b2dfea5": {
+    "src": "280dee60aa10",
+    "pl": "Znajomość elfiej broni"
+  },
+  "d8faf9b9-f9a9-4e21-990a-ba3a517a46ca": {
+    "src": "1d847ac584cb",
+    "pl": "Żadna kobieta nie przeżywa narodzin dziecka, w którym ujawnił się rodowód qlippothów. W najlepszym razie pomiot qlippotha rozrywa matkę podczas porodu. W najgorszym wydziera się na świat jeszcze wcześniej.\nPozbawieni matki mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}. Mogą raz dziennie użyć czaru {g|SpellsBlur}rozmycie{/g}. Zyskują dodatkowy atak ugryzieniem, który zadaje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "da8feb8d-ff6a-4a5e-acea-21ebc2c6a512": {
+    "src": "7348ef98e521",
+    "pl": "Pewny krok"
+  },
+  "dc7c9517-16d6-45fd-b16e-318dfbbd5d4e": {
+    "src": "8d0ee3d0eca7",
+    "pl": "Prawodawcy walczą o sprawiedliwość i wymierzają karę niegodziwcom. Często wierzą, że to chaos jest przyczyną wszystkich cierpień śmiertelników.\nAasimarowie krwi archonów mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsHoldPerson}unieruchomienie osoby{/g}."
+  },
+  "dc7f0587-c156-47f0-a59c-1a3c1c549cf2": {
+    "src": "92f5a5c98461",
+    "pl": "Gobliny otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}."
+  },
+  "de552506-9755-4533-8bbb-ce3e2829fdab": {
+    "src": "20be5fb93437",
+    "pl": "Potomek nosferatu (pradawny)"
+  },
+  "def84390-180c-45a1-a752-9337c310938d": {
+    "src": "d64064d8f471",
+    "pl": "Niewrażliwości elfów"
+  },
+  "df285b1c-0b7e-439f-9647-c92d8f5843ec": {
+    "src": "d04a1d9ba07b",
+    "pl": "Półelf z podwójnym dziedzictwem traci zdolność adaptacji i wyostrzone zmysły, ale zyskuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} i magię elfów."
+  },
+  "e3044119-6f12-4be9-9f5e-501d900a81e6": {
+    "src": "9be6ec930bb2",
+    "pl": "Piekielny pomiot jest często sztywny, uparty i bardzo skupiony na trzymaniu się planów i harmonogramów, ale ma też rzadki talent do przenikania cudzych masek. Rozpoznaje kłamstwo, gdy je słyszy, i często potrafi ustalić, jaki ukryty występek lub sekretny wstyd kieruje drugą osobą.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsScorchingRay}palący promień{/g}. Nie otrzymują kary do Charyzmy, jeśli ich klasa zapewnia im piekielny rodowód."
+  },
+  "e410b9cd-6265-4102-8753-65c763436872": {
+    "src": "105995ee9cac",
+    "pl": "Musisz wybrać ścieżkę mityczną, którą podążysz. Ten wybór bardzo wpłynie na dalsze wydarzenia. Bez względu na to, czy kierujesz się mocami, czy względami estetycznymi, pamiętaj: nie ma złych wyborów."
+  },
+  "e42ad390-85ed-44f3-aa3b-aab01b405107": {
+    "src": "e0c25d3109d3",
+    "pl": "Gnomy piromani tracą magię gnomów i odporność na iluzje, ale zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 5 i {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień."
+  },
+  "e5b99a4e-436a-4f1d-ae8b-3b7d652826c2": {
+    "src": "a651a213cac0",
+    "pl": "Zaciekłość orków"
+  },
+  "e5da00e9-57a4-438e-970a-f17d002f78e7": {
+    "src": "a7c7ea768948",
+    "pl": "Kitsune może przybrać wygląd jednej, konkretnej postaci ludzkiej tej samej płci. Za każdym razem przybiera właśnie tę postać. W ludzkiej postaci kitsune nie może atakować ugryzieniem. Zmiana kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}."
+  },
+  "e6ba3b32-e6e2-47a1-9fed-3c55039094cc": {
+    "src": "be25008ddfc3",
+    "pl": "Wznosząca się sukkub ma {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 5, odporność na kwas 5, odporność na ogień 10 i odporność na elektryczność 10. Ponadto ma {g|Encyclopedia:Damage_Reduction}RO{/g} 5/zimne żelazo lub {g|Encyclopedia:Alignment}dobro{/g}."
+  },
+  "e8131414-078c-4ec3-b01e-a49df4e19337": {
+    "src": "8ee1e01e147e",
+    "pl": "Elektryczne działo"
+  },
+  "ea493eba-b99c-4d0b-a8ad-52f74dc2571b": {
+    "src": "7020e985b608",
+    "pl": "Elfy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto otrzymują premię rasową +2 do testów {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g} przy rozpoznawaniu właściwości magicznych przedmiotów."
+  },
+  "ebfba1a5-4b9a-43b1-882c-bccdf79d5f34": {
+    "src": "dccb8755417b",
+    "pl": "Gnomy otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i efektom iluzji."
+  },
+  "f0ff00ae-731b-46d1-865a-a8b9d63acdb7": {
+    "src": "1c97ffba9109",
+    "pl": "Budzący grozę"
+  },
+  "f3142261-977e-429d-a0ea-9a473142ffb9": {
+    "src": "772dcaff6c0a",
+    "pl": "Kitsune są zwinne i towarzyskie, ale zwykle słabe fizycznie. Otrzymują +2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, +2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i –2 do {g|Encyclopedia:Strength}Siły{/g}."
+  },
+  "f4eed9c4-2702-4496-ba8b-5c0d1e3c7ce6": {
+    "src": "14ac86c51512",
+    "pl": "Masz jeden z odłamków duszy Sithhuda, który obdarzył cię odrobiną mocy władcy demonów. Każdy odłamek zapewnia pasywne premie i wybrany przez ciebie dar odłamka. Im więcej odłamków zdecydujesz się w sobie nosić, tym więcej otrzymasz niekorzystnych cech i tym silniej będzie cię przyciągać zło."
+  },
+  "f50e8def-1525-405c-9cb0-4afa772c426c": {
+    "src": "7450b785952a",
+    "pl": "Wszechstronność"
+  },
+  "f7468756-7cac-4535-a732-cc9ef3f25170": {
+    "src": "6069f2539a0a",
+    "pl": "Dzięki budzącej grozę naturze półorki otrzymują {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} przy zastraszaniu."
+  },
+  "f76ba751-fe05-45cc-857a-f69fc1b7dfc7": {
+    "src": "9c789778a02a",
+    "pl": "Dzięki specjalnemu szkoleniu przeciwko tym znienawidzonym wrogom gnomy otrzymują {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko humanoidom o podtypach gadzi i goblinoid."
+  },
+  "f9806e8c-7f41-4f64-8b3e-4b9bd78aae07": {
+    "src": "dc99bf03fb4a",
+    "pl": "Oready mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5."
+  },
+  "f983c7ca-7219-4922-9fd2-5c26d261637e": {
+    "src": "3971c37e35d5",
+    "pl": "Aby pozbyć się tych {g|Encyclopedia:Damage}obrażeń{/g}, musisz {g|Encyclopedia:Rest}odpoczywać{/g} aż do całkowitego {g|Encyclopedia:Healing}wyleczenia{/g} lub użyć {g|Encyclopedia:Spell}czarów{/g}, na przykład {g|SpellsHeal}uzdrowienia{/g} lub {g|SpellsRestorationLesser}pomniejszego przywrócenia{/g}."
+  },
+  "f99014b9-638b-414e-b1eb-c731ac16c16a": {
+    "src": "768a2bdf394f",
+    "pl": "Potomek Króla Wampirów (święty rodowód)"
+  },
+  "fa671571-84e4-4c9d-8914-e8ac7b19c27d": {
+    "src": "2584e97b8e7a",
+    "pl": "Zatruta strzałka"
+  },
+  "fb7a8424-8705-4aad-a594-0a7c5c21c9b4": {
+    "src": "e1724fb27e35",
+    "pl": "Podwójne dziedzictwo"
+  },
+  "fc480285-3a99-4f31-bcb1-8c7aa776ff5c": {
+    "src": "b9ff91e764a2",
+    "pl": "Potomek jiang-shi (ru-shi)"
+  },
+  "fd36715f-3d18-4e0e-99cf-2eaef912db3a": {
+    "src": "edc307bd8f35",
+    "pl": "Aasimarowie potrafią przywoływać aureole. Mogą na życzenie stworzyć światło, które otacza ich głowę. Podczas używania aureoli otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z okoliczności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|ConditionBlind}oślepieniu{/g} i {g|ConditionDazzled}olśnieniu{/g}."
+  },
+  "fd86b591-0147-49ae-ae74-7b9515ebc06a": {
+    "src": "4acbbe8e746e",
+    "pl": "Dziedzictwo diabelstw"
+  },
+  "fde44506-0f8d-4c0f-9d9d-a8303b8ae62d": {
+    "src": "fc6b83313ef0",
+    "pl": "Wychowany przez ludzi"
+  },
+  "ff100042-7285-4960-8595-b66fb44fc058": {
+    "src": "84d521724475",
+    "pl": "Półorki otrzymują na 1. poziomie dodatkową rangę {g|Encyclopedia:Skills}umiejętności{/g} i kolejną przy każdym awansie na wyższy poziom."
+  }
+}
