@@ -2,7 +2,7 @@
 
 Własne polskie tłumaczenie gry **Pathfinder: Wrath of the Righteous**, tworzone od zera z angielskiego oryginału.
 
-**Stan:** narzędzia są gotowe, tłumaczenie tekstów jeszcze się nie zaczęło.
+**Stan:** przetłumaczona jest większość krótkich tekstów interfejsu: menu, ustawienia, ekrany postaci i ekwipunku, obóz, krucjata i dziennik walki. To około 0,3% wszystkich słów w grze. Terminy opisuje [slownik.md](slownik.md).
 
 ## Jak to działa
 

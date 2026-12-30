@@ -84,9 +84,9 @@ def translations():
 def tokens(s):
     """Znaczniki, które muszą przetrwać tłumaczenie.
 
-    {mf|on|ona} jest pomijane: polski wymaga odmiany przez rodzaj częściej niż angielski.
+    {mf|on|ona} i {count_form|...} są pomijane, bo polska odmiana różni się od angielskiej.
     """
-    found = [t for t in BRACE.findall(s) if not t.lower().startswith("{mf|")]
+    found = [t for t in BRACE.findall(s) if not t.lower().startswith(("{mf|", "{count_form|"))]
     return collections.Counter(found + ANGLE.findall(s))
 
 
@@ -176,7 +176,8 @@ def cmd_import(a):
             print(f"{k}: {'; '.join(err)}", file=sys.stderr)
             continue
         # Identyczne teksty dostają to samo tłumaczenie, o ile nie mają już własnego.
-        for same in by_text[v["en"]]:
+        # "same": false wyłącza to dla słów, których znaczenie zależy od miejsca.
+        for same in by_text[v["en"]] if v.get("same", True) else [k]:
             if same in elsewhere or (same != k and same in current):
                 continue
             current[same] = {"src": digest(v["en"]), "pl": v["pl"]}
