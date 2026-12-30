@@ -3,6 +3,14 @@
     "src": "6611bf19125d",
     "pl": "Bomby to specjalny rodzaj {g|Encyclopedia:RangedAttack}ataków dystansowych{/g}, które najczęściej trafiają cały obszar. Ignorują niektóre {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} celu, więc łatwiej nimi trafić niż zwykłymi {g|Encyclopedia:Attack}atakami{/g} bronią. Bomby mogą wywoływać rozmaite efekty: od {g|Encyclopedia:Damage}obrażeń{/g} przez {g|ConditionBlind}ślepotę{/g} po rozpraszanie magii."
   },
+  "004a8a08-5886-4e0f-bcb4-150b32470f63": {
+    "src": "3f4cf0b7e376",
+    "pl": "W Lekkomyślnej postawie barbarzyńca przekazuje jej {g|Encyclopedia:Bonus}premię{/g} i {g|Encyclopedia:Penalty}karę{/g} wszystkim chętnym sojusznikom w promieniu 30 stóp. Aby wybrać tę moc szału, musi mieć moc szału Lekkomyślna postawa."
+  },
+  "00687eaa-a888-417d-a125-67272ffaf75a": {
+    "src": "30a8fa4bba91",
+    "pl": "Człowiek wielu talentów"
+  },
   "0095cc24-2eb7-4bdf-af0a-84af7d7b9446": {
     "src": "ab562798cd09",
     "pl": "Prąd dzikiej magii"
@@ -31,6 +39,14 @@
     "src": "171c56809bd5",
     "pl": "Specjalista thassiloński: lenistwo"
   },
+  "02a4695f-b0a9-45ff-ae3d-b5dd10342970": {
+    "src": "5e07784cfa23",
+    "pl": "Niszczycielska krew"
+  },
+  "02e886b4-e46b-4fc6-880d-882047d4f503": {
+    "src": "b5e25517bb58",
+    "pl": "Pomniejszy niebiański totem"
+  },
   "035fa05a-d7eb-492a-b273-b873d5e14648": {
     "src": "c3f7562153d1",
     "pl": "Na 2. poziomie magiczny zwodziciel otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} {g|Encyclopedia:Bonus}premię{/g} równą liczbie rang w {g|Encyclopedia:Persuasion}Perswazji{/g}."
@@ -38,6 +54,10 @@
   "036c73a6-0071-4bdc-8747-6accf89ac92a": {
     "src": "6e22d5b3b225",
     "pl": "Na 2. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu o 5 stóp szybciej niż zwykle."
+  },
+  "0388dfc5-4a88-41e3-bd31-2eacb5f26f89": {
+    "src": "5d0f0c7b0e9c",
+    "pl": "Ilekroć barbarzyńca podczas szału zabije żywe stworzenie o SW równej co najmniej połowie jego {g|Encyclopedia:Character_Level}poziomu postaci{/g}, {g|Encyclopedia:Healing}leczy{/g} 5 {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Jeśli ma już maksymalną ich liczbę, zyskuje zamiast tego 5 {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które nie kumulują się po zabiciu kilku stworzeń."
   },
   "0460dd54-bd1e-497a-be64-e61b49843cc3": {
     "src": "88dd66827e15",
@@ -55,6 +75,10 @@
     "src": "9510c657cab7",
     "pl": "Chronomancja"
   },
+  "04f4a407-45d8-4dcc-b029-d5adb2330da8": {
+    "src": "c7d1778468d4",
+    "pl": "Niestrudzony skupiony szał"
+  },
   "0588ef49-54ac-4c71-8598-c46c97b63516": {
     "src": "6ee5ccab64d8",
     "pl": "Bomba zionięcia"
@@ -62,6 +86,14 @@
   "05b39c04-c896-4344-90cc-c725f8598c90": {
     "src": "670b88b0e1bc",
     "pl": "Przeklęta bomba: klątwa słabości"
+  },
+  "0620b044-011f-410d-ab80-b7c6bc5f025e": {
+    "src": "85f75dd46224",
+    "pl": "Unik z przewrotem"
+  },
+  "0633a613-4e97-4c89-9c2e-090df0096d36": {
+    "src": "ea831a3d5b76",
+    "pl": "Na 5. poziomie bestia bojowa wściekłego psa zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} Podcięcie.\nPodcięcie: ten atut pozwala wykonywać {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:CMB}PMB{/g} przy tym manewrze i premię +2 do {g|Encyclopedia:CMD}OMB{/g} podczas obrony przed nim.\nMożesz spróbować podciąć przeciwnika zamiast wykonać {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Jeśli manewr się powiedzie, cel zostaje {g|ConditionProne}powalony{/g}.\nJeśli cel ma więcej niż dwie nogi, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Attack}rzutu{/g} na manewr bojowy rośnie o 2 za każdą dodatkową nogę. Niektórych stworzeń, takich jak szlamy, stworzenia bez nóg i stworzenia latające, nie można podciąć."
   },
   "067551eb-6a43-426f-a50a-d137f565a727": {
     "src": "e709b06fe0f1",
@@ -74,6 +106,14 @@
   "06b7498d-ce9a-4c40-b54e-42d44fea1b08": {
     "src": "676c5883e379",
     "pl": "Na 10. poziomie preparator dodaje {g|SpellsSummonNaturesAllyV}przywołanie sojusznika natury V{/g} do księgi formuł jako ekstrakt 4. poziomu."
+  },
+  "06bc79fb-c6f5-4a90-a623-38ca69b6ef84": {
+    "src": "1f97b7235db9",
+    "pl": "Pożarte ciało: smok (elektryczność)"
+  },
+  "08090564-a603-4a43-8f68-3f60052dac67": {
+    "src": "3f9827d2cef1",
+    "pl": "Pożarte ciało: przybysz (zły)"
   },
   "08403de9-c152-40f8-8bf2-b42c1e686dc1": {
     "src": "37b5a0e6ef2c",
@@ -91,6 +131,14 @@
     "src": "0f45a9827d1b",
     "pl": "Mistyczna bariera"
   },
+  "095cbb1a-47ef-437b-b4ea-982fee32a25d": {
+    "src": "fd7c631f5356",
+    "pl": "Jako dodatkową moc szału instynktowny wojownik może wybrać Ulepszony atak bez broni. {g|Encyclopedia:Damage}Obrażenia{/g} od {g|Encyclopedia:UnarmedAttack}ataku bez broni{/g} średniego instynktownego wojownika rosną z poziomem: {g|Encyclopedia:Dice}1k6{/g} na poziomach 1–3, 1k8 na 4–7, 1k10 na 8–11, 2k6 na 12–15, 2k8 na 16–19 i 2k10 na 20.\nObrażenia małego instynktownego wojownika: 1k4 na poziomach 1–3, 1k6 na 4–7, 1k8 na 8–11, 1k10 na 12–15, 2k6 na 16–19 i 2k8 na 20.\nObrażenia dużego instynktownego wojownika: 1k8 na poziomach 1–3, 2k6 na 4–7, 2k8 na 8–11, 3k6 na 12–15, 3k8 na 16–19 i 4k8 na 20."
+  },
+  "09903f6a-a277-4642-8616-040f37c54dd6": {
+    "src": "fae45c603fe6",
+    "pl": "Totem bestii"
+  },
   "0a209088-3330-4ab6-9702-e16b3419d6f4": {
     "src": "a283d4a2299f",
     "pl": "Potężniejszy mutagen: siła i kondycja"
@@ -98,6 +146,10 @@
   "0abfd3fd-1257-4024-b70d-b816a795b530": {
     "src": "5e00f5fa05bd",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "0ad60b99-8180-4994-a9ae-69833e864087": {
+    "src": "a9e9e854dc6d",
+    "pl": "Mniejsza cecha: każdy, kto trafi pożeracza ciał bronią do walki wręcz, {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g} lub {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}, otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g}. Obrażenia rosną o 1k6 co 6 poziomów, do 4k6 na 18. poziomie.\nWiększa cecha: trucizna przy {g|Encyclopedia:Attack}atakach{/g} naturalnych.\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: Wytrwałość ({g|Encyclopedia:DC}ST{/g} = 10 + połowa poziomu pożeracza ciał + jego modyfikator {g|Encyclopedia:Constitution}Kondycji{/g})\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 6 rund\nEfekt: 1k4 {g|Encyclopedia:AbilityDamage}obrażeń{/g} Kondycji\nWyleczenie: 2 udane rzuty z rzędu.\nZdolność specjalna: {g|FlesheaterRuinousBlood}niszczycielska krew{/g}."
   },
   "0ae41413-078f-4c1b-abef-ace26568fb6a": {
     "src": "c39d78a01e8f",
@@ -127,6 +179,10 @@
     "src": "42824744ddc6",
     "pl": "Na 5. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu szybciej: o 10 stóp więcej niż zwykle, maksymalnie do swojej {g|Encyclopedia:Speed}szybkości{/g}."
   },
+  "0e6f64b0-ef32-4f4c-b456-68a1c7497b8d": {
+    "src": "3fa0fa26acb4",
+    "pl": "Biegłości instynktownego wojownika"
+  },
   "0ed6a52d-b2bb-4eb6-a79d-89058fea7ae7": {
     "src": "195b79e53f21",
     "pl": "Fałszywa gwiazda"
@@ -134,6 +190,14 @@
   "0fb2d4a7-7d48-4650-9889-8e4491c9af7d": {
     "src": "a1e09f28f6fd",
     "pl": "Metamorfowie porzucają tradycyjną alchemię i skupiają się na chemii wewnętrznej oraz przekształcaniu żywych form."
+  },
+  "0fc77c13-2887-43a7-a1fb-747384d037fc": {
+    "src": "baa0e2b5374d",
+    "pl": "Szalejący taktyk"
+  },
+  "0fcfc2c9-ef83-4f74-a5f3-bc27a26c03c1": {
+    "src": "6acd235f8438",
+    "pl": "Pomniejszy totem bestii"
   },
   "105af86f-a84b-46d0-9488-402ae852d8d5": {
     "src": "b0f0964adad6",
@@ -151,6 +215,10 @@
     "src": "5fac97522cae",
     "pl": "Na 20. poziomie manipulator czasu może cofnąć w czasie siebie lub jednego z sojuszników. Cel wraca do stanu z początku dnia po pełnym {g|Encyclopedia:Rest}odpoczynku{/g}. Odzyskuje wszystkie {g|Encyclopedia:Spell}czary{/g}, zdolności i {g|Encyclopedia:HP}punkty wytrzymałości{/g} oraz pozbywa się wszystkich efektów, które usuwa odpoczynek. Zdolności można użyć tylko raz na walkę."
   },
+  "11d5e7df-3136-4ccd-80fa-2a805d3ce572": {
+    "src": "ea7d68353ce8",
+    "pl": "Ostrożna postawa"
+  },
   "11eef8cd-5412-4e5c-b85a-114fa9f5cf92": {
     "src": "cc9da00861ea",
     "pl": "Potężniejszy kognatogen: inteligencja i charyzma"
@@ -167,6 +235,10 @@
     "src": "da4180e8ca46",
     "pl": "Długotrwały kwas"
   },
+  "129cda49-a266-4750-be7f-9ad1c16683af": {
+    "src": "4e265a185a3e",
+    "pl": "Stworzenie stoi spokojnie i wpatruje się w obiekt swoich uczuć. Każde {g|Encyclopedia:Damage}obrażenia{/g} celu automatycznie przerywają efekt. Jeśli efekt zakończy się w ten sposób, stworzenie jest niewrażliwe na tę zdolność przez 24 godziny."
+  },
   "12c32241-2c70-41de-bf70-be26ffb3a6f6": {
     "src": "cd76ef824793",
     "pl": "Dzięki temu odkryciu alchemik może używać ekstraktów nie tylko na sobie, lecz także na innych. Pod względem celów i zasięgu wszystkie jego ekstrakty działają dokładnie tak jak {g|Encyclopedia:Spell}czary{/g} o tych samych nazwach."
@@ -175,9 +247,17 @@
     "src": "1ccd3028f9e6",
     "pl": "Alchemiczna broń: fiolka kwasu"
   },
+  "13c0fcc6-f66b-4eff-90bc-afb6979ea9c0": {
+    "src": "4fea4eed607a",
+    "pl": "Na 2. poziomie w pożeraczu ciał budzi się nieposkromiony głód, który może zaspokoić tylko esencja magicznego stworzenia. Pożarcie ciała martwego stworzenia to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}, której można użyć na każdym {g|FlesheaterDragonBuff}smoku{/g}, {g|FlesheaterFeyBuff}istocie baśniowej{/g}, {g|FlesheaterMagicalBeastBuff}magicznej bestii{/g}, {g|FlesheaterOutsiderBuff}przybyszu{/g} lub {g|FlesheaterUndeadBuff}nieumarłym{/g}, które mają ciało. Dopóki głód nie zostanie zaspokojony, pożeracz ciał otrzymuje podczas szału dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko stworzeniom, których ciałem może się nasycić, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i 20% szans, że w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} będzie {g|ConditionConfusion}zdezorientowany{/g} przez 1 rundę. Przez 24 godziny po zaspokojeniu głodu zyskuje podczas szału mniejszą {g|Encyclopedia:Trait}cechę{/g} zależną od pożartego stworzenia, a także jeden punkt esencji. Na 9. i 18. poziomie premia przeciwko stworzeniom, które może pożreć, rośnie o 1. Naraz może mieć tylko jeden punkt esencji.\n{g|Encyclopedia:DC}ST{/g} wszystkich zdolności zapewnianych przez Pożeranie ciała to 10 + połowa poziomu pożeracza ciał + jego modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
   "14894d66-d51c-4499-af0c-6db037a5b2a6": {
     "src": "fca69a4342e2",
     "pl": "Od 3. poziomu mistyczny figlarz może przyjąć specjalną postawę, w której improwizuje ataki z zaskoczenia bez względu na czujność celów. Może ją utrzymywać przez jedną {g|Encyclopedia:Combat_Round}rundę{/g} dziennie i przez jedną więcej co dwa poziomy powyżej 3., maksymalnie przez 4 rundy na 9. poziomie. Cel improwizowanych ataków z zaskoczenia traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko tym {g|Encyclopedia:Attack}atakom{/g}. Zdolności można użyć przeciwko każdemu celowi, ale stworzenia, na które nie działają ataki z zaskoczenia, nie otrzymują dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} (choć i tak tracą premię ze Zręczności do KP przeciwko temu atakowi)."
+  },
+  "1502a18a-1c7e-4369-93cc-287d26b66a67": {
+    "src": "4ee9b2672d93",
+    "pl": "Na 7. poziomie pożeracz ciał nawiązuje więź ze stworzeniami, które zjada. Cechy i zdolności zapewniane przez Pożeranie ciała działają teraz także poza szałem, a sama zdolność zapewnia też większą cechę zależną od typu pożartego stworzenia. Ponadto maksymalna liczba punktów esencji rośnie do 2."
   },
   "151cebf9-7c63-491f-b871-3d0c4cc7560e": {
     "src": "567eb50352a5",
@@ -199,6 +279,10 @@
     "src": "c932b277145f",
     "pl": "Kognatogen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +6 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} umysłowego ({g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}) i premię alchemiczną +4 do drugiego. Dopóki kognatogen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do obu powiązanych atrybutów fizycznych, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z nich."
   },
+  "16162488-d56f-48e4-a727-e67567dc90f8": {
+    "src": "fc6f2b4f397f",
+    "pl": "Zabójcza celność"
+  },
   "16e26e88-9c37-45f7-9912-f9058859b857": {
     "src": "e59a076b516b",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa idiotyzmu.\nKlątwa idiotyzmu: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do Inteligencji, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -219,6 +303,10 @@
     "src": "3abf94254d79",
     "pl": "Sojusznik w butelce III"
   },
+  "180d7c82-6938-4988-a386-f9c328ed1f28": {
+    "src": "9d456b29d95e",
+    "pl": "Wszystkie stworzenia w promieniu 30 stóp muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Po nieudanym rzucie humanoidy i potworne humanoidy są {g|ConditionParalyzed}sparaliżowane{/g}, magiczne bestie i zwierzęta {g|ConditionFrightened}przerażone{/g}, a wszystkie inne stworzenia {g|ConditionConfusion}zdezorientowane{/g}. Efekty te trwają 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Stworzenie, któremu powiedzie się rzut, jest niewrażliwe na ten efekt przez 24 godziny. To efekt wzrokowy wpływający na umysł."
+  },
   "18247ba1-f224-493f-bb49-a45aa828b7ec": {
     "src": "99c83aaa3375",
     "pl": "Szybka śmierć"
@@ -227,6 +315,10 @@
     "src": "96646b0ea8db",
     "pl": "Ciało alchemika jest przesiąknięte trucizną. Każde stworzenie, które go ugryzie, musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie mieć {g|ConditionNauseated}mdłości{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
   },
+  "1882dc5f-dcd8-4a84-994e-e800e0066ced": {
+    "src": "1d9ac4fa57e5",
+    "pl": "Podczas szału {g|Encyclopedia:Critical}trafienie krytyczne{/g} {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} barbarzyńcy nakłada na przeciwnika tymczasowy ujemny poziom. Takie poziomy znikają automatycznie po 1 godzinie (bez {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g})."
+  },
   "188aeed3-685c-40b2-a8b7-9b3fd14483a4": {
     "src": "0fcd661e1538",
     "pl": "Kadzidlana mgła: potężniejsze święte kadzidło"
@@ -234,6 +326,14 @@
   "18f825d6-7e16-45b9-b994-f7dec67c7602": {
     "src": "bb076bd19c01",
     "pl": "Emiter dzikiej magii"
+  },
+  "19a69b00-5eec-4a18-a22f-22e7525e4d2a": {
+    "src": "91ff3c6eebce",
+    "pl": "Bardowie potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać ponownie."
+  },
+  "19cbdb0c-5fd9-4f56-bcef-d5ca86db0f86": {
+    "src": "d46c3c665ba3",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} barbarzyńca {g|Encyclopedia:Healing}leczy{/g} sobie {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + swój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Co 4 poziomy powyżej 4. liczba leczonych obrażeń rośnie o 1k8 (maksymalnie do 5k8 na 20. poziomie). Zdolności można użyć tylko raz dziennie. Aby wybrać tę moc szału, barbarzyńca musi mieć co najmniej 4. poziom."
   },
   "1a05a24c-3306-42c7-916d-69515266b02a": {
     "src": "b81ffbeb1b09",
@@ -267,6 +367,10 @@
     "src": "b00a68436540",
     "pl": "Na 10. poziomie nawet po udanym {g|Encyclopedia:Saving_Throw}rzucie obronnym na Wytrwałość{/g} cel trucizny zabójcy otrzymuje {g|Encyclopedia:AbilityDamage}obrażenia atrybutu{/g} za jedną rundę jej działania."
   },
+  "1bfd4deb-cac3-46e3-afcd-3a842d5d06b6": {
+    "src": "0cf21bfb1e57",
+    "pl": "Na 7. poziomie szaleniec stada podczas szału zapewnia jeden ze swoich {g|Encyclopedia:Feat}atutów{/g} zespołowych wszystkim sojusznikom w promieniu 50 stóp, którzy go widzą i słyszą. Wybiera atut na początku szału i nie może go w trakcie zmienić. Sojusznik, który oddali się na więcej niż 50 stóp, traci atut, ale odzyskuje go za każdym razem, gdy wróci. Sojusznicy nie muszą spełniać wymagań tych atutów.\nNa 13. poziomie szaleniec stada, wpadając w szał, wybiera dwa atuty zespołowe i zapewnia oba sojusznikom w promieniu 50 stóp.\nNa 19. poziomie wybiera trzy atuty zespołowe i zapewnia wszystkie sojusznikom w promieniu 50 stóp."
+  },
   "1c0429a1-d7f1-4e1a-8621-90cb6a4acfb7": {
     "src": "c9c266ec0ea8",
     "pl": "Kognatogen"
@@ -278,6 +382,10 @@
   "1c785039-aa29-4e55-a3b4-b3b558575468": {
     "src": "31fad6ae8b6c",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k4 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k4+4 punktów obrażeń od mocy, rozprysk zada 6 punktów obrażeń od mocy). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione bombą mocy zostaje {g|ConditionProne}powalone{/g}, chyba że powiedzie mu się rzut obronny na Refleks."
+  },
+  "1c7f5127-dad9-4d3c-ab00-3591cd7525c4": {
+    "src": "f971be9774e4",
+    "pl": "Barbarzyńca jest niewrażliwy na stany {g|ConditionSickened}zamroczenie{/g} i {g|ConditionNauseated}mdłości{/g}. Aby wybrać tę moc szału, musi mieć co najmniej 8. poziom."
   },
   "1ce2ec3f-41b6-4cad-bf51-efffe3b5d8ad": {
     "src": "9f6443c0719a",
@@ -295,9 +403,17 @@
     "src": "68c687bdc8aa",
     "pl": "Ta sztuczka działa jak Lodowy pocisk, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, pokrywa się wtedy szronem. Dopóki lód się utrzymuje (1 minutę na poziom), cel jest {g|ConditionEntangled}oplątany{/g} i na początku każdej swojej tury otrzymuje 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Dexterity}Zręczności{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} próbuje uwolnić się z lodu, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Strength}Siły{/g} o {g|Encyclopedia:DC}ST{/g} 10 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty. Jeśli otrzyma {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, lód topnieje, a efekt się kończy. Aby wybrać tę sztuczkę, arkanista musi mieć Lodowy pocisk."
   },
+  "1f667e21-824d-463b-b1b5-c7930a9bdc60": {
+    "src": "3fa0fa26acb4",
+    "pl": "Biegłości instynktownego wojownika"
+  },
   "1f78e4e1-0a67-4bae-949b-d8af4c3bc4cd": {
     "src": "527493d3ee8c",
     "pl": "Mistyczna metamagia"
+  },
+  "1fbcd65e-4f80-4b5a-b737-a8e600f3f21b": {
+    "src": "34871da1d786",
+    "pl": "Dzika przemiana II"
   },
   "20530651-0d00-44ca-a75a-ba8340389dbc": {
     "src": "4d03e3878b06",
@@ -319,9 +435,21 @@
     "src": "93f958207f16",
     "pl": "Kadzidlarz"
   },
+  "21ea2f18-98f1-4a4f-9f10-97255655084d": {
+    "src": "442aded87a55",
+    "pl": "Występ"
+  },
+  "21f2e9f5-aa42-43b2-a338-4e8ab17cb008": {
+    "src": "4b3b6d9f7f08",
+    "pl": "Gdy barbarzyńca w Zabójczej postawie uzyska zagrożenie {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, w {g|Encyclopedia:Dice}rzucie{/g} na jego potwierdzenie stosuje podwójną {g|Encyclopedia:Bonus}premię{/g} z tej postawy. Aby wybrać tę moc szału, musi mieć moc szału Zabójcza postawa i co najmniej 4. poziom."
+  },
   "229c3bdb-b8ad-4ee5-9362-b35a7ee56126": {
     "src": "8c5c9f999e90",
     "pl": "Używanie trucizn: Zręczność"
+  },
+  "22d7a3d2-7f88-47e2-bc08-f4d2f070c442": {
+    "src": "0ed0346b3b1c",
+    "pl": "Węch"
   },
   "230dd4f8-2895-44b8-8e73-1007a20d6c91": {
     "src": "f80787d70973",
@@ -339,6 +467,10 @@
     "src": "7645d739b936",
     "pl": "Potężniejszy mutagen: zręczność i siła"
   },
+  "23b87019-a23c-47b2-9e9a-dbdaaafb6196": {
+    "src": "4cde069fb3b5",
+    "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} pożeracz ciał może zużyć punkt esencji, aby {g|Encyclopedia:Healing}wyleczyć{/g} {g|Encyclopedia:Dice}1k8{/g} punktów obrażeń + swój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Co 5 poziomów powyżej 3. liczba leczonych obrażeń rośnie o 1k8, maksymalnie do 4k8 na 18. poziomie."
+  },
   "23c1171e-b768-4744-9157-55e0c0f1f4d8": {
     "src": "fbb6ac6c8f96",
     "pl": "Przymierze chaosu"
@@ -346,6 +478,10 @@
   "23df00f1-5a10-4368-85aa-604c602ec866": {
     "src": "25e5871518ce",
     "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} ze zdolności Fałszywe usprawnienie magicznego wynalazcy rośnie do 2 (do 4 w przypadku premii do {g|Encyclopedia:Ability_Scores}atrybutów{/g})."
+  },
+  "24cce2e6-c7e1-40a5-b9d5-11e8da009965": {
+    "src": "2a1efd1c83e9",
+    "pl": "Mniejsza cecha: {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię negatywną równa poziomowi pożeracza ciał.\nWiększa cecha: w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} żywi wrogowie obok pożeracza ciał otrzymują {g|Encyclopedia:Damage}obrażenia{/g} równe {g|Encyclopedia:Dice}1k8{/g} + połowa jego modyfikatora {g|Encyclopedia:Constitution}Kondycji{/g}, bo ich ciało więdnie i obraca się w pył. Ponadto w każdej rundzie żywi wrogowie w promieniu 10 stóp od niego muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zostaną {g|ConditionSickened}zamroczeni{/g} na 1k6 rund.\nZdolność specjalna: {g|FlesheaterChannelNegativeEnergy}przekazywanie energii negatywnej{/g}, w którym poziom pożeracza ciał liczy się jako poziom kapłana. Na potrzeby wszystkich efektów pożeracz ciał liczy się jako nieumarły."
   },
   "24ef9ad4-26bc-4267-bb42-7147e5c30797": {
     "src": "dce54b450e9e",
@@ -371,9 +507,17 @@
     "src": "3136682bc6bf",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły."
   },
+  "26702921-99f1-4e39-8f8c-24fed53e62f8": {
+    "src": "6f271e034a56",
+    "pl": "W Potężnej postawie pierwszy udany {g|Encyclopedia:MeleeAttack}atak wręcz{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} nakłada na jedną rundę {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g}. Co 4 poziomy barbarzyńcy powyżej 8. kara rośnie o 1 punkt, a czas działania o 1 rundę. Aby wybrać tę moc szału, musi mieć moc szału Potężna postawa i co najmniej 8. poziom."
+  },
   "268383f5-1ca1-4be9-bc17-bd23993d5dff": {
     "src": "bfac69f21b8b",
     "pl": "Tarcza energii: elektryczność"
+  },
+  "2687c400-b84d-4327-bece-f574a89c8f64": {
+    "src": "b95af67ab276",
+    "pl": "Zmiażdż i rozerwij"
   },
   "2698463b-9205-436d-b144-ddb06f5fa8d9": {
     "src": "5f18561d81d4",
@@ -395,6 +539,10 @@
     "src": "1267982f5a9b",
     "pl": "Pogromca anomalii"
   },
+  "27cc8165-bb66-45ee-91c1-4bb9202ce0b0": {
+    "src": "e936a00658e5",
+    "pl": "Na 2. poziomie niewrażliwy szaleniec zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1 za każde dwa poziomy barbarzyńcy. Redukcja może zmniejszyć obrażenia do 0, ale nie poniżej."
+  },
   "27cf76c2-2590-48c2-b517-fcf8aab6d86e": {
     "src": "88370e6543be",
     "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
@@ -411,6 +559,10 @@
     "src": "e738c112d0cf",
     "pl": "Rzucanie czarów wtajemniczeń"
   },
+  "287d17e9-65e3-4a6a-930d-923f5516e306": {
+    "src": "1428cbdc34f6",
+    "pl": "Potężniejszy niebiański totem"
+  },
   "28bd3945-a6b5-43d3-8868-a29ee1c328b6": {
     "src": "ad68d13557ab",
     "pl": "Na 11. poziomie i co 2 następne arkanista może zamiast zwykłej sztuczki arkanisty wybrać jedną z potężniejszych."
@@ -422,6 +574,10 @@
   "290062a8-d5e0-404a-a7f7-eabc1a115404": {
     "src": "6dd55c167830",
     "pl": "Trucizna zabójcy: Zręczność"
+  },
+  "2916be64-f17c-4cd0-aef4-4765a2a6e5ed": {
+    "src": "9643cda52f64",
+    "pl": "Mistrz wiedzy"
   },
   "292bfdc3-1066-492d-ab98-350c219010db": {
     "src": "55a6a158b02a",
@@ -439,9 +595,21 @@
     "src": "d0a3eb187cf6",
     "pl": "Na 3., 6. i 8. poziomie czas działania trucizn zabójcy wydłuża się o 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
+  "2af7be20-2cbb-48a3-8bc3-9ad593b8de1e": {
+    "src": "da8cc13e8c25",
+    "pl": "Na 11. poziomie pożeracz ciał rośnie, gdy wpada w szał, jeśli stworzenie, którego ciało ostatnio pożarł, było co najmniej o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} większe od niego. Nieskrępowany szał działa jak czar {g|SpellsEnlargePerson}powiększenie osoby{/g}, ale zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "2afc0034-38f6-429a-b32c-2bb661648772": {
+    "src": "c8366ab8f568",
+    "pl": "Nieskrępowany szał"
+  },
   "2c101f31-98e5-47a6-aeb3-72933f981c9c": {
     "src": "4b2310e26896",
     "pl": "Lodowy pocisk"
+  },
+  "2c8f5783-064d-4821-a585-9c47c7169e98": {
+    "src": "3065f17aacd3",
+    "pl": "Niszczycielski skupiony szał"
   },
   "2e47d3a1-eda5-4b93-a3a9-baf5473a2e3a": {
     "src": "6d4b5b645ef3",
@@ -475,9 +643,21 @@
     "src": "ab79e74b5035",
     "pl": "Lanca błyskawic"
   },
+  "31d19169-08db-41c6-b442-b884acc1984f": {
+    "src": "d526e603cab5",
+    "pl": "Barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} 10 stóp z usprawnienia do podstawowej {g|Encyclopedia:Speed}szybkości{/g}. Tę moc szału można wybrać do trzech razy. Efekty się kumulują."
+  },
   "31f6c2d6-5d8d-4ff4-b371-701df2996d39": {
     "src": "c1d65935ed96",
     "pl": "Ta dziwna choroba ma wyraźnie magiczne pochodzenie, więc zapewne tylko magia zdoła ją zwalczyć."
+  },
+  "31fe1e94-48da-4992-81eb-13683aeb2360": {
+    "src": "4e094eff6e16",
+    "pl": "W Ostrożnej postawie barbarzyńca otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}rzutom na atak{/g}, które mają potwierdzić {g|Encyclopedia:Critical}trafienie krytyczne{/g}. Aby wybrać tę moc szału, musi mieć moc szału Ostrożna postawa i co najmniej 8. poziom."
+  },
+  "32643702-edb4-4ce4-972f-e84b4a301a73": {
+    "src": "c04312f30401",
+    "pl": "Nieskrępowana postać"
   },
   "3266f659-488d-4b9d-aacf-bbd8d64ec689": {
     "src": "2f56117d3e1b",
@@ -491,9 +671,17 @@
     "src": "912b4e2aff60",
     "pl": "Zabójca może tworzyć własne kopie, aby odwracać uwagę wroga. Dopóki na polu bitwy jest przynajmniej jedna kopia, zabójca zadaje {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia wszystkim stworzeniom. Poza tym zdolność działa jak czar {g|SpellsMirrorImage}lustrzane odbicie{/g}. Zabójca tworzy jedną kopię i jedną dodatkową za każde 3 poziomy zabójcy powyżej 3. Może użyć tej zdolności dziennie tyle razy, ile wynosi 1 + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
   },
+  "3404e53a-9145-4e1b-bfa1-bc3f5ee5ec66": {
+    "src": "0e2e602e95d1",
+    "pl": "Odruchowy unik"
+  },
   "342a9eb1-7d1f-4d6b-9ff0-ab93dfa37fa7": {
     "src": "03e36e293a06",
     "pl": "Adaptacyjna fizjologia"
+  },
+  "346228a3-5ff4-4ba2-a202-65b19202bbb6": {
+    "src": "2f1d88936140",
+    "pl": "Podczas szału barbarzyńcę otacza aureola migotliwego światła, która świeci jak dzień i wywołuje efekt odkrycia niewidzialności na jego miejscu i obok niego. Odkrycie niewidzialności działa tylko na stworzenia, które {g|Encyclopedia:Alignment}nie są dobre{/g}."
   },
   "3483871d-bc0e-42f3-8149-72087f4a80ce": {
     "src": "29ad837897ec",
@@ -503,6 +691,10 @@
     "src": "bad28b0f0275",
     "pl": "Tarcza energii"
   },
+  "3499154f-3b84-418d-978f-d2c4c67f99b0": {
+    "src": "736f6c96e2ae",
+    "pl": "Potężniejszy skupiony szał"
+  },
   "34f2d1e2-52cf-41ab-b075-f1a3709bdb7e": {
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
@@ -511,6 +703,10 @@
     "src": "1c9c9aeba32b",
     "pl": "Wrząca woda"
   },
+  "360b7a06-cf8b-4bde-89d8-3873777cfbd7": {
+    "src": "23d9d0d4f9b8",
+    "pl": "Inspirowanie zaciekłości"
+  },
   "361cd2f7-b968-4cfa-8d68-34393dff5d88": {
     "src": "f37c2ec7bc23",
     "pl": "Zimny umysł"
@@ -518,6 +714,10 @@
   "368f92b9-b9f2-4453-81f0-b03508f195e1": {
     "src": "3567821f5748",
     "pl": "Mutagen: kondycja"
+  },
+  "36bf358f-1a85-4b7d-9d44-330cdbd683fe": {
+    "src": "390cbfd18ed4",
+    "pl": "Na 5. poziomie bard staje się mistrzem wiedzy i w każdym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza lub Znawstwo, w której ma rangi, może wziąć 10. Może też z tego zrezygnować i {g|Encyclopedia:Dice}rzucić{/g} normalnie."
   },
   "372c8300-7f52-470c-bc77-2a5260a48d0f": {
     "src": "d93699c9f477",
@@ -546,6 +746,10 @@
   "37ff2806-347f-4dfd-8082-2f1e62ab37b2": {
     "src": "24cf92b4058e",
     "pl": "Pancerny olbrzym"
+  },
+  "37ff35a5-69b6-4869-a26a-b0d68cedd08b": {
+    "src": "15e741a4b506",
+    "pl": "Podczas szału barbarzyńca zyskuje dwa ataki pazurami. To ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} barbarzyńcy. Pazury zadają {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń siecznych{/g} (1k4, jeśli jest {g|Encyclopedia:Size}mały{/g}) + modyfikator {g|Encyclopedia:Strength}Siły{/g} barbarzyńcy. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
   },
   "38209012-6855-453e-858d-379233472015": {
     "src": "b784574093a5",
@@ -579,9 +783,17 @@
     "src": "d93be6d8ce5b",
     "pl": "Improwizowany atak z zaskoczenia"
   },
+  "3a37016d-af61-45fd-b036-e8ecc3d70c6f": {
+    "src": "45e4642059b5",
+    "pl": "Wraz z {g|Encyclopedia:XP}doświadczeniem{/g} bard zyskuje talenty, które mu pomagają i wprawiają wrogów w zakłopotanie. Na 2. poziomie zyskuje talent łotrzyka, jak dzięki właściwości klasowej łotrzyka o tej nazwie. Na 6. poziomie i co 4 następne zyskuje dodatkowy talent łotrzyka. Nie może wybrać talentu, który zmienia zdolność atak z zaskoczenia."
+  },
   "3a729151-584f-4553-86a5-86cf618a25d8": {
     "src": "4ef1f2f6c190",
     "pl": "Niektórzy alchemicy skupiają się na badaniu różnych kadzideł, które pomagają im i ich sojusznikom w walce z siłami zła."
+  },
+  "3a9bcbc0-8253-4756-b9ea-346763fdfb00": {
+    "src": "209862b4b52b",
+    "pl": "Potężniejszy totem duchów"
   },
   "3b89d8b5-34a7-475e-8d02-edecb3bb55ec": {
     "src": "1c15f5bd593c",
@@ -594,6 +806,10 @@
   "3c99a4f3-da63-4ff8-b2ab-e281e205de36": {
     "src": "c729a7675e34",
     "pl": "Na 7. poziomie barbarzyńca zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 10. poziomie i co trzy następne poziomy barbarzyńcy (13., 16. i 19.) redukcja rośnie o 1 punkt. Może zmniejszyć obrażenia do 0, ale nie poniżej."
+  },
+  "3d36c3c9-06af-4dc5-8453-46a5eb89957b": {
+    "src": "2d2ac7af3903",
+    "pl": "Podczas szału barbarzyńcy wyrasta para wielkich rogów, dzięki którym zyskuje atak bodnięciem. To atak główny (chyba że atakuje też bronią, bo wtedy jest dodatkowy), wykonywany z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} barbarzyńcy (–5, jeśli jest dodatkowy). Bodnięcie zadaje {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} (1k6, jeśli barbarzyńca jest {g|Encyclopedia:Size}mały{/g}) + modyfikator {g|Encyclopedia:Strength}Siły{/g} barbarzyńcy (1/2, jeśli atak jest dodatkowy)."
   },
   "3d74d54a-fdbf-4b2d-b7a1-b5368780fdc1": {
     "src": "5a04ba60f1ec",
@@ -622,6 +838,10 @@
   "40558f7a-0f7c-4427-ad2d-7c16331596d6": {
     "src": "742e9e1d3856",
     "pl": "Gdy arkanista używa sztuczki {g|Encyclopedia:Spell_Resistance}Odporność na czary{/g}, odporność ta jest równa 11 + poziom arkanisty.\nAby wybrać tę sztuczkę, arkanista musi mieć Odporność na czary."
+  },
+  "40d62869-cbe5-4e60-a54f-dc267eacf4d9": {
+    "src": "bc15adcf5b45",
+    "pl": "Na 3. poziomie niewrażliwy szaleniec zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 1 i odporność na zimno 1. Na 6. poziomie i co 3 następne poziomy odporności te rosną o 1 punkt (do 6 punktów na 18. poziomie)."
   },
   "40f84176-ce40-402e-8626-1ca233ba09d4": {
     "src": "0635cfdaeb8b",
@@ -655,9 +875,17 @@
     "src": "d2164cb770ce",
     "pl": "Potężniejszy szał"
   },
+  "442f6759-4f76-4898-93d2-a84df990cd9c": {
+    "src": "ee56c1cd3c06",
+    "pl": "Wiedza barda"
+  },
   "446c5125-809e-4652-8084-7f44d4b5ab9f": {
     "src": "2e0ca7ea8d0b",
     "pl": "Wielki mutagen"
+  },
+  "44827aa3-7aa6-4002-8937-e7ca066f358c": {
+    "src": "2eb070fe1088",
+    "pl": "Niezrównane zmysły"
   },
   "44e65c8b-4c95-4b36-b3d2-631991bf351e": {
     "src": "f88556c2f21c",
@@ -687,6 +915,10 @@
     "src": "aa4816b7dd22",
     "pl": "Błogosławieństwo Zon-Kuthona"
   },
+  "45fbf47d-ed71-4257-93c9-134fd63fa08c": {
+    "src": "8ead0b76abae",
+    "pl": "Jesteś tym, co jesz"
+  },
   "45fe65fe-f213-4faa-a007-7408f3c9adc2": {
     "src": "533b47a16b16",
     "pl": "Mistyczny przypływ: poziom arkanisty dla sztuczek"
@@ -698,6 +930,10 @@
   "46955b32-ac10-4f02-9fe7-bd13443276c8": {
     "src": "94dd83501e20",
     "pl": "Bomba mocy"
+  },
+  "46dbc9b0-53cc-491a-a369-882bc921954c": {
+    "src": "6e7fec1ca311",
+    "pl": "Na 10. poziomie wściekły pies zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 13. poziomie i co 3 następne poziomy redukcja rośnie o 1, maksymalnie do RO 4/— na 19. poziomie. Może zmniejszyć obrażenia do 0, ale nie poniżej. Bestia bojowa zyskuje taką samą redukcję obrażeń jak wściekły pies."
   },
   "476e2853-b6d3-4129-bf4b-615e58ef9573": {
     "src": "f51bbc3b8c04",
@@ -719,6 +955,10 @@
     "src": "09b08ed71048",
     "pl": "Pod wpływem dzikiego mutagenu alchemikowi wyrastają nietoperze skrzydła, które zapewniają mu {g|Encyclopedia:Bonus}premię{/g} +3 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} i niewrażliwość na trudny teren."
   },
+  "4819ebf4-4e66-418b-b20a-b9fa53fe2aec": {
+    "src": "a804617a21f8",
+    "pl": "Instynktowny wojownik potrafi posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g} oraz tarczami (z wyjątkiem tarcz wieżowych)."
+  },
   "4832a4f8-712e-4085-9ecf-cc80959a04e4": {
     "src": "6995561db4c3",
     "pl": "Biegłości zabójcy"
@@ -731,6 +971,14 @@
     "src": "9b2c0747599a",
     "pl": "Na 1. poziomie magiczny zwodziciel zyskuje zdolność tworzenia połączonych czarów, które łączą efekty dwóch zwykłych czarów z jego księgi. Nie otrzymuje dodatkowych czarów za atrybuty i nie może dodawać do księgi czarów z list innych klas. Z powodu odmiennych zasad używania magii nie może wybrać klas mistyczny teurg i mistrz wiedzy.\nKażdemu połączonemu czarowi magiczny zwodziciel nadaje nazwę i zapisuje go w księdze. Taki czar ma efekty obu czarów wyjściowych, które działają po kolei, jeden po drugim.\nPołączony czar zyskuje wszystkie deskryptory czarów wyjściowych, ma poziom równy wyższemu z ich poziomów, zawsze rzuca się go w ramach akcji standardowej i nie można go modyfikować metamagią. Jeśli czary wyjściowe należą do różnych szkół magii, mają różne kształty lub wymagają różnych rzutów obronnych, magiczny zwodziciel określa te właściwości podczas tworzenia, wybierając spośród właściwości czarów wyjściowych. Wybór kształtu określa też zasięg i cele oraz to, czy na czar wpływa odporność na czary celu (jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości). Jeśli jakieś efekty połączonego czaru wymagają od celu rzutów obronnych, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru widmowy zabójca).\nMagiczny zwodziciel może mieć w księdze jednocześnie do 10 połączonych czarów.\nJeśli efekty połączonego czaru mają ograniczoną maksymalną liczbę kości obrażeń, obowiązują zamiast tego następujące limity:\nCzar 1. poziomu: do 5 kości obrażeń\nCzar 2. poziomu: do 7 kości obrażeń\nCzar 3. poziomu: do 10 kości obrażeń\nCzar 4. poziomu: do 15 kości obrażeń\nCzar 5. poziomu: do 20 kości obrażeń\nCzar 6. poziomu: nieograniczona liczba kości obrażeń"
   },
+  "4935fabe-5046-42ff-9f56-d23c74ae64c1": {
+    "src": "3256e9fcaed4",
+    "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} barbarzyńcy przeciwko {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} {g|Encyclopedia:Alignment}zło{/g}. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom złych stworzeń."
+  },
+  "499b593d-6aa6-4c50-92a2-66d3370f815c": {
+    "src": "3e466a60dbb7",
+    "pl": "Uderza!"
+  },
   "49b9fd0f-86fc-42a9-8cfa-7b65724e0c6c": {
     "src": "4347551a2eab",
     "pl": "Potężniejsze sztuczki"
@@ -739,6 +987,10 @@
     "src": "b137e38de00a",
     "pl": "Szybkie bomby"
   },
+  "49d03a01-30bf-4f36-b38f-faead8ba1ed2": {
+    "src": "e80721d3a385",
+    "pl": "Atak bez broni (moc szału)"
+  },
   "49d388dc-0491-4722-b1f4-bb502ed8098e": {
     "src": "f089469569a4",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Kondycji."
@@ -746,6 +998,10 @@
   "49d758ad-3b8f-42cc-8ed1-9aae8a6060aa": {
     "src": "aa7325db157e",
     "pl": "{g|Encyclopedia:Speed}Szybkość{/g} barbarzyńcy na lądzie jest o 10 stóp większa niż typowa dla jego {g|Encyclopedia:Race}rasy{/g}. Działa to tylko wtedy, gdy nie nosi on pancerza lub ma lekki albo średni pancerz i nie dźwiga ciężkiego ładunku. Tę {g|Encyclopedia:Bonus}premię{/g} dolicza się przed zmianą szybkości z powodu obciążenia lub pancerza. Kumuluje się ona z innymi premiami do szybkości barbarzyńcy na lądzie."
+  },
+  "4a538398-52d5-4910-867d-bde829a8db89": {
+    "src": "a3f0f0d1ce23",
+    "pl": "Pożarte ciało: przybysz (dobry)"
   },
   "4a745c54-23ed-4f4e-98a5-5c06927aefc4": {
     "src": "b2a6719c1437",
@@ -775,6 +1031,14 @@
     "src": "533c661e6f91",
     "pl": "Niepiśmienny arkanista"
   },
+  "4be1f840-9442-4df6-9465-ea9f1543817b": {
+    "src": "aed7ed22fc39",
+    "pl": "Podczas szału barbarzyńcę otacza aura grozy. {g|Encyclopedia:Alignment}Dobre{/g} stworzenia obok niego są {g|ConditionShaken}wstrząśnięte{/g}, a na początku jego tury otrzymują {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń siecznych{/g}, bo na ich ciałach otwierają się dziesiątki małych ran. Neutralne stworzenia obok barbarzyńcy są wstrząśnięte, ale nie otrzymują {g|Encyclopedia:Damage}obrażeń{/g}. Aura nie działa na złe stworzenia."
+  },
+  "4c365cfc-ed7f-441c-b474-bb032cc6ea50": {
+    "src": "43bb626c8f82",
+    "pl": "Okaleczające ciosy"
+  },
   "4ca1c34e-02d7-4d3b-92b3-6a3a9d9eb908": {
     "src": "170b02c72180",
     "pl": "Manipulator czasu"
@@ -790,6 +1054,10 @@
   "4cddb0e8-1e10-4659-8a3e-ec5095bcb0cc": {
     "src": "fb5859eac68e",
     "pl": "Wzmocniona mikstura"
+  },
+  "4ceb5712-bb9e-49ce-8244-aefd9c00ddbd": {
+    "src": "5257bcb7f2b1",
+    "pl": "Szybkie stopy"
   },
   "4db45cee-82d8-4e1b-be74-3b75807e76c2": {
     "src": "ae14f51c6bde",
@@ -807,6 +1075,10 @@
     "src": "8903dbef029c",
     "pl": "Na 4. poziomie magiczny zwodziciel zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
   },
+  "4f465e91-a18e-49d3-9a18-cd53ecb33f30": {
+    "src": "7a3974e30490",
+    "pl": "Totem daemona"
+  },
   "4f585505-95af-492b-8996-83f0440a4e3b": {
     "src": "8ee80dda3f9a",
     "pl": "1k4 rundy"
@@ -814,6 +1086,10 @@
   "4f91d493-9c73-4d31-8266-b3aa3c78a26b": {
     "src": "c9023095f858",
     "pl": "Przemieniający o brązowym futrze"
+  },
+  "4fa2e4ce-5a0c-4f58-b0ce-81ff5db5226d": {
+    "src": "3c9f54345023",
+    "pl": "Bard dodaje połowę {g|Encyclopedia:Class_Level}poziomu klasowego{/g} (minimum 1) do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo i może je wykonywać bez wyszkolenia."
   },
   "5005ee77-50d1-48c6-9cf5-186b6cfbe12f": {
     "src": "23ada5dddf3b",
@@ -826,6 +1102,10 @@
   "50c2ef6d-815e-47c7-ace2-2ae13301cd77": {
     "src": "e7314082f9be",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "510166ae-e207-4a99-8f73-7e89b7ea4ea9": {
+    "src": "77a0dcba10b5",
+    "pl": "Pożarte ciało: smok (ogień)"
   },
   "51c0ed9e-7887-4709-8ca2-8d8ec1178e52": {
     "src": "fd53026f8f71",
@@ -859,6 +1139,10 @@
     "src": "5d6cba183951",
     "pl": "Przeklęta bomba: klątwa wątłego ciała"
   },
+  "5479c246-d61d-4b68-bc84-d8d8a333f0e3": {
+    "src": "c9acbc727785",
+    "pl": "Żarliwy refleks"
+  },
   "54cfef1d-644d-46a6-a735-fef35fcd0dd7": {
     "src": "85856091fe2c",
     "pl": "Zabójca doprowadził swój kunszt do perfekcji i potrafi zadać śmiertelny cios, zanim cel zareaguje. Zdolności Zabójstwo celu może teraz używać w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}. Dodaje też {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia, ilekroć trafi cel naznaczony Znamieniem śmierci, nawet jeśli nie ma nad nim przewagi liczebnej, a cel nie jest {g|Encyclopedia:Flat_Footed}nieprzygotowany{/g}."
@@ -866,6 +1150,10 @@
   "54f3c13e-b33c-4b44-80a3-f146994bf988": {
     "src": "212ba423eb98",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa wątłego ciała.\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "54fb5d27-2c49-462a-b183-c9df32445929": {
+    "src": "1a282e1af96c",
+    "pl": "Na 1. poziomie wściekłemu psu zaczyna służyć zwierzęcy towarzysz. Poziom barbarzyńcy liczy się przy tym jako poziom druida."
   },
   "55f91f86-24d7-4877-913e-9f4c05b2a255": {
     "src": "066bc8cf0ad2",
@@ -886,6 +1174,10 @@
   "56d061b7-5aa0-46f7-b43a-239d899fb2d9": {
     "src": "722cd8a2d5fd",
     "pl": "Od 14. poziomu barbarzyńca otrzymuje podczas szału {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} przy {g|Encyclopedia:Spell_Resistance}opieraniu się czarom zauroczenia{/g}. Kumuluje się ona ze wszystkimi innymi modyfikatorami, także z premią z morale do rzutów obronnych na Wolę zapewnianą przez szał."
+  },
+  "56dc0b64-d582-4ea4-8a9b-ee2b47264849": {
+    "src": "8e5e9b4e90f9",
+    "pl": "Instynktowny wojownik dodaje {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Wisdom}Roztropności{/g} (jeśli ją ma) do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}."
   },
   "577abad3-a110-4ea4-a97e-2d929226b17a": {
     "src": "673030dafa02",
@@ -915,6 +1207,10 @@
     "src": "a04233a73fa0",
     "pl": "Płynna lawa"
   },
+  "5a0d2f5b-cc2f-4b68-ac84-f18fa3210fe2": {
+    "src": "0033db75d952",
+    "pl": "Podczas szału barbarzyńca może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} odsłonić się na {g|Encyclopedia:Attack}ataki{/g} i szykować niszczycielskie kontrataki. Do początku jego następnej tury wrogowie otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko niemu, ale każdy ich atak przeciwko barbarzyńcy prowokuje jego {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
   "5a37bbdd-720f-4874-ba24-144e1cea4b5a": {
     "src": "2c8a343683ea",
     "pl": "Ilekroć alchemik wypije mutagen, zyskuje dwa ataki pazurami i ugryzienie. To ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} alchemika. Pazury zadają {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4, jeśli alchemik jest mały), a ugryzienie 1k8 (1k6, jeśli jest mały). Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu."
@@ -935,9 +1231,21 @@
     "src": "bd9af1fc9eef",
     "pl": "Źródło mocy"
   },
+  "5c43b16f-f405-4f89-b081-569c711b15a6": {
+    "src": "957e784baf5c",
+    "pl": "Taktyka stada"
+  },
   "5c7164b3-cf0f-4b8e-a216-ea2220e12c3c": {
     "src": "57b3acab8dbf",
     "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 20 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}3k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
+  },
+  "5cc20cdc-8ec9-4aaa-aa92-51e89755b337": {
+    "src": "d751994db14b",
+    "pl": "Na 7. poziomie bard może rozpoczynać występ barda w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} zamiast {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}."
+  },
+  "5ce7e6db-5c94-4d03-b312-6384946a6389": {
+    "src": "598c5e7c114a",
+    "pl": "Zaciekłe podcięcie"
   },
   "5d718954-71cf-4304-b1c7-63324eb4bfbe": {
     "src": "37bd281526cd",
@@ -950,6 +1258,10 @@
   "5e85af29-4b36-4286-b55e-be408f97be26": {
     "src": "6e15bd457da9",
     "pl": "Używanie trucizn (szybkie)"
+  },
+  "5f1cd64e-484f-4fad-9edc-1ad02f8bfbf4": {
+    "src": "993f5ebafebe",
+    "pl": "Pożarte ciało: smok (kwas)"
   },
   "5f2ba000-ad0d-4ee1-b744-1c931c1f0f1b": {
     "src": "d93be6d8ce5b",
@@ -970,6 +1282,14 @@
   "60911d7c-dc82-4970-928f-7fed0d4b3859": {
     "src": "31f90f6e6084",
     "pl": "Przeciwko twojemu następnemu {g|Encyclopedia:Spell}czarowi{/g} arkanisty wróg {g|Encyclopedia:Dice}rzuca{/g} dwa razy na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} i wybiera gorszy wynik."
+  },
+  "61066e97-edd6-4d3a-a5d3-87d5a944d84a": {
+    "src": "91374e8650de",
+    "pl": "Niektórzy barbarzyńcy przybierają w szale zwierzęce cechy, ale zwierzokrwisty berserker zanurza się w pierwotnej furii tak głęboko, że naprawdę zmienia się w zwierzę. Berserkerzy z powierzchni często utożsamiają się z drapieżnikami, takimi jak niedźwiedzie i wilki, i bywają brani za likantropów. Niektórzy barbarzyńcy zmieniają się w szalejące dinozaury lub megafaunę, a pancerze robią ze skór i kości ulubionych zwierząt."
+  },
+  "610a829d-b56c-4c47-8aee-5f3c71e8d24d": {
+    "src": "36832c131c17",
+    "pl": "Gdy instynktowny wojownik nie nosi pancerza ani tarczy, dodaje premię z {g|Encyclopedia:Wisdom}Roztropności{/g} (jeśli ją ma) do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:CMD}OMB{/g}. Ponadto na 4. poziomie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do KP i OMB. Rośnie ona o 1 co cztery następne poziomy barbarzyńcy, maksymalnie do +5 na 20. poziomie."
   },
   "62c356ed-f402-4063-99c0-c94eb9cd42cf": {
     "src": "9055fa1c7307",
@@ -995,6 +1315,14 @@
     "src": "5f18561d81d4",
     "pl": "Potężniejszy kognatogen: roztropność i charyzma"
   },
+  "6469cf28-b752-4469-a0c3-5a0f5a8b2557": {
+    "src": "8113636ebe46",
+    "pl": "Totem duchów"
+  },
+  "649e5002-bf21-46d8-a8e6-b85a1ecebce8": {
+    "src": "415e5017ca1d",
+    "pl": "Na 4. poziomie zwierzokrwisty berserker, wpadając w szał, może przybrać postać średniego wilka. Działa to jak {g|SpellsBeastShapeI}kształt bestii I{/g}, ale trwa tak długo jak szał."
+  },
   "651e936c-05ef-424b-8106-27b0127c0307": {
     "src": "1fa6c695a798",
     "pl": "Zabójca może wykonać specjalny {g|Encyclopedia:Attack}atak{/g} bronią do walki wręcz przeciwko celowi, który o nim nie wie. Atak może dodatkowo {g|ConditionParalyzed}sparaliżować{/g} lub zabić cel (do wyboru zabójcy). Śmiertelny atak to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}. Nie udaje się, jeśli cel wykryje zabójcę lub rozpozna w nim wroga. Jeśli ofierze nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 10 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} zabójcy + jego modyfikator {g|Encyclopedia:Intelligence}Int{/g}) przeciwko efektowi zabicia, ginie. Jeśli rzut nie powiedzie się przeciwko paraliżowi, ofiara jest {g|Encyclopedia:Helpless}bezbronna{/g} i nie może działać przez {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Combat_Round}rund{/g} i 1 dodatkową rundę na poziom zabójcy. Jeśli rzut się powiedzie, jest to tylko zwykły atak.\nNa 10. poziomie śmiertelny atak staje się {g|Encyclopedia:Standard_Actions}akcją standardową{/g}."
@@ -1010,6 +1338,18 @@
   "66442cc1-9343-431c-924b-946a87f67f98": {
     "src": "4ea4c0baf704",
     "pl": "Niestabilny generator"
+  },
+  "6731d565-8829-4c4a-a9a8-4e5bf8aa2ab3": {
+    "src": "bb871b6a9fae",
+    "pl": "Śmiertelna celność"
+  },
+  "67507c37-4924-4fe4-b2f6-a2e34405b030": {
+    "src": "0585e014548a",
+    "pl": "Chodź i weź mnie"
+  },
+  "67d77539-f40a-4f55-8704-8c882bc55664": {
+    "src": "9cfa2ef9b5a0",
+    "pl": "W Zabójczej postawie mnożnik {g|Encyclopedia:Damage}obrażeń{/g} {g|Encyclopedia:Critical}trafienia krytycznego{/g} barbarzyńcy rośnie o 1 (×2 zmienia się w ×3, ×3 w ×4, a ×4 w ×5). Aby wybrać tę moc szału, musi mieć moce szału Zabójcza postawa i Śmiertelna celność oraz co najmniej 16. poziom."
   },
   "67dcfa04-5696-48e0-a4e3-28ad6f486bf6": {
     "src": "13381ccd4451",
@@ -1055,6 +1395,10 @@
     "src": "f0a18999f4ae",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "6ac4e00c-0334-4afc-a60f-ad6d706aca7d": {
+    "src": "5735334ba39c",
+    "pl": "Potężniejszy totem daemona"
+  },
   "6ba78564-894e-48e7-92b4-93ce3941a788": {
     "src": "ac0cb0edb388",
     "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy podczas szału do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} rośnie do +4. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 4 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
@@ -1063,13 +1407,29 @@
     "src": "24e04b30de91",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "6c3db2b1-58ab-46e9-9bf8-e03f6ab95ecb": {
+    "src": "1bb07c3800c7",
+    "pl": "Na 14. poziomie pożeracz ciał uczy się budzić w sobie zdolności stworzeń, których ciała zjada. Pożerając stworzenie, zyskuje {g|Encyclopedia:Special_Abilities}zdolność specjalną{/g} zależną od jego typu ({g|FlesheaterDragonBuff}smok{/g}, {g|FlesheaterFeyBuff}istota baśniowa{/g}, {g|FlesheaterMagicalBeastBuff}magiczna bestia{/g}, {g|FlesheaterOutsiderBuff}przybysz{/g} lub {g|FlesheaterUndeadBuff}nieumarły{/g}), której może używać w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} za dwa punkty esencji. Na zyskane tak zdolności nie wpływa {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto maksymalna liczba punktów esencji rośnie do 3."
+  },
   "6c4a401e-4d74-48ab-9189-2cb758eff73b": {
     "src": "a985a8d87db5",
     "pl": "Na 15. poziomie reanimator dodaje {g|SpellsCreateGreaterUndead}stworzenie potężniejszego nieumarłego{/g} do księgi formuł jako ekstrakt 5. poziomu.\nPonadto każdy ożywiony przez niego nieumarły może wykonać jeden dodatkowy {g|Encyclopedia:Attack}atak{/g} w {g|Encyclopedia:Combat_Round}rundzie{/g}."
   },
+  "6cbfa9c0-8451-41da-9baa-dda78381db54": {
+    "src": "3434aff54de9",
+    "pl": "Zabójcza postawa"
+  },
   "6d0407db-016f-4d9a-b338-199f8f8860da": {
     "src": "f36335b5c0c0",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nRozjaśniające kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "6d2ed173-4df3-42e8-ad4f-c493f869ac02": {
+    "src": "a804617a21f8",
+    "pl": "Instynktowny wojownik potrafi posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g} oraz tarczami (z wyjątkiem tarcz wieżowych)."
+  },
+  "6d30fd07-fb0b-43f9-8c42-94580e9f73c7": {
+    "src": "34040458b7f1",
+    "pl": "Pożeranie ciała"
   },
   "6d4d83ed-589a-426c-8fcc-7d3fa7fe1573": {
     "src": "4271ef1b2a7a",
@@ -1087,9 +1447,21 @@
     "src": "76a2e3a663e8",
     "pl": "Rezerwuar magii: wyższy poziom rzucającego"
   },
+  "6e54e226-f048-44ab-83aa-37b77b641e31": {
+    "src": "195f40c453b3",
+    "pl": "Zwierzokrwisty berserker"
+  },
+  "6e5e8131-0d0e-46ed-814a-fa3a5c8db117": {
+    "src": "ab9030eeaad7",
+    "pl": "Pożarte ciało: istota baśniowa"
+  },
   "6ea5d91b-ba34-4029-860b-07121b9fba2f": {
     "src": "16f8578d5f91",
     "pl": "Rozgrzany ciężki pancerz"
+  },
+  "6ec561bd-f295-4df3-8ce6-c1fbcb479be7": {
+    "src": "876066505265",
+    "pl": "Podczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
   "70b0055a-8e8d-4c5c-bbf6-763fbbdee432": {
     "src": "b6bd584e9415",
@@ -1103,13 +1475,29 @@
     "src": "c9ca41c685f0",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu.\nPokrzepiające kadzidło można wybrać do 3 razy. Efekty się kumulują."
   },
+  "718a91c8-3da1-48af-8989-a8f3e22bdf26": {
+    "src": "b1336dbab5d7",
+    "pl": "Zioniesz podmuchem energii. Stworzenia na obszarze otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} za każdy poziom barbarzyńcy. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę. Efekt {g|Encyclopedia:Spell}czaru{/g} i rodzaj energii zależą od rodzaju smoka."
+  },
   "718b5560-5c5e-4cc4-9708-416cd70d17bf": {
     "src": "82b524e25e93",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, na przykład fiolką kwasu lub ogniem alchemicznym. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
   },
+  "725933b6-b9ca-4ebb-82e6-a562b53ccc3f": {
+    "src": "149338a09ee9",
+    "pl": "Pożarte ciało: przybysz (chaotyczny)"
+  },
+  "72c57b8c-fa91-4c0e-85ef-40dbe42a4987": {
+    "src": "f6b61bb8797e",
+    "pl": "Dzikie spojrzenie"
+  },
   "7304d567-6995-4e09-9067-21e615ee54e0": {
     "src": "00e1a8bfecb2",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nNiepokojącą mgłę można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "7379ef26-2a87-4043-9316-af948bdadb28": {
+    "src": "d763b5f1fe5a",
+    "pl": "Moc szału (instynktowny wojownik)"
   },
   "73db3a70-b9ce-49ec-be70-e8e63f6546cd": {
     "src": "35587e06323c",
@@ -1151,6 +1539,10 @@
     "src": "e5f64011f76d",
     "pl": "Bomba rzucona przez alchemika nie wpływa na jego sojuszników."
   },
+  "7828be72-11cd-4c85-bbed-548584b20965": {
+    "src": "48876e63a37b",
+    "pl": "Przebiegła nieuchwytność"
+  },
   "7853634b-5a65-48fc-822e-91b204eb25b7": {
     "src": "23dcd3b766f5",
     "pl": "Uwielbiasz eksperymenty i masz rękę do magicznych przedmiotów. Nosisz ze sobą ich imponującą kolekcję, aby zawsze mieć pod ręką narzędzia, którymi przechytrzysz los."
@@ -1171,9 +1563,17 @@
     "src": "799d6296831d",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "7b251f9e-fe34-4cd4-b2cf-459c2dae56a1": {
+    "src": "149338a09ee9",
+    "pl": "Pożarte ciało: przybysz (chaotyczny)"
+  },
   "7b736cff-4beb-4813-a16d-6f1c168e600c": {
     "src": "0635cfdaeb8b",
     "pl": "Ta zdolność tymczasowo zwiększa siłę {g|Encyclopedia:Attack}ataku{/g}, {g|Encyclopedia:HP}zdrowie{/g} i odporność na wrogą kontrolę, ale też osłabia obronę. Po zakończeniu szału postać jest {g|ConditionFatigued}zmęczona{/g} i przez krótki czas słabsza."
+  },
+  "7ba31d0c-565d-4e21-8d5b-a14ac515017d": {
+    "src": "164b88c8e756",
+    "pl": "Moc szału"
   },
   "7c4a3706-c2bf-43fd-aa66-e34350ffeccf": {
     "src": "263803e9eed8",
@@ -1187,6 +1587,10 @@
     "src": "13a358853e22",
     "pl": "Każda ranga tej mocy zapewnia {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
   },
+  "7ca405ce-633b-4974-93ae-c668fbca63e2": {
+    "src": "33e8a122cb26",
+    "pl": "Niezwykła wytrwałość"
+  },
   "7d020707-d508-4714-8469-60babf9aee38": {
     "src": "9965739e1dff",
     "pl": "Na 2. poziomie i co 2 następne poziomy (do 18.) wiwisekcjonista dokonuje niewiarygodnego odkrycia medycznego. {g|Encyclopedia:DC}ST{/g} każdego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wymaganego przez odkrycie to 10 + 1/2 poziomu wiwisekcjonisty + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
@@ -1195,13 +1599,25 @@
     "src": "541cfb75fcc8",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie)."
   },
+  "7d740b68-e5ee-4af0-859b-9e670153e464": {
+    "src": "e5c466374911",
+    "pl": "Regenerująca postawa"
+  },
   "7d7bf96a-de8c-4f09-afc3-50729f3f06ea": {
     "src": "2843cd0f6e2c",
     "pl": "Mumifikacja"
   },
+  "7d7c0533-126b-4da9-9d5b-8852221b3d6e": {
+    "src": "f7dd47e646bc",
+    "pl": "Na 8. poziomie zwierzokrwisty berserker, wpadając w szał, może przybrać postać średniego lamparta. Działa to jak {g|SpellsBeastShapeII}kształt bestii II{/g}, ale trwa tak długo jak szał."
+  },
   "7d7e9f5c-b28c-4eb0-964b-e880b86893ef": {
     "src": "873b43e5fa00",
     "pl": "Tajemniczy dar"
+  },
+  "7dfac650-0c8d-4c32-b695-494d8f0dd6a4": {
+    "src": "101dd7747819",
+    "pl": "Niebiański totem"
   },
   "7e287592-ba5d-4be6-8af4-df1c76cc99cc": {
     "src": "a81955409a0b",
@@ -1226,6 +1642,10 @@
   "7ec2bc38-315d-46c8-8865-ce903d0db1a4": {
     "src": "96fc6eae5e1e",
     "pl": "Sojusznik w butelce VI"
+  },
+  "7f2fc8b0-52ab-4b2c-85db-151c6f777f29": {
+    "src": "946044de2126",
+    "pl": "Nieustraszony szał"
   },
   "7f642989-8c60-4e4f-917a-d597faa113ad": {
     "src": "e5a23c558d27",
@@ -1323,9 +1743,33 @@
     "src": "722175538fc0",
     "pl": "Grenadierzy uczą się korzystać ze swoich talentów w wirze walki, nawet gdy nie są pod wpływem mutagenów. Poznają sposoby łączenia ataków bronią z alchemiczną magią i rezygnują z biegłości w truciznach, aby lepiej posługiwać się bombami lub łączyć alchemiczne przedmioty ze sztuką walki. Niezwykłym skutkiem ubocznym ich wprawy w szybkim używaniu bomb i alchemicznych przedmiotów jest to, że potrafią też szybko i bezpiecznie pić mikstury, eliksiry i mutageny, nie narażając się przy tym na niebezpieczeństwo."
   },
+  "885eeafd-b263-439b-b060-e7a5010c8bdf": {
+    "src": "ac37ff82c658",
+    "pl": "W Potężnej postawie {g|Encyclopedia:Attack}ataki{/g} barbarzyńcy wywołują u wrogów obfite krwawienie. Jego ataki wręcz i bronią miotaną zadają dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe jego modyfikatorowi {g|Encyclopedia:Constitution}Kondycji{/g}. Ta {g|Encyclopedia:Bonus}premia{/g} rośnie o 1 co 4 poziomy barbarzyńcy powyżej 12. Obrażenia te ignorują {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} i nie mnożą się przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}. Aby wybrać tę moc szału, musi mieć moc szału Potężna postawa i co najmniej 12. poziom."
+  },
+  "886a7d80-869d-4c48-951f-807c1e8804aa": {
+    "src": "5b056eb308cc",
+    "pl": "Bard potrafi posługiwać się każdą {g|Encyclopedia:Weapon_Proficiency}bronią prostą{/g}, a także długim mieczem, rapierem, krótkim mieczem i krótkim łukiem. Potrafi też nosić lekkie pancerze i używać tarcz (z wyjątkiem tarcz wieżowych). W lekkim pancerzu i z tarczą może rzucać {g|Encyclopedia:Spell}czary{/g} barda bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czaru wtajemniczeń{/g}. Jak każda inna postać rzucająca czary wtajemniczeń, w średnim lub ciężkim pancerzu ponosi takie ryzyko. Bard wieloklasowy nadal ponosi zwykłe ryzyko przy czarach wtajemniczeń z innych klas."
+  },
+  "888053ce-c565-42a4-8045-b0031ca2170c": {
+    "src": "6861ffacfa61",
+    "pl": "Barbarzyńca odkrywa nową zdolność działającą podczas szału. Zyskuje jedną dodatkową moc szału. Musi spełniać wszystkie jej wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać wiele razy."
+  },
+  "88fcbdde-1df5-4bbe-bec0-429affcb0565": {
+    "src": "1df3854faa1e",
+    "pl": "Niewrażliwy szaleniec"
+  },
+  "89d5baf1-2268-4798-b16a-82c1638c4534": {
+    "src": "8109cb345564",
+    "pl": "Barbarzyńca może skupić swoją zaciekłość. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
+  },
   "89e97e72-985d-408a-a540-205931b5db88": {
     "src": "8ba1e4a13aff",
     "pl": "Ulepszona reanimacja"
+  },
+  "8a8b713b-7c61-424b-ad19-aa8e45bf55c7": {
+    "src": "fce2e833e37a",
+    "pl": "Występ barda (akcja ruchu)"
   },
   "8b18bd64-6b57-4fc2-bcbf-2c2334fee9dc": {
     "src": "c39a40f8fe63",
@@ -1347,6 +1791,10 @@
     "src": "1a3c060c0533",
     "pl": "Iluzoryczny pancerz"
   },
+  "8c40c276-aac0-4890-affb-ca8d2ded2476": {
+    "src": "dc28f745b5c1",
+    "pl": "Odnowiony wigor"
+  },
   "8c5c4e36-c49a-4f7b-b323-28e05f208c3c": {
     "src": "d075ae4f7da5",
     "pl": "Dziki mutagen"
@@ -1355,6 +1803,10 @@
     "src": "af8a160a3a89",
     "pl": "Od 17. poziomu barbarzyńca nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu szału."
   },
+  "8ce88466-54a1-4efd-a16a-e36dd7836021": {
+    "src": "caccecc4e78b",
+    "pl": "Wraz z kolejnymi poziomami barbarzyńca uczy się wykorzystywać szał w nowy sposób. Na 2. poziomie zyskuje moc szału, a następną co dwa kolejne poziomy barbarzyńcy. Moce szału działają tylko podczas szału, a niektóre wymagają najpierw wykonania {g|Encyclopedia:CA_Types}akcji{/g}. O ile nie zaznaczono inaczej, tej samej mocy nie można wybrać więcej niż raz."
+  },
   "8d470402-74ca-4c84-98ce-899f9b7d363e": {
     "src": "edbd5672b554",
     "pl": "Arkanista może wystrzelić strumień kwasu. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w bliskim zasięgu. {g|Encyclopedia:Attack}Atak{/g} zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od kwasu za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Cel jest też {g|ConditionSickened}zamroczony{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje zamroczenie."
@@ -1362,6 +1814,10 @@
   "8d53e0bb-6b80-4b4f-bbd5-2dddce028c72": {
     "src": "b827cef36557",
     "pl": "To specjalny rodzaj mikstury, która wzmacnia jedne zdolności alchemika kosztem osłabienia innych. Mutageny pozwalają mu wyspecjalizować się w określonym stylu walki, na przykład w ataku, obronie lub walce na dystans."
+  },
+  "8d80118c-bcb9-46b6-bd15-c1699296e549": {
+    "src": "10a597c219cd",
+    "pl": "Barbarzyńca jest niewrażliwy na stany {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionFrightened}przerażenie{/g}. Aby wybrać tę moc szału, musi mieć co najmniej 12. poziom."
   },
   "8dd9d65f-20c3-452a-a74d-5a7b0979b68c": {
     "src": "ed3e390d33f7",
@@ -1375,6 +1831,14 @@
     "src": "7aa1ae423766",
     "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
   },
+  "8eb2f37f-cc44-4e4f-9567-05d0e06cf2f7": {
+    "src": "04aaeeda36fe",
+    "pl": "Bard otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
+  "8efff952-3147-4e32-88aa-82dbad2e4602": {
+    "src": "0125e2fb6cf3",
+    "pl": "Pożeracz ciał zjada ciało stworzenia, aby stworzyć z nim duchową więź i przejąć niektóre jego cechy."
+  },
   "8f02e10a-1ed3-457d-84ce-ffb604bddfe5": {
     "src": "d317e09d116e",
     "pl": "Oszukać odporność"
@@ -1387,13 +1851,33 @@
     "src": "48367c93f8d7",
     "pl": "Tańcząca elektryczność"
   },
+  "8fb66ac5-95af-4745-bf10-96a4400f3b7f": {
+    "src": "679588673d6b",
+    "pl": "Od 17. poziomu instynktowny wojownik nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu szału."
+  },
+  "8fefa1bd-cbb4-4032-abc7-d9db50185d21": {
+    "src": "327876793f44",
+    "pl": "Wraz z rozwojem bard wybiera dodatkowe {g|Encyclopedia:Feat}atuty{/g} i zdolności, które zwiększają jego siłę w walce i przydatność poza nią."
+  },
   "90939a67-55c1-4e1f-8cd4-65c49de55f27": {
     "src": "88022bf472b7",
     "pl": "Na 7. poziomie mistyczne źródło może użyć Mistycznego przypływu, aby wykonać dwa {g|Encyclopedia:Attack}rzuty na atak{/g} związane z {g|Encyclopedia:Spell}czarem{/g} i wybrać lepszy wynik."
   },
+  "90a22ecb-7c53-4067-9696-3a3d045f5777": {
+    "src": "49cee8a9657f",
+    "pl": "Pożeracz ciał"
+  },
   "90f9ee35-9ff3-4bfc-b39f-9b1f777c18d4": {
     "src": "3567821f5748",
     "pl": "Mutagen: kondycja"
+  },
+  "9155b1cb-2b09-4760-90c4-a8cf8e420aff": {
+    "src": "72665e99e7c4",
+    "pl": "Jasny umysł"
+  },
+  "9163e156-d7d5-4265-a894-5fb8ec766b89": {
+    "src": "cf3595795e00",
+    "pl": "W Ostrożnej postawie barbarzyńca może dodawać swoją {g|Encyclopedia:Bonus}premię{/g} z uniku do {g|Encyclopedia:Armor_Class}KP{/g} także do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}. Aby wybrać tę moc szału, musi mieć moc szału Ostrożna postawa i co najmniej 6. poziom."
   },
   "9170574a-7f65-49a7-a593-57636f114234": {
     "src": "2a1ff2b069cf",
@@ -1411,9 +1895,37 @@
     "src": "824371454cf4",
     "pl": "Rezerwuar magii"
   },
+  "934c0be9-c3c2-4e45-84e6-abaa38809e10": {
+    "src": "80b6e946a04c",
+    "pl": "W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} pożeracz ciał może trysnąć krwią w linii o długości 60 stóp. Stworzenia na obszarze muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zadziała na nie czar {g|SpellsBalefulPolymorph}zgubna polimorfia{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi pożeracza ciał."
+  },
   "93c96232-23c0-4a1a-8169-37f5a655062b": {
     "src": "ac0a79dd72ca",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby zapewnić sobie {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Odporność ta jest równa 6 + poziom arkanisty."
+  },
+  "942dd8f4-87d7-4c90-bc0e-f4412cb1c788": {
+    "src": "58596fb663d0",
+    "pl": "Pożarte ciało: magiczna bestia"
+  },
+  "947fb65a-2126-4813-ae5a-e6eb18d58a0e": {
+    "src": "4e55908c714c",
+    "pl": "Podczas szału barbarzyńca zyskuje zdolność {g|Encyclopedia:Scent}węch{/g}, dzięki której może lokalizować niewidocznych wrogów. Węchem wykrywa przeciwników w promieniu 30 stóp, jakby miał {g|Encyclopedia:Blindsense}ślepowyczucie{/g}."
+  },
+  "94a5cc46-0325-4afc-8b2b-09e044b72b5b": {
+    "src": "83c50aed5bea",
+    "pl": "Dzika przemiana I"
+  },
+  "95255510-472f-4123-b3b1-8575848f9799": {
+    "src": "5bdf014ea30b",
+    "pl": "Zwiększona redukcja obrażeń"
+  },
+  "9534d82c-6774-4fe8-be3d-20e62bdc0ffb": {
+    "src": "5bdf014ea30b",
+    "pl": "Zwiększona redukcja obrażeń"
+  },
+  "956bf521-3bf0-4758-b937-b15e1627e17e": {
+    "src": "5242384a44bf",
+    "pl": "Choć nazwa pochodzi od dzikusów walczących u boku wściekłych psów, wściekłe psy biorą na towarzyszy broni najróżniejsze bestie."
   },
   "96ec3b43-5c4c-4933-b815-d344fc484abd": {
     "src": "d3781ba24243",
@@ -1423,6 +1935,10 @@
     "src": "c080252494ff",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "973a2f4a-aa7f-4796-baca-dc3491abacea": {
+    "src": "0e4084a10380",
+    "pl": "Dodatkowa moc szału"
+  },
   "976b2c4a-bda8-42d5-b006-41bac958e055": {
     "src": "b0655cbe3b86",
     "pl": "Zależy od wybranych właściwości."
@@ -1431,13 +1947,25 @@
     "src": "50e62b4f4c8b",
     "pl": "Alchemiczna broń: ogień alchemiczny"
   },
+  "985b9e6b-d00d-4098-a591-90f37230e837": {
+    "src": "e18ee73af054",
+    "pl": "Wraz z kolejnymi poziomami instynktowny wojownik uczy się wykorzystywać szał w nowy sposób. Na 4. poziomie zyskuje moc szału, a następne na 8., 10., 12., 16., 18. i 20. poziomie. Moce szału działają tylko podczas szału, a niektóre wymagają najpierw wykonania {g|Encyclopedia:CA_Types}akcji{/g}. O ile nie zaznaczono inaczej, tej samej mocy nie można wybrać więcej niż raz.\nJako moc szału może też wybrać dodatkowe zdolności, które działają podczas szału. Są to: Diamentowa dusza, Diamentowe ciało, Odbijanie strzał, Doskonałe ja i Czystość ciała."
+  },
   "9937c7e2-c0f9-4165-a583-eb6b353a0788": {
     "src": "73276ed3ebb7",
     "pl": "Podmuch dźwięku"
   },
+  "9a1922af-c372-45e3-8866-1a92dfd7b945": {
+    "src": "4f4e9dd0d7bf",
+    "pl": "Pożarte ciało: przybysz (praworządny)"
+  },
   "9a3006cd-2ea8-4a98-b570-12d6f4157e9b": {
     "src": "772cdae6f3c2",
     "pl": "Potężna sztuczka"
+  },
+  "9a92adc6-85db-4b1b-9117-43a4c7db8fba": {
+    "src": "e94da060cc2a",
+    "pl": "Potężniejszy totem czarta"
   },
   "9af39fb6-c529-4323-91b0-434d142f6aa2": {
     "src": "485870572c51",
@@ -1487,6 +2015,10 @@
     "src": "188e9ecc1af4",
     "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +8 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "9e862152-3e4a-43fb-a049-2f0c59a7dad4": {
+    "src": "987221bc4699",
+    "pl": "Głód ciała"
+  },
   "9ebfaa16-eab5-42e3-9369-c58ad3f759e9": {
     "src": "0ebcc83493e4",
     "pl": "Mistyczny łotr"
@@ -1503,6 +2035,10 @@
     "src": "7b8b8740ae7c",
     "pl": "Zabójstwo celu"
   },
+  "9f66cb22-f3f6-4520-9520-3d18a6256304": {
+    "src": "1d59aa89e8bc",
+    "pl": "Na 14. poziomie, ilekroć bestii bojowej powiedzie się {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} szarży byka, staranowania lub podcięcia przeciwko przeciwnikowi, któremu wściekły pies {g|Encyclopedia:Threatened_Area}zagraża{/g}, wściekły pies może wykonać przeciwko niemu {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
   "9f9d2e7f-45f0-498a-8140-2b69beae5c21": {
     "src": "52724ebb8080",
     "pl": "Niepiśmienny arkanista kieruje się inną tradycją magii wtajemniczeń. Używa listy {g|Encyclopedia:Spell}czarów{/g} wiedźmy zamiast listy czarodzieja i zaklinacza."
@@ -1514,6 +2050,22 @@
   "a016823c-5774-4360-b8fc-8dad1e3d23e2": {
     "src": "85ce2e4740e8",
     "pl": "Tarcza energii: zimno"
+  },
+  "a04806c6-8729-4cba-9299-bb951a21e2db": {
+    "src": "ab0c4c5b9a05",
+    "pl": "Występ barda (akcja szybka)"
+  },
+  "a05555bb-527d-48d9-aba2-488801f86d35": {
+    "src": "8069a3434142",
+    "pl": "Trucizna magicznej bestii"
+  },
+  "a0a29474-356e-4330-8e2c-889c49cb2a56": {
+    "src": "d0a2820d8ee0",
+    "pl": "Barbarzyńca może nieustannie odnawiać swoje {g|Encyclopedia:HP}zdrowie{/g}. Na początku swojej tury odzyskuje 1 tymczasowy punkt wytrzymałości za każde 4 poziomy (do 5 punktów na {g|Encyclopedia:Combat_Round}rundę{/g}), ale nie może w ten sposób przekroczyć maksymalnej liczby tymczasowych punktów wytrzymałości z szału. To moc szału typu postawa. Aby ją wybrać, barbarzyńca musi mieć moc szału Odnowiony wigor i co najmniej 4. poziom."
+  },
+  "a0b8eeee-b9b6-4ceb-90d4-c948e71dc690": {
+    "src": "9962a2c96812",
+    "pl": "Ochrona witalnych punktów"
   },
   "a0c8197a-58d6-401d-8f14-7e077f2c1dd5": {
     "src": "0d4356d40ab4",
@@ -1531,6 +2083,10 @@
     "src": "1025bbcb3669",
     "pl": "Bomba rzucona przez alchemika nie wpływa na sojuszników."
   },
+  "a1f87bac-b2b3-42ba-a487-978e20ed12f6": {
+    "src": "1e73d71c3315",
+    "pl": "Obeznanie"
+  },
   "a25f5c00-bc5b-4da5-9b5c-4b0d73e00eec": {
     "src": "88370e6543be",
     "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
@@ -1539,6 +2095,10 @@
     "src": "e4af9d4b461c",
     "pl": "Ta zdolność pozwala postaci reagować na niebezpieczeństwo szybciej niż inni. Dzięki niej w niektórych sytuacjach unika {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} i jest niewrażliwa na część taktycznych przewag wroga."
   },
+  "a298d44c-82f6-4b5b-81f6-c2785d2b0f6d": {
+    "src": "bad8617dc199",
+    "pl": "Na 2. poziomie wściekły pies i jego bestia bojowa otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, gdy {g|Encyclopedia:Flanking}biorą w kleszcze{/g} tego samego przeciwnika (zamiast zwykłej premii +2)."
+  },
   "a2a23ced-1fdd-4be2-8364-7972ee2ebdb7": {
     "src": "4f5fb547bdc7",
     "pl": "Alchemik uczy się chronić swoje najważniejsze organy, co zmniejsza ryzyko śmiertelnej rany. Gdy otrzymuje {g|Encyclopedia:Critical}trafienie krytyczne{/g} lub atak z zaskoczenia, jest 25% szans, że zostanie on zanegowany, a {g|Encyclopedia:Damage}obrażenia{/g} będą zwykłe.\nEfekt nie kumuluje się z podobnymi zdolnościami, które negują trafienia krytyczne i ataki z zaskoczenia (na przykład z pancerzem z fortyfikacją). Alchemik może wybrać to odkrycie do trzech razy. Efekty się kumulują i zwiększają szansę do 50%, a potem do 75%."
@@ -1546,6 +2106,10 @@
   "a2a7f425-ddc7-473b-9c0e-a84071f3a0f9": {
     "src": "7f00f7dc6df9",
     "pl": "Rezerwuar magii: wybiórczy czar"
+  },
+  "a2de317d-e06d-4ee3-b0d7-34209cc48fd3": {
+    "src": "051501087d95",
+    "pl": "Mniejsza cecha: {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię równa poziomowi pożeracza ciał. Rodzaj energii zależy od rodzaju smoka.\nWiększa cecha: {g|FlesheaterWings}smocze skrzydła{/g}.\nZdolność specjalna: {g|FlesheaterDragonsBreath}zionięcie{/g}."
   },
   "a2e6715b-d7a9-44bc-81e8-4094bd306ee4": {
     "src": "233249fa0275",
@@ -1567,6 +2131,10 @@
     "src": "f3aed6cb9aca",
     "pl": "Biegłości barbarzyńcy"
   },
+  "a3ba8e9e-2ddd-4405-8558-7ecf1475497d": {
+    "src": "2cba1e097c9a",
+    "pl": "W Ostrożnej postawie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy z uniku do {g|Encyclopedia:Armor_Class}KP{/g}, którą ona zapewnia, podwaja się przeciwko {g|Encyclopedia:RangedAttack}atakom dystansowym{/g}. Aby wybrać tę moc szału, musi mieć moc szału Ostrożna postawa i co najmniej 6. poziom."
+  },
   "a3f3ad40-fd9f-4b68-8505-5af4eb900769": {
     "src": "31c6690283e5",
     "pl": "Czary wiedźmy"
@@ -1578,6 +2146,10 @@
   "a40127b6-a493-4d54-a269-b609a4b309c1": {
     "src": "62b40a4f1b46",
     "pl": "Silna więź z istotami baśniowymi sprawia, że gnomy mają naturalne predyspozycje do magii Pierwszego Świata. Widmowi magowie poświęcają czas na poznanie nowoczesnych technik arkanistów i stają się prawdziwymi mistrzami metamagii w szkole iluzji."
+  },
+  "a48828b1-4464-47c0-b45c-32ad55bcb95d": {
+    "src": "bb63496b311e",
+    "pl": "Talent barda"
   },
   "a4d728e5-c758-4ce5-bb7f-76a439597b4c": {
     "src": "0677c73969df",
@@ -1627,6 +2199,10 @@
     "src": "e87479c879db",
     "pl": "Wielki kognatogen: inteligencja i charyzma"
   },
+  "a8485c0a-117c-40c4-809f-6e0808ece448": {
+    "src": "d40780cb45e5",
+    "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} instynktownego wojownika podczas szału do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} rośnie do +4. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w skupiony szał rośnie do 4 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
   "a8b27239-84f1-4e17-9601-0d47e593dc0d": {
     "src": "0ce28bccc66e",
     "pl": "Anemia"
@@ -1643,6 +2219,10 @@
     "src": "8c961570381c",
     "pl": "Ta sztuczka działa jak Łuk płomieni, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Każdy cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, staje wtedy w płomieniach. Dopóki ogień nie zostanie ugaszony, cel otrzymuje {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} na początku każdej swojej tury. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} może wykonać rzut obronny na Refleks, aby ugasić płomienie."
   },
+  "a90910fc-9106-48e4-8dba-05956d6e82d7": {
+    "src": "4942e925b57d",
+    "pl": "Podczas szału barbarzyńca zyskuje atak ugryzieniem. W ramach pełnego ataku wykonuje go z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} –5. Ugryzienie zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli barbarzyńca jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}."
+  },
   "ab05b886-9194-495a-9797-bd72d1b80f26": {
     "src": "6745c99a2d1a",
     "pl": "Lecznicza infuzja"
@@ -1654,6 +2234,18 @@
   "ac57f7f1-e18c-44ea-8b76-2952bc52c948": {
     "src": "ccd2f4330e86",
     "pl": "Bomba alchemika"
+  },
+  "ace394c4-8706-4129-8b80-ee7f1b7d7a0b": {
+    "src": "34c4e0f93102",
+    "pl": "Mniejsza cecha: raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy pożeracz ciał przesunie się o co najmniej 10 stóp lub szarżuje, zyskuje na 1 rundę {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie). Na 8. poziomie zyskuje też na ten sam czas Uchylanie się i Nieprawdopodobny unik (jak zdolności łotrzyka o tych nazwach).\nWiększa cecha: urzekająca aura. Wszyscy wrogowie w promieniu 30 stóp, którzy nie są nieumarłymi ani konstruktami, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej są zafascynowani.\nZdolność specjalna: {g|FlesheaterWildGaze}dzikie spojrzenie{/g}."
+  },
+  "ad5e0471-1d8f-4e45-9906-f59fbc4950c2": {
+    "src": "2aa0f56026ff",
+    "pl": "Skupiony szał"
+  },
+  "ad732799-d053-4781-bdc9-28980910cfb1": {
+    "src": "557d0622ba48",
+    "pl": "Na 12. poziomie zwierzokrwisty berserker, wpadając w szał, może przybrać postać dużego niedźwiedzia. Działa to jak {g|SpellsBeastShapeIII}kształt bestii III{/g}, ale trwa tak długo jak szał."
   },
   "ad74828b-5fcc-4ab6-84d3-e8c4b85e605a": {
     "src": "0c343960e40d",
@@ -1691,6 +2283,10 @@
     "src": "ae0f3a63a1c9",
     "pl": "Na 1. poziomie arkanista może w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} zużyć dostępne miejsce na {g|Encyclopedia:Spell}czar{/g} arkanisty, które do końca dnia jest niedostępne, jakby posłużyło do rzucenia czaru. Dziennie może użyć tej zdolności tyle razy, ile wynosi jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dodaje to do rezerwuaru magii tyle punktów, ile wynosi poziom zużytego miejsca. Nie można tak zużywać {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g} (czarów poziomu 0). Punkty ponad maksimum rezerwuaru przepadają."
   },
+  "af114d4b-93f5-4adb-9c5e-2700b602afeb": {
+    "src": "29e8e70cbfc1",
+    "pl": "Na 2. poziomie i co 4 następne szaleniec stada może wybrać dodatkowy {g|Encyclopedia:Feat}atut{/g} zespołowy. Musi to być też atut bojowy."
+  },
   "af1e6760-027b-4f23-a3a6-9a10572bf240": {
     "src": "0c6f8bd3e691",
     "pl": "Metamorf dodaje {g|Encyclopedia:Stealth}Skradanie się{/g} do swoich {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
@@ -1703,9 +2299,21 @@
     "src": "3a0b9019cd07",
     "pl": "Na 1. poziomie razmirański infiltrator otrzymuje razmirańską maskę. Im bliżej jest Żywego Boga Razmira i im więcej czynów dokonuje w jego imieniu, tym potężniejsze zdolności zapewnia mu maska. Nie może nosić na twarzy żadnych innych przedmiotów.\nAkolita Pierwszego Stopnia: na 1. poziomie maska sprawia, że nie można wykryć {g|Encyclopedia:Alignment}charakteru{/g} infiltratora, i zapewnia mu {g|Encyclopedia:Bonus}premię{/g} +2 z okoliczności do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}.\nKapłan Trzeciego Stopnia: na 3. poziomie maska zapewnia premię +2 z okoliczności do testów {g|Encyclopedia:Initiative}inicjatywy{/g}.\nHerold Ósmego Stopnia: na 8. poziomie maska zapewnia stały efekt czaru {g|SpellsSeeInvisibility}widzenie niewidzialnego{/g}.\nMaska Dwunastego Stopnia: na 12. poziomie maska zapewnia {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 12 + poziom arkanisty.\nWizja Piętnastego Stopnia: na 15. poziomie maska zapewnia stały efekt czaru {g|SpellsTrueSeeing}prawdziwe widzenie{/g} i zwiększa o 2 {g|Encyclopedia:DC}ST{/g} wszystkich połączonych czarów infiltratora."
   },
+  "af73bafd-dc64-4832-a81f-2ee2161c631b": {
+    "src": "f3f76e26fe23",
+    "pl": "Na 1. poziomie możesz dotknąć sojusznika i obdarzyć go błogosławieństwem ciemności. Przez 1 minutę spowijają go w walce cienie, które zapewniają mu {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie)."
+  },
+  "af8c514b-7893-4488-950b-0399ba276947": {
+    "src": "7473c4ee794c",
+    "pl": "Pożarcie esencji"
+  },
   "afa8f7ef-6c48-434b-ad27-aa1d4b057b63": {
     "src": "be4094d17f30",
     "pl": "Oślepiająca bomba"
+  },
+  "afeff809-523f-4c12-a966-5ef04ecca5c0": {
+    "src": "9f42c02877d8",
+    "pl": "Szaleniec stada"
   },
   "aff3fba6-1488-45b1-bbe7-7b2eb192b1fe": {
     "src": "8cc36d870043",
@@ -1759,6 +2367,10 @@
     "src": "48675cf61cd1",
     "pl": "Na 2. poziomie zabójca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Premia rośnie o 1 co dwa poziomy."
   },
+  "b3c01295-1b50-46b8-a892-656681330616": {
+    "src": "d191f252707f",
+    "pl": "Podczas szału, gdy na barbarzyńcę działa {g|Encyclopedia:Spell}czar{/g} lub inny efekt {g|Encyclopedia:Healing}leczący{/g} utratę {g|Encyclopedia:HP}punktów wytrzymałości{/g}, leczy on 1 dodatkowy punkt obrażeń za każdy {g|Encyclopedia:Character_Level}poziom postaci{/g}. Nie dotyczy to {g|Encyclopedia:Fast_Healing}szybkiego leczenia{/g} ani {g|Encyclopedia:Regeneration}regeneracji{/g}."
+  },
   "b3ff2e0c-cf9a-4877-b138-e200a47af740": {
     "src": "b4fec2f8b2e2",
     "pl": "Potężniejszy kognatogen: charyzma i roztropność"
@@ -1766,6 +2378,10 @@
   "b48541c7-c307-439d-b418-03ec98dad962": {
     "src": "6d198db56633",
     "pl": "Blizny dla Zon-Kuthona"
+  },
+  "b51cf17c-7988-4e00-b9c9-1e91b45b3543": {
+    "src": "70f461782937",
+    "pl": "Występy zwykle wzmacniają sojuszników, ale mogą też kontrolować lub osłabiać wrogów. Mają duży obszar działania. Wraz z rozwojem bard uczy się nowych pieśni o różnych efektach."
   },
   "b55517e8-f224-484b-a3ec-1bb8610e4803": {
     "src": "dc88186e188f",
@@ -1802,6 +2418,14 @@
   "b74f6e3b-6989-44a4-8ba2-494f07004db3": {
     "src": "ddf3f17e52b4",
     "pl": "Odkrycie medyczne"
+  },
+  "b77c5b47-fba6-45ef-b894-8bdd42d63289": {
+    "src": "972f61baeb09",
+    "pl": "Instynktowny wojownik zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą poziomowi barbarzyńcy + 10. Aby {g|Encyclopedia:Spell}czar{/g} na niego zadziałał, rzucający musi w {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego) uzyskać wynik równy tej odporności lub wyższy."
+  },
+  "b78effd9-fe2e-4809-93be-e36c80e445ad": {
+    "src": "16994477d8e2",
+    "pl": "Wewnętrzny hart"
   },
   "b79c030e-4e84-4e0f-b63c-3f0138424464": {
     "src": "584fab6a609f",
@@ -1843,6 +2467,18 @@
     "src": "163694ba2713",
     "pl": "Na 8. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} do księgi formuł jako ekstrakt 3. poziomu."
   },
+  "bba5b798-d4db-4ff5-868b-6c1a77d3641f": {
+    "src": "7eeaf94af2c5",
+    "pl": "Potężna postawa"
+  },
+  "bc006973-1ef8-40b1-bd6b-f8f2646589a7": {
+    "src": "09fa4ec63633",
+    "pl": "Barbarzyńca może skupić się na ciosach. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z kompetencji do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g} i {g|Encyclopedia:Attack}rzutów na atak{/g} bronią miotaną. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
+  },
+  "bce4b56a-cc4f-4c5d-8fc1-446f4f8e754b": {
+    "src": "2a9cbfea9ad8",
+    "pl": "Pożeracz ciał zyskuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie). Na 8. poziomie zyskuje też Uchylanie się i Nieprawdopodobny unik (jak zdolności łotrzyka o tych nazwach)."
+  },
   "bda4d596-5ecc-4922-be0f-242df601fa3a": {
     "src": "54346becb2dc",
     "pl": "Na 7. poziomie zabójca może nakładać trucizny w ramach akcji ruchu lub {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
@@ -1867,9 +2503,21 @@
     "src": "86833fd79c15",
     "pl": "Magiczna supremacja"
   },
+  "bf152c61-b196-437b-a08d-d7a533fb8358": {
+    "src": "a6a2beefef41",
+    "pl": "Niektórzy uważają barbarzyńców za dzikusów, którymi rządzą gniew i zwierzęce instynkty. Instynktowni wojownicy są ich przeciwieństwem. To skupieni wojownicy, którzy tak dobrze panują nad swoim gniewem, że potrafią walczyć na ślepo, polegając wyłącznie na szóstym zmyśle."
+  },
+  "bf230926-9e3e-46b1-9f77-f2d4fd8cae4d": {
+    "src": "f4f937f34edc",
+    "pl": "Instynktowny wojownik może sięgnąć po wewnętrzne zasoby siły i zaciekłości, aby lepiej walczyć. Na 1. poziomie może wpadać w szał dziennie na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 4 + modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. Każdy poziom powyżej 1. zapewnia 2 dodatkowe rundy szału dziennie. Tymczasowe wzrosty Roztropności nie zwiększają łącznej liczby rund. Wpadnięcie w szał to {g|Encyclopedia:Free_Action}akcja darmowa{/g}. Dzienna liczba rund odnawia się po 8 godzinach {g|Encyclopedia:Rest}odpoczynku{/g}, które nie muszą następować po sobie.\nPodczas szału instynktowny wojownik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i Roztropności. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}. Gdy otrzymuje {g|Encyclopedia:Damage}obrażenia{/g}, traci je w pierwszej kolejności. Znikają one po zakończeniu szału i nie odnawiają się, jeśli wpadnie w szał ponownie w ciągu 1 minuty. Podczas szału nie może rzucać {g|Encyclopedia:Spell}czarów{/g}.\nMoże zakończyć szał w ramach akcji darmowej, a potem jest {g|ConditionFatigued}zmęczony{/g} przez 1 minutę. Nie może znowu wpaść w szał, gdy jest zmęczony lub {g|ConditionExhausted}wyczerpany{/g}, ale poza tym może to robić wiele razy dziennie. Jeśli straci {g|Encyclopedia:Injury_Death}przytomność{/g}, szał natychmiast się kończy."
+  },
   "bf26eab4-15b0-47c9-b125-fa84f014ca52": {
     "src": "8549400100ee",
     "pl": "Niestabilny wybuch energii z uszkodzonego emitera dzikiej magii zadaje pobliskim stworzeniom {g|Encyclopedia:Dice}3k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę."
+  },
+  "bf28b1d6-e055-470d-9a33-1a90348111eb": {
+    "src": "35e64c5d61dd",
+    "pl": "Pomniejszy totem daemona"
   },
   "bf9c1e4a-5753-4705-9617-1a54ac291dfc": {
     "src": "651b9ed6d0a0",
@@ -1906,6 +2554,10 @@
   "c1584151-6426-4aaa-bb8e-cce59dfb485b": {
     "src": "ad4f3b50a138",
     "pl": "Na 20. poziomie arkanista uczy się zamieniać rezerwuar magii w {g|Encyclopedia:Spell}czary{/g} i odwrotnie. Może rzucić każdy przygotowany czar, zużywając z rezerwuaru tyle punktów, ile wynosi poziom czaru, zamiast miejsca na czar. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} takiego czaru jest o 2 wyższy niż zwykle, a {g|Encyclopedia:DC}ST{/g} wszystkich związanych z nim {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} rośnie o 2."
+  },
+  "c18806b1-4a6c-4aad-8aba-02f0e66e1af0": {
+    "src": "a161ecdcd244",
+    "pl": "Potężniejszy totem bestii"
   },
   "c1cfc3ec-4949-4637-b423-4a4cf8bf6f2e": {
     "src": "3dced7802800",
@@ -1947,6 +2599,10 @@
     "src": "49f38684336c",
     "pl": "Magia natury"
   },
+  "c61be831-d96b-49b6-ab32-57a3b34ade87": {
+    "src": "4736c489215f",
+    "pl": "Na 1. poziomie pożeracz ciał zyskuje atak ugryzieniem. To atak dodatkowy, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli pożeracz ciał jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Na 5. poziomie obrażenia rosną do 1k6, a przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} ugryzienie liczy się jako zimne żelazo i srebro. Na 11. poziomie obrażenia rosną do 1k8, a ugryzienie wywołuje też krwawienie za 1k6 punktów obrażeń. Na 17. poziomie obrażenia rosną do 1k10.\nJeśli pożeracz ciał ma moc szału Zwierzęca furia, obrażenia od ugryzienia rosną podczas szału o jeden stopień (do 2k6 na 17. poziomie)."
+  },
   "c7047c80-3351-46f4-8a78-7e4fc836eefa": {
     "src": "e73fdab0fb91",
     "pl": "Używanie trucizn: dłuższe działanie"
@@ -1959,9 +2615,17 @@
     "src": "0ffe36dc43f5",
     "pl": "Ochrona organów"
   },
+  "c86e6d6a-6246-4c90-90f2-4e01e62c01cb": {
+    "src": "9e97911b2a2c",
+    "pl": "Pożarte ciało: smok (zimno)"
+  },
   "c9d5f6e8-0fad-4df1-8c23-273c05c5232c": {
     "src": "9e9530d71103",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "ca982e97-1476-4b79-b420-770b961edd47": {
+    "src": "18984f85cccb",
+    "pl": "Niektórzy barbarzyńcy uczą się przyjmować wszystko, co przyniesie los, i z łatwością bagatelizują śmiertelne rany. Zachęcają wrogów do ataku, a ból podsyca ich szał."
   },
   "cb43c776-8f96-449e-8182-914cb635c3a1": {
     "src": "e7b4e7956166",
@@ -2035,6 +2699,14 @@
     "src": "122e23f31c78",
     "pl": "Płonące powietrze"
   },
+  "cf9c74c5-9fb9-4e4d-8faf-3717fb2efb15": {
+    "src": "ae12948563b4",
+    "pl": "Zwierzokrwisty berserker dodaje połowę swojego poziomu (minimum 1) do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g} i {g|Encyclopedia:Persuasion}Perswazja{/g} (przy zastraszaniu)."
+  },
+  "cfbd1d89-db28-469c-969b-dc5af4550b54": {
+    "src": "881f56ddef1c",
+    "pl": "Barbarzyńca może {g|Encyclopedia:Attack}atakować{/g} bez opamiętania kosztem obrony. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do rzutów na atak, ale też {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Armor_Class}KP{/g}. Premia i kara rosną o 1 na 4. poziomie i co 4 następne poziomy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
+  },
   "cff8619b-9cf2-4b2f-a970-d607e088f56e": {
     "src": "f3275a1246c5",
     "pl": "Na 9. poziomie mistyczny figlarz może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} stać się {g|ConditionInvisible}niewidzialny{/g}, jak pod wpływem czaru {g|SpellsGreaterInvisibility}potężniejsza niewidzialność{/g}. Dziennie może pozostawać niewidzialny przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi mistycznego figlarza. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} tego efektu jest równy jego poziomowi rzucającego. Rundy nie muszą następować po sobie."
@@ -2055,6 +2727,10 @@
     "src": "25666de43c91",
     "pl": "Ten generator magicznych fal wygląda na niestabilny. Uszkodzenie go uwolni energię, która dosięgnie wszystkich w pobliżu."
   },
+  "d2860f31-984c-4f01-b635-771c2bb3bc7c": {
+    "src": "877062126d3e",
+    "pl": "Podczas szału instynktowny wojownik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
   "d376c421-149d-4376-864a-ae2cc8730c35": {
     "src": "88d76c614cb1",
     "pl": "Alter ego"
@@ -2063,6 +2739,10 @@
     "src": "eab4e467351b",
     "pl": "Umiejętności klasowe"
   },
+  "d4e1d5db-6878-45b9-a842-65c4409dfcdf": {
+    "src": "6abdf07f117d",
+    "pl": "Barbarzyńca może sięgnąć po wewnętrzne zasoby siły i zaciekłości, aby lepiej walczyć. Na 1. poziomie może wpadać w szał dziennie na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 4 + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}. Każdy poziom powyżej 1. zapewnia 2 dodatkowe rundy szału dziennie. Tymczasowe wzrosty Kondycji, na przykład dzięki czarowi {g|SpellsBearsEndurance}niedźwiedzia wytrzymałość{/g}, nie zwiększają łącznej liczby rund. Wpadnięcie w szał to {g|Encyclopedia:Free_Action}akcja darmowa{/g}. Dzienna liczba rund odnawia się po 8 godzinach {g|Encyclopedia:Rest}odpoczynku{/g}, które nie muszą następować po sobie.\nPodczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Zyskuje też 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}. Gdy otrzymuje obrażenia, traci je w pierwszej kolejności. Znikają one po zakończeniu szału i nie odnawiają się, jeśli wpadnie w szał ponownie w ciągu 1 minuty. Podczas szału nie może rzucać {g|Encyclopedia:Spell}czarów{/g}.\nMoże zakończyć szał w ramach akcji darmowej, a potem jest {g|ConditionFatigued}zmęczony{/g} przez 1 minutę. Nie może znowu wpaść w szał, gdy jest zmęczony lub {g|ConditionExhausted}wyczerpany{/g}, ale poza tym może to robić wiele razy dziennie. Jeśli straci {g|Encyclopedia:Injury_Death}przytomność{/g}, szał natychmiast się kończy."
+  },
   "d5220c7f-4fb1-4a44-9a50-f8271aba4f08": {
     "src": "3c31fa256440",
     "pl": "Tłumienie wielkości"
@@ -2070,6 +2750,10 @@
   "d61f641a-0194-425e-a921-a4239842dd3b": {
     "src": "297da0d4c889",
     "pl": "Zmiennokształtny"
+  },
+  "d62222f7-af8d-4578-8cef-8ab27847c228": {
+    "src": "5bc26ecefbe1",
+    "pl": "Podrzynacz gardeł"
   },
   "d65fc3e4-ebe9-4a24-aab0-a5c2d7cd8278": {
     "src": "6a1ec42936d5",
@@ -2103,6 +2787,10 @@
     "src": "edebc730f9de",
     "pl": "Mistrz zabójców"
   },
+  "d9710b1e-45f4-4986-a0b5-e39c0254bc5e": {
+    "src": "a232a7407793",
+    "pl": "Lekkomyślna postawa"
+  },
   "d979f807-3dfc-4bff-9e4b-4fb903924b1d": {
     "src": "86ce070a4d93",
     "pl": "Ilekroć to stworzenie trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} zależy od poziomu wyzwania wyspy), bo inaczej zachoruje na anemię."
@@ -2114,6 +2802,10 @@
   "dac00f73-c3d1-4019-9185-ecb72205df0c": {
     "src": "7bb5e98c6c9e",
     "pl": "Od 1. poziomu fałszywa gwiazda może swoim występem odbierać wrogom odwagę, przez co są podatniejsi na strach i słabsi w walce. Aby występ zadziałał, wróg musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu oraz karę –1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Na 5. poziomie i co sześć następnych poziomów arkanisty kara rośnie o 1, maksymalnie do –4 na 17. poziomie.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "dac75309-7bcc-473e-903a-8da350c0d200": {
+    "src": "4304c4181e15",
+    "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Special_Abilities}zdolność specjalną{/g} {g|FeaturePounce}skok{/g}, która pozwala mu wykonać pełny {g|Encyclopedia:Attack}atak{/g} na koniec szarży. Ponadto {g|Encyclopedia:Damage}obrażenia{/g} od pazurów rosną do {g|Encyclopedia:Dice}1k8{/g} (1k6, jeśli jest {g|Encyclopedia:Size}mały{/g}), a {g|Encyclopedia:Critical}trafienie krytyczne{/g} pazurami zadaje potrójne (×3) obrażenia. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
   },
   "db179d4b-0f4f-4f27-a774-b06dbae0cec4": {
     "src": "50911d5a1f21",
@@ -2151,9 +2843,17 @@
     "src": "0cee50f09c7d",
     "pl": "Rezerwuar magii: przedłużenie czaru"
   },
+  "dda28a5a-8bbf-4288-9bab-c15068165954": {
+    "src": "db6c8b54c446",
+    "pl": "Bestia bojowa"
+  },
   "ddbf515f-e255-44e9-92c6-75c66537333f": {
     "src": "d8b55f8cbbad",
     "pl": "Kogo dosięgnie gniew Bezbarwnego Władcy, ten traci całą {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} i niewrażliwość na {g|Encyclopedia:Spell}czary{/g} (także Unieważnienie magii), a przy wszystkich {g|Encyclopedia:Saving_Throw}rzutach obronnych{/g} musi {g|Encyclopedia:Dice}rzucać{/g} dwa razy i wybrać gorszy wynik."
+  },
+  "ddd6d353-db12-4059-a6a3-5c8bd5e971a5": {
+    "src": "4793e622593c",
+    "pl": "Na 13. poziomie bard może rozpoczynać występ barda w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
   },
   "de0dc757-7dd9-40c0-b39a-6f94b76aabdf": {
     "src": "429a849d0081",
@@ -2178,6 +2878,10 @@
   "df35455b-e805-4112-88ab-7ef23c9a6aea": {
     "src": "361ccc174e7e",
     "pl": "Przymierze równowagi"
+  },
+  "df5061a1-b411-40bb-bb7e-1f20b5e12b8d": {
+    "src": "5b4e5421bfe2",
+    "pl": "Na 2. poziomie bard uodparnia się na występy innych bardów i na efekty dźwiękowe. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko występom barda i efektom dźwiękowym."
   },
   "dfa71d0a-3644-47c1-b913-7da6195d11c4": {
     "src": "6bae9d935af8",
@@ -2211,9 +2915,17 @@
     "src": "6bb2b746747d",
     "pl": "Ta postać jest w polu dzikiej magii. To rzadkie zjawisko, które radykalnie zmienia prawa magii. Ilekroć stworzenie rzuca {g|Encyclopedia:Spell}czar{/g}, używa {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} lub aktywuje magiczny przedmiot, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. Po nieudanym teście czar przepada, ale zamiast niego na ten sam cel zostaje rzucony inny, losowy."
   },
+  "e25c368c-1372-4fbd-bc59-18beeabc4dec": {
+    "src": "19094206644f",
+    "pl": "Barbarzyńca może przyjąć bardziej obronną postawę. Do końca szału zapewnia mu ona {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
+  },
   "e266501d-9dd7-41ab-b47c-cc4f5b0b7277": {
     "src": "5f05cd554fee",
     "pl": "Na stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
+  },
+  "e30cbe34-df9c-4818-99c0-0889fdf7236e": {
+    "src": "d44af742a0f1",
+    "pl": "Dzięki niezwykle rozwiniętemu szóstemu zmysłowi instynktowny wojownik ma {g|Encyclopedia:Blindsense}ślepowyczucie{/g} w zasięgu 30 stóp i ślepowidzenie w zasięgu 15 stóp."
   },
   "e3422e7b-62c4-4684-bd65-8ef42d23f954": {
     "src": "6801168596a4",
@@ -2243,6 +2955,10 @@
     "src": "744433967d6f",
     "pl": "{g|Encyclopedia:Spell}Czary{/g} cienia działają tak, jakby ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} był o 2 wyższy, i są o 10% bardziej rzeczywiste.\nAby rzucić czar, który używa światła lub ognia albo je tworzy, trzeba wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 20 + poziom czaru). Jeśli się nie powiedzie, czar nie działa, ale i tak przepada jako przygotowany czar lub miejsce na czar. Jeśli się powiedzie, czar działa normalnie."
   },
+  "e46db326-68f6-4dbc-88de-42778ff1de32": {
+    "src": "1c7abe03ac52",
+    "pl": "{g|Encyclopedia:Damage_Reduction}Redukcja obrażeń{/g} barbarzyńcy rośnie o 2/—. Tę moc szału można wybrać do trzech razy. Efekty się kumulują. Aby ją wybrać, barbarzyńca musi mieć co najmniej 8. poziom."
+  },
   "e4cf7020-e546-40e1-882b-10a64a2acce7": {
     "src": "b588841cb874",
     "pl": "Na 2. poziomie każda {g|Encyclopedia:Bonus}premia{/g} z usprawnienia, którą przedmiot zapewnia magicznemu wynalazcy, rośnie o 1. Jeśli jest to premia z usprawnienia do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, rośnie o 2."
@@ -2267,9 +2983,17 @@
     "src": "c03c7f4259fb",
     "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
   },
+  "e6fc2375-661c-47d5-8d8c-de15f1c7ffc2": {
+    "src": "f5a910dc9e50",
+    "pl": "Szał barbarzyńcy bywa dziko piękny i zabójczo pełen gracji. Choć takie niepohamowane pokazy rzezi zwykle nie liczą się z taktyką grupy, są barbarzyńcy, których szał inspiruje sojuszników i pobudza ich do działania w zaciekłym tańcu śmierci."
+  },
   "e75acf83-d7e1-4031-8d94-65c7505382b8": {
     "src": "08a436ca5bda",
     "pl": "Przenikliwość zaklinacza"
+  },
+  "e795d10c-b16d-483a-b07e-7c765025c1b8": {
+    "src": "e20e79d45a4b",
+    "pl": "Dzikie porozumienie"
   },
   "e7bad2c0-8053-4c95-82fa-73321f09fdea": {
     "src": "34e059db675f",
@@ -2279,6 +3003,10 @@
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
   },
+  "e85e77ef-41d4-4b02-ad8e-e1e0fe3a20e7": {
+    "src": "826a812a75da",
+    "pl": "Totem czarta"
+  },
   "e86f5e71-bd5d-49ec-acc0-38ff3598feb2": {
     "src": "d1fd82742a37",
     "pl": "Na 20. poziomie magiczny zwodziciel staje się legendarnym mistrzem blefu. Gdy wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}, aby rzucić {g|Encyclopedia:Spell}czar{/g} dzięki zdolności Fabrykacja czaru, {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} tego czaru rosną o 2."
@@ -2286,6 +3014,10 @@
   "e8bc682c-d547-4954-bae2-b55021ac26b3": {
     "src": "50dc465309c0",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku fiolką kwasu. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
+  },
+  "e8f58d37-c845-4997-9382-1e17f88244da": {
+    "src": "e2e37265479b",
+    "pl": "Na 20. poziomie, gdy pożeracz ciał korzysta z Nieskrępowanego szału, jego {g|Encyclopedia:Size}rozmiar{/g} rośnie o jedną dodatkową kategorię, a {g|Encyclopedia:Bonus}premia{/g} z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} rośnie o +8 (łącznie do +12). Ponadto maksymalna liczba punktów esencji rośnie do 4."
   },
   "e9d08cd5-15f3-40be-abdb-65e21e7a262c": {
     "src": "d81bc5bff430",
@@ -2302,6 +3034,14 @@
   "ea42fb2f-5ba6-4119-9c8a-bd5b169470ff": {
     "src": "6c17a859fa8c",
     "pl": "Boskie oszustwo"
+  },
+  "ea676692-793d-4be9-ad33-6684ce9afac7": {
+    "src": "6d196904dcb0",
+    "pl": "Raz na szał barbarzyńca {g|Encyclopedia:Dice}ponawia{/g} pierwszy nieudany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} i wybiera lepszy wynik."
+  },
+  "ea74b612-03b1-4a35-ba3c-e4c058f9c185": {
+    "src": "55404865371c",
+    "pl": "Na 11. poziomie {g|Encyclopedia:Bonus}premia{/g} instynktownego wojownika podczas szału do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} rośnie do +3. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w skupiony szał rośnie do 3 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
   "eaef18ba-039d-4048-8df5-1709b12223b5": {
     "src": "b2818a4118c4",
@@ -2335,6 +3075,10 @@
     "src": "ff1188acb673",
     "pl": "Mutagen: zręczność"
   },
+  "ed4c2e1a-6d93-4f6c-a1bf-e18b73941871": {
+    "src": "bd6216ee037a",
+    "pl": "Pożarte ciało: nieumarły"
+  },
   "ed65c494-b9dc-4e10-a527-8f6d5d19ffd0": {
     "src": "c771cf32fef0",
     "pl": "Mistrz trucizn"
@@ -2355,6 +3099,10 @@
     "src": "8e2760eab667",
     "pl": "Rezerwuar magii: przyspieszenie czaru"
   },
+  "eeb42ab4-be4b-4720-ab87-6ddb9d7ef56e": {
+    "src": "4626a929ec75",
+    "pl": "Pomniejszy totem duchów"
+  },
   "eeeb45ad-7d87-4a17-875b-34b069ab8f35": {
     "src": "8824e1c1cbd6",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -2367,9 +3115,17 @@
     "src": "5ae68e5a5e35",
     "pl": "Septyczny dotyk"
   },
+  "eff28a46-88e3-4ab6-9da6-7170de663eca": {
+    "src": "cc0bf5ea8c89",
+    "pl": "Zwierzęca furia"
+  },
   "f01e8e67-de9e-4dd0-bf5b-b56334dbce82": {
     "src": "289dd444ed06",
     "pl": "Nieugięta postawa"
+  },
+  "f058543b-cf04-46eb-b3c1-dce296dcf086": {
+    "src": "9e4b7e2c9d81",
+    "pl": "Podczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Energy_Damage}obrażeniom od kwasu{/g}, efektom śmierci, chorobom i truciznom. Premia rośnie o 1 za każdą inną moc szału z totemem daemona."
   },
   "f08fb596-03b2-47f4-8673-80a14d380e20": {
     "src": "3510a1e2f9ed",
@@ -2391,9 +3147,17 @@
     "src": "5692a4aeda52",
     "pl": "Fałszywe usprawnienie"
   },
+  "f304a30e-52aa-4e0f-9157-ab22337a2834": {
+    "src": "a0005fe8c881",
+    "pl": "Podczas szału z ciała barbarzyńcy wyrastają dziesiątki okrutnych kolców. Każdy, kto trafi go bronią do walki wręcz, {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g} lub {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}, otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g}."
+  },
   "f32feba9-f747-4cfa-96e6-2c2a94f43647": {
     "src": "c674074b9841",
     "pl": "Ilekroć stworzenie, które nie ma {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}), rzuca {g|Encyclopedia:Spell}czar{/g}, otrzymuje {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} (ich liczba zależy od poziomu wyzwania wyspy)."
+  },
+  "f33f345c-15b3-40d4-8bc1-2beeda484102": {
+    "src": "5f7573120f14",
+    "pl": "Dzika przemiana III"
   },
   "f36d120d-0aa9-465c-b9dc-76596d9e4e8a": {
     "src": "f826c2cf7455",
@@ -2406,6 +3170,10 @@
   "f4098441-8a5a-4295-a58d-4d72b4d789e4": {
     "src": "eeb8c22c1ba9",
     "pl": "Gorejący płomień"
+  },
+  "f42486a4-1dce-49ac-bcd4-ac13b5f64b13": {
+    "src": "9fa116af3c3f",
+    "pl": "Moc z ciała"
   },
   "f42f4a2b-fc8f-429f-bc78-69eca579f9d0": {
     "src": "a62341dcfcfb",
@@ -2455,6 +3223,10 @@
     "src": "874c4f570dad",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku wodą święconą. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie podwajają {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
   },
+  "f6a82074-04a2-4245-9d0e-fcb4a44641c5": {
+    "src": "5a4ad040d3e9",
+    "pl": "Podczas szału otaczające barbarzyńcę duchy sprawiają, że wrogom trudno go dostrzec. Zapewniają mu 20% szans na chybienie przeciwko {g|Encyclopedia:RangedAttack}atakom dystansowym{/g} oraz {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} stworzeń, które nie stoją obok niego (na przykład {g|Encyclopedia:Attack}atakom{/g} bronią o dużym {g|Encyclopedia:Reach}zasięgu{/g})."
+  },
   "f72a7765-611b-4df2-8f50-9efd6f672a88": {
     "src": "e7f155099622",
     "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od elektryczności{/g}.\nStworzenie bezpośrednio trafione elektryczną bombą jest {g|ConditionDazzled}olśnione{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
@@ -2466,6 +3238,10 @@
   "f85e7aee-895a-4f63-b601-78abaa071f02": {
     "src": "45bd3482a1a6",
     "pl": "Łuk płomieni"
+  },
+  "f8b2569e-9869-4686-bef6-6c1ee0c9a1a2": {
+    "src": "1920fc88d378",
+    "pl": "Zmienna postać"
   },
   "f8fbf329-3a95-4c91-90e0-11a592f45647": {
     "src": "2fe1eef932c5",
@@ -2499,6 +3275,10 @@
     "src": "2fe1eef932c5",
     "pl": "Ta zdolność zadziałała już dziś na ten cel"
   },
+  "fa7e13cc-fd70-4152-aefe-3e41333223d5": {
+    "src": "25160b5aa024",
+    "pl": "Mniejsza cecha: trwała {g|SpellsProtectionFromEvil}ochrona przed złem{/g}, {g|SpellsProtectionFromGood}dobrem{/g}, {g|SpellsProtectionFromLaw}prawem{/g} lub {g|SpellsProtectionFromChaos}chaosem{/g}, zależnie od {g|Encyclopedia:Alignment}charakteru{/g} pożartego przybysza (dobry, zły, chaotyczny lub praworządny). {g|Encyclopedia:Bonus}Premie{/g} rosną o 1 co 6 poziomów pożeracza ciał.\nWiększa cecha: {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równa 11 + poziom pożeracza ciał.\nZdolność specjalna: {g|FlesheaterHolySmite}święte uderzenie{/g}, {g|SpellsUnholyBlight}bluźniercza zaraza{/g}, {g|SpellsChaosHammer}młot chaosu{/g} lub {g|FlesheaterOrdersWrath}gniew porządku{/g}, zależnie od charakteru pożartego przybysza. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} {g|Encyclopedia:Spell}czaru{/g} jest równy poziomowi pożeracza ciał, a jego {g|Encyclopedia:Damage}obrażenia{/g} są ograniczone odpowiednio do {g|Encyclopedia:Dice}10k8{/g} i 20k6."
+  },
   "fb254456-53c3-4d2c-8104-09d7b6bd4729": {
     "src": "08aedd1f0621",
     "pl": "Arkanista może wypuścić ogłuszający podmuch dźwięku. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje {g|Encyclopedia:Energy_Damage}obrażenia od dźwięku{/g} równe {g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od dźwięku za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę."
@@ -2519,6 +3299,10 @@
     "src": "55a6a158b02a",
     "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
   },
+  "fc831b8b-c5af-4928-ab2e-3b052d931398": {
+    "src": "7982cdf29337",
+    "pl": "Wściekły pies"
+  },
   "fc8f3ace-da88-4f5b-9f37-c76f59b038b9": {
     "src": "da06185b8b3a",
     "pl": "Ta sztuczka działa jak Łuk płomieni, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Połowa zadawanych {g|Encyclopedia:Damage}obrażeń{/g} to wtedy obrażenia od ognia, a druga połowa pochodzi wprost z bluźnierczej mocy, na którą nie działa {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień. {g|Encyclopedia:Alignment}Dobre{/g} stworzenia, które otrzymają obrażenia od promienia piekielnego ognia, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej zostaną {g|ConditionSickened}zamroczone{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
@@ -2530,6 +3314,10 @@
   "fdd74b50-595f-4a9b-ab89-542d4b71e957": {
     "src": "9971ef8f2213",
     "pl": "Ciało alchemika goi się z zadziwiającą szybkością. Zyskuje on {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5."
+  },
+  "fe491e53-7924-48fa-b05e-31865ebd908d": {
+    "src": "af4f42f58161",
+    "pl": "Podczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Rośnie ona o 1 co cztery poziomy barbarzyńcy. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
   },
   "fe501c24-e394-4315-98ed-e1b523c7c23e": {
     "src": "185b29a50ea7",
@@ -2550,5 +3338,13 @@
   "ff55afca-d7a0-4035-9ee6-8ca569dcdc27": {
     "src": "461f4cbf3734",
     "pl": "Tworząc bombę, alchemik może wybrać, że zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, rozproszy ona efekty magiczne.\nNa stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
+  },
+  "ff697b79-a35b-4eea-b772-a443f2394f96": {
+    "src": "13e90c0097d6",
+    "pl": "Pomniejszy totem czarta"
+  },
+  "ffe674b5-d277-4b0a-b3e1-e6be7fd3a3aa": {
+    "src": "cd9c28b69823",
+    "pl": "Druzgocące ciosy"
   }
 }
