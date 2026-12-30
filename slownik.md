@@ -62,6 +62,11 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Mongrel | mieszaniec |
 | Hex / Rage / Bloodrage | urok / szał / krwawy szał |
 | Mass / Communal (czary) | zbiorowo / wspólnie |
+| Premie: insight / enhancement / luck | z intuicji / z usprawnienia / ze szczęścia |
+| Premie: deflection / dodge / resistance | z odbicia / z uniku / z odporności |
+| Premie: sacred / profane / morale | sakralna / profanacyjna / z morale |
+| Force damage | obrażenia od mocy |
+| Spell descriptor | deskryptor |
 | Wardstone / Knight Commander | Kamień Strażniczy / Rycerz Dowódca |
 
 W komunikatach interfejsu unikaj form zależnych od płci gracza. W dialogach używaj `{mf|męska|żeńska}`.
