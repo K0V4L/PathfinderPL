@@ -1,0 +1,6 @@
+# Oryginalne teksty gry należą do wydawcy i nie trafiają do repozytorium
+zrodlo/
+robocze/
+build/
+__pycache__/
+.DS_Store
