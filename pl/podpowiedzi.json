@@ -1,0 +1,914 @@
+{
+  "01090d7a-c5ff-47b9-b325-34247ece71c6": {
+    "src": "219faa3968ef",
+    "pl": "Aby wskrzesić zmarłą postać, znajdź i rzuć {g|Encyclopedia:Spell}czar{/g} (lub użyj zwoju z czarem) {g|SpellsBreathOfLife}tchnienie życia{/g} (działa tylko w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} od {g|Encyclopedia:Injury_Death}śmierci{/g}), {g|SpellsRaiseDead}przywrócenie życia{/g} lub {g|SpellsResurrection}wskrzeszenie{/g}. Możesz też udać się w bezpieczne miejsce i znaleźć kogoś, kto odczyta zwój za ciebie."
+  },
+  "01484f3a-e985-48cb-a073-fc29d8714548": {
+    "src": "317ef6faa9ba",
+    "pl": "Redukcja obrażeń N/—"
+  },
+  "017d545e-cc43-49d3-a94c-9e08246e6dc0": {
+    "src": "76fc9f0d0d65",
+    "pl": "Zwierzęcy towarzysz {t|Descriptor}, należący do postaci {t|SourceUnit}, nie żyje."
+  },
+  "03f50c28-8c58-4081-bc33-08592b4b2533": {
+    "src": "d7dda0dbce08",
+    "pl": "Niektóre zdolności, na przykład przekazywanie energii (pozytywnej lub negatywnej), wpływają na wszystkich na obszarze działania. Uważaj, bo możesz {g|Encyclopedia:Healing}uleczyć{/g} wroga lub {g|Encyclopedia:Damage}zranić{/g} sojusznika."
+  },
+  "05ebdc8f-ff6e-4627-b099-33aadd379a7f": {
+    "src": "517964a7fbf1",
+    "pl": "{g|Encyclopedia:Attack_Of_Opportunity}Atak okazyjny{/g} to specjalny {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Postać może go wykonać w turze wroga, jeśli ten go sprowokuje i odsłoni się na cios. Oto niektóre {g|Encyclopedia:CA_Types}akcje{/g}, które prowokują ataki okazyjne, gdy wróg próbuje je wykonać na {g|Encyclopedia:Threatened_Area}zagrożonym{/g} przez ciebie obszarze:\n* Próba opuszczenia walki wręcz\n* {g|Encyclopedia:RangedAttack}Atak dystansowy{/g}\n* Próba wstania po {g|ConditionProne}powaleniu{/g}\n* Rzucanie {g|Encyclopedia:Spell}czaru{/g}\n* Picie mikstury\nZwykle im większe stworzenie, tym większy obszar zagraża. Niektóre rodzaje broni, na przykład glewie, także zwiększają {g|Encyclopedia:Size}rozmiar{/g} zagrożonego obszaru."
+  },
+  "074a0239-db49-40a6-8f21-2731884d780c": {
+    "src": "ad2fa0e5f5e9",
+    "pl": "Opcje dialogowe zależne od ścieżki mitycznej"
+  },
+  "089693b0-6cb7-4ee1-bbea-4180f3bb06b2": {
+    "src": "316506950f22",
+    "pl": "To nowy przepis. Aby się go nauczyć, kliknij go w ekwipunku prawym przyciskiem myszy i wybierz opcję „Zapamiętaj”. Różne przepisy wymagają różnych składników, a przyrządzone potrawy zapewniają wyjątkowe {g|Encyclopedia:Bonus}premie{/g}."
+  },
+  "08fa8653-c214-49da-9c54-cd40ed44a85d": {
+    "src": "cf52a7cafdb6",
+    "pl": "Twój wróg {t|TargetUnit} ma zdolność ślepowidzenie."
+  },
+  "0950813e-6480-4cda-a1a0-890dab3f8801": {
+    "src": "40f566b8dc4b",
+    "pl": "Automatyczne rzucanie"
+  },
+  "0da068c5-36f0-4e54-9661-bf930da6ce09": {
+    "src": "580036491df2",
+    "pl": "Postacie, których {g|Encyclopedia:Armor_Class}KP{/g} zależy od {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g}, muszą zwiększyć {g|Encyclopedia:Initiative}inicjatywę{/g} (na przykład dzięki {g|Encyclopedia:Feat}atutowi{/g} Ulepszona inicjatywa), aby nie były bezbronne na początku walki.\nMożesz też próbować otaczać wrogów, zatrzymywać ich w wąskich przejściach (na przykład w drzwiach) lub ograniczać ich ruchy {g|Encyclopedia:Spell}czarami{/g} takimi jak {g|SpellsEntangle}oplątanie{/g}."
+  },
+  "0e106488-354b-4759-a7ca-82ce2dde4c2d": {
+    "src": "2ff1191219bc",
+    "pl": "{g|Encyclopedia:HP}PW{/g} postaci mogą spaść poniżej zera. Jeśli ujemna wartość PW zrówna się z {g|Encyclopedia:Ability_Scores}atrybutem{/g} {g|Encyclopedia:Constitution}Kondycja{/g}, postać ginie."
+  },
+  "0e8779a8-081e-4830-ba46-0e90cf373216": {
+    "src": "8ce7116bc723",
+    "pl": "{g|Encyclopedia:Spell}Czar{/g} ulepszony metamagią zyskuje szczególną właściwość podaną w opisie {g|Encyclopedia:Feat}atutu{/g} metamagicznego. Liczy się jako czar wyższego poziomu niż jego zwykła wersja. Na przykład aby rzucić czar 1. poziomu ulepszony metamagią, trzeba umieć rzucać co najmniej czary 2. poziomu. Jeden czar można ulepszyć kilkoma różnymi atutami metamagicznymi, a wzrosty jego poziomu się sumują.\n{br}Postacie, które przygotowują czary z wyprzedzeniem (na przykład czarodzieje), stosują atuty metamagiczne podczas przygotowywania. Postacie, które rzucają czary spontanicznie (na przykład zaklinacze), wybierają, co ulepszyć, tuż przed rzuceniem."
+  },
+  "0f6a3d87-60c5-470c-93cf-040b238daf51": {
+    "src": "6e83c9b99891",
+    "pl": "Zwierzęcy towarzysze automatycznie wracają do życia po {g|Encyclopedia:Rest}odpoczynku{/g}."
+  },
+  "0fa912ba-a269-4615-8b71-c260bf3ad9d1": {
+    "src": "d1d206267778",
+    "pl": "Liczba {g|Encyclopedia:HP}punktów wytrzymałości{/g} postaci może spaść poniżej zera. Jeśli ujemna wartość punktów wytrzymałości zrówna się z jej {g|Encyclopedia:Constitution}Kondycją{/g}, postać ginie."
+  },
+  "112cb480-47ae-4d35-9079-7d644c30f2dd": {
+    "src": "1a78c25d8ffc",
+    "pl": "Aby wyleczyć {g|Encyclopedia:AbilityDamage}wyssanie atrybutu{/g}, użyj {g|Encyclopedia:Spell}czaru{/g} (lub zwoju z czarem), na przykład {g|SpellsHeal}uzdrowienia{/g} lub {g|SpellsRestoration}przywrócenia{/g}."
+  },
+  "12db7d01-a555-4996-8ccd-3beb291110be": {
+    "src": "822dd2b5d9fd",
+    "pl": "Premie się nie sumują"
+  },
+  "132f3095-fef6-4b7c-9f9b-23364025499a": {
+    "src": "86119210635b",
+    "pl": "Zdolność przekazywania energii {g|Encyclopedia:Damage}zraniła{/g} sojusznika."
+  },
+  "1436dff1-01ea-430e-9547-4b390475eaf7": {
+    "src": "f125b912769a",
+    "pl": "Większość wrogów próbuje {g|Encyclopedia:Attack}atakować{/g} najsłabiej chronionych członków drużyny."
+  },
+  "146811f6-267f-455a-a4c6-c798d1a70d27": {
+    "src": "1ba62b0b5cd0",
+    "pl": "Nie używaj na tym wrogu {g|Encyclopedia:Spell}czarów{/g} i zdolności, które wywołują ten stan, bo tylko zmarnujesz zasoby."
+  },
+  "154f1d62-c11b-41da-abb2-91abe1aaba24": {
+    "src": "190f3086e904",
+    "pl": "Trudno trafić cel, który walczy wręcz. Wszystkie {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} przeciwko niemu (także dystansowe {g|Encyclopedia:TouchAttack}ataki dotykowe{/g} wymagane przez wiele {g|Encyclopedia:Spell}czarów{/g}) otrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}."
+  },
+  "17f7143c-ffa0-43b3-952c-45c273e647be": {
+    "src": "335705174e5f",
+    "pl": "{t|SolutionUnit} z twojej drużyny może użyć występu barda {t|SolutionFact}, aby wzmocnić całą drużynę."
+  },
+  "1ac25779-de05-4f24-a0e0-ccb7d81cc345": {
+    "src": "81147c7e5524",
+    "pl": "Komponenty materialne to przedmioty potrzebne do rzucenia {g|Encyclopedia:Spell}czaru{/g}. Jeśli czar ich wymaga, są wymienione w jego opisie. Rzucenie czaru je zużywa."
+  },
+  "1b34f846-7125-4745-896d-08e6ccff66e0": {
+    "src": "9c7b87f48631",
+    "pl": "Zdolność przekazywania energii {g|Encyclopedia:Healing}uleczyła{/g} wroga."
+  },
+  "1b8717a6-6f0e-4129-8fb9-36b688328765": {
+    "src": "58007f129662",
+    "pl": "W bezpiecznych miejscach, takich jak {g|Encyclopedia:Rest}obóz{/g} lub miasto, znajdziesz kupca, który potrafi czytać zwoje z {g|Encyclopedia:Spell}czarami{/g}. Możesz na przykład poprosić go o odczytanie zwoju {g|SpellsRestoration}przywrócenia{/g}, aby pozbyć się ujemnych poziomów lub innych szkodliwych efektów. Ten sposób przydaje się szczególnie wtedy, gdy trzeba wskrzesić zmarłą postać zwojem {g|SpellsRaiseDead}przywrócenia życia{/g}."
+  },
+  "1b9bfef2-8d89-4f5d-9272-bfb323544f19": {
+    "src": "77676577aa9d",
+    "pl": "Petryfikacja"
+  },
+  "1bb3d631-b9b9-48e8-b3db-dcf031897f22": {
+    "src": "42b816d8849c",
+    "pl": "Ataki wzrokowe"
+  },
+  "1e48da80-17c0-44d5-a2c8-8edcfc3a05ca": {
+    "src": "dca5263c53d1",
+    "pl": "Postać {t|SourceUnit} ma przygotowany {g|Encyclopedia:Spell}czar{/g} {t|SourceAbility}. Wymaga on komponentu materialnego {t|Descriptor}, którego nie masz."
+  },
+  "21c10438-8f6d-416e-9528-44d7695f3558": {
+    "src": "bedb7ee1d4d8",
+    "pl": "{g|ConditionConfusion}Dezorientację{/g} możesz usunąć za pomocą:"
+  },
+  "251c7130-b426-4ff7-8931-7aae51c67bba": {
+    "src": "cd129f9273a0",
+    "pl": "Twoja postać {t|TargetUnit} otrzymała ujemne poziomy, które bardzo zmniejszają jej skuteczność."
+  },
+  "28313742-c97b-47b9-b34e-7164eee94ab5": {
+    "src": "14e510a581ca",
+    "pl": "{g|Encyclopedia:Attack}Atakując{/g} {g|Encyclopedia:Light_Weapon}bronią jednoręczną{/g} lub lekką, możesz wykonać dodatkowy atak bronią w drugiej ręce. Pierwszy atak otrzymuje wtedy {g|Encyclopedia:Penalty}karę{/g} –6 do rzutu na atak, a drugi nawet –10. Ponadto drugi atak otrzymuje tylko połowę {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Strength}Siły{/g}."
+  },
+  "2b309e08-d0fb-4052-a01c-fb6b1a5125c3": {
+    "src": "c119977060af",
+    "pl": "{g|ConditionBlind}Oślepienie{/g} leczą takie {g|Encyclopedia:Spell}czary{/g} jak {g|SpellsRemoveBlindness}usunięcie ślepoty{/g}, {g|SpellsHeal}uzdrowienie{/g} i {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}."
+  },
+  "2c325f40-2a94-40cd-8d23-a43bb80d1d53": {
+    "src": "85576c1c75cf",
+    "pl": "Twój wróg {t|TargetUnit} jest nieumarły.\nW twojej drużynie jest postać {t|SourceUnit}, która ma zdolność przekazywania energii pozytywnej. Jest ona bardzo skuteczna przeciwko nieumarłym, jeśli użyjesz jej, aby ich {g|Encyclopedia:Damage}ranić{/g}."
+  },
+  "2e19b70f-95d4-4f8b-b73f-ce4da1d247a4": {
+    "src": "56c32f89de44",
+    "pl": "Obłęd to negatywny stan podobny do {g|ConditionConfusion}dezorientacji{/g}, ale trwający bez końca. Obłąkane stworzenie nie odróżnia przyjaciela od wroga. {g|Encyclopedia:Attack}Atakuje{/g} ostatnie stworzenie, które je zaatakowało, dopóki tamto nie zginie lub nie zniknie z pola widzenia."
+  },
+  "2f311a95-39c4-4a69-8033-640a6268a432": {
+    "src": "0192c4f8f04f",
+    "pl": "Niektóre klasy muszą spełniać wymagania dotyczące {g|Encyclopedia:Alignment}charakteru{/g}, aby korzystać ze swoich zdolności i {g|Encyclopedia:Spell}czarów{/g}. Gdy charakter takiej postaci się zmieni, traci ona wiele możliwości. Odzyska je jednak, jeśli znajdzie i odczyta zwój odkupienia."
+  },
+  "2f3634da-ac29-4018-81af-2d10356eb7cb": {
+    "src": "d14a2e0e5f85",
+    "pl": "Twoja postać {t|SourceUnit} jest {g|ConditionConfusion}zdezorientowana{/g}."
+  },
+  "2fd65207-15a0-4e49-b549-5263d394ffaf": {
+    "src": "89d433fff2d8",
+    "pl": "Opis zdolności {g|Encyclopedia:Regeneration}regeneracja{/g} zawsze podaje, jak ją zneutralizować, na przykład bronią z zimnego żelaza, ogniem lub kwasem. Gdy stworzenie otrzyma {g|Encyclopedia:Damage}obrażenia{/g} podanego rodzaju, traci zdolność regeneracji na 1 {g|Encyclopedia:Combat_Round}rundę{/g}.\nDowiesz się o tym, oglądając stworzenie."
+  },
+  "326c67d9-f42a-4e7a-a3eb-cec1b6b51c67": {
+    "src": "cd410f31acd9",
+    "pl": "Przeciążone postacie"
+  },
+  "32b1669a-dad6-4630-9203-73b5c57d4806": {
+    "src": "7edc4daecbea",
+    "pl": "Różdżki"
+  },
+  "331bc237-15c8-446b-92ff-5dcfb81376ae": {
+    "src": "6acdd419b925",
+    "pl": "Ta postać powinna nosić lżejszy pancerz. {t|SourceItem} lepiej przyda się postaci o niższej {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "3390760f-9ca0-4594-a6ae-ae5b38894c89": {
+    "src": "1f70808bbc4c",
+    "pl": "Obłęd można usunąć tylko potężnymi {g|Encyclopedia:Spell}czarami{/g}, takimi jak {g|SpellsHeal}uzdrowienie{/g} i {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}."
+  },
+  "33cbde63-5d25-446b-9e18-f6150bec83d9": {
+    "src": "e0616ddfe857",
+    "pl": "Przed tobą wróg {t|TargetUnit}, który ma zdolność {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g}."
+  },
+  "33de7245-58f0-4e99-a12f-5d6bfe06dcc5": {
+    "src": "2f7e442402e8",
+    "pl": "Postaci {t|SourceUnit} nie udało się rzucić {g|Encyclopedia:Spell}czaru{/g} wtajemniczeń {t|SourceAbility}."
+  },
+  "34cabc32-1baa-40dc-b3d0-321e2cbe2d3e": {
+    "src": "0f4588e0295e",
+    "pl": "{g|ConditionFatigued}Zmęczone{/g} postacie walczą znacznie gorzej niż po dobrym {g|Encyclopedia:Rest}odpoczynku{/g}. Ponadto odpoczynek {g|Encyclopedia:Healing}przywraca{/g} część utraconych {g|Encyclopedia:HP}PW{/g}, pozwala odnowić {g|Encyclopedia:Spell}czary{/g} i usuwa wiele negatywnych stanów."
+  },
+  "34ddefe7-e244-4301-9e18-0edf90344b91": {
+    "src": "ff57cf5587a4",
+    "pl": "Postać {t|SourceUnit} ma teraz na sobie pancerz {t|SourceItem}. Ogranicza on jej {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} do {t|Value1}. Bez pancerza premia wynosiłaby ({t|Value2})."
+  },
+  "3521a31a-bc2a-4e09-b2d7-1a851181b1fb": {
+    "src": "13335339e15e",
+    "pl": "Twoja postać {t|SourceUnit} nosi pancerz, który nakłada dużą {g|Encyclopedia:Penalty}karę{/g} na {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} fizycznych."
+  },
+  "3592f29a-535b-4886-af7e-701f65793345": {
+    "src": "0d9010d11988",
+    "pl": "Ryzyko niepowodzenia czaru wtajemniczeń"
+  },
+  "3669b25f-ac03-4900-9a0c-1385456fbba8": {
+    "src": "1777386a2d36",
+    "pl": "To nowy przepis. Aby się go nauczyć, zaznacz go w ekwipunku, otwórz menu kontekstowe i wybierz opcję „Skopiuj przepis”. Różne przepisy wymagają różnych składników, a przyrządzone potrawy zapewniają wyjątkowe {g|Encyclopedia:Bonus}premie{/g}."
+  },
+  "36c906ea-76cd-4e25-93de-f346c22278af": {
+    "src": "36955aa6468e",
+    "pl": "Komponenty materialne"
+  },
+  "37758b16-2735-4807-a4c5-39b3b9e18bcf": {
+    "src": "d091e3a7e626",
+    "pl": "Zwykle {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g} można uniknąć. Postać opuszczająca walkę wręcz może wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g}, aby spróbować zrobić to bez prowokowania ataku. Postacie wykonujące {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} mogą wybrać {g|Encyclopedia:Feat}atut{/g} Mistrz strzelania z bliska, aby strzelać w zwarciu bez prowokowania ataków. Postacie rzucające {g|Encyclopedia:Spell}czary{/g} mogą w walce wręcz robić to defensywnie.\nJeśli nie chcesz walczyć z wrogiem wręcz, staraj się za bardzo do niego nie zbliżać."
+  },
+  "37b745e9-9f2f-44cb-ae8e-952c739892c8": {
+    "src": "18a19cf52cb9",
+    "pl": "{g|Encyclopedia:Cantrips_Orisons}Sztuczki{/g} i oracje to specjalny rodzaj {g|Encyclopedia:Spell}czarów{/g}, które można rzucać dowolną liczbę razy dziennie. Należą do nich na przykład rozprysk kwasu i promień mrozu.\nZaznacz taki czar, otwórz menu kontekstowe i wybierz „Używaj automatycznie”, a czar trafi do aktywnego miejsca. Podczas ataku postać będzie go automatycznie używać zamiast broni."
+  },
+  "38658a63-b72f-469b-892d-e08a0fdde546": {
+    "src": "59cea798467e",
+    "pl": "Aby przełamać {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} stworzenia, musisz je {g|Encyclopedia:Attack}zaatakować{/g} odpowiednim rodzajem broni. Jakim, dowiesz się, oglądając stworzenie. Jeśli nie masz takiej broni, spróbuj zdolności, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g}."
+  },
+  "38b1ab69-13a8-4c05-9078-17cd9a1ea3d6": {
+    "src": "d22265ca75db",
+    "pl": "Po określeniu wszystkich właściwości kliknij przycisk „Zapisz czar”, aby dodać połączony czar do księgi. Możesz mieć w niej jednocześnie do 10 połączonych czarów."
+  },
+  "3be84205-d058-4334-8fd5-dbce7075f6f0": {
+    "src": "9e4f13a695d6",
+    "pl": "Twoja postać {t|TargetUnit} popadła w obłęd."
+  },
+  "3df2a6c3-5fce-488e-83d0-fa396a4c4a2d": {
+    "src": "aea966d22718",
+    "pl": "Zamiast ustawiać formację ręcznie, możesz zawsze użyć formacji automatycznej. Sama ustawi drużynę i umieści najsilniejszych członków w pierwszym rzędzie. Działa automatycznie i nie pozwala na ręczne zmiany."
+  },
+  "422be665-0f69-49b4-9c9c-f21860d5ba69": {
+    "src": "719c7538c63a",
+    "pl": "{t|SourceUnit} ma {g|Encyclopedia:Cantrips_Orisons}sztuczkę{/g} {t|SourceAbility}, której można używać bez końca i za darmo."
+  },
+  "436ccbc6-06a1-4b5a-ae7a-06fc1711782c": {
+    "src": "badc707b8476",
+    "pl": "Strzelanie do walczących wręcz"
+  },
+  "44192c31-c1dd-4229-80a8-65f5ecdfdc06": {
+    "src": "e34280e86188",
+    "pl": "Znajdź i odczytaj zwój odkupienia, aby odzyskać moce!"
+  },
+  "44f2f4dd-6c34-4453-a59e-ecc3165119bb": {
+    "src": "823e522c4e17",
+    "pl": "Przed {g|Encyclopedia:Check}testem{/g} {g|Encyclopedia:Skills}umiejętności{/g} fizycznej możesz zdjąć pancerz, a po teście założyć go z powrotem. Możesz też rozwijać te umiejętności u postaci, których klasy nie polegają na pancerzu (takich jak łowcy czy mnisi)."
+  },
+  "4563c376-dcb1-44e0-b6f0-4d050b78140e": {
+    "src": "4ea1b0424bc7",
+    "pl": "Energia negatywna {g|Encyclopedia:Healing}leczy{/g} nieumarłych i {g|Encyclopedia:Damage}rani{/g} żywych. Energia pozytywna działa odwrotnie: leczy żywych i rani nieumarłych. Nie możesz użyć obu efektów (leczenia i ranienia) naraz. Używając zdolności przekazywania energii, musisz określić, którego efektu chcesz użyć."
+  },
+  "4644ebc6-037d-49ea-9db3-1ef608a56f69": {
+    "src": "e615ae2d42c9",
+    "pl": "Twoja postać {t|SourceUnit} jest {g|ConditionParalyzed}sparaliżowana{/g}."
+  },
+  "47aecd5a-1168-4a28-a665-b8f67c88af6e": {
+    "src": "e45b1cf8c5ea",
+    "pl": "Masz przedmiot {t|SourceItem}, którego nikt w drużynie nie zdołał zidentyfikować."
+  },
+  "4907adaa-459a-4f20-b659-40364dc43d96": {
+    "src": "ec3b4f03a88d",
+    "pl": "Aby użyć różdżki, przeciągnij ją z ekwipunku na jedno z miejsc na pasie postaci {t|SolutionUnit}. Następnie na pasku {g|Encyclopedia:Spell}czarów{/g} otwórz pasek przedmiotów z pasa i użyj z niego różdżki."
+  },
+  "49e470bf-8d63-4da1-bfa5-8c5c42398bb9": {
+    "src": "61a8119cf03a",
+    "pl": "Twój wróg {t|TargetUnit} jest niewrażliwy na stan {t|Descriptor}."
+  },
+  "4e9447da-7c4d-45bd-9ad2-9158cdad75f2": {
+    "src": "27ae087c5032",
+    "pl": "Czasem spotkasz wrogów, których {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} nie da się przełamać. Wszystkie {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g}, które otrzymują, będą mniejsze."
+  },
+  "4f111ebf-e0e9-434b-9e7e-227d52a5fa78": {
+    "src": "b8bd16a3162c",
+    "pl": "Niektóre stworzenia są niewrażliwe na pewne stany.\n{g|Encyclopedia:Spell}Czary{/g}, które je wywołują, nic takim stworzeniom nie zrobią.\nDowiesz się o tym, oglądając wroga."
+  },
+  "4f6b4e36-65c5-404f-b63a-54c34b3c8049": {
+    "src": "f124317bb3a8",
+    "pl": "Śmierć zwierzęcego towarzysza"
+  },
+  "511d0921-d127-4d6d-a8be-8db2404c553e": {
+    "src": "0763ef01b2bb",
+    "pl": "Zmiany charakteru"
+  },
+  "516bc88f-ee3c-4e94-9124-46804687be58": {
+    "src": "07ffe673061f",
+    "pl": "Możesz zwiększyć {g|Encyclopedia:Ability_Scores}atrybuty{/g} swoich postaci, rzucając na nie {g|Encyclopedia:Spell}czary{/g}."
+  },
+  "5456843b-f507-4b55-86e3-a103513d6a58": {
+    "src": "9c52c766c631",
+    "pl": "W obecnej formacji z przodu nie stoją twoje najlepiej chronione postacie."
+  },
+  "56188be5-801a-41be-abc0-5c00595140bc": {
+    "src": "92b6ce13169a",
+    "pl": "Aby użyć różdżki, przeciągnij ją z ekwipunku na jedno z miejsc na pasie postaci {t|SolutionUnit}. Następnie na pasku {g|Encyclopedia:Spell}czarów{/g} otwórz menu kontekstowe, wybierz „Przedmioty użytkowe”, zaznacz różdżkę i jej użyj."
+  },
+  "57a0b6d8-a98f-4291-a9e0-a181934787f7": {
+    "src": "8c3151e3d85c",
+    "pl": "Twoja postać {t|SourceUnit} nie żyje."
+  },
+  "583e7b3c-95df-457a-8117-fb89e81c3191": {
+    "src": "bd39365e7e5f",
+    "pl": "Przed tobą wróg {t|SourceUnit}. Jest {g|ConditionIncorporeal}bezcielesny{/g}, więc niemagiczna broń nie zadaje mu {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "596d6612-32fa-465d-bdfd-ef006db33365": {
+    "src": "015831d36f4a",
+    "pl": "Śmierć i wskrzeszenie"
+  },
+  "5a3c3c02-2b62-44d8-8232-c29ea9728499": {
+    "src": "54d496747ea6",
+    "pl": "Dwa główne rodzaje {g|Encyclopedia:Damage}obrażeń{/g} to obrażenia fizyczne i {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g}. Obrażenia od energii można zadać na wiele sposobów, ale najczęściej używa się do tego {g|Encyclopedia:Spell}czaru{/g}. Rodzajów energii jest kilka: ogień, zimno, kwas, elektryczność, moc, dźwięk, energia boska, pozytywna i negatywna.\nNiektóre stworzenia są odporne na jeden lub więcej rodzajów energii. Obrażenia tego rodzaju są dla nich mniejsze o stałą liczbę.\nDowiesz się o tym, oglądając stworzenie."
+  },
+  "5b3d695a-0ba1-4898-a44d-093f43903c26": {
+    "src": "d5899c1f13d4",
+    "pl": "Twój wróg {t|TargetUnit} jest bardzo odporny na {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} z deskryptorem {t|Descriptor}."
+  },
+  "5d308461-a254-440c-9678-7136975c85e0": {
+    "src": "9f58ab400f01",
+    "pl": "Identyfikowanie przedmiotów"
+  },
+  "5d7c7492-b04b-4b84-89c8-42de8ea6efb5": {
+    "src": "37da45c7cab6",
+    "pl": "Twoja postać {t|SourceUnit} otarła się o śmierć i jest okaleczona."
+  },
+  "5dd5a5f0-5b75-4535-afcd-60bae980e191": {
+    "src": "79ee9908ae9a",
+    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na oślep. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Możesz użyć:"
+  },
+  "5fd51408-4076-4f8c-bec4-dcb1b167f8e3": {
+    "src": "84c23a7282d6",
+    "pl": "Atak okazyjny"
+  },
+  "6132a6e4-820b-4cfc-91bd-097559b5d2ad": {
+    "src": "8c7e7deaaa2c",
+    "pl": "Masz nowy przepis: {t|SourceItem}."
+  },
+  "61f45227-7964-4ec3-9aaa-06b9311758c9": {
+    "src": "2893cc7f2156",
+    "pl": "Występ barda"
+  },
+  "626c26a8-32de-4801-ab03-ac03fc33795a": {
+    "src": "15c6c9f798a5",
+    "pl": "Aby zneutralizować {g|Encyclopedia:Regeneration}regenerację{/g} stworzenia, zadaj mu {g|Encyclopedia:Damage}obrażenia{/g} podanego rodzaju. Jeśli nie możesz, używaj na nim zdolności cios łaski, dopóki nie zginie. To długi, ale pewny sposób."
+  },
+  "62824e3c-2ad5-48af-bd1c-69940d03234e": {
+    "src": "28ba3c5d92fc",
+    "pl": "{g|Encyclopedia:Max_Dex_Bonus}Maksymalna premia ze Zręczności{/g} ogranicza {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, którą postać otrzymuje ze Zręczności. Wysokość tego limitu zależy od rodzaju pancerza. Limit nakładają też tarcze wieżowe.\nNie wpływa on na inne zdolności zależne od Zręczności."
+  },
+  "62bcd1eb-4cd1-44b2-84ea-76456052dbd3": {
+    "src": "9ec6cf9a02d7",
+    "pl": "Aby pokonać tego wroga, używaj fizycznych {g|Encyclopedia:Attack}ataków{/g} lub {g|Encyclopedia:Spell}czarów{/g}, które zadają inny rodzaj {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g}:"
+  },
+  "642bd879-b5ea-4001-bf00-70391ee02d95": {
+    "src": "5d83330a4316",
+    "pl": "Jedno z tych źródeł {g|Encyclopedia:Bonus}premii{/g} jest bezużyteczne: {t|Value2} i {t|Value1}.\nPozbądź się jednego z nich (na przykład daj przedmiot innej postaci)."
+  },
+  "65716805-ef50-4da0-af02-1ee1be6e901e": {
+    "src": "84c23a7282d6",
+    "pl": "Atak okazyjny"
+  },
+  "66efab55-ceeb-4213-b0f6-233483e4deee": {
+    "src": "9a69b2a8d7f7",
+    "pl": "Postacie o wysokiej {g|Encyclopedia:Armor_Class}KP{/g} warto ustawiać z przodu, aby przyjmowały na siebie ciosy napastników. Położeniem członków drużyny zarządza funkcja Formacja."
+  },
+  "67931cc9-7fb8-43ea-ac66-6668da11a92e": {
+    "src": "0b4660887a1d",
+    "pl": "Nowe przepisy"
+  },
+  "6a80a97d-13e9-4e82-b77e-c9698c5702be": {
+    "src": "798ad29a6da1",
+    "pl": "Wróg {t|TargetUnit} ma zdolność {g|Encyclopedia:Regeneration}regeneracja{/g}. Trudno go zabić, bo w każdej turze {g|Encyclopedia:Healing}odzyskuje{/g} część utraconych {g|Encyclopedia:HP}PW{/g}."
+  },
+  "6bee1dd1-0a76-41a1-b45d-37b44d3a98b2": {
+    "src": "7d81a363c5ff",
+    "pl": "Zamiast ustawiać formację ręcznie, możesz zawsze użyć formacji automatycznej. Zapewni ci ona solidne ustawienie z najtwardszymi postaciami z przodu."
+  },
+  "6c3207b6-8c2c-4609-b350-e71ebbda454d": {
+    "src": "afa4b78d5a8c",
+    "pl": "Aby poprawić {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} swoich postaci, możesz:\n* Zwiększyć ich {g|Encyclopedia:Ability_Scores}atrybuty{/g}\n* Nosić ekwipunek ochronny, na przykład płaszcz odporności\n* Używać {g|Encyclopedia:Spell}czarów{/g} ochronnych"
+  },
+  "6c8fedc4-9c6e-4344-8125-30a1ab2181c6": {
+    "src": "3191f9ea9056",
+    "pl": "{g|Encyclopedia:Bonus}Premie{/g} z różnych źródeł dodaje się do wyników {g|Encyclopedia:Dice}rzutów{/g}. Prawie każda premia ma jakiś typ. Zwykle dwie premie tego samego typu się nie sumują, a działa tylko największa z nich.\nWyjątki to premie z uniku, premie rasowe, premie z okoliczności i premie bez typu.\nPremie nie sumują się też, gdy pochodzą z tego samego źródła, na przykład z tego samego {g|Encyclopedia:Spell}czaru{/g} rzuconego przez dwie różne postacie."
+  },
+  "6f96f488-dcd4-4973-8b71-82e73562db31": {
+    "src": "3cf98e27232a",
+    "pl": "{t|SourceUnit} ma zwierzęcego towarzysza, który nadaje się do walki konno: {t|TargetUnit}."
+  },
+  "703cb7a1-da94-4f5c-afb6-612283206be2": {
+    "src": "42ca72875e1b",
+    "pl": "Petryfikacja to stan niemal równy {g|Encyclopedia:Injury_Death}śmierci{/g}. Skamieniała postać jest praktycznie martwa."
+  },
+  "714fe225-51e9-4f0e-bbea-3ff21f48fd5e": {
+    "src": "6a6470016b51",
+    "pl": "Używaj występu barda w walce, aby zwiększyć swoje szanse."
+  },
+  "718f5e54-74b4-4155-b915-5ec23992b43d": {
+    "src": "0ce46078f930",
+    "pl": "Aby zmniejszyć {g|Encyclopedia:Penalty}karę{/g} za walkę dwiema broniami do –2, wybierz postaci {g|Encyclopedia:Feat}atut{/g} Walka dwiema broniami i daj jej do jednej ręki {g|Encyclopedia:Light_Weapon}broń lekką{/g} (na przykład sztylet). Postacie bez tego atutu powinny walczyć tylko jedną bronią."
+  },
+  "72378de2-3171-49dc-9f0f-5840bba318a1": {
+    "src": "f5c0840a557f",
+    "pl": "Aby zmniejszyć ryzyko niepowodzenia czaru wtajemniczeń, czasem trzeba zrezygnować z części {g|Encyclopedia:Armor_Class}KP{/g}. Zdejmij z postaci pancerz {t|SolutionItem} lub zamień go na lżejszy.\nNiektóre {g|Encyclopedia:Feat}atuty{/g} zmniejszają to ryzyko, na przykład Trening magii w pancerzu."
+  },
+  "738c7663-8a48-4a55-948e-139e7e52c15d": {
+    "src": "73b3e21a6655",
+    "pl": "{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} to cecha, która automatycznie rośnie wraz z kolejnymi poziomami klasowymi. Zwiększa szansę na trafienie wroga, a po osiągnięciu pewnych progów (+6, +11, +16) postać zyskuje dodatkowy {g|Encyclopedia:Attack}atak{/g} w turze."
+  },
+  "74dd6e28-76b0-4ace-8aff-7f11dae66d75": {
+    "src": "b22c5dbeed7b",
+    "pl": "Niewrażliwość na stany"
+  },
+  "756ca44b-4a7c-405d-af1d-1b986b4b35ba": {
+    "src": "15dc21b5c040",
+    "pl": "Obłęd można usunąć tylko potężnymi {g|Encyclopedia:Spell}czarami{/g}, takimi jak {g|SpellsHeal}uzdrowienie{/g} i {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}. Możesz użyć:"
+  },
+  "7644e574-470b-481a-8a42-b8253ce38577": {
+    "src": "94ff510391b1",
+    "pl": "Pamiętaj, aby wyposażać postacie w nowe, potężniejsze przedmioty, które znajdujesz."
+  },
+  "77aaf90d-fdd5-4838-a789-6115a92fc2c2": {
+    "src": "c56eac1861d9",
+    "pl": "{t|TargetUnit} może mieć wyższą {g|Encyclopedia:Armor_Class}KP{/g}. {t|SolutionUnit} może rzucić czar {t|SolutionAbility}."
+  },
+  "799dc4b0-ab1f-4f9a-88c9-247fe9191964": {
+    "src": "e40fd6f15e71",
+    "pl": "{g|ConditionIncorporeal}Bezcielesne{/g} stworzenia otrzymują tylko połowę {g|Encyclopedia:Damage}obrażeń{/g} od magicznej broni i {g|Encyclopedia:Spell}czarów{/g}. Broń z właściwością {g|EnhancementGhostTouch}dotyk ducha{/g} zadaje im pełne obrażenia, a niemagiczna broń nie zadaje żadnych."
+  },
+  "7aa5570e-f398-43f1-97c4-f5d51e3d7c4b": {
+    "src": "b6436cf0ceb6",
+    "pl": "{t|SourceUnit} ma mniej niż 50% {g|Encyclopedia:HP}PW{/g}. {g|Encyclopedia:Healing}Wylecz{/g} rany tej postaci."
+  },
+  "7c533c88-90ec-40dd-b358-4fab195c9a6b": {
+    "src": "3b782428828d",
+    "pl": "Przeciążenie"
+  },
+  "7d326a55-ac85-460f-8c56-d102718735b4": {
+    "src": "306e38be4f78",
+    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na oślep. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. W miarę możliwości trzymaj się od takich wrogów dalej niż 30 stóp."
+  },
+  "7e6f165a-57c0-47ff-89f5-31c03ff28eb7": {
+    "src": "f5e4823f4606",
+    "pl": "Twój wróg {t|TargetUnit} jest całkowicie niewrażliwy na wszystkie {g|Encyclopedia:Damage}obrażenia{/g} z deskryptorem {t|Descriptor}."
+  },
+  "7e962ee7-4f5a-4ca9-bbd2-acdd2011085c": {
+    "src": "1b58ecdf33e7",
+    "pl": "Aby usunąć petryfikację, możesz użyć:"
+  },
+  "7ef85060-d38d-4556-883b-d094a9175571": {
+    "src": "36ce9920bcba",
+    "pl": "Aby walczyć skuteczniej, spróbuj użyć tego:"
+  },
+  "7f31904d-c1af-4669-be2f-1b3e5bf3551c": {
+    "src": "c533b5373aa4",
+    "pl": "Możesz {g|Encyclopedia:Damage}zranić{/g} wroga {t|TargetUnit} zdolnością Przekazanie energii: ranienie nieumarłych, którą ma twoja postać {t|SourceUnit}."
+  },
+  "80d80ddc-670e-4e75-81e4-7bef024ff7ac": {
+    "src": "bd1fc0ea1aac",
+    "pl": "Twoja postać {t|TargetUnit} została {g|Encyclopedia:Attack}zaatakowana{/g}, gdy była {g|Encyclopedia:Flat_Footed}nieprzygotowana{/g}."
+  },
+  "836b0a5e-44b4-4a0a-bac8-ae2009dd64c2": {
+    "src": "0a7141aa81d7",
+    "pl": "Utracone {g|Encyclopedia:HP}PW{/g} odzyskasz dzięki {g|Encyclopedia:Spell}czarom{/g}, miksturom i {g|Encyclopedia:Rest}odpoczynkowi{/g}. Mikstury leczenia ran kupisz u kupców lub zdobędziesz jako łupy."
+  },
+  "83db2ae9-1cdb-4965-a03e-b74c7eeaa04d": {
+    "src": "c109cbafdfd4",
+    "pl": "Paraliż"
+  },
+  "85ee615e-9913-47c3-a13c-288f15c10bfb": {
+    "src": "f4377049d0a7",
+    "pl": "Alchemicy, kapłani, druidzi, magusi, paladyni, łowcy, kapłani wojny i czarodzieje przygotowują {g|Encyclopedia:Spell}czary{/g} na cały dzień podczas {g|Encyclopedia:Rest}odpoczynku{/g} i tracą je przy rzucaniu.\nAby rzucić te czary ponownie, postać musi odpocząć."
+  },
+  "8640ab2f-a642-4746-893e-79158d17c417": {
+    "src": "af9dedc189de",
+    "pl": "Twoja drużyna jest przeciążona ekwipunkiem i łupami, więc porusza się wolniej."
+  },
+  "86672037-1c02-45d4-9515-eee350f92e25": {
+    "src": "508493462e62",
+    "pl": "Magiczny zwodziciel ma wyjątkową zdolność tworzenia połączonych {g|Encyclopedia:Spell}czarów{/g}. Zamiast używać {g|Encyclopedia:Feat}atutów{/g} metamagicznych, może połączyć dwa zwykłe czary ze swojej księgi w jeden nowy.\nAby stworzyć połączony czar, wybierz miejsce fuzji (od 1 do 10), a następnie przeciągnij dwa wybrane czary z księgi na odpowiednie pola poniżej. Na koniec wybierz {g|Encyclopedia:Magic_School}szkołę magii{/g}, rodzaj {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} i kształt czaru."
+  },
+  "87d0e76a-594a-4d27-bbd2-b77fd7960c30": {
+    "src": "00fafd4930d9",
+    "pl": "Bezcielesny wróg"
+  },
+  "885617cf-5c3d-474c-baf5-70774863acce": {
+    "src": "a4889c9ae6dd",
+    "pl": "W walce z takimi wrogami zadawaj {g|Encyclopedia:Damage}obrażenia{/g} w inny sposób, na przykład {g|Encyclopedia:Spell}czarami{/g}, albo po prostu pogódź się z tym, że twoja broń zada mniej obrażeń."
+  },
+  "88ec5158-fa5d-4811-a434-1288ecb3a51c": {
+    "src": "44d1d3a276b6",
+    "pl": "To strona metamagii. Znajdziesz tu {g|Encyclopedia:Feat}atuty{/g} metamagiczne, które pozwalają ulepszać {g|Encyclopedia:Spell}czary{/g}."
+  },
+  "89838f42-7777-48ee-9253-f9bfa5d2e18b": {
+    "src": "8f8c858f75ca",
+    "pl": "Trucizna to szkodliwy stan, który rani cię w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} i zwykle działa przez około 6 rund. Zatruć mogą cię jadowite stworzenia, chmury gazu i niektóre {g|Encyclopedia:Spell}czary{/g}.\nNajczęstszym skutkiem trucizn są {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}, więc przed {g|Encyclopedia:Healing}wyleczeniem{/g} {g|Encyclopedia:Damage}obrażeń{/g} upewnij się, że trucizna już nie działa."
+  },
+  "8ae5082a-4ee5-4d66-9415-3a108e73881e": {
+    "src": "37046c111d71",
+    "pl": "Przeciwko {g|ConditionIncorporeal}bezcielesnym{/g} wrogom używaj broni ze specjalną właściwością {g|EnhancementGhostTouch}dotyk ducha{/g}. Możesz ją tymczasowo nadać broni dzięki zdolności klasowej lub zużywalnemu przedmiotowi. W ostateczności użyj zwykłej magicznej broni lub {g|Encyclopedia:Spell}czarów{/g}, ale będą o połowę mniej skuteczne."
+  },
+  "8d563142-7569-49d6-ae3e-86950293051f": {
+    "src": "944fa501e271",
+    "pl": "Ustaw automatyczne rzucanie {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g} postaciom rzucającym {g|Encyclopedia:Spell}czary{/g}, które słabo radzą sobie z bronią. Sztuczki mogą na przykład zastąpić atak kuszą."
+  },
+  "8e0bd61e-5bea-4cbf-a125-52e3d0973776": {
+    "src": "53e9c434eabd",
+    "pl": "Na niższych poziomach trudności postać zamiast zginąć, zostaje okaleczona. Jeśli nie wyleczysz tego stanu, następnym razem zginie naprawdę."
+  },
+  "8e40d7a7-6c26-4875-9c8f-a5afba8d8fa6": {
+    "src": "f55bd85a7a1b",
+    "pl": "W twojej drużynie są {g|ConditionExhausted}wyczerpane{/g} postacie. Naprawdę musicie {g|Encyclopedia:Rest}odpocząć{/g}."
+  },
+  "8f0cf6ca-6ebb-4309-9579-0fc4ddda3261": {
+    "src": "304fbb73f350",
+    "pl": "Masz teraz {t|SolutionItem}. To berło, które potrafi ulepszać {g|Encyclopedia:Spell}czary{/g} metamagią."
+  },
+  "8f1897c7-274d-4754-99b9-f283c16179b6": {
+    "src": "0ae2e801f559",
+    "pl": "Aby pokonać tego wroga, używaj fizycznych {g|Encyclopedia:Attack}ataków{/g} lub {g|Encyclopedia:Spell}czarów{/g}, które zadają inny rodzaj {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g}."
+  },
+  "8f1cbda6-89d1-40de-998a-d557b5ca704c": {
+    "src": "97218c18dbc7",
+    "pl": "Twoja postać {t|SourceUnit} ma wolne miejsce na {g|Encyclopedia:Spell}czar{/g}. Wypełnij je przed {g|Encyclopedia:Rest}odpoczynkiem{/g}."
+  },
+  "8f5267cf-5e2d-42d7-9f23-bde99c798283": {
+    "src": "6777f817bb4a",
+    "pl": "W trakcie gry czasem trafisz na opcje oznaczone jako związane z konkretną ścieżką mityczną. To gałęzie dialogów, które oddają ducha danego przejawu mitycznych mocy. We wcześniejszych etapach gry trzeba je wybierać, aby móc wejść na odpowiednią ścieżkę mityczną. Gdy twoja ścieżka zostanie ustalona, zyskasz dostęp do wyjątkowych możliwości niedostępnych dla innych ścieżek."
+  },
+  "90faffd8-48a1-4223-88ac-0d0c00e8550a": {
+    "src": "1076b39f5298",
+    "pl": "Możesz poczekać, aż trucizna przestanie działać, albo usunąć ją {g|Encyclopedia:Spell}czarem{/g}, takim jak {g|SpellsNeutralizePoison}neutralizacja trucizny{/g} (wymaga udanego {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}) lub {g|SpellsHeal}uzdrowienie{/g}.\nPrzed walką z jadowitym wrogiem warto rzucić czar {g|SpellsDelayPoison}opóźnienie trucizny{/g}."
+  },
+  "94e9f104-efbe-48c0-bdeb-3ba5703e0632": {
+    "src": "19fdeff88b97",
+    "pl": "Twoja postać {t|SourceUnit} jest przeciążona."
+  },
+  "964d84fe-63dc-4c8b-ab8d-584f00640ea6": {
+    "src": "1d250a7f72d7",
+    "pl": "Postać {t|SourceUnit} ma dwie {g|Encyclopedia:Bonus}premie{/g} tego samego typu do {t|Descriptor}. Nie sumują się, działa tylko większa z nich."
+  },
+  "98c97ba5-3310-4d02-88f8-e58d2efaf61e": {
+    "src": "30d1d567ee2b",
+    "pl": "Gdy na {g|Encyclopedia:Dice}k20{/g} w {g|Encyclopedia:Attack}rzucie na atak{/g} wypadnie 20, atak automatycznie trafia bez względu na {g|Encyclopedia:Armor_Class}KP{/g} celu. Powstaje też zagrożenie {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, które trzeba potwierdzić dodatkowym rzutem na atak. Jeśli jego wynik jest równy KP celu lub wyższy, postać trafia krytycznie. Jeśli nie, atak pozostaje zwykły (ale i tak trafia)."
+  },
+  "9b90c499-6e82-4423-9108-49cb1cf95b02": {
+    "src": "c6f9d54f66b3",
+    "pl": "Niektóre {g|Encyclopedia:Spell}czary{/g}, a także nieumarli, potrafią wysysać życie i energię oraz nakładać ujemne poziomy. Za każdy z nich stworzenie otrzymuje –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:CMB}PMB{/g}, {g|Encyclopedia:CMD}OMB{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Ability_Scores}atrybutów{/g}, a jego maksymalne {g|Encyclopedia:HP}PW{/g} spadają o 5. Tymczasowe ujemne poziomy można usuwać po jednym udanym rzutem obronnym po {g|Encyclopedia:Rest}odpoczynku{/g}, ale nieudany rzut sprawia, że stają się trwałe. Trwałe ujemne poziomy można usunąć tylko czarami."
+  },
+  "9b93ea3c-34c5-4204-801f-9e9b8403fc13": {
+    "src": "0b9ee73040f6",
+    "pl": "Aby użyć berła, umieść je w miejscu na pasie, a następnie aktywuj. Dopóki jest aktywne, każdy {g|Encyclopedia:Spell}czar{/g} rzucony przez postać zużywa jedno z jego dziennych użyć i otrzymuje jego ulepszenie metamagiczne.\nWiększość bereł ma 3 użycia dziennie, które odnawiają się podczas {g|Encyclopedia:Rest}odpoczynku{/g}. W opisie każdego berła podano, czary jakich poziomów może ulepszać."
+  },
+  "9c59face-ee93-487c-a36e-da1f89e94684": {
+    "src": "a41c9d1af1bd",
+    "pl": "W walce z takimi wrogami zadawaj {g|Encyclopedia:Damage}obrażenia{/g} w inny sposób, na przykład {g|Encyclopedia:Spell}czarami{/g}. Oto przykłady:"
+  },
+  "9c8e4d05-daf9-4cf9-8467-fb9e44a8b167": {
+    "src": "6e4d18ce3644",
+    "pl": "Okaleczenie"
+  },
+  "9cf1ebb2-d20d-4e0c-a8b1-6fccc04125e3": {
+    "src": "58f66b51e638",
+    "pl": "Dzięki tej zdolności stworzenie ignoruje efekty takich {g|Encyclopedia:Spell}czarów{/g} jak {g|SpellsBlur}rozmycie{/g}, {g|SpellsDisplacement}przemieszczenie{/g}, {g|SpellsInvisibility}niewidzialność{/g} i {g|SpellsMirrorImage}lustrzane odbicia{/g}. Pamiętaj o tym podczas walki z nim."
+  },
+  "a15c46a1-9d38-4771-be3e-6c3d226e8872": {
+    "src": "bcbc8cf90b1e",
+    "pl": "{g|ConditionBlind}Oślepione{/g} stworzenie otrzymuje kilka {g|Encyclopedia:Penalty}kar{/g}. Jego {g|Encyclopedia:Armor_Class}KP{/g} spada o 2, traci całą {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do KP, a większość {g|Encyclopedia:Skills}umiejętności{/g} zależnych od {g|Encyclopedia:Strength}Siły{/g} i Zręczności oraz {g|Encyclopedia:Perception}Percepcja{/g} otrzymują karę –4. Każdy {g|Encyclopedia:Attack}atak{/g} takiej postaci chybia z prawdopodobieństwem 50% bez względu na wynik {g|Encyclopedia:Dice}rzutu{/g}. Oślepienie często trwa krótko, więc możesz po prostu poczekać, aż minie. Niektóre poważne przypadki wymagają {g|Encyclopedia:Healing}leczenia{/g}."
+  },
+  "a1f8807e-8f8e-4c44-8049-d646013da275": {
+    "src": "eb5a10ff250c",
+    "pl": "Choroba to częsty szkodliwy stan. Większość chorób szkodzi tylko raz dziennie, ale może trwać niemal bez końca, dopóki się ich nie wyleczy. Zachorować można przez zdolność wroga, {g|Encyclopedia:Spell}czar{/g}, a czasem pułapkę. Większość chorób zadaje {g|Encyclopedia:Damage}obrażenia{/g} {g|Encyclopedia:Ability_Scores}atrybutom{/g}, więc przed ich {g|Encyclopedia:Healing}wyleczeniem{/g} najpierw pozbądź się choroby."
+  },
+  "a36f0a9f-d8e5-45d2-93ea-a8e6ffb49f58": {
+    "src": "4b37f74efd3b",
+    "pl": "Twoja postać {t|TargetUnit} została trafiona {g|Encyclopedia:Attack_Of_Opportunity}atakiem okazyjnym{/g} wroga {t|SourceUnit}."
+  },
+  "a4dbe4a9-4d12-4204-9ebc-70fee5d1ac79": {
+    "src": "81fcbdd4c7e2",
+    "pl": "Pozbądź się niepotrzebnych przedmiotów: sprzedaj je lub po prostu wyrzuć. Niektórzy kupcy sprzedają magiczny worek przechowywania, który zwiększa udźwig drużyny. Zwiększają go też zwierzęcy towarzysze. W ostateczności możesz wyrzucić nieporęczne i tanie przedmioty, na przykład niemagiczne pancerze."
+  },
+  "ab5f8f9d-7931-4092-9d60-4c205baaedae": {
+    "src": "83cce9641979",
+    "pl": "Aby usunąć ujemne poziomy, użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g} albo czegoś potężniejszego."
+  },
+  "ab8895dc-9567-448b-a7e0-44708532ec3c": {
+    "src": "2d140ca2062f",
+    "pl": "Aby usunąć petryfikację, potrzebujesz {g|Encyclopedia:Spell}czaru{/g} (lub zwoju z czarem) kamień w ciało oraz kogoś, kto potrafi go rzucić (lub odczytać). Możesz też użyć czaru {g|SpellsBreakEnchantment}złamanie zaklęcia{/g}, ale wymaga on udanego {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}."
+  },
+  "aedb4e58-b0bf-4463-97a6-ca219f85866c": {
+    "src": "8a419b883b63",
+    "pl": "Użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g}, aby usunąć ujemne poziomy:"
+  },
+  "af93e6bb-3c76-44fb-a43b-d27927d38bba": {
+    "src": "b72127120080",
+    "pl": "Przed tobą wróg {t|TargetUnit}, który ma zdolność {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g} typu N/—. Nie da się jej przełamać."
+  },
+  "afec172e-f120-4c6b-be96-3a2111ea771c": {
+    "src": "1ad9bc184be9",
+    "pl": "Postacie rzucające {g|Encyclopedia:Spell}czary{/g} wtajemniczeń w pancerzu ryzykują, że czar się nie powiedzie. W opisie pancerza sprawdzisz, o ile zwiększa on {g|Encyclopedia:Spell_Fail_Chance}ryzyko niepowodzenia czaru{/g}.\nRyzyko z pancerza i z tarczy się sumuje.\nBardowie i magusi mogą nosić lekki pancerz i używać tarcz bez ryzyka niepowodzenia czaru wtajemniczeń."
+  },
+  "b1f054d7-eac0-4b4f-9aef-690c4e82bd4b": {
+    "src": "fe9555a1351a",
+    "pl": "{g|ConditionBlind}Oślepienie{/g} możesz wyleczyć za pomocą:"
+  },
+  "b3105c16-376a-4293-ae27-697991fbb09c": {
+    "src": "a9004c99379b",
+    "pl": "Twoja postać {t|TargetUnit} otrzymuje ciężkie {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}. Premia z tego atrybutu jest mniejsza."
+  },
+  "b4b0fafd-b75c-4940-868a-4007cdeb8f98": {
+    "src": "13083176c0b5",
+    "pl": "Możesz ulepszyć {g|Encyclopedia:Attack}atak{/g} dowolnej postaci. {t|SolutionUnit} może rzucić na nią czar {t|SolutionAbility}."
+  },
+  "b5369640-f9e4-4d64-a7b2-45d57443ec07": {
+    "src": "659317739910",
+    "pl": "Twój wróg {t|SourceUnit} potwierdził {g|Encyclopedia:Critical}trafienie krytyczne{/g} w postać {t|TargetUnit}."
+  },
+  "b6a7d02b-f67b-4190-bc19-d656ea7becfc": {
+    "src": "17878abb0b97",
+    "pl": "Atak wzrokowy to szczególny rodzaj ataku, który ma niewiele stworzeń. Takie stworzenie próbuje użyć go przeciwko wszystkim wrogom w promieniu 30 stóp."
+  },
+  "b76b9d5c-7242-427c-a314-7c6ede94e210": {
+    "src": "1000c11d49d7",
+    "pl": "Postać {t|SourceUnit} trzyma dwie {g|Encyclopedia:Light_Weapon}bronie jednoręczne{/g}, ale nie ma {g|Encyclopedia:Feat}atutu{/g} Walka dwiema broniami. Bez niego otrzymuje ogromne {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g}."
+  },
+  "b8c0287b-0e4d-4754-b38a-c913bd2d8838": {
+    "src": "d8de066a036a",
+    "pl": "Aby zneutralizować {g|Encyclopedia:Regeneration}regenerację{/g} tego stworzenia, użyj tego:"
+  },
+  "b922fee6-715d-49e9-9d6a-ed18d09bcd5b": {
+    "src": "6e888bcdfcdb",
+    "pl": "Twojej postaci {t|TargetUnit} nie powiódł się {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciwko zdolności {t|SourceAbility}, której użył wróg {t|SourceUnit}."
+  },
+  "b9e5af90-d082-43d2-b7e7-27d2eb86c2d9": {
+    "src": "7031ac7ebfdb",
+    "pl": "Wymiana ekwipunku"
+  },
+  "b9f1c3eb-3d0d-4f3b-afe6-fd9c9bda47c2": {
+    "src": "2fe622e696c0",
+    "pl": "Trafienia krytyczne"
+  },
+  "ba20bef1-2615-4495-b4eb-8b41fc0ccebf": {
+    "src": "8036805c502f",
+    "pl": "{t|SourceUnit} ma teraz inny {g|Encyclopedia:Alignment}charakter{/g} i nie spełnia już wymagań klasy."
+  },
+  "bb2b7e1d-cb1f-4eab-902f-c776142b2d60": {
+    "src": "406d650a910f",
+    "pl": "Metamagią możesz ulepszać {g|Encyclopedia:Spell}czary{/g}, na przykład zwiększać ich zasięg i używać na odległość czarów, które zwykle wymagają dotyku."
+  },
+  "bde12e7d-2829-47f3-b3a7-c5b8755fac84": {
+    "src": "0d0eac95f4f4",
+    "pl": "Przygotowywanie czarów"
+  },
+  "bfa31126-d712-4c9d-8a0b-5ebc4a43ad7e": {
+    "src": "843cae229172",
+    "pl": "{g|ConditionParalyzed}Paraliż{/g} możesz usunąć czarem {g|SpellsRemoveParalysis}usunięcie paraliżu{/g} lub silniejszą magią {g|Encyclopedia:Healing}przywracającą{/g}.\nParaliżowi łatwo zapobiega czar {g|SpellsFreedomOfMovement}swoboda ruchów{/g}."
+  },
+  "c1206af9-97d7-4665-8e07-47487062808c": {
+    "src": "33699537f63e",
+    "pl": "Każda postać może unieść ograniczony ciężar. Udźwig wszystkich członków drużyny sumuje się we wspólnym ekwipunku. Przy średnim obciążeniu postacie zaczynają poruszać się wolniej, a przy ciężkim zwalniają jeszcze bardziej."
+  },
+  "c1e1fc49-4c59-43ae-b401-474b57b5ae40": {
+    "src": "e7fa00f7709a",
+    "pl": "{g|ConditionParalyzed}Sparaliżowana{/g} postać zastyga w miejscu i nie może się ruszać ani działać. Paraliż zwykle trwa krótko i możesz po prostu poczekać, aż minie."
+  },
+  "c203f3db-0b80-4e80-9d66-d80aa75be82f": {
+    "src": "6bf888b1d211",
+    "pl": "Każda postać może unieść ograniczony ciężar, który zależy od jej {g|Encyclopedia:Strength}Siły{/g}. Postać z nadmiarem ciężkiego ekwipunku (na przykład pancerza i tarczy) porusza się wolniej.\nPonadto przeciążenie może ograniczyć {g|Encyclopedia:Max_Dex_Bonus}maksymalną premię ze Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "c3fbd2df-d9f1-4e97-8138-2e3389b0f759": {
+    "src": "d815fe46166b",
+    "pl": "{g|Encyclopedia:Cantrips_Orisons}Sztuczki{/g} i oracje to specjalny rodzaj {g|Encyclopedia:Spell}czarów{/g}, które można rzucać dowolną liczbę razy dziennie. Należą do nich na przykład rozprysk kwasu i promień mrozu.\nKliknij taki czar prawym przyciskiem myszy, a trafi on do aktywnego miejsca. Podczas ataku postać będzie go automatycznie używać zamiast broni."
+  },
+  "c4bdd593-d380-461d-8ff9-a44e0e1580e6": {
+    "src": "7fc152acebc6",
+    "pl": "Ranienie sojuszników"
+  },
+  "c4c94200-9250-44d4-b0fc-942398f972e2": {
+    "src": "c518117495ab",
+    "pl": "Aby walczyć z tym wrogiem skuteczniej, używaj fizycznych {g|Encyclopedia:Attack}ataków{/g} lub {g|Encyclopedia:Spell}czaru{/g}, który zadaje {g|Encyclopedia:Damage}obrażenia{/g} od innego rodzaju energii."
+  },
+  "c50bf40b-3305-49a0-8273-e5cd11c3d1fa": {
+    "src": "07e9083a5119",
+    "pl": "Masz teraz różdżkę {t|SourceItem}. Może jej użyć {t|SolutionUnit}."
+  },
+  "c54adc70-b5e1-44a9-81f7-389eda22c2e7": {
+    "src": "35570825bfc2",
+    "pl": "Ślepowidzenie"
+  },
+  "c6eb2658-a76c-4e4c-9149-a08441d70f44": {
+    "src": "e062b8c1e3cd",
+    "pl": "Aby poznać właściwości magicznego przedmiotu, trzeba go zidentyfikować. Gdy przedmiot trafi do ekwipunku, postać z najwyższą premią do {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g} wykona {g|Encyclopedia:Check}test{/g} tej umiejętności o {g|Encyclopedia:DC}ST{/g} zależnym od przedmiotu. Jeśli test się powiedzie, od razu poznasz wszystkie magiczne właściwości przedmiotu. Jeśli nie, możesz automatycznie zidentyfikować przedmiot u dowolnego kupca.\n{br}Gdy premia do Wiedzy (tajemnej) wzrośnie, postać ponownie spróbuje zidentyfikować wszystkie nierozpoznane przedmioty w ekwipunku."
+  },
+  "c785e0be-458a-45cf-af6a-0ca349dcd910": {
+    "src": "cc9c2e56ef12",
+    "pl": "Różdżka to przedmiot, w którym zawarty jest określony {g|Encyclopedia:Spell}czar{/g}. Aby jej użyć, postać musi mieć poziomy w klasie, która potrafi rzucać ten czar. Można też spróbować użyć różdżki bez poziomów w takiej klasie, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g}.\nRóżdżka może mieć do 50 ładunków czaru. Gdy się wyczerpią, ulega zniszczeniu."
+  },
+  "c79fb5d9-dbfc-4b68-b07a-142f5387b6e8": {
+    "src": "4ddffd6ce551",
+    "pl": "Komponenty materialne do {g|Encyclopedia:Spell}czarów{/g} kupisz u kupców. Możesz na przykład udać się po nie w bezpieczne miejsce."
+  },
+  "c801bb5a-488d-429c-b0b8-191662023620": {
+    "src": "69a999489c98",
+    "pl": "Dwa główne rodzaje {g|Encyclopedia:Damage}obrażeń{/g} to obrażenia fizyczne i {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g}. {g|Encyclopedia:Attack}Ataki{/g} bronią zadają najczęściej {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g}.\nNiektóre stworzenia mają zdolność {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g}, która zmniejsza wszystkie otrzymywane obrażenia fizyczne o liczbę zależną od stworzenia.\nOpis zdolności zawsze podaje, jak ją przełamać. Może to być konkretny materiał (na przykład zimne żelazo lub adamantyt), rodzaj broni ({g|Encyclopedia:Damage_Type}sieczna, kłuta lub obuchowa{/g}) lub {g|Encyclopedia:Alignment}charakter{/g} (dobro, zło). Na przykład „RO 5/adamantyt” oznacza, że wszystkie obrażenia fizyczne są mniejsze o 5, chyba że zadała je broń adamantytowa.\nDowiesz się o tym, oglądając stworzenie."
+  },
+  "c8ba9401-3dc6-4546-a027-6d866b4e2ba5": {
+    "src": "62ede3cc4b09",
+    "pl": "Rozwijaj {g|Encyclopedia:Skills}umiejętność{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}, aby jak najszybciej korzystać ze zidentyfikowanych przedmiotów. W najgorszym razie poczekasz do następnego spotkania z kupcem."
+  },
+  "c8f32c41-b2c2-441c-962c-533b751e6d7d": {
+    "src": "1fe454dc3113",
+    "pl": "Przed walką z jadowitym wrogiem warto rzucić czar {g|SpellsDelayPoison}opóźnienie trucizny{/g}.\nMożesz poczekać, aż trucizna przestanie działać, albo usunąć ją {g|Encyclopedia:Spell}czarem{/g}:"
+  },
+  "c9399cb9-1d72-4d55-bb6a-ffdf18dd4e1a": {
+    "src": "6195d9aa4488",
+    "pl": "Leczenie wrogów"
+  },
+  "c96492f7-c842-41b3-9993-33a7c2553062": {
+    "src": "24d5893a32f7",
+    "pl": "Masz zwój {t|SourceItem}, ale nikt w drużynie nie potrafi go odczytać, aby rzucić {g|Encyclopedia:Spell}czar{/g}."
+  },
+  "ca601e2d-6827-44ac-97b3-96afdd315d50": {
+    "src": "31e9131777be",
+    "pl": "Aby usunąć {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Attack}rzutu na atak{/g} za strzelanie do walczących wręcz, wybierz postaci {g|Encyclopedia:Feat}atut{/g} Precyzyjny strzał (większość klas musi najpierw wybrać atut Strzał z bliska).\nMożesz też kierować {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} na wrogów, którzy nie walczą wręcz (takich jak łucznicy i postacie rzucające {g|Encyclopedia:Spell}czary{/g})."
+  },
+  "caa78a49-c803-49f6-9547-dc7e57c24473": {
+    "src": "9e8534e9a469",
+    "pl": "Klasy rzucające {g|Encyclopedia:Spell}czary{/g} wtajemniczeń, które przygotowują je z wyprzedzeniem, na przykład czarodzieje, mogą uczyć się czarów ze zwojów i dodawać je do swojej księgi. To skuteczny sposób na powiększenie listy czarów. Zwój zostaje wtedy zużyty."
+  },
+  "cc1efbf6-bd98-43c4-8201-2243d49b4729": {
+    "src": "24d1185f9310",
+    "pl": "Berła"
+  },
+  "cc36e009-68a3-41fb-8c71-fd8d85f43bbe": {
+    "src": "b2142c26b7ad",
+    "pl": "Ujemne poziomy"
+  },
+  "cce940c8-8f1d-431b-bbfa-42f10007f02c": {
+    "src": "3438b7612f3c",
+    "pl": "Wyssanie atrybutu"
+  },
+  "cd82555b-2181-4682-b241-5cd02df78665": {
+    "src": "74ba9cf7f5fe",
+    "pl": "Kary za pancerz"
+  },
+  "cf113ca1-ff6b-43a1-a2b5-3f5c1328e9ea": {
+    "src": "4688f1bce989",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} {g|Encyclopedia:Healing}leczące{/g}, takie jak {g|SpellsCureLightWounds}leczenie lekkich ran{/g}, są dostępne dla wielu klas, między innymi dla barda, kapłana, druida, inkwizytora, wyroczni, paladyna, szamana i wiedźmy."
+  },
+  "d092c5e5-a57a-4f21-b166-ceaedf45f04e": {
+    "src": "32be9ee380b0",
+    "pl": "Aby poprawić {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} swoich postaci, możesz:\n* Zwiększyć ich {g|Encyclopedia:Ability_Scores}atrybuty{/g}\n* Nosić ekwipunek ochronny, na przykład płaszcz odporności\n* Używać {g|Encyclopedia:Spell}czarów{/g} ochronnych, takich jak:"
+  },
+  "d1a171fd-1f0f-401a-a7c8-adf4a89f3d52": {
+    "src": "7d1454980809",
+    "pl": "Niektóre postacie rzucające {g|Encyclopedia:Spell}czary{/g}, na przykład czarodzieje i kapłani, przygotowują czary na cały dzień podczas {g|Encyclopedia:Rest}odpoczynku{/g}. Zwracaj uwagę na to, które czary przygotowują. Przed walką z trudnym wrogiem zapamiętaj czary, które będą przeciwko niemu skuteczne. Wraz z poziomami postać zyskuje też nowe miejsca na czary. Nie zostawiaj ich pustych!"
+  },
+  "d3e6a6d0-a873-45fe-9b9f-97e6dc2eb681": {
+    "src": "04a063349e89",
+    "pl": "Niektóre rodzaje broni i efekty pozwalają na {g|Encyclopedia:Critical}trafienia krytyczne{/g} także przy wyniku na {g|Encyclopedia:Dice}k20{/g} niższym niż 20. Takie {g|Encyclopedia:Attack}ataki{/g} nie trafiają automatycznie."
+  },
+  "d5919399-0919-4946-afea-fcde8e8d09fc": {
+    "src": "824d695c80b0",
+    "pl": "Ustaw w pierwszym rzędzie postacie o najwyższej {g|Encyclopedia:Armor_Class}KP{/g}, aby chroniły słabszych członków drużyny. Formację drużyny zmienisz przyciskiem Formacja."
+  },
+  "d5b0d88d-6b59-4435-a267-40390115387b": {
+    "src": "4933683e91f2",
+    "pl": "Leczenie w walce"
+  },
+  "d91c202a-d53a-4c4a-a79a-1a0e3ee3a492": {
+    "src": "74d2513f6e7d",
+    "pl": "Niewrażliwość na obrażenia od energii"
+  },
+  "d9a27492-acc1-41af-ab3e-198388651759": {
+    "src": "36c33af6c9c8",
+    "pl": "{g|ConditionConfusion}Zdezorientowane{/g} stworzenie nie potrafi jasno myśleć ani normalnie działać. Nie odróżnia przyjaciela od wroga i {g|Encyclopedia:Attack}atakuje{/g} ostatnie stworzenie, które je zaatakowało, dopóki tamto nie zginie lub nie zniknie z pola widzenia. Ten stan rzadko trwa długo i zwykle wystarczy poczekać, aż minie."
+  },
+  "d9bd0fd7-85f6-454e-8995-95fe77561759": {
+    "src": "22482e474b2a",
+    "pl": "Maksymalna premia ze Zręczności"
+  },
+  "da30f4d9-0b8c-4ed1-b182-844238b75df1": {
+    "src": "b3774ad68c78",
+    "pl": "Stworzenie niewrażliwe na dany rodzaj {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} w ogóle ich nie otrzymuje. Dowiesz się o tym, oglądając stworzenie."
+  },
+  "db273809-8ea7-40be-8c36-0030a5dc2da7": {
+    "src": "94bd402da149",
+    "pl": "Chorobę możesz {g|Encyclopedia:Healing}wyleczyć{/g} {g|Encyclopedia:Spell}czarami{/g} (lub zwojami z czarami), takimi jak {g|SpellsRemoveDisease}usunięcie choroby{/g} lub {g|SpellsHeal}uzdrowienie{/g}.\nOd 3. poziomu paladyni są niewrażliwi na choroby. Wysyłaj ich przeciwko zakaźnym wrogom i niczego się nie bój!"
+  },
+  "dfe5c864-33b8-42e4-9fbe-bc4fa531c8b1": {
+    "src": "0d9010d11988",
+    "pl": "Ryzyko niepowodzenia czaru wtajemniczeń"
+  },
+  "e134d3db-6a8c-4b56-9d4d-18991850bc11": {
+    "src": "7ae57455f565",
+    "pl": "Efekty przed walką"
+  },
+  "e1ea949e-910e-464e-8743-8c985cb05151": {
+    "src": "e5f4c35e89b8",
+    "pl": "Występ barda to jeden z najskuteczniejszych sposobów wzmocnienia drużyny w walce. Na 1. poziomie cała drużyna otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} występ zużywa pewien zasób, czyli dzienną liczbę rund występu. Limit ten rośnie wraz z rozwojem postaci. Występ barda można wzmocnić różnymi {g|Encyclopedia:Feat}atutami{/g}."
+  },
+  "e27a9b7c-7989-46c1-995b-c9e365532c62": {
+    "src": "22c74690bc39",
+    "pl": "Nieprzygotowane stworzenia"
+  },
+  "e2f00152-535b-4427-b63a-681320ad01cc": {
+    "src": "fc936db4cf4d",
+    "pl": "Twoja postać {t|TargetUnit} jest zatruta i ma stan {t|SourceFact}."
+  },
+  "e4944f78-2b35-4e86-b052-5d19fa8f9cce": {
+    "src": "e6e1383dc968",
+    "pl": "Masz w ekwipunku przedmiot {t|SolutionItem}, który jest znacznie lepszy niż {t|SourceItem}. Tego drugiego używa teraz {t|SourceUnit}."
+  },
+  "e541f579-89d5-4b0f-89d6-468c5c4180a8": {
+    "src": "5ec05e4b7336",
+    "pl": "Jeśli nikt w drużynie nie potrafi odczytać danego zwoju, najpewniej znajdziesz kogoś takiego w {g|Encyclopedia:Rest}obozie{/g} lub w mieście."
+  },
+  "e6240e0c-f244-4b11-a06d-3f4f71a124b7": {
+    "src": "adbb04840606",
+    "pl": "Twoja postać {t|SourceUnit} potwierdziła {g|Encyclopedia:Critical}trafienie krytyczne{/g}."
+  },
+  "e67cb047-5501-46b0-8437-53fb6df9b9d2": {
+    "src": "40c01d6f10ed",
+    "pl": "Nieumarli i przekazywanie energii"
+  },
+  "e7485c20-05ef-4dcb-8af4-9d83708e74a5": {
+    "src": "84985c9d2833",
+    "pl": "Używaj bereł, aby ulepszać {g|Encyclopedia:Spell}czary{/g} metamagią."
+  },
+  "e7a1e8b7-275f-491f-97b5-11fe72708f51": {
+    "src": "734c0bce8dd8",
+    "pl": "Na twoją postać {t|TargetUnit} zadziałał atak wzrokowy wroga {t|SourceUnit}."
+  },
+  "e92d81c4-d53d-48be-a1da-65faac553a9b": {
+    "src": "a8de3539d845",
+    "pl": "Rzuty obronne"
+  },
+  "ea2c83f6-3e29-42ab-a059-d548260d810a": {
+    "src": "b53b99a54057",
+    "pl": "{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} rośnie w różnym tempie zależnie od klasy. Najszybciej zwiększają ją barbarzyńcy, wojownicy, mnisi, paladyni, łowcy i zabójcy, a najwolniej czarodzieje i zaklinacze."
+  },
+  "eddab4ed-3973-45e5-be86-95263875c3a5": {
+    "src": "d19ce79fe938",
+    "pl": "Aby walczyć z tym wrogiem skuteczniej, używaj fizycznych {g|Encyclopedia:Attack}ataków{/g} lub {g|Encyclopedia:Spell}czaru{/g}, który zadaje {g|Encyclopedia:Damage}obrażenia{/g} od innego rodzaju energii:"
+  },
+  "edf1681b-fa8d-4413-b092-7898636d5f8b": {
+    "src": "46484fee33cd",
+    "pl": "Twoja postać {t|SourceUnit} zamieniła się w kamień."
+  },
+  "ee504356-dbcd-43af-b50f-5be583e3bc29": {
+    "src": "a383597f6650",
+    "pl": "Aby usunąć stan okaleczenia, musisz {g|Encyclopedia:Rest}odpocząć{/g} w bezpiecznym miejscu (takim jak Serce Obrońcy lub obóz wojenny) albo użyć czaru {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}."
+  },
+  "ef290d20-fba8-4937-b014-6b3a446684f0": {
+    "src": "26609b3b928c",
+    "pl": "Połączony {g|Encyclopedia:Spell}czar{/g} zyskuje wszystkie {g|Encyclopedia:Spell_Descriptor}deskryptory{/g} czarów wyjściowych. Wybór kształtu określa jego zasięg i cele oraz to, czy wpływa na niego {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} celu. Jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości. Jeśli jakieś efekty połączonego czaru wymagają od celu {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru {g|SpellsPhantasmalKiller}widmowy zabójca{/g})."
+  },
+  "efbeac7b-0793-4715-bde4-8c39b727a3b7": {
+    "src": "a55f53b545fe",
+    "pl": "Przy wielu szkodliwych {g|Encyclopedia:Spell}czarach{/g} cel może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, aby (częściowo lub całkowicie) uniknąć ich efektów.\nSą 3 rodzaje rzutów obronnych, a każdy zależy od jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} (Wytrwałość od {g|Encyclopedia:Constitution}Kondycji{/g}, Refleks od {g|Encyclopedia:Dexterity}Zręczności{/g}, a Wola od {g|Encyclopedia:Wisdom}Roztropności{/g}).\n{g|Encyclopedia:Bonus}Premie{/g} do rzutów obronnych zapewniają ekwipunek, efekty czarów i {g|Encyclopedia:Feat}atuty{/g}."
+  },
+  "f2e9208a-0751-4955-88a4-fe709dc6185f": {
+    "src": "22482e474b2a",
+    "pl": "Maksymalna premia ze Zręczności"
+  },
+  "f4eb4852-ad56-4b81-ba71-fcf5f6d20474": {
+    "src": "2a35e6ee0258",
+    "pl": "Od 3. poziomu paladyni są niewrażliwi na choroby. Wysyłaj ich przeciwko zakaźnym wrogom i niczego się nie bój!\nChorobę możesz {g|Encyclopedia:Healing}wyleczyć{/g} za pomocą:"
+  },
+  "f5210f06-7ac2-4a76-9c49-13c22bb89e0f": {
+    "src": "45338493fb16",
+    "pl": "Nie dawaj słabym postaciom ciężkich pancerzy i tarcz albo zwiększ ich {g|Encyclopedia:Strength}Siłę{/g}."
+  },
+  "f56fd7c4-c199-4e80-90ef-01fcd95cb9f9": {
+    "src": "3e5e94a6061a",
+    "pl": "Rzucanie czarów ze zwojów"
+  },
+  "f71ae028-c38e-4665-a263-639a681defbe": {
+    "src": "c3aefebd3df9",
+    "pl": "Jeździć i walczyć konno może każda postać, której zwierzęcy towarzysz jest od niej większy o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g} (na przykład duże zwierzę dla średniej postaci lub średnie zwierzę dla małej postaci). Taka postać ma na pasku akcji {g|Encyclopedia:Special_Abilities}specjalną zdolność{/g}, która pozwala jej wsiadać i zsiadać.\n{br}Gdy postać na wierzchowcu zostanie {g|Encyclopedia:Attack}zaatakowana{/g}, wszystkie ataki wrogów domyślnie trafiają w wierzchowca, z wyjątkiem specjalnych ataków skierowanych przeciwko jeźdźcowi. Dzięki temu postać na wierzchowcu ma większe szanse przeżycia.\n{br}Postać na wierzchowcu może wykonywać wszystkie {g|Encyclopedia:CA_Types}akcje{/g} dostępne dla walczących pieszo: atakować wręcz lub na dystans, rzucać {g|Encyclopedia:Spell}czary{/g}, ciskać bomby i tak dalej.\n{br}Wierzchowiec sam atakuje wrogów, jeśli jest wystarczająco blisko. Dzięki temu zarówno jeździec, jak i wierzchowiec mogą wykonać przeciwko wrogowi {g|Encyclopedia:Full_Round_Action}akcję pełnego ataku{/g}. Jeśli twoja postać atakuje na dystans i nie obawiasz się o jej przeżycie, lepiej wyślij zwierzęcego towarzysza do walki przodem, zamiast na niego wsiadać."
+  },
+  "f827e408-72a6-4873-af81-9a5647db6330": {
+    "src": "f5a88b2af578",
+    "pl": "{g|ConditionParalyzed}Paraliżowi{/g} łatwo zapobiega {g|Encyclopedia:Spell}czar{/g} {g|SpellsFreedomOfMovement}swoboda ruchów{/g}.\nParaliż możesz usunąć za pomocą:"
+  },
+  "f9be3d51-1714-4e0b-9af1-7de60352fc2e": {
+    "src": "91aaaecb0ec1",
+    "pl": "Noszenie pancerza może nakładać {g|Encyclopedia:Penalty}karę{/g} na {g|Encyclopedia:Check}testy{/g} niektórych fizycznych {g|Encyclopedia:Skills}umiejętności{/g}, takich jak {g|Encyclopedia:Athletics}Atletyka{/g}, {g|Encyclopedia:Mobility}Mobilność{/g}, {g|Encyclopedia:Stealth}Skradanie się{/g} i {g|Encyclopedia:Trickery}Złodziejstwo{/g}. Im cięższy pancerz, tym większa kara."
+  },
+  "f9ebeb8b-9925-489e-a2f3-4f1e1063a678": {
+    "src": "fbbf9134aff3",
+    "pl": "Aby skutecznie walczyć z tym wrogiem, użyj tego:"
+  },
+  "fae8a31e-a8a8-4c98-b6dd-909cec63ac5f": {
+    "src": "a6c860ec37c9",
+    "pl": "Rozbij {g|Encyclopedia:Rest}obóz{/g} i odpocznij. Nie zapomnij wyznaczyć warty! W najgorszych przypadkach możesz użyć czaru {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g}, po którym {g|ConditionExhausted}wyczerpane{/g} postacie są tylko {g|ConditionFatigued}zmęczone{/g}, a zmęczone wracają do formy. Potężniejsze wersje tego czaru od razu usuwają wyczerpanie."
+  },
+  "fc50227c-e076-4473-b4ee-c09ae37f1893": {
+    "src": "6d736dfabd23",
+    "pl": "Szanse w walce najlepiej zwiększyć dzięki wcześniejszym przygotowaniom. Wiele {g|Encyclopedia:Spell}czarów{/g} twoich postaci potrafi znacznie wzmocnić drużynę. Niektóre trwają długo i można ich użyć zaraz po wejściu na obszar, a inne najlepiej rzucać tuż przed walką lub nawet w jej trakcie. Są wśród nich takie, które zawsze warto mieć (na przykład {g|SpellsHeroism}heroizm{/g} lub {g|SpellsBarkskin}skóra jak kora{/g}), i takie, które przydają się w szczególnych sytuacjach, na przykład ochrona przed różnymi rodzajami energii, trucizną, strachem i innymi negatywnymi efektami."
+  },
+  "fc917026-3462-47d2-9cde-188a02b45d92": {
+    "src": "e52b0a9dfbe8",
+    "pl": "Twoja postać {t|TargetUnit} jest chora i ma stan {t|SourceFact}."
+  },
+  "fdc82207-3dac-4fc8-b2c5-f1b8be6084e1": {
+    "src": "74f84620c550",
+    "pl": "Postać możesz {g|Encyclopedia:Healing}wyleczyć{/g} za pomocą:"
+  },
+  "fe4ff47f-42b7-45e7-9b29-2f9c958ab4a9": {
+    "src": "65fa3aba02d2",
+    "pl": "Twoja postać {t|SourceUnit} została {g|ConditionBlind}oślepiona{/g}."
+  },
+  "fea8840c-5cb0-420c-b0ab-181ae94a9661": {
+    "src": "599014f93f76",
+    "pl": "{t|SourceUnit} ma wyższy poziom klasowy, więc liczba {g|Encyclopedia:Attack}ataków{/g} tej postaci na {g|Encyclopedia:Combat_Round}rundę{/g} wzrosła."
+  },
+  "fef0d259-6c3a-4dce-87b5-26b4c4f62a74": {
+    "src": "f4c1452b4b8c",
+    "pl": "{g|Encyclopedia:Feat}Atut{/g} „Selektywne przekazywanie energii” automatycznie zapobiega takim sytuacjom: przekazywana energia nie {g|Encyclopedia:Healing}leczy{/g} wrogów ani nie {g|Encyclopedia:Damage}rani{/g} sojuszników. Zalecamy go wszystkim postaciom, które potrafią przekazywać energię."
+  },
+  "fff22998-fb60-4008-a38f-fb01bee199fb": {
+    "src": "5b4d487d4295",
+    "pl": "Stworzenie jest {g|Encyclopedia:Flat_Footed}nieprzygotowane{/g}, gdy nie spodziewa się {g|Encyclopedia:Attack}ataku{/g}. Traci wtedy {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} i jest podatne na ataki z zaskoczenia. W pierwszej {g|Encyclopedia:Combat_Round}rundzie{/g} każdej walki wszystkie stworzenia są nieprzygotowane, dopóki nie nadejdzie ich tura zgodnie z {g|Encyclopedia:Initiative}inicjatywą{/g}. Stworzenie liczy się jako nieprzygotowane także wtedy, gdy nie widzi wroga (na przykład gdy jest {g|ConditionBlind}oślepione{/g} lub wróg jest {g|ConditionInvisible}niewidzialny{/g}). Gdy w walce wręcz jest więcej wrogów niż twoich sojuszników, wrogowie biorą was w kleszcze: twoje postacie liczą się jako nieprzygotowane, a wrogowie otrzymują premię do ataku."
+  },
+  "fff80e82-ad70-45de-b397-5a8fe76b3704": {
+    "src": "f4e2ef3ccb79",
+    "pl": "Twoja postać {t|SourceUnit} strzela do wrogów walczących wręcz i przez to często pudłuje."
+  }
+}
