@@ -11,13 +11,49 @@
     "src": "0edec33a3267",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "00bfb89c-dfb8-4453-b2f2-fca19e2eba5c": {
+    "src": "945576e00e46",
+    "pl": "Arkanista może zużyć 1 punkt z rezerwuaru magii, aby wystrzelić strumień wody święconej. Powstaje linia wody o długości 30 stóp, która każdemu celowi, którego rani woda święcona, zadaje {g|Encyclopedia:Damage}obrażenia{/g} równe {g|Encyclopedia:Dice}1k8{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k8 punktów obrażeń za każde 2 poziomy powyżej 1. (maksymalnie 10k8 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę."
+  },
   "00d20a7f-2893-4459-9e66-a6ee0765ab6c": {
     "src": "87c9eab35ce6",
     "pl": "Alchemik zyskuje zdolność szybkiego {g|Encyclopedia:Healing}leczenia{/g} ran. Raz na {g|Encyclopedia:Combat_Round}rundę{/g} w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} może wyleczyć 5 {g|Encyclopedia:HP}punktów wytrzymałości{/g}, jakby miał {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g}. Dziennie może w ten sposób wyleczyć 5 punktów wytrzymałości za każde 2 poziomy alchemika."
   },
+  "01ddbfad-34af-4837-b97a-a84566a391ad": {
+    "src": "c32fa2f2d662",
+    "pl": "Niektórzy arkaniści mają wrodzone zdolności ściśle związane z naturą. Dzięki Inteligencji głębiej zanurzają się w tajemnice świata."
+  },
+  "021a2924-0ff0-4996-a9e6-5389c214aeb6": {
+    "src": "94bbd096a2bd",
+    "pl": "Zabójcy specjalizują się w używaniu trucizn. Codziennie mogą przygotować 6 + poziom zabójcy ×2 dawek specjalnych trucizn bojowych, którymi zatruwają broń do walki wręcz. W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} zabójca może nałożyć jedną z trucizn na broń do walki wręcz, a następny udany {g|Encyclopedia:Attack}atak{/g} zatruje cel. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko truciznom zabójcy to 10 + poziom zabójcy + jego modyfikator {g|Encyclopedia:Intelligence}Int{/g}. Jeśli atak nakładający truciznę jest atakiem z zaskoczenia, ST rośnie o 2. Jeśli na cel działa zdolność Znamię śmierci, wykonuje on przeciwko truciznom dwa rzuty obronne i wybiera gorszy wynik.\nNa 2. poziomie zabójca zyskuje dostęp do trucizn, które zadają {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń atrybutu{/g} {g|Encyclopedia:Strength}Siły{/g} lub {g|Encyclopedia:Dexterity}Zręczności{/g} przez 4 {g|Encyclopedia:Combat_Round}rundy{/g}.\nNa 3. poziomie czas działania trucizn wydłuża się o 1 rundę.\nNa 4. poziomie zabójca zyskuje dostęp do trucizny, która zadaje obrażenia {g|Encyclopedia:Constitution}Kondycji{/g}.\nNa 5. poziomie liczba udanych rzutów obronnych potrzebnych do usunięcia trucizn rośnie do 2.\nNa 6. poziomie czas działania trucizn wydłuża się o 1 rundę.\nNa 7. poziomie zabójca może nakładać trucizny w ramach akcji ruchu lub {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}.\nNa 8. poziomie czas działania trucizn wydłuża się o 1 rundę.\nNa 9. poziomie liczba udanych rzutów obronnych potrzebnych do usunięcia trucizn rośnie do 3.\nNa 10. poziomie nawet po udanym rzucie na Wytrwałość cel trucizny otrzymuje obrażenia atrybutu za jedną rundę jej działania."
+  },
+  "0290b468-830b-464d-ac8c-731e2b0c8952": {
+    "src": "171c56809bd5",
+    "pl": "Specjalista thassiloński: lenistwo"
+  },
+  "035fa05a-d7eb-492a-b273-b873d5e14648": {
+    "src": "c3f7562153d1",
+    "pl": "Na 2. poziomie magiczny zwodziciel otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} {g|Encyclopedia:Bonus}premię{/g} równą liczbie rang w {g|Encyclopedia:Persuasion}Perswazji{/g}."
+  },
+  "036c73a6-0071-4bdc-8747-6accf89ac92a": {
+    "src": "6e22d5b3b225",
+    "pl": "Na 2. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu o 5 stóp szybciej niż zwykle."
+  },
+  "0460dd54-bd1e-497a-be64-e61b49843cc3": {
+    "src": "88dd66827e15",
+    "pl": "Od 12. poziomu fałszywa gwiazda może swoim występem osłabiać zdolności bojowe wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g}, karę –1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i karę –3 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Na 17. poziomie kara do testów poziomu rzucającego rośnie do –4.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "04699ff3-1e94-4530-b2fa-0d132b0e419c": {
+    "src": "1e85e94425bc",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby okryć się skuteczną iluzją pancerza.\nZyskuje korzyści czaru {g|SpellsMageArmor}pancerz maga{/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi arkanisty. Jeśli pancerz maga już na niego działa, zyskuje zamiast tego korzyści czaru {g|SpellsShieldOfFaith}tarcza wiary{/g} z poziomem rzucającego równym poziomowi arkanisty."
+  },
   "0477a41c-58fc-4c47-9e99-ce3956e9a2c6": {
     "src": "aee2a0bb7fea",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "0483fcad-fba2-4e36-96db-7acb61485c7c": {
+    "src": "9510c657cab7",
+    "pl": "Chronomancja"
   },
   "0588ef49-54ac-4c71-8598-c46c97b63516": {
     "src": "6ee5ccab64d8",
@@ -51,6 +87,10 @@
     "src": "6fcb7e27ea78",
     "pl": "Oślepiające bomby"
   },
+  "09400387-46c6-4896-be17-f5a6979e9445": {
+    "src": "0f45a9827d1b",
+    "pl": "Mistyczna bariera"
+  },
   "0a209088-3330-4ab6-9702-e16b3419d6f4": {
     "src": "a283d4a2299f",
     "pl": "Potężniejszy mutagen: siła i kondycja"
@@ -63,9 +103,17 @@
     "src": "c39d78a01e8f",
     "pl": "Na 20. poziomie alchemik dokonuje wielkiego odkrycia. Dla wielu alchemików obietnica takiego odkrycia jest głównym celem eksperymentów i ciężkiej pracy."
   },
+  "0b037161-0f37-4528-af7f-03bead9eb55a": {
+    "src": "a499008ef23f",
+    "pl": "Droga szarlatana"
+  },
   "0b3d860c-a581-4839-b66d-9d0377a89f80": {
     "src": "2fdebb3a8b74",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od mocy). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione wybuchową bombą staje w płomieniach i otrzymuje 1k6 obrażeń od ognia w każdej turze. Na koniec każdej tury wykonuje rzut obronny na Refleks, aby ugasić płomienie."
+  },
+  "0b6dd16a-15d8-4434-86af-5e636b5aafef": {
+    "src": "43babcc2a5bb",
+    "pl": "Śmiertelny atak"
   },
   "0bb5c17a-ff16-4466-8145-60a636dd8428": {
     "src": "77f39062d1ed",
@@ -74,6 +122,14 @@
   "0d30a6bd-9d3d-4069-b929-3702a8db8751": {
     "src": "2e9b9d8db69a",
     "pl": "Kadzidlana mgła: ulepszone kadzidło"
+  },
+  "0dbeff09-ad8a-4231-9655-6bc6169bfdc6": {
+    "src": "42824744ddc6",
+    "pl": "Na 5. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu szybciej: o 10 stóp więcej niż zwykle, maksymalnie do swojej {g|Encyclopedia:Speed}szybkości{/g}."
+  },
+  "0ed6a52d-b2bb-4eb6-a79d-89058fea7ae7": {
+    "src": "195b79e53f21",
+    "pl": "Fałszywa gwiazda"
   },
   "0fb2d4a7-7d48-4650-9889-8e4491c9af7d": {
     "src": "a1e09f28f6fd",
@@ -91,6 +147,10 @@
     "src": "b238901a2191",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 ze szczęścia do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektowi zniekształcenia anomalii. Jest też 33% szans, że zniekształcenie nie wystąpi."
   },
+  "1159f2df-99b4-4347-95f2-3433cf6da44b": {
+    "src": "5fac97522cae",
+    "pl": "Na 20. poziomie manipulator czasu może cofnąć w czasie siebie lub jednego z sojuszników. Cel wraca do stanu z początku dnia po pełnym {g|Encyclopedia:Rest}odpoczynku{/g}. Odzyskuje wszystkie {g|Encyclopedia:Spell}czary{/g}, zdolności i {g|Encyclopedia:HP}punkty wytrzymałości{/g} oraz pozbywa się wszystkich efektów, które usuwa odpoczynek. Zdolności można użyć tylko raz na walkę."
+  },
   "11eef8cd-5412-4e5c-b85a-114fa9f5cf92": {
     "src": "cc9da00861ea",
     "pl": "Potężniejszy kognatogen: inteligencja i charyzma"
@@ -99,6 +159,14 @@
     "src": "c0ace2c3bfbd",
     "pl": "Na 5. poziomie preparator dodaje {g|SpellsSummonNaturesAllyII}przywołanie sojusznika natury II{/g} do księgi formuł jako ekstrakt 2. poziomu."
   },
+  "125351c3-876f-49a7-8087-a87fca31a76b": {
+    "src": "d2449f75a029",
+    "pl": "Sztuczki arkanisty"
+  },
+  "12853f5d-bc0e-4ed3-91a6-4689ca942066": {
+    "src": "da4180e8ca46",
+    "pl": "Długotrwały kwas"
+  },
   "12c32241-2c70-41de-bf70-be26ffb3a6f6": {
     "src": "cd76ef824793",
     "pl": "Dzięki temu odkryciu alchemik może używać ekstraktów nie tylko na sobie, lecz także na innych. Pod względem celów i zasięgu wszystkie jego ekstrakty działają dokładnie tak jak {g|Encyclopedia:Spell}czary{/g} o tych samych nazwach."
@@ -106,6 +174,18 @@
   "132bebab-0575-4d6a-81c3-3c8a2686566e": {
     "src": "1ccd3028f9e6",
     "pl": "Alchemiczna broń: fiolka kwasu"
+  },
+  "14894d66-d51c-4499-af0c-6db037a5b2a6": {
+    "src": "fca69a4342e2",
+    "pl": "Od 3. poziomu mistyczny figlarz może przyjąć specjalną postawę, w której improwizuje ataki z zaskoczenia bez względu na czujność celów. Może ją utrzymywać przez jedną {g|Encyclopedia:Combat_Round}rundę{/g} dziennie i przez jedną więcej co dwa poziomy powyżej 3., maksymalnie przez 4 rundy na 9. poziomie. Cel improwizowanych ataków z zaskoczenia traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko tym {g|Encyclopedia:Attack}atakom{/g}. Zdolności można użyć przeciwko każdemu celowi, ale stworzenia, na które nie działają ataki z zaskoczenia, nie otrzymują dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} (choć i tak tracą premię ze Zręczności do KP przeciwko temu atakowi)."
+  },
+  "151cebf9-7c63-491f-b871-3d0c4cc7560e": {
+    "src": "567eb50352a5",
+    "pl": "Na 12. poziomie manipulator czasu potrafi na chwilę spowolnić otaczający go świat, aby uniknąć niebezpieczeństwa. Może wykonywać {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} zamiast {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}."
+  },
+  "1542bde0-a24f-4219-8896-1c4508e0bd20": {
+    "src": "f109b41bace7",
+    "pl": "Potężna magia"
   },
   "157bc7ff-1013-4175-858c-529516082672": {
     "src": "ade3e4adcc51",
@@ -123,6 +203,10 @@
     "src": "e59a076b516b",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa idiotyzmu.\nKlątwa idiotyzmu: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do Inteligencji, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "1716910a-ae42-44f1-81ce-0bd8ec357fee": {
+    "src": "e505418a040b",
+    "pl": "Ułamek sekundy"
+  },
   "174d2ffd-640a-49a0-b53c-94984d4e4a52": {
     "src": "31e918ee1a8a",
     "pl": "Sojusznik w butelce IV"
@@ -134,6 +218,10 @@
   "17addc2d-912e-4984-bd63-067a8e72206a": {
     "src": "3abf94254d79",
     "pl": "Sojusznik w butelce III"
+  },
+  "18247ba1-f224-493f-bb49-a45aa828b7ec": {
+    "src": "99c83aaa3375",
+    "pl": "Szybka śmierć"
   },
   "18581bfe-a75c-4f3f-8e78-eaadf6bbf3df": {
     "src": "96646b0ea8db",
@@ -147,9 +235,37 @@
     "src": "bb076bd19c01",
     "pl": "Emiter dzikiej magii"
   },
+  "1a05a24c-3306-42c7-916d-69515266b02a": {
+    "src": "b81ffbeb1b09",
+    "pl": "Szybkie pochłanianie"
+  },
   "1a34c2a3-d6e2-4886-ac74-34b54b18bfb5": {
     "src": "164021617733",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "1a40bd05-296e-469b-8ba5-788ec69af74e": {
+    "src": "0ce3a662d112",
+    "pl": "Rzucanie czarów"
+  },
+  "1ae63ffd-281b-42a2-8f0f-870392ae617d": {
+    "src": "0054ba0c31a5",
+    "pl": "Na 7. poziomie zabójca może używać Znamienia śmierci w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
+  },
+  "1b2d8283-d90f-4179-887d-70fb7cf2049b": {
+    "src": "fbb12ace6054",
+    "pl": "Na 1. poziomie żywe bóstwo zyskuje właściwości klasowe wyroczni Tajemnica i Klątwa wyroczni, ale klątwa nie daje mu korzyści wraz z kolejnymi poziomami. Przy wyborze bóstwa może wybrać tylko ateizm. W {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} używa {g|Encyclopedia:Charisma}Charyzmy{/g} zamiast {g|Encyclopedia:Wisdom}Roztropności{/g}. Na 1., 4., 12. i 20. poziomie zyskuje objawienie dostępne dla swojej tajemnicy."
+  },
+  "1bbf0945-1887-401d-96b6-0fccfa38a730": {
+    "src": "ef71e4f817f2",
+    "pl": "Zabójca może przyjrzeć się celowi, zanim zada śmiertelny cios. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} naznacza stworzenie na śmierć. Dopóki znamię działa, {g|Encyclopedia:Attack}ataki{/g} zabójcy przeciwko temu stworzeniu ignorują jego {g|Encyclopedia:Damage_Reduction}RO{/g} i odporności. Zabójca może mieć naraz tylko jeden naznaczony cel."
+  },
+  "1bbf795c-e2c9-4712-b4e7-785e83e4e755": {
+    "src": "fd8f866181c2",
+    "pl": "Fabrykacja czaru"
+  },
+  "1bf8dd09-e590-4b42-9b00-de048b288986": {
+    "src": "b00a68436540",
+    "pl": "Na 10. poziomie nawet po udanym {g|Encyclopedia:Saving_Throw}rzucie obronnym na Wytrwałość{/g} cel trucizny zabójcy otrzymuje {g|Encyclopedia:AbilityDamage}obrażenia atrybutu{/g} za jedną rundę jej działania."
   },
   "1c0429a1-d7f1-4e1a-8621-90cb6a4acfb7": {
     "src": "c9c266ec0ea8",
@@ -167,13 +283,33 @@
     "src": "9f6443c0719a",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} profanacyjną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nIlekroć wróg potwierdzi przeciwko tobie {g|Encyclopedia:Critical}trafienie krytyczne{/g}, zostawia na twoim ciele bliznę. Każda blizna zapewnia premię +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} 2/—. Gdy walczysz i zachowujesz przytomność, blizny nieustannie krwawią i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} każda z nich zadaje ci {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. Możesz mieć najwyżej 10 blizn naraz.\nKażde {g|Encyclopedia:Healing}leczenie{/g} działa na ciebie o połowę słabiej. Ilekroć twoje {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadną poniżej połowy maksimum, otrzymujesz na 2 rundy premię profanacyjną +4 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g} oraz {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie).\nIlekroć zadziała na ciebie efekt przymusu, zauroczenia lub strachu albo efekt, który miałby wywołać {g|ConditionStaggered}zachwianie{/g} lub {g|ConditionConfusion}dezorientację{/g}, otrzymujesz obrażenia równe obrażeniom twojej broni, a efekt natychmiast się kończy.\nOtrzymujesz premię profanacyjną +2 do rzutów na {g|Encyclopedia:Attack}atak{/g} i obrażenia wykonywanych korbaczami."
   },
+  "1d5fdb7c-e2b8-4f6c-b6dd-65e6de5a0982": {
+    "src": "c0e71d5f247d",
+    "pl": "Publiczna egzekucja"
+  },
   "1ea84866-1e6c-4c86-a909-efb5cb17c655": {
     "src": "a32303b2a502",
     "pl": "Kognatogen: roztropność"
   },
+  "1efe8497-26c4-46cb-99e4-7885d3e38ccf": {
+    "src": "68c687bdc8aa",
+    "pl": "Ta sztuczka działa jak Lodowy pocisk, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, pokrywa się wtedy szronem. Dopóki lód się utrzymuje (1 minutę na poziom), cel jest {g|ConditionEntangled}oplątany{/g} i na początku każdej swojej tury otrzymuje 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Dexterity}Zręczności{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} próbuje uwolnić się z lodu, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Strength}Siły{/g} o {g|Encyclopedia:DC}ST{/g} 10 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty. Jeśli otrzyma {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, lód topnieje, a efekt się kończy. Aby wybrać tę sztuczkę, arkanista musi mieć Lodowy pocisk."
+  },
+  "1f78e4e1-0a67-4bae-949b-d8af4c3bc4cd": {
+    "src": "527493d3ee8c",
+    "pl": "Mistyczna metamagia"
+  },
   "20530651-0d00-44ca-a75a-ba8340389dbc": {
     "src": "4d03e3878b06",
     "pl": "Każda mikstura wypita przez alchemika działa z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym jego {g|Encyclopedia:Class_Level}poziomowi klasowemu{/g}."
+  },
+  "20e9e3e8-46fc-43bc-806d-3c5ce46d43d3": {
+    "src": "7965433a47c4",
+    "pl": "Specjalista thassiloński: nieczystość"
+  },
+  "2132290d-146c-49ec-8cfe-8a757fb105d1": {
+    "src": "508550ae2eef",
+    "pl": "Mistyczny łucznik"
   },
   "215f7d31-1f2d-4dd5-ac58-870f482a2647": {
     "src": "260dd5b96137",
@@ -182,6 +318,10 @@
   "21dfd39d-86fa-49cd-8c6b-d23579af0db0": {
     "src": "93f958207f16",
     "pl": "Kadzidlarz"
+  },
+  "229c3bdb-b8ad-4ee5-9362-b35a7ee56126": {
+    "src": "8c5c9f999e90",
+    "pl": "Używanie trucizn: Zręczność"
   },
   "230dd4f8-2895-44b8-8e73-1007a20d6c91": {
     "src": "f80787d70973",
@@ -203,6 +343,10 @@
     "src": "fbb6ac6c8f96",
     "pl": "Przymierze chaosu"
   },
+  "23df00f1-5a10-4368-85aa-604c602ec866": {
+    "src": "25e5871518ce",
+    "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} ze zdolności Fałszywe usprawnienie magicznego wynalazcy rośnie do 2 (do 4 w przypadku premii do {g|Encyclopedia:Ability_Scores}atrybutów{/g})."
+  },
   "24ef9ad4-26bc-4267-bb42-7147e5c30797": {
     "src": "dce54b450e9e",
     "pl": "Tajemnicza choroba"
@@ -211,17 +355,33 @@
     "src": "3dc848055aaa",
     "pl": "Rozgrzany średni pancerz"
   },
+  "258fce63-7589-4bb0-985c-7cf157139e6b": {
+    "src": "03581b57e02b",
+    "pl": "Razmirański infiltrator"
+  },
   "25e2ca2b-b4bb-476b-a6f6-e0c8bb0c2b6d": {
     "src": "6c74583af8aa",
     "pl": "Wielki kognatogen: roztropność i inteligencja"
+  },
+  "26275f2e-5c3c-454e-a4b0-410e22eab0c1": {
+    "src": "154234884f3a",
+    "pl": "Wspólna przemiana"
   },
   "263842a8-8d89-4199-be53-d4beaa41a797": {
     "src": "3136682bc6bf",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły."
   },
+  "268383f5-1ca1-4be9-bc17-bd23993d5dff": {
+    "src": "bfac69f21b8b",
+    "pl": "Tarcza energii: elektryczność"
+  },
   "2698463b-9205-436d-b144-ddb06f5fa8d9": {
     "src": "5f18561d81d4",
     "pl": "Potężniejszy kognatogen: roztropność i charyzma"
+  },
+  "26b089ed-e7cb-4b57-8c89-7ea9274ed90c": {
+    "src": "6f9ccab265a2",
+    "pl": "Przyspieszenie czasu"
   },
   "26b9289b-bbe3-4058-9a74-485429a97d0c": {
     "src": "ebeec9779f85",
@@ -239,25 +399,81 @@
     "src": "88370e6543be",
     "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
   },
+  "27f7bd14-2153-4349-902e-bc4716a4b3fa": {
+    "src": "d306e2faff4d",
+    "pl": "Na 9. poziomie przemieniający o brązowym futrze może obierać za cel {g|Encyclopedia:Spell}czarów{/g} przemiany inne istoty. Może zużyć 1 punkt z rezerwuaru magii, aby zmienić zasięg dowolnego czaru przemiany z osobistego na {g|Encyclopedia:TouchAttack}dotykowy{/g}."
+  },
+  "2838c352-84d3-42f1-b417-d02ce6ff676e": {
+    "src": "2950300b89f0",
+    "pl": "Czary z zaskoczenia"
+  },
+  "2851f2b7-53e9-475d-bc0f-59a6e7725ed0": {
+    "src": "e738c112d0cf",
+    "pl": "Rzucanie czarów wtajemniczeń"
+  },
+  "28bd3945-a6b5-43d3-8868-a29ee1c328b6": {
+    "src": "ad68d13557ab",
+    "pl": "Na 11. poziomie i co 2 następne arkanista może zamiast zwykłej sztuczki arkanisty wybrać jedną z potężniejszych."
+  },
   "28e53d36-f97b-4d83-98ca-ce352f9b39b5": {
     "src": "6d22134e0952",
     "pl": "Zwiększona szybkość"
+  },
+  "290062a8-d5e0-404a-a7f7-eabc1a115404": {
+    "src": "6dd55c167830",
+    "pl": "Trucizna zabójcy: Zręczność"
   },
   "292bfdc3-1066-492d-ab98-350c219010db": {
     "src": "55a6a158b02a",
     "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
   },
+  "29984167-28a1-481e-8110-615ff72c108e": {
+    "src": "381174cf383a",
+    "pl": "Niewidzialny złodziej"
+  },
+  "2a61eea5-f3be-42e3-9c12-5b4f2af7f36c": {
+    "src": "77f5d4beee0e",
+    "pl": "Niektórzy arkaniści przechowują czary nie na papierze, lecz jako szeptane sekrety powierzone chowańcom."
+  },
+  "2a8b632a-2796-4c2d-bafc-f886a3fb0864": {
+    "src": "d0a3eb187cf6",
+    "pl": "Na 3., 6. i 8. poziomie czas działania trucizn zabójcy wydłuża się o 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "2c101f31-98e5-47a6-aeb3-72933f981c9c": {
+    "src": "4b2310e26896",
+    "pl": "Lodowy pocisk"
+  },
   "2e47d3a1-eda5-4b93-a3a9-baf5473a2e3a": {
     "src": "6d4b5b645ef3",
     "pl": "Sojusznik w butelce II"
+  },
+  "2f412775-5635-4a7b-9ab6-f86dca780229": {
+    "src": "c669886ca39b",
+    "pl": "Na 20. poziomie przemieniający o brązowym futrze w pełni opanowuje moc przemian. Każdy rzucany przez niego {g|Encyclopedia:Spell}czar{/g} przemiany działa tak, jakby wpływał na niego {g|Encyclopedia:Feat}atut{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}, ale bez zmiany {g|Encyclopedia:Casting_Time}czasu rzucania{/g} i zużywanego miejsca. Potężna przemiana zwiększa {g|Encyclopedia:Bonus}premię{/g} o 4 zamiast o 2. Wspólna przemiana może teraz działać na chętne stworzenie w bliskim zasięgu."
   },
   "30685a6b-2ded-4915-8550-11cbe591e956": {
     "src": "62d9c02e437c",
     "pl": "Na 5. poziomie reanimator dodaje pomniejsze {g|SpellsAnimateDead}ożywienie zmarłych{/g} do księgi formuł jako ekstrakt 2. poziomu.\nPonadto każdy ożywiony przez niego nieumarły otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} na czas działania {g|Encyclopedia:Spell}czaru{/g}, który go ożywił."
   },
+  "30e0d060-d945-4047-9562-fac5e00b4d69": {
+    "src": "4cf17dfaf883",
+    "pl": "Używanie trucizn: Kondycja"
+  },
+  "30f17223-8d9f-4a1c-8dae-0f22a5b9686c": {
+    "src": "4f7fdd7ac5ed",
+    "pl": "Arkanista może zużyć 1 punkt z rezerwuaru magii, aby otulić się zasłoną cieni, przez co trudniej go dostrzec i trafić. Zyskuje {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie) i {g|Encyclopedia:Bonus}premię{/g} +5 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}. Efekt trwa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1 + premia z {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty."
+  },
+  "313e462e-bfbd-46a2-83e2-c4cc596ee3f6": {
+    "src": "51362ab4003f",
+    "pl": "Cel ma zaburzony wzrok i przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} traktuje wszystkie stworzenia tak, jakby miały {g|Encyclopedia:Concealment}ukrycie{/g} (20%)."
+  },
   "31727698-0166-474d-bb31-32bdeeec1d4d": {
     "src": "dc769551f2aa",
     "pl": "Pierwotny strach"
+  },
+  "318c8f46-5c3c-4b8d-9512-226eb7bc9f32": {
+    "src": "ab79e74b5035",
+    "pl": "Lanca błyskawic"
   },
   "31f6c2d6-5d8d-4ff4-b371-701df2996d39": {
     "src": "c1d65935ed96",
@@ -271,6 +487,10 @@
     "src": "9cb883e5e51f",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nToksyczne kadzidło można wybrać do 3 razy. Efekty się kumulują."
   },
+  "33c91810-1324-41cf-98b3-7065a466bc9a": {
+    "src": "912b4e2aff60",
+    "pl": "Zabójca może tworzyć własne kopie, aby odwracać uwagę wroga. Dopóki na polu bitwy jest przynajmniej jedna kopia, zabójca zadaje {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia wszystkim stworzeniom. Poza tym zdolność działa jak czar {g|SpellsMirrorImage}lustrzane odbicie{/g}. Zabójca tworzy jedną kopię i jedną dodatkową za każde 3 poziomy zabójcy powyżej 3. Może użyć tej zdolności dziennie tyle razy, ile wynosi 1 + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
   "342a9eb1-7d1f-4d6b-9ff0-ab93dfa37fa7": {
     "src": "03e36e293a06",
     "pl": "Adaptacyjna fizjologia"
@@ -279,6 +499,10 @@
     "src": "29ad837897ec",
     "pl": "Pożeracz zwłok"
   },
+  "348c6e2a-cfd7-421e-83b0-bdca0bba1fa1": {
+    "src": "bad28b0f0275",
+    "pl": "Tarcza energii"
+  },
   "34f2d1e2-52cf-41ab-b075-f1a3709bdb7e": {
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
@@ -286,6 +510,10 @@
   "35206764-2071-4ede-af37-03bf24a48e7b": {
     "src": "1c9c9aeba32b",
     "pl": "Wrząca woda"
+  },
+  "361cd2f7-b968-4cfa-8d68-34393dff5d88": {
+    "src": "f37c2ec7bc23",
+    "pl": "Zimny umysł"
   },
   "368f92b9-b9f2-4453-81f0-b03508f195e1": {
     "src": "3567821f5748",
@@ -315,9 +543,21 @@
     "src": "233249fa0275",
     "pl": "Wielki kognatogen: charyzma i inteligencja"
   },
+  "37ff2806-347f-4dfd-8082-2f1e62ab37b2": {
+    "src": "24cf92b4058e",
+    "pl": "Pancerny olbrzym"
+  },
+  "38209012-6855-453e-858d-379233472015": {
+    "src": "b784574093a5",
+    "pl": "Na początku każdej swojej tury otrzymujesz {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} możesz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby ugasić płomienie."
+  },
   "386678b1-4a49-4bc2-9396-be0bb7ace511": {
     "src": "c903ba55ad0a",
     "pl": "Wielki mutagen: kondycja i siła"
+  },
+  "3945a449-33e3-4876-9f9c-db401e8e123e": {
+    "src": "bdf0e90d5361",
+    "pl": "Arkanista może cisnąć lancą błyskawic. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje ({g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty) punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} oraz dodatkowe 1k6 punktów obrażeń od elektryczności za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Cel ma też zaburzony wzrok i przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} traktuje wszystkie stworzenia tak, jakby miały {g|Encyclopedia:Concealment}ukrycie{/g} (20%). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje zaburzenie wzroku."
   },
   "3969749c-e59d-42ff-b5cb-78d9bb78f6c6": {
     "src": "1a72e91b4193",
@@ -326,6 +566,18 @@
   "397a572a-ebcd-4b18-932c-c3c858fc3d82": {
     "src": "a21f7ff85c4f",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "398d085c-d71f-4368-a22d-edf20732562e": {
+    "src": "4450ab79977c",
+    "pl": "Barbarzyńca potrafi posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g}, nosić lekkie i średnie pancerze oraz używać tarcz (z wyjątkiem tarcz wieżowych)."
+  },
+  "3a088963-bb8e-4560-83a9-fb4af22e47b8": {
+    "src": "b27cd58938dc",
+    "pl": "Rozszczepiona linia czasu"
+  },
+  "3a0f8ecb-d176-41f5-ae13-521ee0b36fa3": {
+    "src": "d93be6d8ce5b",
+    "pl": "Improwizowany atak z zaskoczenia"
   },
   "3a729151-584f-4553-86a5-86cf618a25d8": {
     "src": "4ef1f2f6c190",
@@ -339,9 +591,21 @@
     "src": "73ab90cf8b10",
     "pl": "Przeklęta bomba"
   },
+  "3c99a4f3-da63-4ff8-b2ab-e281e205de36": {
+    "src": "c729a7675e34",
+    "pl": "Na 7. poziomie barbarzyńca zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 10. poziomie i co trzy następne poziomy barbarzyńcy (13., 16. i 19.) redukcja rośnie o 1 punkt. Może zmniejszyć obrażenia do 0, ale nie poniżej."
+  },
   "3d74d54a-fdbf-4b2d-b7a1-b5368780fdc1": {
     "src": "5a04ba60f1ec",
     "pl": "Na 2. poziomie preparator dodaje {g|SpellsSummonNaturesAllyI}przywołanie sojusznika natury I{/g} do księgi formuł jako ekstrakt 1. poziomu."
+  },
+  "3de3e915-8f81-42f4-8f5f-a7ef2a037c34": {
+    "src": "b4af569df605",
+    "pl": "Zabójca to bezduszna, pozbawiona emocji maszyna do zabijania. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł, przymusu, strachu i emocji. Na 5. i 8. poziomie premia rośnie o 1."
+  },
+  "3e53551e-c6cd-480b-a6ac-df61812b718e": {
+    "src": "37d69d930899",
+    "pl": "Mistyczny figlarz może używać {g|Encyclopedia:Trickery}Złodziejstwa{/g} na odległość 30 stóp. Działanie na odległość zwiększa zwykłe {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g} o 5."
   },
   "3f884724-73a4-42a3-a0c1-5f424f1a3fdc": {
     "src": "d91676d35b23",
@@ -354,6 +618,14 @@
   "4041cbfd-8d03-4061-887f-8b8ddfda5bc7": {
     "src": "b8ea6a6ef9b4",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "40558f7a-0f7c-4427-ad2d-7c16331596d6": {
+    "src": "742e9e1d3856",
+    "pl": "Gdy arkanista używa sztuczki {g|Encyclopedia:Spell_Resistance}Odporność na czary{/g}, odporność ta jest równa 11 + poziom arkanisty.\nAby wybrać tę sztuczkę, arkanista musi mieć Odporność na czary."
+  },
+  "40f84176-ce40-402e-8626-1ca233ba09d4": {
+    "src": "0635cfdaeb8b",
+    "pl": "Ta zdolność tymczasowo zwiększa siłę {g|Encyclopedia:Attack}ataku{/g}, {g|Encyclopedia:HP}zdrowie{/g} i odporność na wrogą kontrolę, ale też osłabia obronę. Po zakończeniu szału postać jest {g|ConditionFatigued}zmęczona{/g} i przez krótki czas słabsza."
   },
   "4140b3f0-f8ba-4918-a92f-06c0507c6744": {
     "src": "e397d1c6c428",
@@ -371,33 +643,97 @@
     "src": "167751cccc11",
     "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 15 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
   },
+  "42d87e5c-1da7-4cb1-8e8b-468c9dd3a252": {
+    "src": "fba43670a839",
+    "pl": "Po {g|Encyclopedia:Rest}odpoczynku{/g} arkanista wybiera ograniczoną liczbę {g|Encyclopedia:Spell}czarów{/g} na dany dzień. Wybrane czary może rzucać w dowolnych połączeniach: ten sam wiele razy lub różne po jednym razie."
+  },
   "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
     "src": "a8c0f062feb6",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "43f1cb33-4aaa-4458-9433-b99431abf68a": {
+    "src": "d2164cb770ce",
+    "pl": "Potężniejszy szał"
   },
   "446c5125-809e-4652-8084-7f44d4b5ab9f": {
     "src": "2e0ca7ea8d0b",
     "pl": "Wielki mutagen"
   },
+  "44e65c8b-4c95-4b36-b3d2-631991bf351e": {
+    "src": "f88556c2f21c",
+    "pl": "Na 3. poziomie barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko pułapkom i premię +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} pułapek. Premie te rosną o 1 co 3 następne poziomy (maksymalnie do +6 na 18. poziomie)."
+  },
+  "4552773a-63ca-411e-ae96-4d888a9045f8": {
+    "src": "5866644f023e",
+    "pl": "Barbarzyńcy mogą wybierać pasywne lub aktywowane moce, które wzmacniają jedne zdolności, a osłabiają inne i działają tylko podczas szału. Naraz może działać tylko jedna moc aktywowana."
+  },
   "455c1bbf-cbd4-45f1-b654-8ec70f0dfd59": {
     "src": "7948d9b44375",
     "pl": "Sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nNeutralizujące kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "45a3d18c-dd0c-4bcb-8d3b-84e243a1a68a": {
+    "src": "605027bf1a6e",
+    "pl": "Biały mag"
+  },
+  "45ae2523-af4c-4d42-9f1b-6ab13cb76a13": {
+    "src": "773eedd6b37f",
+    "pl": "Specjalista thassiloński: pycha"
+  },
+  "45dc5bc7-d4a3-498c-851e-939a3456b4cc": {
+    "src": "9704b416673b",
+    "pl": "Studnia bez dna"
   },
   "45ea28ff-a061-4773-b434-5643a6a13cc2": {
     "src": "aa4816b7dd22",
     "pl": "Błogosławieństwo Zon-Kuthona"
   },
+  "45fe65fe-f213-4faa-a007-7408f3c9adc2": {
+    "src": "533b47a16b16",
+    "pl": "Mistyczny przypływ: poziom arkanisty dla sztuczek"
+  },
+  "46115229-782a-4ed0-8771-6d8a54def86e": {
+    "src": "e04ef7473ae5",
+    "pl": "Na 4. poziomie magiczny wynalazca zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
+  },
   "46955b32-ac10-4f02-9fe7-bd13443276c8": {
     "src": "94dd83501e20",
     "pl": "Bomba mocy"
+  },
+  "476e2853-b6d3-4129-bf4b-615e58ef9573": {
+    "src": "f51bbc3b8c04",
+    "pl": "Rezerwuar magii: wzmocnienie czaru"
   },
   "478ade58-bca8-425c-9ba1-0c482ed71b3f": {
     "src": "300f354796bc",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Zręczności."
   },
+  "47af5e41-7d49-41db-bcbf-cfba99296a45": {
+    "src": "b80bb94219b7",
+    "pl": "Kunszt zabójcy wstrząsa otoczeniem i budzi strach przed rychłą śmiercią. Ilekroć zabójca dzięki Zabójstwu celu sprowadzi cel do 0 {g|Encyclopedia:HP}punktów wytrzymałości{/g} lub go zabije, natychmiast wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp, którzy to widzą. Jeśli na ofiarę działało Znamię śmierci, zabójca otrzymuje do tego testu {g|Encyclopedia:Bonus}premię{/g} +2."
+  },
+  "47c56f30-f745-4003-9d92-25512fd0d896": {
+    "src": "5ddb6f8bcf2c",
+    "pl": "Lodowy grobowiec"
+  },
   "47febb4d-6f99-4f91-b5ad-690a8f3cef63": {
     "src": "09b08ed71048",
     "pl": "Pod wpływem dzikiego mutagenu alchemikowi wyrastają nietoperze skrzydła, które zapewniają mu {g|Encyclopedia:Bonus}premię{/g} +3 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} i niewrażliwość na trudny teren."
+  },
+  "4832a4f8-712e-4085-9ecf-cc80959a04e4": {
+    "src": "6995561db4c3",
+    "pl": "Biegłości zabójcy"
+  },
+  "486d64db-af27-4c1d-a174-9472e3604750": {
+    "src": "13a5f9af77d4",
+    "pl": "Na 20. poziomie mistyczne źródło może raz dziennie w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} odnowić swoje siły. Pozwala mu to przygotować nowe {g|Encyclopedia:Spell}czary{/g} i odzyskać liczbę punktów rezerwuaru magii równą 1/2 swojego poziomu."
+  },
+  "490f5202-1c1c-4a00-9334-1864d414a6b0": {
+    "src": "9b2c0747599a",
+    "pl": "Na 1. poziomie magiczny zwodziciel zyskuje zdolność tworzenia połączonych czarów, które łączą efekty dwóch zwykłych czarów z jego księgi. Nie otrzymuje dodatkowych czarów za atrybuty i nie może dodawać do księgi czarów z list innych klas. Z powodu odmiennych zasad używania magii nie może wybrać klas mistyczny teurg i mistrz wiedzy.\nKażdemu połączonemu czarowi magiczny zwodziciel nadaje nazwę i zapisuje go w księdze. Taki czar ma efekty obu czarów wyjściowych, które działają po kolei, jeden po drugim.\nPołączony czar zyskuje wszystkie deskryptory czarów wyjściowych, ma poziom równy wyższemu z ich poziomów, zawsze rzuca się go w ramach akcji standardowej i nie można go modyfikować metamagią. Jeśli czary wyjściowe należą do różnych szkół magii, mają różne kształty lub wymagają różnych rzutów obronnych, magiczny zwodziciel określa te właściwości podczas tworzenia, wybierając spośród właściwości czarów wyjściowych. Wybór kształtu określa też zasięg i cele oraz to, czy na czar wpływa odporność na czary celu (jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości). Jeśli jakieś efekty połączonego czaru wymagają od celu rzutów obronnych, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru widmowy zabójca).\nMagiczny zwodziciel może mieć w księdze jednocześnie do 10 połączonych czarów.\nJeśli efekty połączonego czaru mają ograniczoną maksymalną liczbę kości obrażeń, obowiązują zamiast tego następujące limity:\nCzar 1. poziomu: do 5 kości obrażeń\nCzar 2. poziomu: do 7 kości obrażeń\nCzar 3. poziomu: do 10 kości obrażeń\nCzar 4. poziomu: do 15 kości obrażeń\nCzar 5. poziomu: do 20 kości obrażeń\nCzar 6. poziomu: nieograniczona liczba kości obrażeń"
+  },
+  "49b9fd0f-86fc-42a9-8cfa-7b65724e0c6c": {
+    "src": "4347551a2eab",
+    "pl": "Potężniejsze sztuczki"
   },
   "49c33851-bd58-4556-bf51-7aec530509d8": {
     "src": "b137e38de00a",
@@ -406,6 +742,14 @@
   "49d388dc-0491-4722-b1f4-bb502ed8098e": {
     "src": "f089469569a4",
     "pl": "Kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} Kondycji."
+  },
+  "49d758ad-3b8f-42cc-8ed1-9aae8a6060aa": {
+    "src": "aa7325db157e",
+    "pl": "{g|Encyclopedia:Speed}Szybkość{/g} barbarzyńcy na lądzie jest o 10 stóp większa niż typowa dla jego {g|Encyclopedia:Race}rasy{/g}. Działa to tylko wtedy, gdy nie nosi on pancerza lub ma lekki albo średni pancerz i nie dźwiga ciężkiego ładunku. Tę {g|Encyclopedia:Bonus}premię{/g} dolicza się przed zmianą szybkości z powodu obciążenia lub pancerza. Kumuluje się ona z innymi premiami do szybkości barbarzyńcy na lądzie."
+  },
+  "4a745c54-23ed-4f4e-98a5-5c06927aefc4": {
+    "src": "b2a6719c1437",
+    "pl": "Arkanista może używać właściwości klasowej Pochłanianie {g|Encyclopedia:Spell}czarów{/g} i sztuczki Pochłanianie magicznych przedmiotów w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zamiast {g|Encyclopedia:Move_Action}akcji ruchu{/g}."
   },
   "4a8093a8-aeb9-4a36-8ee8-08ac4f0da808": {
     "src": "a0e8190dbf26",
@@ -419,6 +763,26 @@
     "src": "e9176910c050",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Charisma}Charyzmy{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "4b338f35-aa44-4bfc-9cde-66e31d3439aa": {
+    "src": "70b69ac8ac30",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby ochronić się przed {g|Encyclopedia:Energy_Damage}obrażeniami od energii{/g}. Wybiera jeden rodzaj energii i zyskuje na niego odporność 10 na 1 minutę na poziom arkanisty. Ochrona rośnie o 5 co 5 poziomów arkanisty (maksymalnie do 30 na 20. poziomie)."
+  },
+  "4b3727e7-b47d-4605-b039-57a86785045e": {
+    "src": "0b836b8572ac",
+    "pl": "Potężniejszy przypływ"
+  },
+  "4b422936-de53-4d72-b1c7-fb78133b2772": {
+    "src": "533c661e6f91",
+    "pl": "Niepiśmienny arkanista"
+  },
+  "4ca1c34e-02d7-4d3b-92b3-6a3a9d9eb908": {
+    "src": "170b02c72180",
+    "pl": "Manipulator czasu"
+  },
+  "4cbadab6-6380-414f-8a19-4e8015a4e7d2": {
+    "src": "7c207f88a014",
+    "pl": "Na 12. poziomie magiczny zwodziciel otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}, {g|Encyclopedia:Bonus}premię{/g} równą połowie liczby rang w {g|Encyclopedia:Persuasion}Perswazji{/g}."
+  },
   "4cc373f6-11e2-4e35-8442-7b12ec03491c": {
     "src": "a19c66fe4bfc",
     "pl": "Przebudzony intelekt"
@@ -426,6 +790,10 @@
   "4cddb0e8-1e10-4659-8a3e-ec5095bcb0cc": {
     "src": "fb5859eac68e",
     "pl": "Wzmocniona mikstura"
+  },
+  "4db45cee-82d8-4e1b-be74-3b75807e76c2": {
+    "src": "ae14f51c6bde",
+    "pl": "Na 5. poziomie zabójca może używać {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Stealth}Skradanie się{/g} nawet wtedy, gdy jest obserwowany. Potrafi zniknąć z oczu na otwartej przestrzeni, choć nie ma się za czym schować."
   },
   "4df0cbe9-5e9b-4fd2-ae25-680b3d2c148b": {
     "src": "7e33cc0a442c",
@@ -435,9 +803,21 @@
     "src": "c9b9c5d4360b",
     "pl": "Stworzenia spoza Planu Cienia wystawione na działanie zasłony cienia otrzymują w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii negatywnej{/g}. Jest to efekt strachu wpływający na umysł.\nŚwiatło Rozpraszacza Ciemności chroni przed tymi {g|Encyclopedia:Damage}obrażeniami{/g}."
   },
+  "4e62351b-7242-4b0f-a86b-3809572435de": {
+    "src": "8903dbef029c",
+    "pl": "Na 4. poziomie magiczny zwodziciel zyskuje zdolność sfabrykowania {g|Encyclopedia:Spell}czaru{/g} ze swojej księgi i rzucenia go. Musi w tym celu wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} o {g|Encyclopedia:DC}ST{/g} 10 + podwojony poziom czaru. Na 4. poziomie może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
+  },
   "4f585505-95af-492b-8996-83f0440a4e3b": {
     "src": "8ee80dda3f9a",
     "pl": "1k4 rundy"
+  },
+  "4f91d493-9c73-4d31-8266-b3aa3c78a26b": {
+    "src": "c9023095f858",
+    "pl": "Przemieniający o brązowym futrze"
+  },
+  "5005ee77-50d1-48c6-9cf5-186b6cfbe12f": {
+    "src": "23ada5dddf3b",
+    "pl": "Na 4. poziomie zabójca zyskuje dostęp do trucizny, która zadaje {g|Encyclopedia:AbilityDamage}obrażenia{/g} {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
   "50b3c30c-8834-450e-be00-aeef5e12dade": {
     "src": "8458399290d8",
@@ -447,6 +827,14 @@
     "src": "e7314082f9be",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "51c0ed9e-7887-4709-8ca2-8d8ec1178e52": {
+    "src": "fd53026f8f71",
+    "pl": "Magiczne wynalazki"
+  },
+  "51ebbb15-338d-4638-90cf-bf136523e95c": {
+    "src": "5fc6ef3c12aa",
+    "pl": "Dzięki opanowaniu magii mistyczni figlarze bywają jeszcze subtelniejszymi i bardziej kłopotliwymi przeciwnikami niż zwykli łotrzykowie. Zręczne sztuczki na odległość zwiększają ich złodziejski kunszt, a zdolność wykonywania ataków z zaskoczenia bez brania w kleszcze lub w ramach czaru pozwala im zadawać ogromne obrażenia."
+  },
   "52298fdb-b72c-4f45-9749-af87847ec887": {
     "src": "5bc4df8efafc",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -454,6 +842,10 @@
   "5282a3ec-7bff-423c-a650-69c0e1818866": {
     "src": "33faae47ffde",
     "pl": "Żywe tornado"
+  },
+  "52b7d533-13b0-4d00-85f1-1a5710705cc2": {
+    "src": "59463d63501e",
+    "pl": "Podszywasz się pod gwiazdę, czyli sławnego aktora lub artystę. Znasz wybór jej największych dzieł, ale umiesz ich używać tylko do osłabiania wrogów, a nie do wzmacniania sojuszników."
   },
   "52dba4af-211b-499f-8961-6c4bb7ef7689": {
     "src": "98716d8856f9",
@@ -467,6 +859,10 @@
     "src": "5d6cba183951",
     "pl": "Przeklęta bomba: klątwa wątłego ciała"
   },
+  "54cfef1d-644d-46a6-a735-fef35fcd0dd7": {
+    "src": "85856091fe2c",
+    "pl": "Zabójca doprowadził swój kunszt do perfekcji i potrafi zadać śmiertelny cios, zanim cel zareaguje. Zdolności Zabójstwo celu może teraz używać w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}. Dodaje też {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia, ilekroć trafi cel naznaczony Znamieniem śmierci, nawet jeśli nie ma nad nim przewagi liczebnej, a cel nie jest {g|Encyclopedia:Flat_Footed}nieprzygotowany{/g}."
+  },
   "54f3c13e-b33c-4b44-80a3-f146994bf988": {
     "src": "212ba423eb98",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa wątłego ciała.\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}."
@@ -474,6 +870,10 @@
   "55f91f86-24d7-4877-913e-9f4c05b2a255": {
     "src": "066bc8cf0ad2",
     "pl": "Gniew Bezbarwnego Władcy"
+  },
+  "5677facd-2b85-4335-8cff-754121ff1bc2": {
+    "src": "fbc4f811101f",
+    "pl": "Strumień kwasu"
   },
   "5687a9ee-94f7-4ed2-b6c3-0a7d180150b4": {
     "src": "ee5cab5311f8",
@@ -483,13 +883,29 @@
     "src": "ecaea4f31c98",
     "pl": "Mdlące ciało"
   },
+  "56d061b7-5aa0-46f7-b43a-239d899fb2d9": {
+    "src": "722cd8a2d5fd",
+    "pl": "Od 14. poziomu barbarzyńca otrzymuje podczas szału {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} przy {g|Encyclopedia:Spell_Resistance}opieraniu się czarom zauroczenia{/g}. Kumuluje się ona ze wszystkimi innymi modyfikatorami, także z premią z morale do rzutów obronnych na Wolę zapewnianą przez szał."
+  },
   "577abad3-a110-4ea4-a97e-2d929226b17a": {
     "src": "673030dafa02",
     "pl": "Mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "58641bb4-e50e-4350-9d34-d42b0ba5d593": {
+    "src": "44f7cc8c68ad",
+    "pl": "Specjalista thassiloński: chciwość"
+  },
   "58fd36b9-6735-41bf-8bed-9d0f5cb60811": {
     "src": "d913ce2b28ce",
     "pl": "Obszar kadzidlanej mgły wokół kadzidlarza rośnie do 30 stóp."
+  },
+  "5919a300-46c2-41f1-9ccd-4edd299804b5": {
+    "src": "fbae5d1418b5",
+    "pl": "Ulepszona szybkość w pancerzu"
+  },
+  "593fcae1-b115-492e-aac8-f1c1edffc159": {
+    "src": "cc7fb8480954",
+    "pl": "Tarcza energii: kwas"
   },
   "59bdc792-b8af-4016-8055-2b8529edf28e": {
     "src": "5c82e5f1aeff",
@@ -511,21 +927,65 @@
     "src": "83fa2a9aaaf5",
     "pl": "Przeklęta bomba: klątwa idiotyzmu"
   },
+  "5b132f34-c5f4-4fe2-99d4-2f19cc535389": {
+    "src": "cb5d489214f9",
+    "pl": "Używanie trucizn: Siła"
+  },
+  "5bdd1e30-b373-43f3-9ba2-36526de3731c": {
+    "src": "bd9af1fc9eef",
+    "pl": "Źródło mocy"
+  },
   "5c7164b3-cf0f-4b8e-a216-ea2220e12c3c": {
     "src": "57b3acab8dbf",
     "pl": "Twój pancerz jest rozgrzany do czerwoności. W każdej {g|Encyclopedia:Combat_Round}rundzie walki{/g} musisz wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} wynosi 20 w pierwszej rundzie i rośnie z każdą kolejną), bo inaczej otrzymasz {g|Encyclopedia:Dice}3k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Efekt nie działa na stworzenia bez pancerza i te, które mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień (w tym tymczasową, zapewnianą przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g})."
+  },
+  "5d718954-71cf-4304-b1c7-63324eb4bfbe": {
+    "src": "37bd281526cd",
+    "pl": "Na 1. poziomie biały mag może zużyć 1 punkt z rezerwuaru magii, aby wykorzystać jedno z miejsc na {g|Encyclopedia:Spell}czary{/g} do rzucenia czaru {g|Encyclopedia:Healing}leczącego{/g} (dowolnego czaru ze słowem „leczenie” w nazwie) z listy kapłana, jakby był na jego liście i został przygotowany. Czar musi mieć poziom, który arkanista potrafi rzucać. Na 10. poziomie biały mag może zużyć 5 punktów z rezerwuaru i miejsce na czar co najmniej 5. poziomu, aby rzucić {g|SpellsBreathOfLife}tchnienie życia{/g}."
   },
   "5e44c775-fc57-45c2-9195-f79ee996b2fa": {
     "src": "2ffa9175aa1d",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}boskich obrażeń{/g} dobra i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\n{g|Encyclopedia:Alignment}Złe{/g} stworzenie bezpośrednio trafione świętą bombą musi wykonać udany rzut obronny na Wytrwałość, bo inaczej będzie {g|ConditionStaggered}zachwiane{/g} w swojej następnej turze. Neutralnym stworzeniom święte bomby zadają połowę obrażeń i nie wywołują zachwiania. Nie działają na stworzenia o dobrym charakterze."
   },
+  "5e85af29-4b36-4286-b55e-be408f97be26": {
+    "src": "6e15bd457da9",
+    "pl": "Używanie trucizn (szybkie)"
+  },
+  "5f2ba000-ad0d-4ee1-b744-1c931c1f0f1b": {
+    "src": "d93be6d8ce5b",
+    "pl": "Improwizowany atak z zaskoczenia"
+  },
+  "5f5fe0a6-4cdf-4e73-bcd9-cf0dd3657d54": {
+    "src": "444fe4d72332",
+    "pl": "Na 5. poziomie widmowy mag może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru magii, aby na następny {g|Encyclopedia:Spell}czar{/g} iluzji arkanisty rzucony w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} zadziałał {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureExtendSpell}Przedłużenie czaru{/g}, {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g} lub {g|FeatureSelectiveSpell}Wybiórczy czar{/g}."
+  },
+  "5fc4ec8e-25c4-45e8-a9be-5247968800f9": {
+    "src": "2aeb38bfc891",
+    "pl": "Na 1. poziomie mistrz żywiołów musi wybrać jeden żywioł: powietrze, ziemię, ogień lub wodę. Może przygotować dziennie jeden dodatkowy {g|Encyclopedia:Spell}czar{/g} każdego poziomu, który potrafi rzucać, ale musi on mieć deskryptor wybranego żywiołu. Ponadto każdy czar z przeciwnej szkoły żywiołu (powietrze przeciwstawia się ziemi, a ogień wodzie) zajmuje dwa miejsca na przygotowane czary."
+  },
   "605708c7-3bda-4af7-9b8d-a72c74735bd8": {
     "src": "e451507c2a8d",
     "pl": "Alchemik zyskuje zdolność tworzenia kognatogenu, czyli podobnej do mutagenu mieszanki, która wzmacnia jeden {g|Encyclopedia:Ability_Scores}atrybut{/g} umysłowy kosztem atrybutu fizycznego. Jeśli kognatogen wzmacnia {g|Encyclopedia:Intelligence}Inteligencję{/g}, nakłada {g|Encyclopedia:Penalty}karę{/g} na {g|Encyclopedia:Strength}Siłę{/g}. Jeśli wzmacnia {g|Encyclopedia:Wisdom}Roztropność{/g}, nakłada karę na {g|Encyclopedia:Dexterity}Zręczność{/g}. Jeśli wzmacnia {g|Encyclopedia:Charisma}Charyzmę{/g}, nakłada karę na {g|Encyclopedia:Constitution}Kondycję{/g}. Poza tym działa dokładnie jak mutagen (także pod względem {g|Encyclopedia:Bonus}premii{/g} z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}). Zawsze, gdy alchemik miałby przygotować mutagen, może zamiast niego przygotować kognatogen. Wszystkie ograniczenia mutagenów dotyczą też kognatogenów, jakby były tą samą substancją: alchemik może mieć naraz tylko jeden mutagen lub kognatogen, kognatogen oddany komuś innemu traci moc, a wypity przez kogoś, kto nie jest alchemikiem, szkodzi. Po zakończeniu efektu alchemik otrzymuje 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} atrybutu, na który kognatogen nałożył karę. Odkrycie Infuzja mutagenu i zdolność klasowa Trwały mutagen dotyczą też kognatogenów."
   },
+  "60911d7c-dc82-4970-928f-7fed0d4b3859": {
+    "src": "31f90f6e6084",
+    "pl": "Przeciwko twojemu następnemu {g|Encyclopedia:Spell}czarowi{/g} arkanisty wróg {g|Encyclopedia:Dice}rzuca{/g} dwa razy na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} i wybiera gorszy wynik."
+  },
+  "62c356ed-f402-4063-99c0-c94eb9cd42cf": {
+    "src": "9055fa1c7307",
+    "pl": "Ukrycie na widoku"
+  },
+  "62c6b00f-f3b4-4a77-bf08-b891bb818871": {
+    "src": "ebbebb69acfd",
+    "pl": "Ulepszony przypływ"
+  },
   "6315ebab-be54-4b81-b769-b3edf94d31db": {
     "src": "b3d65eb2cc62",
     "pl": "Na 2. poziomie alchemik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Na 5. poziomie premia rośnie do +4, a na 8. do +6. Na 10. poziomie alchemik zyskuje całkowitą niewrażliwość na trucizny."
+  },
+  "6317c7ec-5fcf-4c18-9e28-7ce3d5bd6701": {
+    "src": "d93be6d8ce5b",
+    "pl": "Improwizowany atak z zaskoczenia"
   },
   "6446a840-83f2-4e50-a3e7-145fff143525": {
     "src": "b5397c4994e1",
@@ -534,6 +994,10 @@
   "6450b77b-bf8d-44a5-abe1-73f17164f3c6": {
     "src": "5f18561d81d4",
     "pl": "Potężniejszy kognatogen: roztropność i charyzma"
+  },
+  "651e936c-05ef-424b-8106-27b0127c0307": {
+    "src": "1fa6c695a798",
+    "pl": "Zabójca może wykonać specjalny {g|Encyclopedia:Attack}atak{/g} bronią do walki wręcz przeciwko celowi, który o nim nie wie. Atak może dodatkowo {g|ConditionParalyzed}sparaliżować{/g} lub zabić cel (do wyboru zabójcy). Śmiertelny atak to {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}. Nie udaje się, jeśli cel wykryje zabójcę lub rozpozna w nim wroga. Jeśli ofierze nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 10 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} zabójcy + jego modyfikator {g|Encyclopedia:Intelligence}Int{/g}) przeciwko efektowi zabicia, ginie. Jeśli rzut nie powiedzie się przeciwko paraliżowi, ofiara jest {g|Encyclopedia:Helpless}bezbronna{/g} i nie może działać przez {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Combat_Round}rund{/g} i 1 dodatkową rundę na poziom zabójcy. Jeśli rzut się powiedzie, jest to tylko zwykły atak.\nNa 10. poziomie śmiertelny atak staje się {g|Encyclopedia:Standard_Actions}akcją standardową{/g}."
   },
   "65241775-f6f3-498d-9577-97180dcfc75b": {
     "src": "a80753d87caf",
@@ -559,6 +1023,10 @@
     "src": "6675105fe211",
     "pl": "Podłoga to lawa! W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} zadaje wszystkim, którzy na niej stoją, {g|Encyclopedia:Dice}20k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} ({g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} o {g|Encyclopedia:DC}ST{/g} 40 zmniejsza je o połowę)."
   },
+  "689bb80e-7c5d-4bf3-8bc0-3a82b4af3505": {
+    "src": "f2a00126ff2b",
+    "pl": "Na 12. poziomie żywe bóstwo otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}, {g|Encyclopedia:Bonus}premię{/g} równą połowie liczby rang w {g|Encyclopedia:Lore_Religion}Znawstwie (religia){/g}."
+  },
   "68c5f956-20ab-44c0-bc50-0372ec71a564": {
     "src": "0179dad14573",
     "pl": "Bezpośrednie trafienie kwasową bombą alchemika zadaje {g|Encyclopedia:Dice}3k6{/g}+5 punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}. Rozprysk bomby alchemika zawsze zadaje 8 obrażeń. {g|Encyclopedia:DC}ST{/g} tego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} wynosi 17.\nStworzenie bezpośrednio trafione kwasową bombą otrzymuje 1 {g|Encyclopedia:Combat_Round}rundę{/g} później dodatkowe 1k6 punktów obrażeń od kwasu."
@@ -571,6 +1039,10 @@
     "src": "dc3a17a2447e",
     "pl": "Nieustanny kontakt z dziwnymi chemikaliami poszerzył umysł alchemika. Jego {g|Encyclopedia:Intelligence}Inteligencja{/g} na stałe rośnie o 2 punkty."
   },
+  "69b187f5-02de-463e-8a8d-4c27f8bca5e5": {
+    "src": "7145cda50b0b",
+    "pl": "Na 1. poziomie magiczny wynalazca otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} {g|Encyclopedia:Bonus}premię{/g} równą połowie poziomu arkanisty."
+  },
   "69f5aae8-b23b-4d12-889b-8634418ca5bf": {
     "src": "0e5748014ed2",
     "pl": "Ukierunkowany wybuch"
@@ -582,6 +1054,10 @@
   "6a59dd7f-b21b-45a8-8e94-6c82f31ac051": {
     "src": "f0a18999f4ae",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "6ba78564-894e-48e7-92b4-93ce3941a788": {
+    "src": "ac0cb0edb388",
+    "pl": "Na 20. poziomie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy podczas szału do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} rośnie do +4. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 4 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
   "6bc6fb38-b654-4e2c-bb4c-1b1262a844e0": {
     "src": "24e04b30de91",
@@ -603,9 +1079,25 @@
     "src": "e7d44675262d",
     "pl": "Kwasowa bomba"
   },
+  "6dd81832-86d9-469c-9b29-8406f32f2ef9": {
+    "src": "734093ca5085",
+    "pl": "Arkaniści potrafią posługiwać się każdą {g|Encyclopedia:Weapon_Proficiency}bronią prostą{/g}. Nie potrafią nosić żadnych pancerzy ani używać tarcz. Pancerz krępuje gesty arkanisty, przez co {g|Encyclopedia:Spell}czary{/g} z komponentami somatycznymi mogą się nie udać."
+  },
+  "6e4921cd-f157-40e0-8666-864431e0352f": {
+    "src": "76a2e3a663e8",
+    "pl": "Rezerwuar magii: wyższy poziom rzucającego"
+  },
   "6ea5d91b-ba34-4029-860b-07121b9fba2f": {
     "src": "16f8578d5f91",
     "pl": "Rozgrzany ciężki pancerz"
+  },
+  "70b0055a-8e8d-4c5c-bbf6-763fbbdee432": {
+    "src": "b6bd584e9415",
+    "pl": "Trucizna zabójcy: Kondycja"
+  },
+  "70f6e5f7-d73d-449e-8133-eb0b92218d33": {
+    "src": "6f109a22b430",
+    "pl": "Biały mag to arkanista dotknięty boską mocą i obdarzony zdolnością leczenia innych."
   },
   "717513b8-5711-4a9f-a523-24cca2a82793": {
     "src": "c9ca41c685f0",
@@ -627,6 +1119,10 @@
     "src": "e805a68f4b4c",
     "pl": "Wielki mutagen: kondycja i zręczność"
   },
+  "744ca160-ed9b-49f8-b63d-2c78ee29fc86": {
+    "src": "d93be6d8ce5b",
+    "pl": "Improwizowany atak z zaskoczenia"
+  },
   "746d5cc7-c389-4fbb-ba2d-eb73b9a7e336": {
     "src": "c49dd0dedf9a",
     "pl": "Kognatogen: inteligencja"
@@ -634,6 +1130,10 @@
   "756390e0-a712-4956-8f69-763cc7293d6b": {
     "src": "7eef05f2db7f",
     "pl": "Władza nad śmiercią"
+  },
+  "76c08a31-6047-4573-b167-2cf8b7a5b675": {
+    "src": "f3dbc50d4551",
+    "pl": "Gdy arkanista zużywa 1 punkt z rezerwuaru magii, aby zwiększyć {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} {g|Encyclopedia:Spell}czaru{/g}, poziom rośnie o 2 zamiast o 1. Gdy zużywa 1 punkt, aby zwiększyć {g|Encyclopedia:DC}ST{/g} czaru, rośnie on o 2 zamiast o 1."
   },
   "7765f26a-a41e-40a6-be74-d156eb466570": {
     "src": "e23b4ad2f529",
@@ -651,9 +1151,29 @@
     "src": "e5f64011f76d",
     "pl": "Bomba rzucona przez alchemika nie wpływa na jego sojuszników."
   },
+  "7853634b-5a65-48fc-822e-91b204eb25b7": {
+    "src": "23dcd3b766f5",
+    "pl": "Uwielbiasz eksperymenty i masz rękę do magicznych przedmiotów. Nosisz ze sobą ich imponującą kolekcję, aby zawsze mieć pod ręką narzędzia, którymi przechytrzysz los."
+  },
+  "78b38ebd-8c09-4213-91f7-509609766f9b": {
+    "src": "a7f9cf60b93f",
+    "pl": "Pusta iskra"
+  },
+  "78d7749d-7d1e-4543-b8b5-d25ebd407a45": {
+    "src": "3a388fe3cfdb",
+    "pl": "Najbardziej zaufany wyznawca"
+  },
+  "78f4c9c6-43c3-4092-ad90-152ab5fef648": {
+    "src": "2a1da4a4b084",
+    "pl": "Arkanista ma wrodzony zasób magicznej energii, z którego zasila sztuczki arkanisty i wzmacnia {g|Encyclopedia:Spell}czary{/g}. Rezerwuar magii może pomieścić najwyżej 3 + poziom arkanisty punktów. Każdego dnia podczas przygotowywania czarów napełnia się surową energią i zyskuje 3 + połowa poziomu arkanisty punktów. Punkty z poprzedniego dnia przepadają. Można je też odzyskiwać dzięki właściwości klasowej Pochłanianie czarów i niektórym sztuczkom arkanisty. Rezerwuar nigdy nie pomieści więcej punktów, niż wynosi podane maksimum, a nadwyżka przepada.\nPunkty z rezerwuaru zasilają wiele mocy arkanisty. Ponadto za każdym razem, gdy arkanista rzuca czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru, aby zwiększyć o 1 {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} lub {g|Encyclopedia:DC}ST{/g} tego czaru. Na jeden czar można w ten sposób zużyć najwyżej 1 punkt."
+  },
   "7ac520a9-8f72-402a-a658-5603b8c6b997": {
     "src": "799d6296831d",
     "pl": "Potężniejszy kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Strength}Siły{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
+  },
+  "7b736cff-4beb-4813-a16d-6f1c168e600c": {
+    "src": "0635cfdaeb8b",
+    "pl": "Ta zdolność tymczasowo zwiększa siłę {g|Encyclopedia:Attack}ataku{/g}, {g|Encyclopedia:HP}zdrowie{/g} i odporność na wrogą kontrolę, ale też osłabia obronę. Po zakończeniu szału postać jest {g|ConditionFatigued}zmęczona{/g} i przez krótki czas słabsza."
   },
   "7c4a3706-c2bf-43fd-aa66-e34350ffeccf": {
     "src": "263803e9eed8",
@@ -679,21 +1199,53 @@
     "src": "2843cd0f6e2c",
     "pl": "Mumifikacja"
   },
+  "7d7e9f5c-b28c-4eb0-964b-e880b86893ef": {
+    "src": "873b43e5fa00",
+    "pl": "Tajemniczy dar"
+  },
   "7e287592-ba5d-4be6-8af4-df1c76cc99cc": {
     "src": "a81955409a0b",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "7e2a9dda-8dd8-49ac-8fbc-25499ee34083": {
+    "src": "3855e38d7722",
+    "pl": "Arkanista może wystrzelić mroźny pocisk. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od zimna za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Ponadto cel jest {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje zachwianie."
   },
   "7e2ec7ff-44a4-483d-9993-af5a1f73c067": {
     "src": "917d13c818ad",
     "pl": "Wielki kognatogen: inteligencja i roztropność"
   },
+  "7ea7c328-e425-47a0-963d-fcc15198e346": {
+    "src": "d1d9ea654105",
+    "pl": "Podstępne czary"
+  },
+  "7eb48ae5-f7f1-4c58-bbfe-df6f975d763b": {
+    "src": "e79fd37a3cf1",
+    "pl": "Otrzymujesz {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie) i {g|Encyclopedia:Bonus}premię{/g} +5 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}."
+  },
   "7ec2bc38-315d-46c8-8865-ce903d0db1a4": {
     "src": "96fc6eae5e1e",
     "pl": "Sojusznik w butelce VI"
   },
+  "7f642989-8c60-4e4f-917a-d597faa113ad": {
+    "src": "e5a23c558d27",
+    "pl": "Prześlizg wymiarowy"
+  },
   "7f907a1e-5030-4348-93cb-8f09f6e88ce5": {
     "src": "c5a185c07828",
     "pl": "Wielki mutagen: siła i zręczność"
+  },
+  "7fc793c7-7cd8-4c9c-b471-fa3378124c13": {
+    "src": "a0861ec77dec",
+    "pl": "Pancerny olbrzym otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i {g|Encyclopedia:CMD}OMB{/g} oraz do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} tratowania. Otrzymuje też premię +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko atakom szarży oraz do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko szarżującym stworzeniom."
+  },
+  "80605248-4b43-4f27-b9c0-52838f17e636": {
+    "src": "159598784145",
+    "pl": "Ta sztuczka działa jak Lanca błyskawic, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Wszystkie stworzenia obok celu otrzymują wtedy {g|Encyclopedia:Damage}obrażenia{/g} równe połowie wyrzuconych {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę. Rzut obronny celu nie ma wpływu na stworzenia obok niego. Aby wybrać tę sztuczkę, arkanista musi mieć Lancę błyskawic."
+  },
+  "807162c0-8e67-40d9-b6e9-113c66a8ad90": {
+    "src": "3259557c2176",
+    "pl": "Supremacja przemiany"
   },
   "80a41758-880f-4390-8378-6fd6633548f4": {
     "src": "a32303b2a502",
@@ -702,6 +1254,14 @@
   "80e27b02-de37-4970-89a9-d7eaeda89059": {
     "src": "e709b06fe0f1",
     "pl": "Wielki mutagen: zręczność i kondycja"
+  },
+  "82073329-07db-481c-9fd0-f75a7ec85796": {
+    "src": "ea901b5da0cb",
+    "pl": "U niektórych arkanistów moc wzbierająca w ich wnętrzu jest tak wielka, że ledwo ją powstrzymują. Uczą się kształtować tę magiczną energię bez zamykania jej w czarach."
+  },
+  "8214a3fe-8fa0-49df-8e20-f8d2cbcb0c4e": {
+    "src": "bf3b05729a4d",
+    "pl": "W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} zabójca może wykonać specjalny {g|Encyclopedia:Attack}atak{/g} przeciwko celowi naznaczonemu Znamieniem śmierci. Cel nie może widzieć zabójcy. Zabójca próbuje trafić w najsłabszy punkt celu, co bardzo utrudnia zadanie i nakłada na atak {g|Encyclopedia:Penalty}karę{/g} –2. Trafiony cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + poziom zabójcy + jego modyfikator {g|Encyclopedia:Intelligence}Int{/g}). Jeśli rzut się nie powiedzie, cel natychmiast ginie. Jeśli się powiedzie, atak liczy się jako {g|Encyclopedia:Critical}trafienie krytyczne{/g} (które zabójca nadal musi potwierdzić). Cel uświadamia sobie też, że właśnie otarł się o śmierć, i jest {g|ConditionShaken}wstrząśnięty{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Bez względu na wynik rzutu cel jest przez 24 godziny niewrażliwy na Zabójstwo celu tego zabójcy."
   },
   "8243870b-c011-42f5-839c-45fa074c0029": {
     "src": "cc42d2f46939",
@@ -719,6 +1279,10 @@
     "src": "53e378e4d8d5",
     "pl": "Tworząc bombę, alchemik może wybrać, że zada ona {g|Encyclopedia:Energy_Damage}obrażenia od kwasu{/g}.\nStworzenie bezpośrednio trafione kwasową bombą otrzymuje 1 {g|Encyclopedia:Combat_Round}rundę{/g} później dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń od kwasu."
   },
+  "84f97a67-901c-4472-b888-e2e4e43ccb63": {
+    "src": "22b730277dc4",
+    "pl": "Mistyczne źródło otrzymuje jedno dodatkowe miejsce na {g|Encyclopedia:Spell}czar{/g} na każdym poziomie czarów arkanisty, które potrafi rzucać. Liczba czarów, które może przygotować na każdym poziomie, maleje jednak o 1. Jeśli spadnie do 0, nadal otrzymuje miejsca na czary tego poziomu, których może używać do rzucania czarów z {g|Encyclopedia:Feat}atutami{/g} metamagicznymi."
+  },
   "852d83b8-4c0f-4595-b4ba-c2e1068dbb75": {
     "src": "c31f2238e1c3",
     "pl": "Mroźna bomba"
@@ -727,9 +1291,21 @@
     "src": "7645d739b936",
     "pl": "Potężniejszy mutagen: zręczność i siła"
   },
+  "85bfc6a3-ab7f-4cf3-9a34-12d069788516": {
+    "src": "f8fe7411ed7e",
+    "pl": "Jedni uczą się magii, aby zyskać potęgę, inni w imię wyższego celu. Magiczny zwodziciel nauczył się oszukiwać samą magię i łączy znane czary, aby wymyślać całkiem nowe formy manipulacji."
+  },
   "85bfcc89-0352-4490-bfdd-206a81c529fe": {
     "src": "80ae28c8c6ee",
     "pl": "Wszyscy alchemicy otrzymują na 1. poziomie dodatkowy {g|Encyclopedia:Feat}atut{/g} Rzucanie czymkolwiek. Alchemik dodaje modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g} do {g|Encyclopedia:Damage}obrażeń{/g} zadawanych bronią rozpryskową, także do obrażeń od rozprysku."
+  },
+  "85f562b7-030b-4d19-a043-3dc54049acdb": {
+    "src": "ceb1d2c6986d",
+    "pl": "Na 3. poziomie pancerny olbrzym potrafi wykorzystać pancerz, aby unikać śmiertelnych ciosów. W ciężkim pancerzu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko {g|Encyclopedia:Dice}rzutom{/g} na potwierdzenie {g|Encyclopedia:Critical}trafienia krytycznego{/g}. Premia rośnie o 1 co 3 poziomy powyżej 3. (maksymalnie +6 na 18. poziomie)."
+  },
+  "874c6379-efd5-4495-8308-28a2450bc8c2": {
+    "src": "7eaf27912a87",
+    "pl": "Od 1. poziomu magiczny zwodziciel może wykonywać {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} zamiast testów {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}."
   },
   "876e944a-c500-4475-b2b4-c99611076bfc": {
     "src": "33d023443fe8",
@@ -739,6 +1315,10 @@
     "src": "1a4c581c8481",
     "pl": "Na 18. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIX}przywołanie sojusznika natury IX{/g} do księgi formuł jako ekstrakt 6. poziomu."
   },
+  "87f926dc-b824-4f9b-a1b7-36dc70aebaa6": {
+    "src": "0b2b238022d9",
+    "pl": "Arkaniści poznają sztuczki, które pozwalają im za punkty z rezerwuaru magii powielać proste {g|Encyclopedia:Spell}czary{/g} lub efekty {g|Encyclopedia:Feat}atutów{/g}."
+  },
   "87febf53-5044-465a-9abc-148844f80e5f": {
     "src": "722175538fc0",
     "pl": "Grenadierzy uczą się korzystać ze swoich talentów w wirze walki, nawet gdy nie są pod wpływem mutagenów. Poznają sposoby łączenia ataków bronią z alchemiczną magią i rezygnują z biegłości w truciznach, aby lepiej posługiwać się bombami lub łączyć alchemiczne przedmioty ze sztuką walki. Niezwykłym skutkiem ubocznym ich wprawy w szybkim używaniu bomb i alchemicznych przedmiotów jest to, że potrafią też szybko i bezpiecznie pić mikstury, eliksiry i mutageny, nie narażając się przy tym na niebezpieczeństwo."
@@ -747,17 +1327,45 @@
     "src": "8ba1e4a13aff",
     "pl": "Ulepszona reanimacja"
   },
+  "8b18bd64-6b57-4fc2-bcbf-2c2334fee9dc": {
+    "src": "c39a40f8fe63",
+    "pl": "Razmirańska maska"
+  },
+  "8c0fe875-1131-47f6-a18f-0f8d72874ece": {
+    "src": "174de4f2f92a",
+    "pl": "Mag natury traci dostęp do listy {g|Encyclopedia:Spell}czarów{/g} arkanisty i zamiast niej używa listy czarów druida. Jego czary nadal liczą się jako czary wtajemniczeń, a ich {g|Encyclopedia:DC}ST{/g} i liczba dodatkowych czarów dziennie zależą od modyfikatora {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
   "8c3de933-6185-4121-892f-2a766fed39ae": {
     "src": "1cafbc72f73a",
     "pl": "Alchemiczna broń"
+  },
+  "8c3fec93-c1bc-4ef5-ba6f-64dc6de8fb72": {
+    "src": "9f922c3bf3ef",
+    "pl": "W ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii. Następny {g|Encyclopedia:Spell}czar{/g} arkanisty rzucony w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} ma wtedy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} wyższy o 1 lub {g|Encyclopedia:DC}ST{/g} wyższy o 1. Na jeden czar można w ten sposób zużyć najwyżej 1 punkt."
+  },
+  "8c404a80-90d8-4fd1-956a-f98020234723": {
+    "src": "1a3c060c0533",
+    "pl": "Iluzoryczny pancerz"
   },
   "8c5c4e36-c49a-4f7b-b323-28e05f208c3c": {
     "src": "d075ae4f7da5",
     "pl": "Dziki mutagen"
   },
+  "8cce2ac0-01a6-4e7a-bd89-4aa21dbbcfd6": {
+    "src": "af8a160a3a89",
+    "pl": "Od 17. poziomu barbarzyńca nie jest już {g|ConditionFatigued}zmęczony{/g} po zakończeniu szału."
+  },
+  "8d470402-74ca-4c84-98ce-899f9b7d363e": {
+    "src": "edbd5672b554",
+    "pl": "Arkanista może wystrzelić strumień kwasu. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w bliskim zasięgu. {g|Encyclopedia:Attack}Atak{/g} zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od kwasu za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Cel jest też {g|ConditionSickened}zamroczony{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje zamroczenie."
+  },
   "8d53e0bb-6b80-4b4f-bbd5-2dddce028c72": {
     "src": "b827cef36557",
     "pl": "To specjalny rodzaj mikstury, która wzmacnia jedne zdolności alchemika kosztem osłabienia innych. Mutageny pozwalają mu wyspecjalizować się w określonym stylu walki, na przykład w ataku, obronie lub walce na dystans."
+  },
+  "8dd9d65f-20c3-452a-a74d-5a7b0979b68c": {
+    "src": "ed3e390d33f7",
+    "pl": "Tłumienie odwagi"
   },
   "8ddcad55-ed16-4c66-bbac-9dfff4b94737": {
     "src": "6dd858a8bb6c",
@@ -767,21 +1375,69 @@
     "src": "7aa1ae423766",
     "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
   },
+  "8f02e10a-1ed3-457d-84ce-ffb604bddfe5": {
+    "src": "d317e09d116e",
+    "pl": "Oszukać odporność"
+  },
+  "8f1f78e3-9232-4ad8-a44e-54fdd5b64fe4": {
+    "src": "492e4fd3d754",
+    "pl": "Pobożna przebiegłość"
+  },
+  "8f74d228-ec45-4c6f-a0a3-d19658f1908c": {
+    "src": "48367c93f8d7",
+    "pl": "Tańcząca elektryczność"
+  },
+  "90939a67-55c1-4e1f-8cd4-65c49de55f27": {
+    "src": "88022bf472b7",
+    "pl": "Na 7. poziomie mistyczne źródło może użyć Mistycznego przypływu, aby wykonać dwa {g|Encyclopedia:Attack}rzuty na atak{/g} związane z {g|Encyclopedia:Spell}czarem{/g} i wybrać lepszy wynik."
+  },
   "90f9ee35-9ff3-4bfc-b39f-9b1f777c18d4": {
     "src": "3567821f5748",
     "pl": "Mutagen: kondycja"
+  },
+  "9170574a-7f65-49a7-a593-57636f114234": {
+    "src": "2a1ff2b069cf",
+    "pl": "Rezerwuar magii: ST"
+  },
+  "917dad5a-1a04-4829-acc4-b9b0663338ec": {
+    "src": "d80870922b87",
+    "pl": "Mistyczny potomek"
   },
   "923428b6-1f10-43cf-8550-c422abc06f01": {
     "src": "89f2e9cbf55e",
     "pl": "Kadzidlana mgła: gęsta mgła"
   },
+  "93409cb1-bfc0-426f-b795-2e1d772aa042": {
+    "src": "824371454cf4",
+    "pl": "Rezerwuar magii"
+  },
+  "93c96232-23c0-4a1a-8169-37f5a655062b": {
+    "src": "ac0a79dd72ca",
+    "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby zapewnić sobie {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Odporność ta jest równa 6 + poziom arkanisty."
+  },
+  "96ec3b43-5c4c-4933-b815-d344fc484abd": {
+    "src": "d3781ba24243",
+    "pl": "Biegłości arkanisty"
+  },
   "9727d1bd-995e-4ca7-b405-855b7db469a9": {
     "src": "c080252494ff",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Wisdom}Roztropności{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
   },
+  "976b2c4a-bda8-42d5-b006-41bac958e055": {
+    "src": "b0655cbe3b86",
+    "pl": "Zależy od wybranych właściwości."
+  },
   "982a04b2-c8d7-41e0-a54a-c9dfdcee21bb": {
     "src": "50e62b4f4c8b",
     "pl": "Alchemiczna broń: ogień alchemiczny"
+  },
+  "9937c7e2-c0f9-4165-a583-eb6b353a0788": {
+    "src": "73276ed3ebb7",
+    "pl": "Podmuch dźwięku"
+  },
+  "9a3006cd-2ea8-4a98-b570-12d6f4157e9b": {
+    "src": "772cdae6f3c2",
+    "pl": "Potężna sztuczka"
   },
   "9af39fb6-c529-4323-91b0-434d142f6aa2": {
     "src": "485870572c51",
@@ -795,6 +1451,10 @@
     "src": "2dd4e6b11cd3",
     "pl": "Kadzidło"
   },
+  "9b51d768-43b1-4757-8f84-5dcad30340da": {
+    "src": "b02bdcef1fac",
+    "pl": "Śmiertelny atak: paraliż"
+  },
   "9c133640-3f42-472c-9621-08ef0f90af12": {
     "src": "e8c9a8a2c78b",
     "pl": "Potężniejszy mutagen: kondycja i siła"
@@ -802,6 +1462,22 @@
   "9c3dee9d-5577-43fa-8e96-ef1657d0d338": {
     "src": "0be142668a3e",
     "pl": "Niewrażliwość na trucizny"
+  },
+  "9c7064b2-4c5b-42d6-af72-a753258df26e": {
+    "src": "13217445c293",
+    "pl": "Specjalista thassiloński: zawiść"
+  },
+  "9da31dc4-daaa-4811-aec9-545cb6c6d9dc": {
+    "src": "064bd5185561",
+    "pl": "Arkaniści, którzy czują więź z siłami żywiołów, czasem skupiają się na jednym z nich i okazują jego moc we wszystkim, co robią."
+  },
+  "9dad03fd-153d-49d6-a4cf-241c7112216e": {
+    "src": "68c26e6b87e1",
+    "pl": "Chowaniec"
+  },
+  "9db5696f-6d27-44a8-910a-31beb3cbf8b2": {
+    "src": "46c9cecaa8c8",
+    "pl": "Rezerwuar magii"
   },
   "9e1e3cf0-63dd-4190-b761-00291e11dca6": {
     "src": "834ceefaa000",
@@ -811,9 +1487,33 @@
     "src": "188e9ecc1af4",
     "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +8 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i premię alchemiczną +8 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "9ebfaa16-eab5-42e3-9369-c58ad3f759e9": {
+    "src": "0ebcc83493e4",
+    "pl": "Mistyczny łotr"
+  },
+  "9eedfffb-f748-4021-a351-dea17bf66158": {
+    "src": "6ab4be651eef",
+    "pl": "Twój następny {g|Encyclopedia:Spell}czar{/g} arkanisty będzie mieć wyższy {g|Encyclopedia:DC}ST{/g}."
+  },
+  "9f4085b7-40b7-49ee-8f9f-171aa457c8a1": {
+    "src": "9edaaa0fdce6",
+    "pl": "Masz wrodzony mistyczny dar i używasz go dla własnej korzyści. Śladem Razmira ogłaszasz się głupim i łatwowiernym tłumom żywym bogiem i rozsiewasz najróżniejsze plotki o swojej rzekomej boskości."
+  },
+  "9f53738b-562e-4606-97e5-55764cfb0cbc": {
+    "src": "7b8b8740ae7c",
+    "pl": "Zabójstwo celu"
+  },
+  "9f9d2e7f-45f0-498a-8140-2b69beae5c21": {
+    "src": "52724ebb8080",
+    "pl": "Niepiśmienny arkanista kieruje się inną tradycją magii wtajemniczeń. Używa listy {g|Encyclopedia:Spell}czarów{/g} wiedźmy zamiast listy czarodzieja i zaklinacza."
+  },
   "9fe35876-3812-4d28-a223-7a3213e89e1a": {
     "src": "a283d4a2299f",
     "pl": "Potężniejszy mutagen: siła i kondycja"
+  },
+  "a016823c-5774-4360-b8fc-8dad1e3d23e2": {
+    "src": "85ce2e4740e8",
+    "pl": "Tarcza energii: zimno"
   },
   "a0c8197a-58d6-401d-8f14-7e077f2c1dd5": {
     "src": "0d4356d40ab4",
@@ -835,9 +1535,17 @@
     "src": "88370e6543be",
     "pl": "Potężniejszy kognatogen: inteligencja i roztropność"
   },
+  "a273f5b5-f4c1-442a-8aed-f9fce70233f1": {
+    "src": "e4af9d4b461c",
+    "pl": "Ta zdolność pozwala postaci reagować na niebezpieczeństwo szybciej niż inni. Dzięki niej w niektórych sytuacjach unika {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} i jest niewrażliwa na część taktycznych przewag wroga."
+  },
   "a2a23ced-1fdd-4be2-8364-7972ee2ebdb7": {
     "src": "4f5fb547bdc7",
     "pl": "Alchemik uczy się chronić swoje najważniejsze organy, co zmniejsza ryzyko śmiertelnej rany. Gdy otrzymuje {g|Encyclopedia:Critical}trafienie krytyczne{/g} lub atak z zaskoczenia, jest 25% szans, że zostanie on zanegowany, a {g|Encyclopedia:Damage}obrażenia{/g} będą zwykłe.\nEfekt nie kumuluje się z podobnymi zdolnościami, które negują trafienia krytyczne i ataki z zaskoczenia (na przykład z pancerzem z fortyfikacją). Alchemik może wybrać to odkrycie do trzech razy. Efekty się kumulują i zwiększają szansę do 50%, a potem do 75%."
+  },
+  "a2a7f425-ddc7-473b-9c0e-a84071f3a0f9": {
+    "src": "7f00f7dc6df9",
+    "pl": "Rezerwuar magii: wybiórczy czar"
   },
   "a2e6715b-d7a9-44bc-81e8-4094bd306ee4": {
     "src": "233249fa0275",
@@ -855,9 +1563,29 @@
     "src": "593bce4f1832",
     "pl": "Sojusznik w butelce I"
   },
+  "a385a4f8-7609-4eaf-b1c2-af199607b723": {
+    "src": "f3aed6cb9aca",
+    "pl": "Biegłości barbarzyńcy"
+  },
+  "a3f3ad40-fd9f-4b68-8505-5af4eb900769": {
+    "src": "31c6690283e5",
+    "pl": "Czary wiedźmy"
+  },
   "a3f7164a-e991-4819-8603-52684b11532e": {
     "src": "2299325a04bb",
     "pl": "Wielki kognatogen: roztropność i charyzma"
+  },
+  "a40127b6-a493-4d54-a269-b609a4b309c1": {
+    "src": "62b40a4f1b46",
+    "pl": "Silna więź z istotami baśniowymi sprawia, że gnomy mają naturalne predyspozycje do magii Pierwszego Świata. Widmowi magowie poświęcają czas na poznanie nowoczesnych technik arkanistów i stają się prawdziwymi mistrzami metamagii w szkole iluzji."
+  },
+  "a4d728e5-c758-4ce5-bb7f-76a439597b4c": {
+    "src": "0677c73969df",
+    "pl": "Tajemniczy dar: klątwa"
+  },
+  "a4db8505-1c59-48b5-94c8-5f831ef2c4db": {
+    "src": "f6bbdc8725a7",
+    "pl": "Na 3. poziomie mistyczne źródło może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} przelać więcej mocy w {g|Encyclopedia:Spell}czary{/g} i zdolności. Może zwiększyć {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|Encyclopedia:DC}ST{/g} czaru o 2 lub zwiększyć o 2 efektywny poziom arkanisty przy używaniu sztuczki arkanisty. Po użyciu tej zdolności jest {g|ConditionFatigued}zmęczone{/g}. Jeśli już było zmęczone, staje się {g|ConditionExhausted}wyczerpane{/g}. Jeśli jest wyczerpane, nie może jej użyć. Zdolność nie kumuluje się ze zużywaniem punktów rezerwuaru magii na zwiększenie poziomu rzucającego lub ST czaru."
   },
   "a50099a8-c011-4b5c-8895-d952637dfd77": {
     "src": "a93c0b1b76c6",
@@ -866,6 +1594,14 @@
   "a5ab7686-5c0c-4789-9429-2d55d2b9a698": {
     "src": "c5a185c07828",
     "pl": "Wielki mutagen: siła i zręczność"
+  },
+  "a5bc9182-27f6-46c2-8a1f-4457b765a593": {
+    "src": "4e25728a8065",
+    "pl": "Na 11. poziomie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy podczas szału do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} rośnie do +3. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 3 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
+  "a5e9c8fb-d930-4f61-9ad6-9af051356f59": {
+    "src": "06274da56241",
+    "pl": "Arkanista nasyca się wytrzymałością roślin, które bada. Może zużyć 1 punkt z rezerwuaru magii, aby na 1 minutę na poziom arkanisty otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} N/{g|Encyclopedia:Damage_Type}sieczne{/g}, gdzie N jest równe jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dopóki zdolność działa, na potrzeby zdolności i {g|Encyclopedia:Spell}czarów{/g} liczy się zarówno jako stworzenie swojego pierwotnego typu, jak i roślina."
   },
   "a605b412-35bb-40e8-ac7c-1c11419dea54": {
     "src": "94f0d1d60744",
@@ -878,6 +1614,14 @@
   "a685e995-5b10-4bd1-b25a-d01db7490b41": {
     "src": "ef5df491dc21",
     "pl": "Na 10. poziomie chirurg dodaje {g|SpellsBreathOfLife}tchnienie życia{/g} do księgi formuł jako ekstrakt 4. poziomu. Zdolność Lecznicza infuzja działa też na ten ekstrakt."
+  },
+  "a7128159-4387-4cd1-8e06-b87d99ca50c8": {
+    "src": "3e883b85ad86",
+    "pl": "Magiczny zwodziciel"
+  },
+  "a78056a6-b63f-48b5-82fc-f7d532dcec5a": {
+    "src": "c71f49b3f54a",
+    "pl": "Na 4. poziomie manipulator czasu może przywrócić wszystkie {g|Encyclopedia:Spell}czary{/g} i zdolności sobie lub sojusznikowi, jak po pełnym {g|Encyclopedia:Rest}odpoczynku{/g} (bez innych jego korzyści). Dopóki cel naprawdę nie odpocznie, {g|Encyclopedia:DC}ST{/g} wszystkich jego czarów i zdolności jest niższe o 1 i ta zdolność nie może na niego ponownie zadziałać. Nie można jej używać w walce. Na 4. poziomie manipulator czasu może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
   },
   "a7c64f4b-9c1d-4d20-b4a9-937694c75c13": {
     "src": "e87479c879db",
@@ -894,6 +1638,10 @@
   "a8ee195c-af94-478f-adf6-98ec17da3b36": {
     "src": "9a0e1e8b5d88",
     "pl": "Preparator"
+  },
+  "a905dc0a-c804-46b7-bec9-2e385f50533b": {
+    "src": "8c961570381c",
+    "pl": "Ta sztuczka działa jak Łuk płomieni, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Każdy cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, staje wtedy w płomieniach. Dopóki ogień nie zostanie ugaszony, cel otrzymuje {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} na początku każdej swojej tury. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} może wykonać rzut obronny na Refleks, aby ugasić płomienie."
   },
   "ab05b886-9194-495a-9797-bd72d1b80f26": {
     "src": "6745c99a2d1a",
@@ -917,23 +1665,51 @@
   },
   "ae461d9f-eed0-4f13-bd28-152699889776": {
     "src": "ccfebce59122",
-    "pl": "Każda mikstura wypita przez alchemika działa dwa razy dłużej, jakby wpływał na nią {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureExtendSpell}Wydłużenie czaru{/g}."
+    "pl": "Każda mikstura wypita przez alchemika działa dwa razy dłużej, jakby wpływał na nią {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureExtendSpell}Przedłużenie czaru{/g}."
   },
   "ae56edf1-865f-42de-bfc2-989c7cd26e87": {
     "src": "15c1757ec348",
     "pl": "Na 10. poziomie alchemik zyskuje całkowitą niewrażliwość na trucizny."
   },
+  "ae69c591-a6cf-4340-b57d-2d09bfa11c17": {
+    "src": "1ad45c63131a",
+    "pl": "Błąd czasu"
+  },
+  "ae85ce47-35b8-4e70-9163-b04e2863e4b8": {
+    "src": "ad23ed76d198",
+    "pl": "Arkanista ma wrodzony rezerwuar energii wtajemniczeń, której może używać do magicznych zdolności i wzmacniania {g|Encyclopedia:Spell}czarów{/g}. Punkty rezerwuaru odnawia {g|Encyclopedia:Rest}odpoczynek{/g} lub poświęcenie przygotowanego czaru."
+  },
+  "ae966ad8-a805-48b0-8339-481221b2e1c0": {
+    "src": "23a4a5984c64",
+    "pl": "Zabójcy potrafią posługiwać się kuszą, sztyletem, rapierem, krótkim łukiem i krótkim mieczem. Potrafią też nosić lekkie pancerze, ale nie używać tarcz."
+  },
   "aeaa8d6b-cf2c-4c6b-a37b-0e86c102023a": {
     "src": "e02a57d9736f",
     "pl": "Każdy nieumarły i każdy {g|Encyclopedia:Alignment}zły{/g} przybysz, który wejdzie w kadzidlaną mgłę, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zostanie alchemicznie {g|ConditionSickened}zamroczony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "aed909f2-8a29-45ef-89e9-90a57d8fa21d": {
+    "src": "ae0f3a63a1c9",
+    "pl": "Na 1. poziomie arkanista może w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} zużyć dostępne miejsce na {g|Encyclopedia:Spell}czar{/g} arkanisty, które do końca dnia jest niedostępne, jakby posłużyło do rzucenia czaru. Dziennie może użyć tej zdolności tyle razy, ile wynosi jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dodaje to do rezerwuaru magii tyle punktów, ile wynosi poziom zużytego miejsca. Nie można tak zużywać {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g} (czarów poziomu 0). Punkty ponad maksimum rezerwuaru przepadają."
   },
   "af1e6760-027b-4f23-a3a6-9a10572bf240": {
     "src": "0c6f8bd3e691",
     "pl": "Metamorf dodaje {g|Encyclopedia:Stealth}Skradanie się{/g} do swoich {g|Encyclopedia:Skills}umiejętności{/g} klasowych."
   },
+  "af64f6e2-7d05-4446-b82c-ea26db832a3a": {
+    "src": "3850314230fd",
+    "pl": "Rozszczepienie linii czasu"
+  },
+  "af65516d-81e8-476b-b89c-4bb3aa441839": {
+    "src": "3a0b9019cd07",
+    "pl": "Na 1. poziomie razmirański infiltrator otrzymuje razmirańską maskę. Im bliżej jest Żywego Boga Razmira i im więcej czynów dokonuje w jego imieniu, tym potężniejsze zdolności zapewnia mu maska. Nie może nosić na twarzy żadnych innych przedmiotów.\nAkolita Pierwszego Stopnia: na 1. poziomie maska sprawia, że nie można wykryć {g|Encyclopedia:Alignment}charakteru{/g} infiltratora, i zapewnia mu {g|Encyclopedia:Bonus}premię{/g} +2 z okoliczności do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}.\nKapłan Trzeciego Stopnia: na 3. poziomie maska zapewnia premię +2 z okoliczności do testów {g|Encyclopedia:Initiative}inicjatywy{/g}.\nHerold Ósmego Stopnia: na 8. poziomie maska zapewnia stały efekt czaru {g|SpellsSeeInvisibility}widzenie niewidzialnego{/g}.\nMaska Dwunastego Stopnia: na 12. poziomie maska zapewnia {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 12 + poziom arkanisty.\nWizja Piętnastego Stopnia: na 15. poziomie maska zapewnia stały efekt czaru {g|SpellsTrueSeeing}prawdziwe widzenie{/g} i zwiększa o 2 {g|Encyclopedia:DC}ST{/g} wszystkich połączonych czarów infiltratora."
+  },
   "afa8f7ef-6c48-434b-ad27-aa1d4b057b63": {
     "src": "be4094d17f30",
     "pl": "Oślepiająca bomba"
+  },
+  "aff3fba6-1488-45b1-bbe7-7b2eb192b1fe": {
+    "src": "8cc36d870043",
+    "pl": "Arkanista otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} N/{g|Encyclopedia:Damage_Type}sieczne{/g}, gdzie N jest równe jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dopóki zdolność działa, na potrzeby zdolności i {g|Encyclopedia:Spell}czarów{/g} liczy się zarówno jako stworzenie swojego pierwotnego typu, jak i roślina."
   },
   "b020c1da-d99d-4727-8666-f60b9e2fe2ab": {
     "src": "5fb413118822",
@@ -947,6 +1723,18 @@
     "src": "d301c609a7c2",
     "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
   },
+  "b0e4f7f3-9c52-4576-a0b7-1abea9be2bb4": {
+    "src": "8c87e9a6d2f4",
+    "pl": "Zręczne sztuczki na odległość"
+  },
+  "b0f03c16-e97b-407e-8548-b87b4f5b87e0": {
+    "src": "670b9ce3a1d7",
+    "pl": "Tłumienie heroizmu"
+  },
+  "b1693f54-192d-4a95-8612-3bbbae4fde87": {
+    "src": "eb22ceae5b2f",
+    "pl": "Na 11. poziomie widmowy mag może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 2 punkty z rezerwuaru magii, aby na następny {g|Encyclopedia:Spell}czar{/g} iluzji arkanisty rzucony w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} zadziałał {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeaturePersistentSpell}Uporczywy czar{/g} lub {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}."
+  },
   "b187fe2d-d8fe-47fa-addf-218042740629": {
     "src": "8e62b1b9d3fd",
     "pl": "Alchemik opanował sztukę konserwowania ciała i zastosował tę wiedzę na sobie, zmieniając się w istotę podobną do nieumarłego. Jego typ się nie zmienia, ale zyskuje {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno, {g|ConditionParalyzed}paraliż{/g} i sen."
@@ -959,9 +1747,17 @@
     "src": "e4d3895c11f7",
     "pl": "Dusząca bomba"
   },
+  "b362ffd6-41f4-42a3-bfb1-322828beaef5": {
+    "src": "5c3248090b07",
+    "pl": "Mistyczne źródło"
+  },
   "b3758cb1-6c0d-4793-af65-d2e102692ba1": {
     "src": "b541742672be",
     "pl": "Potężniejszy mutagen: zręczność i kondycja"
+  },
+  "b3897d7a-ff74-4d74-be69-9c63f76c8723": {
+    "src": "48675cf61cd1",
+    "pl": "Na 2. poziomie zabójca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom. Premia rośnie o 1 co dwa poziomy."
   },
   "b3ff2e0c-cf9a-4877-b138-e200a47af740": {
     "src": "b4fec2f8b2e2",
@@ -975,9 +1771,33 @@
     "src": "dc88186e188f",
     "pl": "Odporność na trucizny"
   },
+  "b5609a36-6c39-43c4-ad47-71ef4e568bbe": {
+    "src": "d7c6b3b99a10",
+    "pl": "Magiczny wynalazca"
+  },
+  "b5750f8f-dae8-4066-992c-e8262e155266": {
+    "src": "d3fa0d4f7398",
+    "pl": "Arkanista może zużyć 1 punkt z rezerwuaru magii, aby wystrzelić łuk płomieni. Powstaje linia ognia o długości 30 stóp, która każdemu celowi na swojej drodze zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od ognia za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę."
+  },
+  "b5a48aa8-bfdc-4517-a886-d8e1e8e9c04f": {
+    "src": "653dd50f27fd",
+    "pl": "Fabrykacja zaklinacza"
+  },
+  "b6044acd-553c-4aec-9481-ffd166d4aac3": {
+    "src": "884b43f1852e",
+    "pl": "Niestrudzony szał"
+  },
+  "b63adeec-2fe3-4da1-9fcd-f3cdc2d0d117": {
+    "src": "5feaaf7144bf",
+    "pl": "Mag natury"
+  },
   "b64f2414-3928-4a9d-9dc8-b03b5583518d": {
     "src": "e87479c879db",
     "pl": "Wielki kognatogen: inteligencja i charyzma"
+  },
+  "b6708630-260c-49bd-b8fd-4eac62cf85dc": {
+    "src": "b5b2b530eaae",
+    "pl": "Potężniejsza odporność na czary"
   },
   "b74f6e3b-6989-44a4-8ba2-494f07004db3": {
     "src": "ddf3f17e52b4",
@@ -987,6 +1807,10 @@
     "src": "584fab6a609f",
     "pl": "Sojusznik w butelce V"
   },
+  "b8821273-4890-4e29-be99-382f6cd8a146": {
+    "src": "128596b907e2",
+    "pl": "Drogi zwodziciela"
+  },
   "b92c5f0c-663d-4126-8cd0-d8a6ef7005fd": {
     "src": "917d13c818ad",
     "pl": "Wielki kognatogen: inteligencja i roztropność"
@@ -995,21 +1819,65 @@
     "src": "99ca6c3f765b",
     "pl": "Kadzidlana mgła: większy zasięg"
   },
+  "b991a953-03e2-4c4f-bd0b-e06bacfb4e1c": {
+    "src": "7d4829051428",
+    "pl": "Widmowy mag nie może zwiększać {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} następnego {g|Encyclopedia:Spell}czaru{/g} za pomocą rezerwuaru magii, ale na 5., 11. i 17. poziomie zyskuje potężne zdolności metamagiczne."
+  },
+  "b9b864b7-c8dd-4b57-b756-b38942d21a44": {
+    "src": "2fe1eef932c5",
+    "pl": "Ta zdolność zadziałała już dziś na ten cel"
+  },
   "ba375093-02ef-4367-870f-54f02aaad4e3": {
     "src": "3008848a8b08",
     "pl": "Bomby mocy"
+  },
+  "ba771723-04f8-4170-8bb7-d2d0e340f165": {
+    "src": "1e7e336cdcf4",
+    "pl": "Mistyczni łucznicy sieją śmierć z daleka i przerzedzają szeregi wrogów, gdy ich sojusznicy ruszają do walki wręcz. Potrafią zasypać wroga gradem strzał i są szczytowym osiągnięciem walki na dystans."
+  },
+  "bb612921-6275-4f03-b446-b43252b6ead1": {
+    "src": "57e930ba0086",
+    "pl": "Na 20. poziomie koszt zdolności metamagicznych widmowego maga maleje o 1 punkt rezerwuaru magii."
   },
   "bb7f24cc-6de3-4195-95ad-26d1ca9ae958": {
     "src": "163694ba2713",
     "pl": "Na 8. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} do księgi formuł jako ekstrakt 3. poziomu."
   },
+  "bda4d596-5ecc-4922-be0f-242df601fa3a": {
+    "src": "54346becb2dc",
+    "pl": "Na 7. poziomie zabójca może nakładać trucizny w ramach akcji ruchu lub {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
+  },
   "bdb6ecd0-1c78-4a88-9a4b-49b444051345": {
     "src": "a5ebaf4b6a39",
     "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Prawa magii są tu osobliwe. Ilekroć stworzenie rzuca {g|Encyclopedia:Spell}czar{/g}, używa {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} lub aktywuje magiczny przedmiot, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} zależy od poziomu wyzwania wyspy). Po nieudanym teście czar przepada, ale zamiast niego na ten sam cel zostaje rzucony inny, losowy. Jeśli w chwili nieudanego testu na rzucającego działa czar {g|SpellsProtectionFromChaos}ochrona przed chaosem{/g}, czar zostaje rzucony normalnie, ale ochrona przed chaosem zostaje rozproszona."
   },
+  "bdca4c27-19e0-4457-916d-512bdac4fc7d": {
+    "src": "77530ef4eb1a",
+    "pl": "Żywe bóstwo"
+  },
+  "be44f899-7ad3-4292-bb3a-9686612380e4": {
+    "src": "0088b4c239a4",
+    "pl": "Odporność stali"
+  },
+  "be59161d-6110-4abe-8a39-3c3c06d158c3": {
+    "src": "b1324556e373",
+    "pl": "Od 5. poziomu mistyczny figlarz może rzucać {g|Encyclopedia:Spell}czary{/g} bez komponentów somatycznych i werbalnych, jakby używał {g|Encyclopedia:Feat}atutów{/g} Nieruchomy czar i Bezgłośny czar. Nie zwiększa to poziomu czaru ani {g|Encyclopedia:Casting_Time}czasu rzucania{/g}. Na 5. poziomie może używać tej zdolności 3 razy dziennie i raz więcej co dwa następne poziomy, maksymalnie 5 razy dziennie na 9. poziomie. O jej użyciu decyduje w chwili rzucania."
+  },
+  "bebdc14d-346c-4728-bfc9-38016b166a6f": {
+    "src": "86833fd79c15",
+    "pl": "Magiczna supremacja"
+  },
   "bf26eab4-15b0-47c9-b125-fa84f014ca52": {
     "src": "8549400100ee",
     "pl": "Niestabilny wybuch energii z uszkodzonego emitera dzikiej magii zadaje pobliskim stworzeniom {g|Encyclopedia:Dice}3k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza je o połowę."
+  },
+  "bf9c1e4a-5753-4705-9617-1a54ac291dfc": {
+    "src": "651b9ed6d0a0",
+    "pl": "Na 1. poziomie mistyczny figlarz wybiera klasę {g|Encyclopedia:Spell}rzucającą czary{/g} wtajemniczeń, do której należał przed wybraniem klasy prestiżowej. Z każdym nowym poziomem mistycznego figlarza otrzymuje nowe dzienne czary i nowe znane czary, jakby zyskał też poziom w tamtej klasie."
+  },
+  "bfa913b5-932d-4c88-bb1d-dd0975161ae4": {
+    "src": "f2dcda4f1a6d",
+    "pl": "Największa mistyfikacja"
   },
   "bfae6ba7-c583-41f6-9d81-fe629275410a": {
     "src": "2299325a04bb",
@@ -1019,6 +1887,10 @@
     "src": "78f0c14456e4",
     "pl": "Kadzidlana mgła"
   },
+  "c0063b1f-b1c6-49f5-a429-148f64a6c0fe": {
+    "src": "95300baba70d",
+    "pl": "Na 13. poziomie mistyczne źródło może użyć Mistycznego przypływu, aby zmusić stworzenie do {g|Encyclopedia:Dice}ponowienia{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko jednemu {g|Encyclopedia:Spell}czarowi{/g} lub sztuczce arkanisty i wybrania niższego wyniku. Musi ogłosić użycie tej zdolności, zanim pozna wynik rzutu. Jeśli czar lub sztuczka wpływa na więcej niż jeden cel, zdolność działa tylko na jeden z nich."
+  },
   "c00e16a3-4758-45ae-96d0-45a43a78085b": {
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
@@ -1027,17 +1899,57 @@
     "src": "33b47bdf5b27",
     "pl": "Kognatogen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +8 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} umysłowego ({g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}), premię alchemiczną +6 do drugiego i premię alchemiczną +4 do trzeciego. Dopóki kognatogen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego atrybutu fizycznego."
   },
+  "c0d2c706-2d5e-4df0-9bc8-fa2b81110f4a": {
+    "src": "2033f58d42d8",
+    "pl": "Szybkość w pancerzu"
+  },
+  "c1584151-6426-4aaa-bb8e-cce59dfb485b": {
+    "src": "ad4f3b50a138",
+    "pl": "Na 20. poziomie arkanista uczy się zamieniać rezerwuar magii w {g|Encyclopedia:Spell}czary{/g} i odwrotnie. Może rzucić każdy przygotowany czar, zużywając z rezerwuaru tyle punktów, ile wynosi poziom czaru, zamiast miejsca na czar. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} takiego czaru jest o 2 wyższy niż zwykle, a {g|Encyclopedia:DC}ST{/g} wszystkich związanych z nim {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} rośnie o 2."
+  },
+  "c1cfc3ec-4949-4637-b423-4a4cf8bf6f2e": {
+    "src": "3dced7802800",
+    "pl": "Na 10. poziomie mistyczny figlarz może dodać {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia do każdego {g|Encyclopedia:Spell}czaru{/g} zadającego obrażenia, jeśli cele są {g|Encyclopedia:Flat_Footed}nieprzygotowane{/g}. Dotyczy to tylko czarów, które zadają obrażenia punktom wytrzymałości, a dodatkowe obrażenia są tego samego rodzaju co obrażenia czaru. Jeśli czar pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, który neguje obrażenia lub zmniejsza je o połowę, dotyczy to też obrażeń od ataku z zaskoczenia."
+  },
+  "c1f0761a-f82f-42f7-a226-0fe51948361d": {
+    "src": "d0798b0a1ae1",
+    "pl": "Mistrz żywiołów"
+  },
   "c2af6d0a-5b19-4fa5-b75d-796a158bdd81": {
     "src": "6b7da20711a2",
     "pl": "Przymierze prawa"
+  },
+  "c2d6a81c-7541-49f1-8323-287c52f71f90": {
+    "src": "ed3ba6ea9a84",
+    "pl": "Odczuwasz skutki uboczne chronomancji. {g|Encyclopedia:DC}ST{/g} wszystkich twoich {g|Encyclopedia:Spell}czarów{/g} i zdolności maleje o 1. Efekt trwa, dopóki nie {g|Encyclopedia:Rest}odpoczniesz{/g}."
+  },
+  "c3a288e3-0e33-423a-b160-f40de098beef": {
+    "src": "4193bc858a12",
+    "pl": "Czarodziej wyzyskiwacz"
   },
   "c420fe5e-1eb9-401c-ac71-2cd33afc5b42": {
     "src": "be235e93bc91",
     "pl": "Ilekroć właściciel tych wspomnień otrzyma {g|Encyclopedia:Critical}trafienie krytyczne{/g}, zyskuje niewrażliwość na trafienia krytyczne na następne 2 {g|Encyclopedia:Combat_Round}rundy{/g}."
   },
+  "c4d2f5c6-7c32-4328-b4b3-24b79fbea054": {
+    "src": "f1f265904a28",
+    "pl": "Naginając, a czasem nawet łamiąc zasady magii, arkanista uczy się wykorzystywać luki i wyjątki w jej prawach. Niektóre z tych sztuczek pozwalają mu rozkładać różne postacie magii i dodawać ich esencję do rezerwuaru magii. Na 1. poziomie i co 2 następne arkanista poznaje nową sztuczkę. Tej samej nie można wybrać więcej niż raz ani później zmienić. Większość sztuczek arkanisty wymaga zużycia punktów z rezerwuaru magii. O ile nie zaznaczono inaczej, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko sztuczce arkanisty to 10 + połowa poziomu arkanisty + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
   "c57c939e-9374-49d5-846b-a5f707f3ce88": {
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
+  },
+  "c5c0a20b-9eb6-4593-ad85-d0b5ca41ff66": {
+    "src": "fe99140bbe1b",
+    "pl": "Używanie trucizn: więcej udanych rzutów do usunięcia"
+  },
+  "c60557f9-f182-41a5-a7cb-c0dde0fa2c5d": {
+    "src": "49f38684336c",
+    "pl": "Magia natury"
+  },
+  "c7047c80-3351-46f4-8a78-7e4fc836eefa": {
+    "src": "e73fdab0fb91",
+    "pl": "Używanie trucizn: dłuższe działanie"
   },
   "c7d65551-b01b-48e7-a749-4e892fb2e260": {
     "src": "cc9da00861ea",
@@ -1067,9 +1979,37 @@
     "src": "e805a68f4b4c",
     "pl": "Wielki mutagen: kondycja i zręczność"
   },
+  "cbaf023d-ea48-4487-b6d5-7f3e02149833": {
+    "src": "61af5ec5112b",
+    "pl": "Arkanista może zużyć 1 punkt z rezerwuaru magii, aby wystrzelić pocisk mocy. Ten {g|Encyclopedia:Attack}atak{/g} automatycznie trafia jeden cel w promieniu 30 stóp (jak {g|SpellsMagicMissile}magiczny pocisk{/g}) i zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} oraz 1 punkt {g|Encyclopedia:Damage}obrażeń{/g} za każdy poziom arkanisty. {g|Encyclopedia:Spell}Czary{/g} i efekty, które negują magiczny pocisk, negują też ten efekt."
+  },
+  "cc6ced98-161b-46a1-9d7b-45cfdf277f93": {
+    "src": "a572fe43352b",
+    "pl": "Na 3. poziomie przemieniający o brązowym futrze uczy się wzmacniać przemiany mocą swojej magii. Gdy rzuca {g|Encyclopedia:Spell}czar{/g} przemiany z miejsca na czar arkanisty, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 1 punkt z rezerwuaru magii, aby go wzmocnić. Jeśli czar zapewnia {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, premia ta rośnie wtedy o 2. Nie można w ten sposób zużyć więcej niż 1 punktu."
+  },
+  "cc94455e-6a4a-4bd4-8b24-af8a6d3c4541": {
+    "src": "9960081fe6a9",
+    "pl": "Zaklinacz mędrzec"
+  },
+  "cce69aab-3b8d-4593-a504-79ed8503416f": {
+    "src": "7279023b7a05",
+    "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby stworzyć chroniącą go magiczną barierę. Zapewnia ona liczbę {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} równą poziomowi arkanisty + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} i trwa 1 minutę na poziom arkanisty lub do utraty wszystkich tych punktów. Każde następne użycie w ciągu dnia kosztuje o 1 punkt rezerwuaru więcej (maksymalnie 3). Tymczasowe punkty wytrzymałości z tej zdolności się nie kumulują, ale kolejne użycia odnawiają ich liczbę i czas działania."
+  },
   "cd384017-7eac-4e06-b94b-d29b5b0395ec": {
     "src": "3abd7f73dae3",
     "pl": "Stworzenie, które wejdzie we wrzącą wodę, otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
+  },
+  "cd478df3-2c79-40c4-9fdc-39958cc19a87": {
+    "src": "6647709d6e46",
+    "pl": "Rezerwuar magii: maksymalizacja czaru"
+  },
+  "cd61535a-8c7d-4761-b4fc-ebdd5c0c986c": {
+    "src": "4cf17dfaf883",
+    "pl": "Używanie trucizn: Kondycja"
+  },
+  "cdbc6c80-5874-4363-9409-067088d986c2": {
+    "src": "a3508b98bcbd",
+    "pl": "Widmowy mag"
   },
   "cdd34265-aa12-4e0c-90a2-9eaee77c801d": {
     "src": "47be93b1f13c",
@@ -1079,6 +2019,14 @@
     "src": "c836dc88ff1a",
     "pl": "Wielki mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "ce03b307-fa81-47cd-b5d3-4ea2ab988762": {
+    "src": "ef90572ae9bd",
+    "pl": "Ta sztuczka działa jak Strumień kwasu, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, otrzymuje wtedy dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} w następnych {g|Encyclopedia:Combat_Round}rundach{/g}. W następnej rundzie otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} za każde 2k6 punktów obrażeń od kwasu zadanych pierwszym {g|Encyclopedia:Attack}atakiem{/g}. W kolejnych rundach nadal otrzymuje 1k6 punktów obrażeń od kwasu za każde 2k6 zadane w poprzedniej rundzie. Trwa to, dopóki obrażenia od kwasu z poprzedniej rundy nie spadną do 1k6. Na przykład arkanista na 9. poziomie zadaje (5k6 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}) punktów obrażeń od kwasu, w następnej rundzie 2k6, a w trzeciej i ostatniej 1k6. Aby wybrać tę sztuczkę, arkanista musi mieć Strumień kwasu."
+  },
+  "cf0275dd-71f6-4bbe-a6a7-8e3946457daa": {
+    "src": "6fb93bd3c6f4",
+    "pl": "Otrzymujesz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + poziom arkanisty."
+  },
   "cf37604d-94af-4611-a1f3-a392938abb22": {
     "src": "38a1594bfe2f",
     "pl": "Potężniejsza reanimacja"
@@ -1086,6 +2034,14 @@
   "cf5b7afc-72f8-4f5a-b11d-c3abcf2eb943": {
     "src": "122e23f31c78",
     "pl": "Płonące powietrze"
+  },
+  "cff8619b-9cf2-4b2f-a970-d607e088f56e": {
+    "src": "f3275a1246c5",
+    "pl": "Na 9. poziomie mistyczny figlarz może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} stać się {g|ConditionInvisible}niewidzialny{/g}, jak pod wpływem czaru {g|SpellsGreaterInvisibility}potężniejsza niewidzialność{/g}. Dziennie może pozostawać niewidzialny przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi mistycznego figlarza. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} tego efektu jest równy jego poziomowi rzucającego. Rundy nie muszą następować po sobie."
+  },
+  "d001a9ff-d09d-4d52-a7db-b9a1a7edd4c1": {
+    "src": "8d93e61c4bb8",
+    "pl": "Niektórzy barbarzyńcy gardzą futrami i skórami, których większość ich pobratymców używa jako pancerzy. Opanowują za to najcięższe zbroje, nawet te stworzone przez bardziej cywilizowane ludy, aby zyskać w walce lepszą ochronę i stabilność."
   },
   "d18babf5-6ae5-4fbd-805d-d27b0d99ae6f": {
     "src": "5f2afea0d111",
@@ -1099,9 +2055,17 @@
     "src": "25666de43c91",
     "pl": "Ten generator magicznych fal wygląda na niestabilny. Uszkodzenie go uwolni energię, która dosięgnie wszystkich w pobliżu."
   },
+  "d376c421-149d-4376-864a-ae2cc8730c35": {
+    "src": "88d76c614cb1",
+    "pl": "Alter ego"
+  },
   "d4122468-ee15-4260-8e8c-ac170ea9c8ae": {
     "src": "eab4e467351b",
     "pl": "Umiejętności klasowe"
+  },
+  "d5220c7f-4fb1-4a44-9a50-f8271aba4f08": {
+    "src": "3c31fa256440",
+    "pl": "Tłumienie wielkości"
   },
   "d61f641a-0194-425e-a921-a4239842dd3b": {
     "src": "297da0d4c889",
@@ -1111,6 +2075,22 @@
     "src": "6a1ec42936d5",
     "pl": "Ilekroć reanimator zabije wroga, otrzymuje do końca walki {g|Encyclopedia:Bonus}premię{/g} alchemiczną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią.\nNa 5. poziomie i co 6 następnych poziomów premia rośnie o 1, maksymalnie do +4 na 17. poziomie.\nBomby reanimatora zadają obrażenia o jedną kategorię kości mniejsze niż zwykle."
   },
+  "d681e36c-1752-47a4-b301-f2b2664edfcb": {
+    "src": "caf36d330a6e",
+    "pl": "Na 20. poziomie żywe bóstwo otacza tyle plotek i kłamstw, że zyskuje ono moce, które można uznać za boskie. Może wybrać 2 boskie domeny i zyskać wszystkie zapewniane przez nie moce."
+  },
+  "d685e07d-e15c-44ac-8b4a-cbfd1955de5c": {
+    "src": "df8cff3a4baf",
+    "pl": "Na 12. poziomie magiczny wynalazca otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g}, które mają przełamać {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}, {g|Encyclopedia:Bonus}premię{/g} równą połowie liczby rang w {g|Encyclopedia:Use_Magic_Device}Używaniu magicznych urządzeń{/g}."
+  },
+  "d71e5b6d-0742-4ba7-97b3-53d46de3f2b4": {
+    "src": "0862684dd11e",
+    "pl": "Nieugięta wola"
+  },
+  "d78e640d-e82d-49fa-9aed-19af860e968b": {
+    "src": "bdae044986f0",
+    "pl": "Drewniane ciało"
+  },
   "d7bced8d-8e6a-4a87-a5af-1acd2917430d": {
     "src": "92d7721abdfe",
     "pl": "Wybuchowa bomba"
@@ -1118,6 +2098,10 @@
   "d84a0b20-9d1b-4b84-b3b5-d38f6477cb08": {
     "src": "8f7e4eb54179",
     "pl": "Magia Planu Cienia"
+  },
+  "d8d648ed-7b97-4ed4-9fed-83f25db1867a": {
+    "src": "edebc730f9de",
+    "pl": "Mistrz zabójców"
   },
   "d979f807-3dfc-4bff-9e4b-4fb903924b1d": {
     "src": "86ce070a4d93",
@@ -1127,6 +2111,14 @@
     "src": "ff1188acb673",
     "pl": "Mutagen: zręczność"
   },
+  "dac00f73-c3d1-4019-9185-ecb72205df0c": {
+    "src": "7bb5e98c6c9e",
+    "pl": "Od 1. poziomu fałszywa gwiazda może swoim występem odbierać wrogom odwagę, przez co są podatniejsi na strach i słabsi w walce. Aby występ zadziałał, wróg musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu oraz karę –1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Na 5. poziomie i co sześć następnych poziomów arkanisty kara rośnie o 1, maksymalnie do –4 na 17. poziomie.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "db179d4b-0f4f-4f27-a774-b06dbae0cec4": {
+    "src": "50911d5a1f21",
+    "pl": "Specjalista thassiloński: gniew"
+  },
   "db3b9265-ffef-4d9f-89c9-05054a255cee": {
     "src": "67bec27ff55e",
     "pl": "Kadzidlana mgła: niepokojąca mgła"
@@ -1134,6 +2126,14 @@
   "dba24a81-3704-49f6-9dee-e13f8a4a7277": {
     "src": "4c06b2bfc120",
     "pl": "Metamorf"
+  },
+  "dc0c8034-0827-43f8-a9b1-27ede756395e": {
+    "src": "af2d19efdf59",
+    "pl": "Na 20. poziomie fałszywa gwiazda może swoim występem ośmieszać i osłabiać wrogów. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}.\nPrzy określaniu efektów tej zdolności poziom arkanisty nie sumuje się z poziomem barda, a fałszywa gwiazda nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze zdolności mitycznej Mityczna inspiracja. Zdolności można używać dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi arkanisty + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "dc151a8c-bbeb-45ae-8732-c7acaf9eae5b": {
+    "src": "699add24d32c",
+    "pl": "Wykorzystujesz rzadkie postacie magii, aby nawet czas dał się nabrać na twoje podstępy."
   },
   "dcb8e527-5018-4aab-8549-18358559eea0": {
     "src": "6ee5ccab64d8",
@@ -1147,17 +2147,45 @@
     "src": "51fa04e16d0a",
     "pl": "Kadzidlarz uczy się alchemicznych sztuczek zwanych kadzidłami, które zapewniają moce sojusznikom lub osłabiają wrogów. Na 3. poziomie poznaje jedno kadzidło, a następne na 6., 9., 12., 15. i 18. poziomie. Nie może wybrać tego samego kadzidła więcej niż raz, chyba że zaznaczono inaczej."
   },
+  "dd83a01e-dfc6-4ba3-b8cb-5d4ca2a96fe4": {
+    "src": "0cee50f09c7d",
+    "pl": "Rezerwuar magii: przedłużenie czaru"
+  },
   "ddbf515f-e255-44e9-92c6-75c66537333f": {
     "src": "d8b55f8cbbad",
     "pl": "Kogo dosięgnie gniew Bezbarwnego Władcy, ten traci całą {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} i niewrażliwość na {g|Encyclopedia:Spell}czary{/g} (także Unieważnienie magii), a przy wszystkich {g|Encyclopedia:Saving_Throw}rzutach obronnych{/g} musi {g|Encyclopedia:Dice}rzucać{/g} dwa razy i wybrać gorszy wynik."
+  },
+  "de0dc757-7dd9-40c0-b39a-6f94b76aabdf": {
+    "src": "429a849d0081",
+    "pl": "Arkanista może zużyć 1 punkt z rezerwuaru magii, aby stworzyć szczelinę wymiarów i przejść przez nią w inne miejsce. Zdolności używa się w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g}. Pozwala ona przenieść się w dowolne widoczne miejsce w bliskim zasięgu."
+  },
+  "de64b1f7-cbd8-4523-bce2-0ae6edf3d46e": {
+    "src": "d967394cf033",
+    "pl": "Twój następny {g|Encyclopedia:Spell}czar{/g} arkanisty będzie mieć wyższy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
+  },
+  "dee7e971-cabd-4886-83a4-d19c22b62d3f": {
+    "src": "00fcb3d60145",
+    "pl": "Cieszysz się zaufaniem Razmira. Przenikasz do społeczności i podkopujesz rządy, aby twój boski mistrz mógł łatwo przejąć władzę nad tymi ziemiami, gdy tylko zechce."
   },
   "df1d574c-014b-485b-b928-e1b8e69bf1e6": {
     "src": "83a1d5e34701",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię alchemiczną +4 do {g|Encyclopedia:Strength}Siły{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
   },
+  "df285a25-4bbc-4511-ab9e-38bc687de0a8": {
+    "src": "0e8229ae14b7",
+    "pl": "Każdy magiczny zwodziciel znajduje własny sposób na fabrykowanie magii i wprowadzanie innych w błąd. Każda taka droga zmienia jego zdolności i daje inne środki do celu."
+  },
   "df35455b-e805-4112-88ab-7ef23c9a6aea": {
     "src": "361ccc174e7e",
     "pl": "Przymierze równowagi"
+  },
+  "dfa71d0a-3644-47c1-b913-7da6195d11c4": {
+    "src": "6bae9d935af8",
+    "pl": "Skupieni na przemianach arkaniści, często zwani „brązowymi futrami”, słyną z zamieniania się w zwierzęta. Niewielu wie, że potrafią doskonale zmieniać siebie i innych we wszelkiego rodzaju stworzenia."
+  },
+  "dfd27cf7-27c4-4c0c-b2a3-10cbf2cb962a": {
+    "src": "c8ed06b75f87",
+    "pl": "Otrzymujesz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 6 + poziom arkanisty."
   },
   "dfd7af6e-cc0d-4393-8e80-364832e563c7": {
     "src": "e2e46f1acfd8",
@@ -1187,6 +2215,18 @@
     "src": "5f05cd554fee",
     "pl": "Na stworzenie bezpośrednio trafione bombą rozpraszającą działa czar {g|SpellsDispelMagicTarget}rozproszenie magii (cel){/g} z {g|Encyclopedia:Caster_Level}poziomem rzucającego{/g} równym poziomowi alchemika. Nie można nim wskazać konkretnego efektu czaru."
   },
+  "e3422e7b-62c4-4684-bd65-8ef42d23f954": {
+    "src": "6801168596a4",
+    "pl": "Na 2. poziomie żywe bóstwo otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} {g|Encyclopedia:Bonus}premię{/g} równą liczbie rang w {g|Encyclopedia:Lore_Religion}Znawstwie (religia){/g}."
+  },
+  "e3499924-04df-427e-aba6-f3cbad1e3e19": {
+    "src": "9905a81f37ae",
+    "pl": "Niepiśmienny arkanista nie prowadzi {g|Encyclopedia:Spell}księgi czarów{/g}. Zyskuje za to chowańca, w którym przechowuje czary tak jak wiedźma, choć nie otrzymuje patrona wiedźmy. Przy określaniu zdolności i korzyści zapewnianych przez chowańca poziom arkanisty liczy się jako poziom wiedźmy. Wszystko, co pozwoliłoby mu dodać czary do księgi, pozwala mu zamiast tego przekazać je chowańcowi."
+  },
+  "e3b840cd-4161-4eb1-8336-01db6e2169f9": {
+    "src": "7f0f56ad275e",
+    "pl": "Na 9. poziomie mistrz żywiołów zwiększa {g|Encyclopedia:Damage}obrażenia{/g} swojego {g|Encyclopedia:Attack}ataku{/g} żywiołem do {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} plus 1k8 punktów obrażeń za każde dwa poziomy arkanisty. Rodzaj obrażeń zależy od ataku żywiołem."
+  },
   "e3e641f4-32fd-42ba-9c24-1bfdabfb191c": {
     "src": "4ecff50c45cf",
     "pl": "Na 14. poziomie efekty mutagenu trwają 1 godzinę na poziom."
@@ -1195,49 +2235,145 @@
     "src": "432005545f6b",
     "pl": "Bomby rozpraszające"
   },
+  "e4573fd8-ddbc-4c57-b1da-9572f39904c9": {
+    "src": "b43c1b223459",
+    "pl": "Tarcza energii: ogień"
+  },
   "e45ec73a-667e-4ae9-a430-e6e01a14122e": {
     "src": "744433967d6f",
     "pl": "{g|Encyclopedia:Spell}Czary{/g} cienia działają tak, jakby ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} był o 2 wyższy, i są o 10% bardziej rzeczywiste.\nAby rzucić czar, który używa światła lub ognia albo je tworzy, trzeba wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 20 + poziom czaru). Jeśli się nie powiedzie, czar nie działa, ale i tak przepada jako przygotowany czar lub miejsce na czar. Jeśli się powiedzie, czar działa normalnie."
+  },
+  "e4cf7020-e546-40e1-882b-10a64a2acce7": {
+    "src": "b588841cb874",
+    "pl": "Na 2. poziomie każda {g|Encyclopedia:Bonus}premia{/g} z usprawnienia, którą przedmiot zapewnia magicznemu wynalazcy, rośnie o 1. Jeśli jest to premia z usprawnienia do {g|Encyclopedia:Ability_Scores}atrybutu{/g}, rośnie o 2."
   },
   "e5461dda-4f0b-4a53-8b1e-4ecb5c8dbadc": {
     "src": "fcbcc194bfda",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione przeklętą bombą musi wykonać udany rzut obronny na Wolę, bo inaczej zadziała na nie klątwa słabości.\nKlątwa słabości: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}."
   },
+  "e576cb90-ea36-46f2-806d-851dc533efda": {
+    "src": "e88ad4f87c24",
+    "pl": "Arkaniści potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają miejsc na czary."
+  },
   "e5f88021-44a7-4930-a704-60c597b3e4e6": {
     "src": "d14fc54465ee",
     "pl": "Wielkie odkrycie"
+  },
+  "e64074eb-443b-4397-8e23-781c2ce48b93": {
+    "src": "0578ad51f01f",
+    "pl": "Tajemniczy dar: tajemnica"
   },
   "e6aa1b6f-5c21-484b-adb4-1e1e18c350bf": {
     "src": "c03c7f4259fb",
     "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
   },
+  "e75acf83-d7e1-4031-8d94-65c7505382b8": {
+    "src": "08a436ca5bda",
+    "pl": "Przenikliwość zaklinacza"
+  },
+  "e7bad2c0-8053-4c95-82fa-73321f09fdea": {
+    "src": "34e059db675f",
+    "pl": "Rezerwuar magii: uporczywy czar"
+  },
   "e7deb8dd-11cf-453b-819d-aace6cd33ea9": {
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "e86f5e71-bd5d-49ec-acc0-38ff3598feb2": {
+    "src": "d1fd82742a37",
+    "pl": "Na 20. poziomie magiczny zwodziciel staje się legendarnym mistrzem blefu. Gdy wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (blef){/g}, aby rzucić {g|Encyclopedia:Spell}czar{/g} dzięki zdolności Fabrykacja czaru, {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} tego czaru rosną o 2."
   },
   "e8bc682c-d547-4954-bae2-b55021ac26b3": {
     "src": "50dc465309c0",
     "pl": "Na 2. poziomie grenadier może nasycić broń lub sztukę amunicji jedną szkodliwą alchemiczną cieczą lub proszkiem, w tym przypadku fiolką kwasu. Ta akcja zużywa alchemiczny przedmiot, ale przenosi jego efekt na broń. Działa on w pełni na następne stworzenie trafione tą bronią, ale nie rozpryskuje się, nie rozprzestrzenia, nie wpływa na dodatkowe cele ani nie korzysta z innych efektów dotyczących broni rozpryskowej. Dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g}. Alchemiczna substancja nie szkodzi broni i traci moc po 1 minucie od nałożenia, jeśli nie zadano nią ciosu. Nasycenie nowym alchemicznym przedmiotem usuwa też efekt cieczy lub proszku nałożonych wcześniej tą zdolnością. Na 6. poziomie grenadier może używać tej zdolności w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Na 15. poziomie staje się ona {g|Encyclopedia:Free_Action}akcją darmową{/g}."
   },
+  "e9d08cd5-15f3-40be-abdb-65e21e7a262c": {
+    "src": "d81bc5bff430",
+    "pl": "Potężna przemiana"
+  },
+  "ea1067e7-2a03-4b43-9671-8c96dcf17f2b": {
+    "src": "cd8e978fb567",
+    "pl": "Premia do rzutów obronnych przeciwko truciznom"
+  },
   "ea27846b-ba7e-47be-980f-429a52ac3a19": {
     "src": "8212ff8c491a",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Constitution}Kondycji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "ea42fb2f-5ba6-4119-9c8a-bd5b169470ff": {
+    "src": "6c17a859fa8c",
+    "pl": "Boskie oszustwo"
+  },
+  "eaef18ba-039d-4048-8df5-1709b12223b5": {
+    "src": "b2818a4118c4",
+    "pl": "Strumień wody święconej"
+  },
+  "eb6882f8-c49c-4b0c-86e8-dd96b54cf5fc": {
+    "src": "65059ed88cf4",
+    "pl": "Święty miecza"
+  },
+  "eb83ec14-8cde-4169-9f8a-057060a88157": {
+    "src": "7551dcbe3cdf",
+    "pl": "W pełni korzystasz ze swojej zdolności naginania praw magii."
+  },
+  "ebb383a0-3f43-48b8-9b60-f9bd345194be": {
+    "src": "0d96ee8fef6f",
+    "pl": "Specjalista thassiloński: nieumiarkowanie"
+  },
+  "ec43767f-8d02-4ac0-abe6-f35a52f5a38f": {
+    "src": "cd1c94d32f83",
+    "pl": "Mistyczny przypływ: poziom rzucającego i ST"
+  },
+  "ec5c3856-9641-44b0-9178-99e55816b016": {
+    "src": "39be4a919c07",
+    "pl": "Śmiertelny atak: zabicie"
+  },
+  "ecc6f7c2-95f7-45a4-ba55-7a667348d8da": {
+    "src": "42a4fefa03be",
+    "pl": "Prawdziwe usprawnienie"
   },
   "ece2f829-9e8e-4bcf-97d1-eddfe91815d1": {
     "src": "ff1188acb673",
     "pl": "Mutagen: zręczność"
   },
+  "ed65c494-b9dc-4e10-a527-8f6d5d19ffd0": {
+    "src": "c771cf32fef0",
+    "pl": "Mistrz trucizn"
+  },
+  "edbfa142-c036-436d-86eb-7753a0cc12b3": {
+    "src": "8b58ec1d9fe8",
+    "pl": "Podejść magię"
+  },
+  "edc673c8-66b5-43dc-9921-4f96d3e36830": {
+    "src": "9f63b1987dd4",
+    "pl": "Na 5. i 9. poziomie liczba udanych {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} potrzebnych do usunięcia trucizn zabójcy rośnie o 1 (maksymalnie do 3 na 9. poziomie)."
+  },
   "ede4837c-e7e6-476e-8a9c-fc0812b2624d": {
     "src": "c76521c4531e",
     "pl": "Badanie zwłok"
+  },
+  "ee22f83f-468b-4f59-aaa7-ddb532fb5bc8": {
+    "src": "8e2760eab667",
+    "pl": "Rezerwuar magii: przyspieszenie czaru"
   },
   "eeeb45ad-7d87-4a17-875b-34b069ab8f35": {
     "src": "8824e1c1cbd6",
     "pl": "Potężniejszy mutagen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Strength}Siły{/g}, premię alchemiczną +4 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "ef9f3ea5-c8cc-4985-ad3f-85aa3e72c7c9": {
+    "src": "5e29edf2830e",
+    "pl": "Uderzenie mocy"
+  },
   "efa5886d-4bd2-42fd-96cd-caf7f1e2ae01": {
     "src": "5ae68e5a5e35",
     "pl": "Septyczny dotyk"
+  },
+  "f01e8e67-de9e-4dd0-bf5b-b56334dbce82": {
+    "src": "289dd444ed06",
+    "pl": "Nieugięta postawa"
+  },
+  "f08fb596-03b2-47f4-8673-80a14d380e20": {
+    "src": "3510a1e2f9ed",
+    "pl": "Niszczycielski szał"
   },
   "f182a722-4070-4aca-a8cf-2b9e678836ac": {
     "src": "a7fc05c54870",
@@ -1247,13 +2383,45 @@
     "src": "f8c6014581b4",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji.\nStworzenie bezpośrednio trafione oplątującą bombą musi wykonać udany rzut obronny przeciwko ST bomby, bo inaczej zostanie {g|ConditionEntangled}oplątane{/g} i przyklejone do podłogi, jakby nie powiódł mu się rzut obronny przeciwko oplątującej sakwie. Stworzenia w zasięgu rozprysku, którym rzut się nie powiedzie, są oplątane, ale nie przyklejone. Po udanym rzucie w ogóle nie są oplątane."
   },
+  "f2290e8c-ca52-41ef-9c3c-a0b307c6e141": {
+    "src": "2bfed6f0046a",
+    "pl": "Na 17. poziomie widmowy mag może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zużyć 3 punkty z rezerwuaru magii, aby na następny {g|Encyclopedia:Spell}czar{/g} iluzji arkanisty rzucony w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} zadziałał {g|Encyclopedia:Feat}atut{/g} metamagiczny {g|FeatureMaximizeSpell}Maksymalizacja czaru{/g}, lub 4 punkty, aby zadziałał {g|FeatureQuickenSpell}Przyspieszenie czaru{/g}."
+  },
+  "f27aea39-bc13-48e8-ace3-06aa7d8a6341": {
+    "src": "5692a4aeda52",
+    "pl": "Fałszywe usprawnienie"
+  },
   "f32feba9-f747-4cfa-96e6-2c2a94f43647": {
     "src": "c674074b9841",
     "pl": "Ilekroć stworzenie, które nie ma {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}), rzuca {g|Encyclopedia:Spell}czar{/g}, otrzymuje {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} (ich liczba zależy od poziomu wyzwania wyspy)."
   },
+  "f36d120d-0aa9-465c-b9dc-76596d9e4e8a": {
+    "src": "f826c2cf7455",
+    "pl": "Używanie trucizn"
+  },
   "f3b03ddd-a9ce-45a2-a5cf-e4ccbdddfd91": {
     "src": "c85722167383",
     "pl": "Alchemiczne mdłości"
+  },
+  "f4098441-8a5a-4295-a58d-4d72b4d789e4": {
+    "src": "eeb8c22c1ba9",
+    "pl": "Gorejący płomień"
+  },
+  "f42f4a2b-fc8f-429f-bc78-69eca579f9d0": {
+    "src": "a62341dcfcfb",
+    "pl": "Trucizna zabójcy: Siła"
+  },
+  "f4740584-35b9-48e3-b425-252f86f04f9f": {
+    "src": "8b5d5d58cc04",
+    "pl": "Znamię śmierci"
+  },
+  "f508ee09-ab9b-460f-9b1c-159fba4b96dd": {
+    "src": "bc816ec4486f",
+    "pl": "Rezerwuar magii: zwiększenie zasięgu czaru"
+  },
+  "f54a7190-74c5-4a9e-ab39-d9c6649b43f3": {
+    "src": "b6851a7c2a0b",
+    "pl": "Od 1. poziomu manipulator czasu może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} przyspieszyć czas dla siebie lub sojusznika. Czas działania wszystkich efektów wpływających na cel skraca się o liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi manipulatora czasu. Za pominięty czas cel nie wykonuje {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i nie odczuwa żadnych negatywnych efektów. Zdolności można użyć dziennie tyle razy, ile wynosi 1 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} manipulatora czasu."
   },
   "f5580f6c-d911-4749-9dbb-cc88084ae1b2": {
     "src": "3e75bb981f6b",
@@ -1271,6 +2439,14 @@
     "src": "7d1604ef2a81",
     "pl": "Kadzidlana mgła: rozjaśniające kadzidło"
   },
+  "f635c328-63cb-4ff9-b800-f9e953075c0f": {
+    "src": "0b932476e2b3",
+    "pl": "Mistyczny przypływ"
+  },
+  "f639790b-1c22-4c90-aadc-f3a77004ef93": {
+    "src": "fd66bedc2af1",
+    "pl": "Oszukać magię"
+  },
   "f64a5cc3-0274-4ea4-aa36-3628d1811731": {
     "src": "cce45da002ca",
     "pl": "Dzikie skrzydła"
@@ -1287,6 +2463,22 @@
     "src": "c03c7f4259fb",
     "pl": "Potężniejszy kognatogen: charyzma i inteligencja"
   },
+  "f85e7aee-895a-4f63-b601-78abaa071f02": {
+    "src": "45bd3482a1a6",
+    "pl": "Łuk płomieni"
+  },
+  "f8fbf329-3a95-4c91-90e0-11a592f45647": {
+    "src": "2fe1eef932c5",
+    "pl": "Ta zdolność zadziałała już dziś na ten cel"
+  },
+  "f928b680-f621-4426-9611-1c1fcd4df037": {
+    "src": "a439a5d3734a",
+    "pl": "Moce szału"
+  },
+  "f9383e04-0b43-4fce-bd38-1a4534195df8": {
+    "src": "aa4cf4732ab8",
+    "pl": "Supremacja metamagii"
+  },
   "f94a06d9-a993-4b78-87c8-241020e7508f": {
     "src": "d2db01d9e74b",
     "pl": "Zachwianie wybuchem"
@@ -1298,6 +2490,18 @@
   "f9f9657b-4cb9-4054-b666-aef0315349d1": {
     "src": "ff4c835cf97e",
     "pl": "Bezpośrednie trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe modyfikatorowi {g|Encyclopedia:Intelligence}Inteligencji{/g} alchemika. Na każdym nieparzystym poziomie alchemika obrażenia bomby rosną o 1k6 (tych dodatkowych obrażeń nie mnożą {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani {g|Encyclopedia:Feat}atuty{/g} takie jak Witalny cios). Obrażenia od rozprysku są zawsze równe minimalnym obrażeniom bomby (jeśli więc bezpośrednie trafienie zadałoby 2k6+4 punktów obrażeń od ognia, rozprysk zada 6 punktów obrażeń od ognia). Kto znajdzie się w zasięgu rozprysku, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby otrzymać połowę obrażeń. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + 1/2 poziomu alchemika + jego modyfikator Inteligencji."
+  },
+  "fa23d814-07ef-47c9-a9af-b70cf1d5b068": {
+    "src": "8c522998233f",
+    "pl": "Zabójca to najemnik, który wykonuje zadania z chłodnym, zawodowym dystansem. Równie dobrze radzi sobie ze szpiegostwem, polowaniem na ludzi i terrorem. W głębi duszy jest rzemieślnikiem, a jego tworzywem jest śmierć. Zabójcy znają rozmaite techniki zabijania i należą do najbardziej budzących strach klas."
+  },
+  "fa2effb4-7a7e-4558-9ac2-92ac3f91a031": {
+    "src": "2fe1eef932c5",
+    "pl": "Ta zdolność zadziałała już dziś na ten cel"
+  },
+  "fb254456-53c3-4d2c-8104-09d7b6bd4729": {
+    "src": "08aedd1f0621",
+    "pl": "Arkanista może wypuścić ogłuszający podmuch dźwięku. Zużywa 1 punkt z rezerwuaru magii i wykonuje dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} przeciwko jednemu celowi w promieniu 30 stóp. Trafienie zadaje {g|Encyclopedia:Energy_Damage}obrażenia od dźwięku{/g} równe {g|Encyclopedia:Dice}1k6{/g} + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty oraz dodatkowe 1k6 punktów obrażeń od dźwięku za każde 2 poziomy powyżej 1. (maksymalnie 10k6 na 19. poziomie). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę."
   },
   "fb2d22f7-83d2-421e-be00-b62cab65c9f8": {
     "src": "dc230badc3e3",
@@ -1315,13 +2519,33 @@
     "src": "55a6a158b02a",
     "pl": "Zamiast zadawać {g|Encyclopedia:Damage}obrażenia{/g}, ta bomba wystawia pobliskie stworzenia na działanie duszącego gazu.\nStworzenia trafione bezpośrednio lub będące w zasięgu rozprysku muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej mają {g|ConditionNauseated}mdłości{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde {g|Encyclopedia:Dice}1k6{/g} obrażeń, które zwykle zadałaby bomba. W każdej rundzie mogą ponowić rzut obronny."
   },
+  "fc8f3ace-da88-4f5b-9f37-c76f59b038b9": {
+    "src": "da06185b8b3a",
+    "pl": "Ta sztuczka działa jak Łuk płomieni, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Połowa zadawanych {g|Encyclopedia:Damage}obrażeń{/g} to wtedy obrażenia od ognia, a druga połowa pochodzi wprost z bluźnierczej mocy, na którą nie działa {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień. {g|Encyclopedia:Alignment}Dobre{/g} stworzenia, które otrzymają obrażenia od promienia piekielnego ognia, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej zostaną {g|ConditionSickened}zamroczone{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
+  },
+  "fcb9b690-d7f2-4240-bd35-7226ca9c9ff3": {
+    "src": "6e15bd457da9",
+    "pl": "Używanie trucizn (szybkie)"
+  },
   "fdd74b50-595f-4a9b-ab89-542d4b71e957": {
     "src": "9971ef8f2213",
     "pl": "Ciało alchemika goi się z zadziwiającą szybkością. Zyskuje on {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5."
   },
+  "fe501c24-e394-4315-98ed-e1b523c7c23e": {
+    "src": "185b29a50ea7",
+    "pl": "Od 3. poziomu mistyczny figlarz może przyjąć specjalną postawę, w której improwizuje ataki z zaskoczenia bez względu na czujność celów. Może ją utrzymywać przez jedną {g|Encyclopedia:Combat_Round}rundę{/g} dziennie i przez jedną więcej co dwa poziomy powyżej 3., maksymalnie przez 4 rundy na 9. poziomie. Cel improwizowanych ataków z zaskoczenia traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, ale tylko przeciwko tym {g|Encyclopedia:Attack}atakom{/g}. Zdolności można użyć przeciwko każdemu celowi, ale stworzenia, na które nie działają {g|Encyclopedia:Critical}trafienia krytyczne{/g}, nie otrzymują dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} (choć i tak tracą premię ze Zręczności do KP przeciwko temu atakowi)."
+  },
   "ff160021-1cd6-47f2-b779-5370c6041c11": {
     "src": "317e2c182049",
     "pl": "Alchemiczna broń: woda święcona"
+  },
+  "ff39cd43-625d-48d0-accd-13e862a8c5c2": {
+    "src": "3846758816ea",
+    "pl": "Na 20. poziomie razmirański infiltrator staje się tak bliski samemu Razmirowi, że ten zdradza mu sekrety znane tylko nielicznym. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy wróg w promieniu 30 stóp rzuca {g|Encyclopedia:Spell}czar{/g}, infiltrator może wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g}, aby go skontrować. {g|Encyclopedia:DC}ST{/g} tego testu jest równe ST czaru."
+  },
+  "ff3f8b29-2647-4a00-951b-e0b5d1e303ab": {
+    "src": "62fdf371bbd3",
+    "pl": "Połączenie: {0} i {1}."
   },
   "ff55afca-d7a0-4035-9ee6-8ca569dcdc27": {
     "src": "461f4cbf3734",
