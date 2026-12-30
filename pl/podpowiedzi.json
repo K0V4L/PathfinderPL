@@ -1,7 +1,7 @@
 {
   "01090d7a-c5ff-47b9-b325-34247ece71c6": {
     "src": "219faa3968ef",
-    "pl": "Aby wskrzesić zmarłą postać, znajdź i rzuć {g|Encyclopedia:Spell}czar{/g} (lub użyj zwoju z czarem) {g|SpellsBreathOfLife}tchnienie życia{/g} (działa tylko w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} od {g|Encyclopedia:Injury_Death}śmierci{/g}), {g|SpellsRaiseDead}przywrócenie życia{/g} lub {g|SpellsResurrection}wskrzeszenie{/g}. Możesz też udać się w bezpieczne miejsce i znaleźć kogoś, kto odczyta zwój za ciebie."
+    "pl": "Aby wskrzesić zmarłą postać, znajdź i rzuć {g|Encyclopedia:Spell}czar{/g} (lub użyj zwoju z czarem) {g|SpellsBreathOfLife}tchnienie życia{/g} (działa tylko w ciągu 2 {g|Encyclopedia:Combat_Round}rund{/g} od {g|Encyclopedia:Injury_Death}śmierci{/g}), {g|SpellsRaiseDead}wskrzeszenie zmarłych{/g} lub {g|SpellsResurrection}zmartwychwstanie{/g}. Możesz też udać się w bezpieczne miejsce i znaleźć kogoś, kto odczyta zwój za ciebie."
   },
   "01484f3a-e985-48cb-a073-fc29d8714548": {
     "src": "317ef6faa9ba",
@@ -93,7 +93,7 @@
   },
   "1b8717a6-6f0e-4129-8fb9-36b688328765": {
     "src": "58007f129662",
-    "pl": "W bezpiecznych miejscach, takich jak {g|Encyclopedia:Rest}obóz{/g} lub miasto, znajdziesz kupca, który potrafi czytać zwoje z {g|Encyclopedia:Spell}czarami{/g}. Możesz na przykład poprosić go o odczytanie zwoju {g|SpellsRestoration}przywrócenia{/g}, aby pozbyć się ujemnych poziomów lub innych szkodliwych efektów. Ten sposób przydaje się szczególnie wtedy, gdy trzeba wskrzesić zmarłą postać zwojem {g|SpellsRaiseDead}przywrócenia życia{/g}."
+    "pl": "W bezpiecznych miejscach, takich jak {g|Encyclopedia:Rest}obóz{/g} lub miasto, znajdziesz kupca, który potrafi czytać zwoje z {g|Encyclopedia:Spell}czarami{/g}. Możesz na przykład poprosić go o odczytanie zwoju {g|SpellsRestoration}przywrócenia{/g}, aby pozbyć się ujemnych poziomów lub innych szkodliwych efektów. Ten sposób przydaje się szczególnie wtedy, gdy trzeba wskrzesić zmarłą postać zwojem {g|SpellsRaiseDead}wskrzeszenia zmarłych{/g}."
   },
   "1b9bfef2-8d89-4f5d-9272-bfb323544f19": {
     "src": "77676577aa9d",
@@ -193,7 +193,7 @@
   },
   "37758b16-2735-4807-a4c5-39b3b9e18bcf": {
     "src": "d091e3a7e626",
-    "pl": "Zwykle {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g} można uniknąć. Postać opuszczająca walkę wręcz może wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g}, aby spróbować zrobić to bez prowokowania ataku. Postacie wykonujące {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} mogą wybrać {g|Encyclopedia:Feat}atut{/g} Mistrz strzelania z bliska, aby strzelać w zwarciu bez prowokowania ataków. Postacie rzucające {g|Encyclopedia:Spell}czary{/g} mogą w walce wręcz robić to defensywnie.\nJeśli nie chcesz walczyć z wrogiem wręcz, staraj się za bardzo do niego nie zbliżać."
+    "pl": "Zwykle {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g} można uniknąć. Postać opuszczająca walkę wręcz może wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g}, aby spróbować zrobić to bez prowokowania ataku. Postacie wykonujące {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} mogą wybrać {g|Encyclopedia:Feat}atut{/g} Mistrz bliskiego strzału, aby strzelać w zwarciu bez prowokowania ataków. Postacie rzucające {g|Encyclopedia:Spell}czary{/g} mogą w walce wręcz robić to defensywnie.\nJeśli nie chcesz walczyć z wrogiem wręcz, staraj się za bardzo do niego nie zbliżać."
   },
   "37b745e9-9f2f-44cb-ae8e-952c739892c8": {
     "src": "18a19cf52cb9",
@@ -213,7 +213,7 @@
   },
   "3df2a6c3-5fce-488e-83d0-fa396a4c4a2d": {
     "src": "aea966d22718",
-    "pl": "Zamiast ustawiać formację ręcznie, możesz zawsze użyć formacji automatycznej. Sama ustawi drużynę i umieści najsilniejszych członków w pierwszym rzędzie. Działa automatycznie i nie pozwala na ręczne zmiany."
+    "pl": "Zamiast ustawiać szyk ręcznie, możesz zawsze użyć szyku automatycznego. Sama ustawi drużynę i umieści najsilniejszych członków w pierwszym rzędzie. Działa automatycznie i nie pozwala na ręczne zmiany."
   },
   "422be665-0f69-49b4-9c9c-f21860d5ba69": {
     "src": "719c7538c63a",
@@ -273,7 +273,7 @@
   },
   "5456843b-f507-4b55-86e3-a103513d6a58": {
     "src": "9c52c766c631",
-    "pl": "W obecnej formacji z przodu nie stoją twoje najlepiej chronione postacie."
+    "pl": "W obecnym szyku z przodu nie stoją twoje najlepiej chronione postacie."
   },
   "56188be5-801a-41be-abc0-5c00595140bc": {
     "src": "92b6ce13169a",
@@ -309,7 +309,7 @@
   },
   "5dd5a5f0-5b75-4535-afcd-60bae980e191": {
     "src": "79ee9908ae9a",
-    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na oślep. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Możesz użyć:"
+    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na ślepo. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Możesz użyć:"
   },
   "5fd51408-4076-4f8c-bec4-dcb1b167f8e3": {
     "src": "84c23a7282d6",
@@ -345,7 +345,7 @@
   },
   "66efab55-ceeb-4213-b0f6-233483e4deee": {
     "src": "9a69b2a8d7f7",
-    "pl": "Postacie o wysokiej {g|Encyclopedia:Armor_Class}KP{/g} warto ustawiać z przodu, aby przyjmowały na siebie ciosy napastników. Położeniem członków drużyny zarządza funkcja Formacja."
+    "pl": "Postacie o wysokiej {g|Encyclopedia:Armor_Class}KP{/g} warto ustawiać z przodu, aby przyjmowały na siebie ciosy napastników. Położeniem członków drużyny zarządza funkcja Szyk."
   },
   "67931cc9-7fb8-43ea-ac66-6668da11a92e": {
     "src": "0b4660887a1d",
@@ -357,7 +357,7 @@
   },
   "6bee1dd1-0a76-41a1-b45d-37b44d3a98b2": {
     "src": "7d81a363c5ff",
-    "pl": "Zamiast ustawiać formację ręcznie, możesz zawsze użyć formacji automatycznej. Zapewni ci ona solidne ustawienie z najtwardszymi postaciami z przodu."
+    "pl": "Zamiast ustawiać szyk ręcznie, możesz zawsze użyć szyku automatycznego. Zapewni ci on solidne ustawienie z najtwardszymi postaciami z przodu."
   },
   "6c3207b6-8c2c-4609-b350-e71ebbda454d": {
     "src": "afa4b78d5a8c",
@@ -421,7 +421,11 @@
   },
   "7d326a55-ac85-460f-8c56-d102718735b4": {
     "src": "306e38be4f78",
-    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na oślep. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. W miarę możliwości trzymaj się od takich wrogów dalej niż 30 stóp."
+    "pl": "W walce z wrogami, którzy mają ataki wzrokowe, przydaje się zdolność {g|SpellsEcholocation}echolokacja{/g} oraz {g|Encyclopedia:Feat}atut{/g} Walka na ślepo. Pomogą też wysokie {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. W miarę możliwości trzymaj się od takich wrogów dalej niż 30 stóp."
+  },
+  "7d8f5a15-a0d6-4f48-9818-26e23e47c09d": {
+    "src": "cea25bbd960c",
+    "pl": "{g|ConditionConfusion}Dezorientację{/g} możesz usunąć czarem {g|SpellsBreakEnchantment}złamanie zaklęcia{/g} lub silniejszymi czarami {g|SpellsRestoration}przywrócenia{/g}. Przydać się może też czar {g|SpellsDispelMagic}rozproszenie magii{/g}."
   },
   "7e6f165a-57c0-47ff-89f5-31c03ff28eb7": {
     "src": "f5e4823f4606",
@@ -453,7 +457,7 @@
   },
   "85ee615e-9913-47c3-a13c-288f15c10bfb": {
     "src": "f4377049d0a7",
-    "pl": "Alchemicy, kapłani, druidzi, magusi, paladyni, łowcy, kapłani wojny i czarodzieje przygotowują {g|Encyclopedia:Spell}czary{/g} na cały dzień podczas {g|Encyclopedia:Rest}odpoczynku{/g} i tracą je przy rzucaniu.\nAby rzucić te czary ponownie, postać musi odpocząć."
+    "pl": "Alchemicy, kapłani, druidzi, magusi, paladyni, łowcy, kapłani wojenni i czarodzieje przygotowują {g|Encyclopedia:Spell}czary{/g} na cały dzień podczas {g|Encyclopedia:Rest}odpoczynku{/g} i tracą je przy rzucaniu.\nAby rzucić te czary ponownie, postać musi odpocząć."
   },
   "8640ab2f-a642-4746-893e-79158d17c417": {
     "src": "af9dedc189de",
@@ -545,7 +549,7 @@
   },
   "9cf1ebb2-d20d-4e0c-a8b1-6fccc04125e3": {
     "src": "58f66b51e638",
-    "pl": "Dzięki tej zdolności stworzenie ignoruje efekty takich {g|Encyclopedia:Spell}czarów{/g} jak {g|SpellsBlur}rozmycie{/g}, {g|SpellsDisplacement}przemieszczenie{/g}, {g|SpellsInvisibility}niewidzialność{/g} i {g|SpellsMirrorImage}lustrzane odbicia{/g}. Pamiętaj o tym podczas walki z nim."
+    "pl": "Dzięki tej zdolności stworzenie ignoruje efekty takich {g|Encyclopedia:Spell}czarów{/g} jak {g|SpellsBlur}rozmycie{/g}, {g|SpellsDisplacement}przemieszczenie{/g}, {g|SpellsInvisibility}niewidzialność{/g} i {g|SpellsMirrorImage}lustrzane odbicie{/g}. Pamiętaj o tym podczas walki z nim."
   },
   "a15c46a1-9d38-4771-be3e-6c3d226e8872": {
     "src": "bcbc8cf90b1e",
@@ -705,7 +709,7 @@
   },
   "ca601e2d-6827-44ac-97b3-96afdd315d50": {
     "src": "31e9131777be",
-    "pl": "Aby usunąć {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Attack}rzutu na atak{/g} za strzelanie do walczących wręcz, wybierz postaci {g|Encyclopedia:Feat}atut{/g} Precyzyjny strzał (większość klas musi najpierw wybrać atut Strzał z bliska).\nMożesz też kierować {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} na wrogów, którzy nie walczą wręcz (takich jak łucznicy i postacie rzucające {g|Encyclopedia:Spell}czary{/g})."
+    "pl": "Aby usunąć {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Attack}rzutu na atak{/g} za strzelanie do walczących wręcz, wybierz postaci {g|Encyclopedia:Feat}atut{/g} Precyzyjny strzał (większość klas musi najpierw wybrać atut Bliski strzał).\nMożesz też kierować {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} na wrogów, którzy nie walczą wręcz (takich jak łucznicy i postacie rzucające {g|Encyclopedia:Spell}czary{/g})."
   },
   "caa78a49-c803-49f6-9547-dc7e57c24473": {
     "src": "9e8534e9a469",
@@ -745,7 +749,7 @@
   },
   "d5919399-0919-4946-afea-fcde8e8d09fc": {
     "src": "824d695c80b0",
-    "pl": "Ustaw w pierwszym rzędzie postacie o najwyższej {g|Encyclopedia:Armor_Class}KP{/g}, aby chroniły słabszych członków drużyny. Formację drużyny zmienisz przyciskiem Formacja."
+    "pl": "Ustaw w pierwszym rzędzie postacie o najwyższej {g|Encyclopedia:Armor_Class}KP{/g}, aby chroniły słabszych członków drużyny. Szyk drużyny zmienisz przyciskiem Szyk."
   },
   "d5b0d88d-6b59-4435-a267-40390115387b": {
     "src": "4933683e91f2",
@@ -821,7 +825,7 @@
   },
   "ea2c83f6-3e29-42ab-a059-d548260d810a": {
     "src": "b53b99a54057",
-    "pl": "{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} rośnie w różnym tempie zależnie od klasy. Najszybciej zwiększają ją barbarzyńcy, wojownicy, mnisi, paladyni, łowcy i zabójcy, a najwolniej czarodzieje i zaklinacze."
+    "pl": "{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} rośnie w różnym tempie zależnie od klasy. Najszybciej zwiększają ją barbarzyńcy, wojownicy, mnisi, paladyni, łowcy i pogromcy, a najwolniej czarodzieje i zaklinacze."
   },
   "eddab4ed-3973-45e5-be86-95263875c3a5": {
     "src": "d19ce79fe938",
@@ -881,7 +885,7 @@
   },
   "fc50227c-e076-4473-b4ee-c09ae37f1893": {
     "src": "6d736dfabd23",
-    "pl": "Szanse w walce najlepiej zwiększyć dzięki wcześniejszym przygotowaniom. Wiele {g|Encyclopedia:Spell}czarów{/g} twoich postaci potrafi znacznie wzmocnić drużynę. Niektóre trwają długo i można ich użyć zaraz po wejściu na obszar, a inne najlepiej rzucać tuż przed walką lub nawet w jej trakcie. Są wśród nich takie, które zawsze warto mieć (na przykład {g|SpellsHeroism}heroizm{/g} lub {g|SpellsBarkskin}skóra jak kora{/g}), i takie, które przydają się w szczególnych sytuacjach, na przykład ochrona przed różnymi rodzajami energii, trucizną, strachem i innymi negatywnymi efektami."
+    "pl": "Szanse w walce najlepiej zwiększyć dzięki wcześniejszym przygotowaniom. Wiele {g|Encyclopedia:Spell}czarów{/g} twoich postaci potrafi znacznie wzmocnić drużynę. Niektóre trwają długo i można ich użyć zaraz po wejściu na obszar, a inne najlepiej rzucać tuż przed walką lub nawet w jej trakcie. Są wśród nich takie, które zawsze warto mieć (na przykład {g|SpellsHeroism}bohaterstwo{/g} lub {g|SpellsBarkskin}korowa skóra{/g}), i takie, które przydają się w szczególnych sytuacjach, na przykład ochrona przed różnymi rodzajami energii, trucizną, strachem i innymi negatywnymi efektami."
   },
   "fc917026-3462-47d2-9cde-188a02b45d92": {
     "src": "e52b0a9dfbe8",

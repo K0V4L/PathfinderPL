@@ -2,7 +2,7 @@
 
 Własne polskie tłumaczenie gry **Pathfinder: Wrath of the Righteous**, tworzone od zera z angielskiego oryginału.
 
-**Stan:** przetłumaczone są niemal cały interfejs, samouczki, rasy, opisy klas i atuty (6686 tekstów, około 2,3% wszystkich słów w grze). Następne w kolejce są opisy czarów i zdolności, a dialogi pozostają na razie po angielsku. Terminy opisuje [slownik.md](slownik.md).
+**Stan:** przetłumaczone są niemal cały interfejs, samouczki, podpowiedzi, rasy, opisy klas, atuty i czary (około 8600 tekstów, 4,6% wszystkich słów w grze). Następne w kolejce są zdolności klas, bóstwa i przedmioty, a dialogi pozostają na razie po angielsku. Terminy opisuje [slownik.md](slownik.md).
 
 ## Jak to działa
 
