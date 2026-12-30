@@ -7,13 +7,33 @@
     "src": "9747992a30d0",
     "pl": "Zyskujesz parę skrzydeł, które zapewniają {g|Encyclopedia:Bonus}premię{/g} +3 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} oraz niewrażliwość na efekty naziemne, takie jak trudny teren."
   },
+  "021a5e69-0072-4d4f-8813-df5e30ea327c": {
+    "src": "f9ed8e6d826b",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Sprowadzanie rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
+  "0268aec9-becc-4fff-bcad-ce73eda9c7fb": {
+    "src": "59fa8c53c9ff",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} skuteczniej działają na stworzenia, których szczególnie nienawidzisz.\nKorzyść: Ulubieni wrogowie, wybrani dzięki właściwości klasowej, otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim czarom."
+  },
+  "029dc3ab-2137-44bf-916a-7bc5f36363c6": {
+    "src": "73d94d36569a",
+    "pl": "Potrafisz sprawić, że wrogowie reagują przesadnie na twoje {g|Encyclopedia:Attack}ataki{/g}.\nKorzyść: Gdy zwód pozbawi cel {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g}, traci on ją na jedną {g|Encyclopedia:Combat_Round}rundę{/g} przeciwko wszystkim {g|Encyclopedia:MeleeAttack}atakom wręcz{/g}, bez względu na to, kto je wykonuje."
+  },
   "02d4e603-47ab-40ed-97dd-e9e6d7625ca9": {
     "src": "2558beae6aec",
     "pl": "Dzięki atutowi Szybki strzał {g|Encyclopedia:Threatened_Area}zagrażasz{/g} o 5 stóp dalej. Ponadto gdy trafisz {g|Encyclopedia:Attack_Of_Opportunity}atakiem okazyjnym{/g} wykonanym bronią dystansową, zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} i premię +2 do {g|Encyclopedia:Dice}rzutów{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g} tym {g|Encyclopedia:Attack}atakiem{/g}. Premie te rosną do +4, gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} wynosi +16, oraz do +6, gdy wynosi +20."
   },
+  "034ed7c3-310c-4e8a-91b3-76d3efdd11aa": {
+    "src": "6938242fd156",
+    "pl": "Ci, których rozprasza twój występ, wystawiają się na bezlitosne {g|Encyclopedia:Attack}ataki{/g}.\nKorzyść: Gdy używasz Stylu diwy, pierwsze w {g|Encyclopedia:Combat_Round}rundzie{/g} trafienie bronią do walki wręcz zadaje dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe twojemu modyfikatorowi z {g|Encyclopedia:Charisma}Charyzmy{/g}, jeśli cel nie może korzystać z {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}. Obrażenia te zależą od precyzji i nie są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
+  },
   "063c74e3-ee81-457e-83b6-3efa79ae5678": {
     "src": "5a668eca64e2",
     "pl": "Zyskujesz +3 {g|Encyclopedia:HP}punkty wytrzymałości{/g}. Za każdą {g|Encyclopedia:Hit_Dice}kość wytrzymałości{/g} powyżej 3 zyskujesz dodatkowo +1 punkt wytrzymałości. Jeśli masz więcej niż 3 kości wytrzymałości, zyskujesz +1 punkt za każdym razem, gdy otrzymujesz nową kość wytrzymałości (na przykład przy awansie na kolejny poziom)."
+  },
+  "072aa1c4-9bb2-4d83-94e9-11b813231989": {
+    "src": "65355cad02df",
+    "pl": "Zyskujesz dodatkowy dziki talent. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
   },
   "07b4d362-2db6-40dd-841e-6483a5ec7944": {
     "src": "495dcb91e4a1",
@@ -43,9 +63,21 @@
     "src": "5678858014ea",
     "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie ćwiekowanej skórzni rośnie o 1."
   },
+  "14776556-eafe-44f5-be3e-ca41efc6126e": {
+    "src": "1582b63b656c",
+    "pl": "Aby zaskoczyć przeciwników, polegasz na zwodniczej szybkości i zwinności, a nie na podstępach.\nKorzyść: Przy zwodach w walce możesz używać {g|Encyclopedia:Mobility}Mobilności{/g} zamiast {g|Encyclopedia:Persuasion}Perswazji{/g} (liczy się wyższa wartość)."
+  },
   "14b5c109-1b62-4450-aa0a-4d5422e6e80d": {
     "src": "220c1e51217b",
     "pl": "Podczas walki defensywnej otrzymujesz {g|Encyclopedia:Penalty}karę{/g} tylko –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}.\nGdy stracisz {g|Encyclopedia:Bonus}premię{/g} z uniku zapewnianą przez Skrzydło żurawia, ponieważ atak chybił o 4 lub mniej, wróg prowokuje {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
+  "15be27a0-9a0c-4d73-a406-d47488df9518": {
+    "src": "2f4d9441bc91",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Wywoływanie rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
+  "1754ae70-4062-4433-be15-ee5411c8b90f": {
+    "src": "131a470e122b",
+    "pl": "Poznajesz tajniki nowego uroku. Zyskujesz jeden dodatkowy urok wiedźmy. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
   },
   "1778a324-a351-421e-ae92-b46c95635171": {
     "src": "d7216fe1f5a1",
@@ -62,6 +94,10 @@
   "19ac750e-84ce-40ea-a4cb-f64f78830ecf": {
     "src": "50df07b4eceb",
     "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć co najmniej jedną wolną rękę. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy normalnie trafiłby cię {g|Encyclopedia:Attack}atak{/g} bronią dystansową, możesz go odbić i nie otrzymać od niego {g|Encyclopedia:Damage}obrażeń{/g}. Musisz być świadom{mf|y|a} ataku i nie możesz być w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}. Próba odbicia {g|Encyclopedia:RangedAttack}ataku dystansowego{/g} nie liczy się jako {g|Encyclopedia:CA_Types}akcja{/g}."
+  },
+  "1adc9c33-6819-4bdc-b669-ca0536be4475": {
+    "src": "06e9885f684c",
+    "pl": "Sprawnie zwodzisz przeciwników w walce.\nKorzyść: Aby zrobić zwód, wykonaj {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef). {g|Encyclopedia:DC}ST{/g} tego testu wynosi 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} przeciwnika + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}. Jeśli przeciwnik jest wyszkolony w {g|Encyclopedia:Perception}Percepcji{/g}, ST wynosi 10 + jego premia z Percepcji, o ile jest wyższa. W razie sukcesu cel nie może użyć {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} (jeśli ją ma) przeciwko twojemu następnemu {g|Encyclopedia:MeleeAttack}atakowi wręcz{/g}. Ten {g|Encyclopedia:Attack}atak{/g} musisz wykonać najpóźniej w swojej następnej turze. Otrzymujesz też premię +2 do testów Perswazji (blef) przy zwodach."
   },
   "1b00fc6b-9110-4df5-8722-286cc605ba4c": {
     "src": "2a78149bb366",
@@ -95,6 +131,10 @@
     "src": "8a70043f9eaa",
     "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} i {g|Encyclopedia:Trickery}Złodziejstwo{/g}. Jeśli masz co najmniej 10 rang w jednej z nich, premia do tej umiejętności rośnie do +4."
   },
+  "270f0b52-9ab3-421d-969b-b8298725cb13": {
+    "src": "ede3cdd5ca0a",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik otrzymuje do końca starcia {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Bonus}premii{/g} z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Kary się kumulują, ale nie mogą obniżyć premii z naturalnego pancerza poniżej 0.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego {g|Encyclopedia:Feat}atutu{/g}, chyba że masz Mistrzostwo krytyków."
+  },
   "2e77f13e-12b9-4e2c-b0d7-e7e8ac8a02f4": {
     "src": "ccea89e042c1",
     "pl": "Jeśli twój {g|Encyclopedia:MeleeAttack}atak wręcz{/g} zredukuje {g|Encyclopedia:HP}punkty wytrzymałości{/g} celu do 0 lub mniej, po tym {g|Encyclopedia:Attack}ataku{/g} możesz wykonać kolejny atak wręcz z najwyższą {g|Encyclopedia:BAB}bazową premią do ataku{/g} przeciwko innemu przeciwnikowi w {g|Encyclopedia:Reach}zasięgu{/g}. Dzięki temu {g|Encyclopedia:Feat}atutowi{/g} możesz wykonać tylko jeden dodatkowy atak na {g|Encyclopedia:Combat_Round}rundę{/g}."
@@ -126,6 +166,10 @@
   "3427c811-06dc-4ab2-a046-5318e4b9aab3": {
     "src": "f998ec6bdb4d",
     "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli masz w niej co najmniej 10 rang, premia rośnie do +4."
+  },
+  "34aaf1d5-3bff-4ac8-8ff0-5e4326803808": {
+    "src": "f7fa2ceca2f5",
+    "pl": "Wzbiera w tobie duch smoka i wyrywa się potężnym rykiem.\nZyskujesz jedno dodatkowe użycie Ogłuszającej pięści dziennie. Gdy używasz Stylu smoka, możesz w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} zużyć dwa użycia Ogłuszającej pięści, aby wydać wstrząsający ryk w 15-stopowym stożku. Stworzenia w stożku otrzymują {g|Encyclopedia:Damage}obrażenia{/g} twojego {g|Encyclopedia:UnarmedAttack}ciosu bez broni{/g} i zostają {g|ConditionShaken}wstrząśnięte{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} + twój modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}) chroni cel przed wstrząśnięciem."
   },
   "3a80404c-0d7b-489f-9597-4121c2f3b3a1": {
     "src": "4b0947a86a1a",
@@ -167,6 +211,14 @@
     "src": "a384da666126",
     "pl": "Twoja tężyzna fizyczna onieśmiela innych.\nKorzyść: Do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} (przy zastraszaniu) dodajesz modyfikator z {g|Encyclopedia:Strength}Siły{/g} oprócz modyfikatora z {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "44cf2596-c53f-4856-af59-d7c68ae8c276": {
+    "src": "2abdb8f0660f",
+    "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje {g|ConditionStunned}ogłuszony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmienia ten efekt w {g|ConditionStaggered}zachwianie{/g} na 1k4 rundy. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g}. Efekty tego {g|Encyclopedia:Feat}atutu{/g} się nie sumują. Dodatkowe trafienia wydłużają czas trwania.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
+  },
+  "4612fe27-58c0-468b-8b75-91d5a749c9b2": {
+    "src": "27c0d9e8b5be",
+    "pl": "Gdy używasz akrobatyki, aby ruchem nie sprowokować {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g} wroga, unikasz także ataku okazyjnego za rzucenie {g|Encyclopedia:Spell}czaru{/g} po nieudanym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu defensywnym."
+  },
   "467191e4-d193-424d-abeb-13f643e05512": {
     "src": "1a88a2232e58",
     "pl": "Liczysz się jako osoba uzbrojona, nawet gdy walczysz {g|Encyclopedia:UnarmedAttack}bez broni{/g}: możesz wykonywać {g|Encyclopedia:Attack}ataki{/g} bez broni zadające {g|Encyclopedia:Dice}1k3{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} (przy {g|Encyclopedia:Size}średnim{/g} rozmiarze; 1k2 przy małym)."
@@ -179,9 +231,17 @@
     "src": "b3ee638e9f46",
     "pl": "Możesz używać stygmatów przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie."
   },
+  "4aa80afd-7cb9-45aa-b0f7-cb4bd9aa8af6": {
+    "src": "db7050609cb0",
+    "pl": "Gdy przybierasz dziki kształt, zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na ogień, a twoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Jeśli przybrany dziki kształt ma już odporność na ogień, rośnie ona zamiast tego o 5. Jeśli przybrany dziki kształt zadaje obrażenia od ognia, oprócz dodatkowych obrażeń jego kość obrażeń od ognia rośnie o jedną kategorię (na przykład 1k6 zmienia się w 1k8)."
+  },
   "4ce66560-4764-493c-84a2-423d95399fab": {
     "src": "1d21fc64b91d",
     "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo."
+  },
+  "4e64f6ac-58b5-4452-9295-9d8e3c6c5a20": {
+    "src": "d8491c0c6c51",
+    "pl": "Znajomość anatomii sprawia, że twoje strzały są bardziej zabójcze.\nKorzyść: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać {g|Encyclopedia:RangedAttack}atak bronią dystansową{/g} i dodać do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g}. Aby zadać te dodatkowe obrażenia, musisz być w odległości do 30 stóp od celu. Stworzenia niewrażliwe na {g|Encyclopedia:Critical}trafienia krytyczne{/g} i ataki z zaskoczenia są niewrażliwe na te dodatkowe obrażenia."
   },
   "4e926302-ba33-47af-a3f9-8827ebaf62dd": {
     "src": "c9e76227e074",
@@ -199,6 +259,10 @@
     "src": "23e4ab4471d6",
     "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie skórzni rośnie o 1."
   },
+  "55db2cd0-1dc1-446e-bc22-62aacc1d37f6": {
+    "src": "8e0dcded1f15",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Przemiany rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
   "57ca714c-1e75-4fa3-b55c-b571728449d7": {
     "src": "cbf9c7a14011",
     "pl": "Możesz używać występu barda przez 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} dziennie."
@@ -207,21 +271,45 @@
     "src": "1f1e44038054",
     "pl": "Zyskujesz jeden dodatkowy punkt {g|Encyclopedia:Skills}umiejętności{/g} na poziom."
   },
+  "5d2ab317-de15-47d8-8f36-7acaaee56d2d": {
+    "src": "f78168b7c075",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Zauroczenie rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
   "5d4a2c6f-beb5-4923-b4dc-7ffa46299d49": {
     "src": "7c48345c5bf1",
     "pl": "Twoje {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} łączą się w płynną kombinację i trafiają w miejsca osłabione poprzednim uderzeniem.\nKorzyść: Gdy używasz pełnego {g|Encyclopedia:Attack}ataku{/g} lub gradu ciosów, aby wykonać kilka ataków bez broni przeciwko jednemu przeciwnikowi, zsumuj {g|Encyclopedia:Damage}obrażenia{/g} ze wszystkich trafień, zanim zastosujesz {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. Ta zdolność działa tylko z ciosami bez broni, bez względu na inne posiadane zdolności."
+  },
+  "5e091346-3cb0-4e7d-b7ef-ba507b8f9f2e": {
+    "src": "8a8dcbe6f482",
+    "pl": "Twój dziki kształt korzysta z jednego rodzaju energii w ataku i w obronie.\nKorzyść: Gdy przybierasz dziki kształt, wybierz jeden z rodzajów energii: kwas, zimno, elektryczność lub ogień. Zyskujesz odporność 10 na tę energię. Ponadto twoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń{/g} od wybranej energii. Jeśli przybrany dziki kształt ma już {g|Encyclopedia:Energy_Resistance}odporność{/g} na wybraną energię, rośnie ona zamiast tego o 5. Jeśli przybrany dziki kształt zadaje obrażenia od wybranej energii, oprócz dodatkowych obrażeń jego kość obrażeń od energii rośnie o jedną kategorię (na przykład 1k6 zmienia się w 1k8)."
   },
   "5fe038e0-45e7-42c5-8a42-ac4fbf042239": {
     "src": "f78d607bbeea",
     "pl": "Gdy walczysz {g|Encyclopedia:Light_Weapon}lekką bronią{/g}, elfim zakrzywionym ostrzem, estokiem lub rapierem przeznaczonym dla twojej kategorii {g|Encyclopedia:Size}rozmiaru{/g}, możesz używać w {g|Encyclopedia:Attack}rzutach na atak{/g} modyfikatora ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}."
   },
+  "611fee03-ea1d-4a52-9f4b-b5b23441ed1f": {
+    "src": "7d283b6c202b",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Iluzje rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
+  "613b997a-73e4-404d-96fb-e19576a43d65": {
+    "src": "7d56d8c71cd0",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g}, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g}, rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na żywiole."
+  },
   "62e25c7e-b86a-46cd-bc17-b97297eb0a19": {
     "src": "46bf260fa62b",
     "pl": "Doskonale bronisz się przed wszelkimi {g|Encyclopedia:Combat_Maneuvers}manewrami bojowymi{/g}.\nKorzyść: Przy obliczaniu {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} traktujesz całkowitą liczbę swoich {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g} jako {g|Encyclopedia:BAB}bazową premię do ataku{/g}."
   },
+  "631df333-d72a-415d-b42e-e39bfbef70c9": {
+    "src": "a188cb2b78df",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g}, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od kwasu{/g}, rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na żywiole."
+  },
   "6321ce8e-3ae3-41bf-809a-98e551ee3869": {
     "src": "062f6311125e",
     "pl": "Rany zadane twoimi {g|Encyclopedia:UnarmedAttack}ciosami bez broni{/g} krwawią, co dodaje ci sił.\nMożesz w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji (zastraszanie){/g}, aby zdemoralizować przeciwnika. Gdy używasz Stylu dzika i rozrywasz ciało przeciwnika, wywołujesz krwawienie zadające {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Krwawienie wywołane podczas używania Stylu dzika trwa nawet po zmianie stylu."
+  },
+  "69449378-2570-4080-bcad-c6edd5671ba1": {
+    "src": "9817ef48d50a",
+    "pl": "Zręczne ciosy i sprytne ustawienie pozwalają ci kontrolować przebieg walki. Gdy zadasz {g|Encyclopedia:Damage}obrażenia{/g} {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g} przeciwnikowi, który w tej {g|Encyclopedia:Combat_Round}rundzie{/g} ma już od ciebie obrażenia, możesz nałożyć na niego {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Attack}ataków{/g} przeciwko stworzeniom innym niż ty. Kary się sumują i trwają, dopóki cel nie chybi lub nie zacznie się twoja następna tura, zależnie od tego, co nastąpi wcześniej."
   },
   "6c686cda-1a41-47f9-ba2d-a03f280d5781": {
     "src": "1f6e67b841e8",
@@ -230,6 +318,10 @@
   "6e07db2a-3758-48fb-80f7-384cf5434371": {
     "src": "3b184a42b85e",
     "pl": "Raz dziennie możesz uznać, że w następnym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} wypadło 20."
+  },
+  "6fb89556-67f8-4d6d-9ffc-3054f7e5ba58": {
+    "src": "d91c37075474",
+    "pl": "Śpiewając precyzyjny ton, wprawiasz broń sojuszników w dysonansowe drgania.\nKorzyść: Gdy twój występ barda działa na sojuszników, ich udane {g|Encyclopedia:Attack}ataki{/g} bronią zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g}."
   },
   "72d5a94e-8ee5-4ea9-b215-d53d4fdd74f4": {
     "src": "c00a41277572",
@@ -255,6 +347,10 @@
     "src": "4fdb7f9e6bd5",
     "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} od twojego ataku z zaskoczenia rosną o {g|Encyclopedia:Dice}1k6{/g}.\nLiczba kości ataku z zaskoczenia nie może przekroczyć połowy twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} (zaokrąglonej w górę)."
   },
+  "78f1143d-25ac-4fde-8c3d-7956ac944b63": {
+    "src": "8c5fbc21c299",
+    "pl": "Pomagasz sojusznikom omijać magiczną obronę wrogów.\nKorzyść: Gdy wykonasz udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} na pokonanie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu, następny sojusznik z tym {g|Encyclopedia:Feat}atutem{/g}, który spróbuje pokonać odporność tego samego celu, może w swoim teście {g|Encyclopedia:Dice}rzucić{/g} dwa razy i wybrać lepszy wynik. Ta korzyść trwa jedną {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
   "79453f58-c22f-414c-bf1a-c4f9f3ae60fe": {
     "src": "88d5f47991dc",
     "pl": "Wybierz jedną opcję zaawansowanego treningu broni i zastosuj ją do grup broni wojownika wybranych dzięki właściwości klasowej treningu broni."
@@ -275,13 +371,33 @@
     "src": "16e34db8cd57",
     "pl": "Odkrywasz sekret nowej arkany magusa. Zyskujesz jedną dodatkową arkanę magusa. Musisz spełniać jej wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
   },
+  "7c5cacfd-cb1e-496d-99fc-aa33968fe6f2": {
+    "src": "834f61094a58",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Nekromancja rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
   "7d59426f-29b0-446a-b94d-409efa7fef8d": {
     "src": "a2ae60f6e842",
     "pl": "Twoje {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} ignorują szansę chybienia wynikającą z {g|Encyclopedia:Concealment}ukrycia{/g} innego niż całkowite, a przeciwników z całkowitym ukryciem traktujesz tak, jakby mieli zwykłe ukrycie (20% szansy chybienia zamiast 50%). Nadal możesz normalnie {g|Encyclopedia:Dice}przerzucić{/g} rzut na szansę chybienia.\nJeśli uda ci się namierzyć niewidzialnego lub ukrytego napastnika, nie otrzymuje on żadnych korzyści związanych z trafianiem cię {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}, bez względu na odległość. Oznacza to, że nie tracisz premii ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, a napastnik nie dostaje zwykłej {g|Encyclopedia:Bonus}premii{/g} +2 za bycie {g|ConditionInvisible}niewidzialnym{/g}."
   },
+  "7eb07838-fac8-485b-908d-9dcbc900264b": {
+    "src": "9df166d4fab4",
+    "pl": "{g|Encyclopedia:Attack}Atakujesz{/g} z siłą smoka, a twoje celne ciosy budzą we wrogach strach.\nGdy używasz Stylu smoka, {g|Encyclopedia:Bonus}premia{/g} z {g|Encyclopedia:Strength}Siły{/g} do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:UnarmedAttack}ciosów bez broni{/g} rośnie o dodatkową połowę: do podwójnej premii z Siły w pierwszym ataku i półtorej premii w pozostałych.\nGdy w tym stylu uzyskasz przeciwko przeciwnikowi {g|Encyclopedia:Critical}trafienie krytyczne{/g} lub powiedzie ci się Ogłuszająca pięść, zostaje on też {g|ConditionShaken}wstrząśnięty{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą {g|Encyclopedia:Dice}1k4{/g} + twoja premia z Siły."
+  },
+  "7fa9112a-237e-4217-9808-2f5e1cfdc90a": {
+    "src": "9e7d14ef5fbc",
+    "pl": "Potrafisz tak wpleść muzykę barda w {g|Encyclopedia:Spell}rzucanie czarów{/g}, że nie da się odróżnić jednego od drugiego.\nKorzyść: Gdy podczas występu barda rzucisz czar co najmniej 1. poziomu, odzyskujesz jedną {g|Encyclopedia:Combat_Round}rundę{/g} występu barda."
+  },
+  "8437278d-6fd1-43ab-8ec1-f6d24772ec3f": {
+    "src": "867b1c0a2729",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g}, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od elektryczności{/g}, rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na żywiole."
+  },
   "84407102-ed9e-4c0f-b706-dd455cb4e1be": {
     "src": "28c77be69799",
     "pl": "Po potężnym ciosie bronią wykorzystujesz okazję i uderzasz tarczą.\nKorzyść: Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią do walki wręcz, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Attack}atak{/g} tarczą w ten sam cel z tą samą {g|Encyclopedia:Bonus}premią{/g}."
+  },
+  "84ea1d90-0896-41ff-8c27-b8c05e2b3ab5": {
+    "src": "a3a186f61c2b",
+    "pl": "Poświęcasz część szału, aby zadać przeciwnikom potężniejszy cios bronią.\nKorzyść: Gdy jesteś w szale i używasz Potężnego ataku, możesz w ramach {g|Encyclopedia:Swift_Action}szybkiej akcji{/g} dodać {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Constitution}Kondycji{/g} do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:MeleeAttack}ataków wręcz{/g} lub {g|Encyclopedia:Attack}ataków{/g} bronią miotaną wykonywanych w swojej turze. Jeśli używasz broni {g|Encyclopedia:Light_Weapon}oburącz{/g}, dodajesz półtorej premii z Kondycji. Te dodatkowe obrażenia nie są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
   },
   "854209f6-0c0f-4ebd-8652-7f60f4d00a0d": {
     "src": "3cdc7b54ae62",
@@ -291,9 +407,29 @@
     "src": "7ebe6aeb5440",
     "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, przeciwnik zostaje {g|ConditionSickened}zamroczony{/g} na 1 minutę. Efekty tego {g|Encyclopedia:Feat}atutu{/g} się nie sumują. Dodatkowe trafienia wydłużają czas trwania efektu.\nSpecjalne: Do danego trafienia krytycznego możesz zastosować efekt tylko jednego krytycznego atutu, chyba że masz Mistrzostwo krytyków."
   },
+  "87182698-5f9e-424f-995c-ad6f0601dbbd": {
+    "src": "08c3313411e6",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g}, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na żywiole."
+  },
   "8818aae3-ffda-450a-b5f5-2e6b71897596": {
     "src": "39c8e05df410",
     "pl": "Twoje rozrywające ciało {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} przerażają ofiary.\nDo rodzajów {g|Encyclopedia:Damage}obrażeń{/g}, które możesz zadawać ciosami bez broni, dochodzą {g|Encyclopedia:Damage_Type}obrażenia kłute{/g}. Zyskujesz też {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji (zastraszanie){/g} przy demoralizowaniu przeciwników. Gdy używasz Stylu dzika i rozrywasz ciało przeciwnika, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać test Perswazji (zastraszanie), aby go zdemoralizować."
+  },
+  "894db485-7ce9-4293-a3ea-65ffcb6cd90b": {
+    "src": "efc7794553b1",
+    "pl": "Wybierz rodzaj energii, dla którego masz już {g|Encyclopedia:Feat}atut{/g} Skupienie na żywiole. Rzucanym przez ciebie {g|Encyclopedia:Spell}czarom{/g} tej energii bardzo trudno się oprzeć.\nWymagania: Skupienie na żywiole.\nKorzyść: {g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom, które zadają {g|Encyclopedia:Damage}obrażenia{/g} od wybranej energii, rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na żywiole."
+  },
+  "8a5f12f7-17bd-4738-9e7d-bacd4fbbd1fb": {
+    "src": "74809b95bfc6",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Odrzucanie rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
+  },
+  "8af8082d-4316-4529-a6b6-639eb7044580": {
+    "src": "162d64d53ee7",
+    "pl": "Gdy wykonujesz {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} dwiema broniami, możesz zrezygnować z pierwszego ataku główną ręką, aby wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) i zrobić zwód."
+  },
+  "8caaff6e-0430-4516-8d08-8de5f29b5f86": {
+    "src": "6dd7c0125ac7",
+    "pl": "Gdy przybierasz dziki kształt, zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na kwas, a twoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}. Jeśli przybrany dziki kształt ma już odporność na kwas, rośnie ona zamiast tego o 5. Jeśli przybrany dziki kształt zadaje obrażenia od kwasu, oprócz dodatkowych obrażeń jego kość obrażeń od kwasu rośnie o jedną kategorię (na przykład 1k6 zmienia się w 1k8)."
   },
   "8d23d481-21d2-47d6-9187-28717c213cab": {
     "src": "265710375c84",
@@ -306,6 +442,10 @@
   "92bd249c-98b1-49dd-9c2b-da6641847a3c": {
     "src": "5e2df4062100",
     "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim bombom rośnie o 2."
+  },
+  "9664173f-595a-44f4-ba51-a07ba4c7e884": {
+    "src": "26b1053f08a4",
+    "pl": "Twoje uderzenie tarczą wytrąca wrogów z równowagi. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy trafisz stworzenie tarczą, możesz spróbować wykonać przeciwko niemu {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia z {g|Encyclopedia:Penalty}karą{/g} –5. Nie prowokuje to {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}."
   },
   "96d5c046-fed8-4e43-8a33-152a3a50faf3": {
     "src": "88d847e4bb75",
@@ -334,6 +474,10 @@
   "9e4933b5-d2d7-444e-83b8-fac492d4e346": {
     "src": "7e059c901928",
     "pl": "Możesz dźgać wrogów mieczem lub inną bronią {g|Encyclopedia:Damage_Type}sieczną{/g}.\nKorzyść: Wybierz jeden rodzaj lekkiej lub {g|Encyclopedia:Light_Weapon}jednoręcznej{/g} broni siecznej (na przykład długi miecz). Gdy trzymasz wybraną broń w jednej ręce, możesz traktować ją jako jednoręczną broń kłutą do walki wręcz na potrzeby wszystkich {g|Encyclopedia:Feat}atutów{/g} i zdolności klasowych, które takiej broni wymagają (na przykład precyzyjnego ciosu duelisty), a do jej {g|Encyclopedia:Damage}obrażeń{/g} możesz dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}. Broń musi być odpowiednia dla twojego {g|Encyclopedia:Size}rozmiaru{/g}.\nNie otrzymujesz tej korzyści, gdy walczysz dwiema broniami, używasz gradu ciosów lub masz zajętą drugą rękę."
+  },
+  "9e9a768b-94e6-4074-8a5d-ca89396d8437": {
+    "src": "944d1ba29d57",
+    "pl": "Gdy używasz {g|Encyclopedia:Feat}atutu{/g} Potężny atak i trzymasz broń {g|Encyclopedia:Light_Weapon}dwuręczną{/g} lub broń jednoręczną w obu rękach, w pierwszym {g|Encyclopedia:Attack}ataku{/g} w każdej turze nie otrzymujesz {g|Encyclopedia:Penalty}kary{/g} z Potężnego ataku do rzutu na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Kara nadal dotyczy wszystkich kolejnych ataków, w tym {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   },
   "a0ea323b-029e-401b-bd39-2a5d1435fc5c": {
     "src": "d939af2d08f3",
@@ -370,6 +514,14 @@
   "ac47105f-7964-47f5-bde2-c799cee6fe06": {
     "src": "c1ecbf132522",
     "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}obrażenia{/g} bronią dystansową na odległość do 30 stóp."
+  },
+  "adc138b1-e5c0-4c34-838b-e966dab02a3b": {
+    "src": "85d4dfad2daa",
+    "pl": "Gdy przybierasz dziki kształt, zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na elektryczność, a twoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Jeśli przybrany dziki kształt ma już odporność na elektryczność, rośnie ona zamiast tego o 5. Jeśli przybrany dziki kształt zadaje obrażenia od elektryczności, oprócz dodatkowych obrażeń jego kość obrażeń od elektryczności rośnie o jedną kategorię (na przykład 1k6 zmienia się w 1k8)."
+  },
+  "ae2148b8-a118-43c2-83d6-b3efe7578167": {
+    "src": "539b96c8608b",
+    "pl": "Znasz się na sztuce rozpraszania.\nKorzyść: Gdy wykonujesz {g|Encyclopedia:Check}test{/g} rozproszenia oparty na {g|Encyclopedia:Caster_Level}poziomie rzucającego{/g}, zyskujesz do niego {g|Encyclopedia:Bonus}premię{/g} +2."
   },
   "af0e3a4d-d311-48fd-b7a6-47439fb7afcf": {
     "src": "a4ab993a879f",
@@ -411,6 +563,14 @@
     "src": "0494e9eb06a4",
     "pl": "Masz mistrzowsko opanowane rzucanie {g|Encyclopedia:Spell}czarów{/g} w pancerzu.\nKorzyść: {g|Encyclopedia:Spell_Fail_Chance}Ryzyko niepowodzenia czarów wtajemniczeń{/g} wynikające z noszonego pancerza maleje o 20% dla wszystkich rzucanych przez ciebie czarów. Ta premia zastępuje premię z atutu Trening magii w pancerzu i nie sumuje się z nią."
   },
+  "b7a110ce-1fb1-45ba-828b-6f59b3164b45": {
+    "src": "7b6bcc4dd013",
+    "pl": "Gdy przybierasz dziki kształt, zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na zimno, a twoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Jeśli przybrany dziki kształt ma już odporność na zimno, rośnie ona zamiast tego o 5. Jeśli przybrany dziki kształt zadaje obrażenia od zimna, oprócz dodatkowych obrażeń jego kość obrażeń od zimna rośnie o jedną kategorię (na przykład 1k6 zmienia się w 1k8)."
+  },
+  "bc4afc53-69dd-4b82-b6da-c044a96a5941": {
+    "src": "a07c27934c2a",
+    "pl": "Wzywasz ducha smoków, a błogosławieństwo tych wielkich istot daje ci większą odporność, ruchliwość i zaciekłość.\nGdy używasz tego stylu, zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom snu, {g|ConditionParalyzed}paraliżu{/g} i {g|ConditionStunned}ogłuszenia{/g}. Ponadto do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} pierwszego w danej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:UnarmedAttack}ciosu bez broni{/g} możesz dodać półtorej premii z {g|Encyclopedia:Strength}Siły{/g}."
+  },
   "beb14fd8-17e4-4a93-8c6e-88fcb65a217c": {
     "src": "3961a537b06b",
     "pl": "Twoja odporność na {g|Encyclopedia:Spell}czary{/g} ze szkoły Zauroczenia jeszcze rośnie: zyskujesz dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko nim.\nPonadto {g|Encyclopedia:DC}ST{/g} rzucanych przez ciebie czarów zauroczenia rośnie o 1."
@@ -443,9 +603,17 @@
     "src": "4430cb30fa8c",
     "pl": "Potrafisz {g|Encyclopedia:Spell}rzucać czary{/g}, nawet gdy ktoś ci {g|Encyclopedia:Threatened_Area}zagraża{/g} lub cię rozprasza.\nZyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu czaru lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}."
   },
+  "c4306867-fc63-46bc-af34-71b2a1eddcbc": {
+    "src": "f6b7467dbdf6",
+    "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} są szczególnie skuteczne przeciwko zaskoczonym.\nKorzyść: {g|Encyclopedia:Flat_Footed}Nieprzygotowani{/g} przeciwnicy otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim czarom."
+  },
   "c4c13324-06ad-4960-871d-19b288a117cc": {
     "src": "68700db7fb7e",
     "pl": "Raz za razem uderzasz w to samo miejsce, zadając coraz większe {g|Encyclopedia:Damage}obrażenia{/g}.\nKorzyść: Gdy wykonujesz pełny {g|Encyclopedia:Attack}atak{/g}, każde kolejne trafienie tego samego przeciwnika zadaje dodatkowe obrażenia równe liczbie poprzednich kolejnych trafień w tej turze. Obrażenia te są mnożone przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
+  },
+  "c5d4ff8e-56d2-4f85-8c0a-7e5889144b20": {
+    "src": "e06ee203db6f",
+    "pl": "Twój dziki kształt jest nadnaturalnie zaciekły i niepokojący, dlatego gdy {g|Encyclopedia:Attack}atakujesz{/g} stworzenie, możesz tą zaciekłością przerazić obserwatorów. Gdy wykonujesz atak, wrogowie w promieniu 30 stóp muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} + twój modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g}), aby oprzeć się przerażającemu kształtowi. Przy nieudanym rzucie stworzenia, które mają mniej {g|Encyclopedia:Hit_Dice}KW{/g} niż ty, zostają {g|ConditionShaken}wstrząśnięte{/g}, a mające 4 KW lub mniej {g|ConditionFrightened}przerażone{/g}. W obu przypadkach efekt trwa liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi postaci. Stworzenia, którym rzut się powiódł, są przez 24 godziny niewrażliwe na twój przerażający kształt. Jest to wpływający na umysł efekt strachu."
   },
   "c604ec7b-4ef9-456e-8b18-18610e1345d6": {
     "src": "a5380090c4d3",
@@ -462,6 +630,10 @@
   "caa23bf7-a98a-44d7-9714-62b6ef6e4b89": {
     "src": "e5d2a424fdab",
     "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonego przez ciebie średniego pancerza rośnie o 1."
+  },
+  "caa3d4ba-ef30-4270-b588-a5fd9aef4d54": {
+    "src": "5bf9a4bd8216",
+    "pl": "Potrafisz tak zachwalać potęgę swojej magii, że stworzeniom trudniej jest {g|Encyclopedia:Spell_Resistance}oprzeć się twoim czarom{/g}.\nKorzyść: W ramach {g|Encyclopedia:Swift_Action}szybkiej akcji{/g} wychwalasz swoją magię przed jednym stworzeniem w promieniu 30 stóp. Wykonaj {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) przeciwko {g|Encyclopedia:Perception}Percepcji{/g} celu ({g|Encyclopedia:DC}ST{/g} 10 + premia celu z Percepcji). W razie sukcesu cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko następnemu rzuconemu przez ciebie {g|Encyclopedia:Spell}czarowi{/g}."
   },
   "cb31a473-c67d-43a0-8879-1c3032e3bb79": {
     "src": "0628c32e2e8b",
@@ -487,6 +659,10 @@
     "src": "3fb075affdbd",
     "pl": "Dokonujesz nowego odkrycia medycznego. Zyskujesz jedno dodatkowe odkrycie. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
   },
+  "d1d09ed7-135f-4999-8b3b-2841039a8e2f": {
+    "src": "4f051670e591",
+    "pl": "Gdy łotrzyk wykona udany {g|Encyclopedia:MeleeAttack}atak wręcz{/g} wybraną bronią, dodaje do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast z {g|Encyclopedia:Strength}Siły{/g}. Jeśli jakiś efekt nie pozwala mu dodać modyfikatora z Siły do rzutu na obrażenia, nie dodaje też modyfikatora ze Zręczności."
+  },
   "d5855a1c-9762-45e4-8220-566f8f30c8a4": {
     "src": "d1b73a551fd9",
     "pl": "Poznajesz tajniki nowego uroku. Zyskujesz jeden dodatkowy urok szamana. Musisz spełniać jego wymagania. Ten {g|Encyclopedia:Feat}atut{/g} można wybrać maksymalnie 3 razy."
@@ -498,6 +674,10 @@
   "d6f409ed-280f-40f9-b8c7-5d5a9af79f56": {
     "src": "6366d41a584b",
     "pl": "Twoja szarża kończy się potężnym ciosem.\nKorzyść: Możesz zaszarżować i na końcu szarży, w ramach tej samej akcji, wykonać pełny {g|Encyclopedia:Attack}atak{/g} lub grad ciosów. Okładającej szarży możesz użyć w ten sposób tylko wtedy, gdy wszystkie twoje ataki spełniają warunki Stylu okładania przeciwko jednemu celowi."
+  },
+  "d7495cb9-4156-4dbe-b09d-62f7faebd784": {
+    "src": "53f891da711d",
+    "pl": "Śmiało idziesz naprzód i ufasz, że występ ochroni cię równie dobrze jak broń i pancerz.\nKorzyść: Gdy używasz Stylu diwy, stworzenia, przeciwko którym udał ci się zwód, nie mogą przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} wykonywać {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Ponadto po udanym zwodzie w Stylu diwy wykonujesz przeciwko temu stworzeniu atak okazyjny."
   },
   "d81d0356-961d-4e4f-b4a2-886dc5e154af": {
     "src": "9fbb5e78c0f9",
@@ -562,6 +742,10 @@
   "e3a98661-ddd0-4ca5-82c8-33d0e1bd30d5": {
     "src": "f4a29f7fc924",
     "pl": "Niektóre elfie rody mają tak długą tradycję wydawania na świat czarodziejów (i innych osób {g|Encyclopedia:Spell}rzucających czary{/g} wtajemniczeń), że wychowują dzieci w przekonaniu, iż każde z nich zostanie potężnym magiem i nie będzie potrzebowało przyziemnych zdolności, takich jak władanie bronią. Elfy z tą rasową {g|Encyclopedia:Trait}cechą{/g} zyskują rasową {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy defensywnym rzucaniu czarów oraz premię +1 do testów {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} na pokonanie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}."
+  },
+  "e4066f7b-dfd9-4dce-89ee-035d0e291f33": {
+    "src": "ab5af7020dac",
+    "pl": "Potrafisz wyskoczyć z ukrycia i napełnić przeciwników wielkim strachem. Gdy trafisz {g|Encyclopedia:Flat_Footed}nieprzygotowanego{/g} przeciwnika, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby go zdemoralizować."
   },
   "e599597f-e10f-4d22-8de7-5945fb5b9624": {
     "src": "cdf33f5e1427",
@@ -631,6 +815,10 @@
     "src": "c6a988ac7c0d",
     "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć lekką, ciężką lub wieżową tarczę. Dodajesz {g|Encyclopedia:Bonus}premię{/g} z tarczy do {g|Encyclopedia:Touch_AC}KP przeciwko atakom dotykowym{/g}. Nie wlicza się do niej premia z usprawnienia magicznej tarczy."
   },
+  "f1e4ab2c-73c1-4bf4-9b91-8d7320f717ff": {
+    "src": "79a5dd179167",
+    "pl": "Potrafisz zmylić wrogów co do celu swoich {g|Encyclopedia:RangedAttack}ataków dystansowych{/g}.\nKorzyść: Możesz robić zwody bronią dystansową. Udany zwód dystansowy na zwykły czas pozbawia wroga {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} zarówno przeciwko twoim atakom dystansowym, jak i {g|Encyclopedia:MeleeAttack}atakom wręcz{/g}. Jeśli twoje zwody normalnie pozbawiają wroga premii ze Zręczności do KP także przeciwko cudzym {g|Encyclopedia:Attack}atakom{/g}, dotyczy to tylko cudzych ataków wręcz."
+  },
   "f3f388e7-e8d3-4808-a7e1-f0a667b5a04e": {
     "src": "c47f59d6f45f",
     "pl": "Aby użyć tego {g|Encyclopedia:Feat}atutu{/g}, musisz mieć tarczę. Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy normalnie trafiłby cię {g|Encyclopedia:Attack}atak{/g} bronią dystansową (z wyjątkiem efektów {g|Encyclopedia:Spell}czarów{/g}, {g|Encyclopedia:NaturalAttack}ataków naturalnych{/g} i ogromnej broni dystansowej), możesz go odbić i nie otrzymać {g|Encyclopedia:Damage}obrażeń{/g}, tak jakby działał atut Odbijanie strzał. Musisz być świadom{mf|y|a} ataku i nie możesz być w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}."
@@ -638,6 +826,22 @@
   "f74b5853-9584-419c-834d-c2639994ae55": {
     "src": "ae709162d3eb",
     "pl": "{g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z noszonej przez ciebie koszulki kolczej rośnie o 1."
+  },
+  "f7a0d585-6fc3-4df1-9822-812b2ad7920f": {
+    "src": "29fd8aebce4e",
+    "pl": "Twoje uderzenie tarczą sprawia, że wrogowie się chwieją. Trafione nim stworzenia otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "f8001f43-f0df-422c-96b4-debf5e30abbe": {
+    "src": "4a9dd587686b",
+    "pl": "Pieśnią, tańcem lub innym występem odciągasz uwagę wrogów od walki.\nKorzyść: Gdy rozpoczynasz występ barda, możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef), aby zrobić zwód."
+  },
+  "f966a799-90dd-449a-ac38-c81178b3d072": {
+    "src": "f15aa7c6a084",
+    "pl": "Po mistrzowsku opanowujesz sztukę rozpraszania.\nKorzyść: Gdy wykonujesz {g|Encyclopedia:Check}test{/g} rozproszenia oparty na {g|Encyclopedia:Caster_Level}poziomie rzucającego{/g}, zyskujesz do niego {g|Encyclopedia:Bonus}premię{/g} +2. Sumuje się ona z premią z atutu Skupienie na rozproszeniu."
+  },
+  "f9dd5115-e5f5-4e3f-8a19-ff5cb818e7e9": {
+    "src": "18a2564723cc",
+    "pl": "{g|Encyclopedia:DC}Stopień trudności{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} ze {g|Encyclopedia:Magic_School}szkoły magii{/g} Poznanie rośnie o +1. Ta {g|Encyclopedia:Bonus}premia{/g} sumuje się z premią z atutu Skupienie na szkole magii."
   },
   "fad65fa7-5d41-4c85-9328-6ecf0dbbac29": {
     "src": "ecba99623d8b",
@@ -650,6 +854,10 @@
   "fc71d22c-7393-4bb3-8034-f99692ca1210": {
     "src": "2a3a1ecf2f7c",
     "pl": "Gdy uzyskasz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, oprócz zadanych {g|Encyclopedia:Damage}obrażeń{/g} możesz zastosować efekty dwóch krytycznych {g|Encyclopedia:Feat}atutów{/g}.\nNormalnie: Do danego trafienia krytycznego oprócz zadanych obrażeń możesz zastosować efekt tylko jednego krytycznego atutu."
+  },
+  "fd685a46-c293-45ac-843e-5c3a8c5d4648": {
+    "src": "7243ec63c630",
+    "pl": "Gdy działa twoja {g|EnhancementBane}zguba{/g} broni, stworzeniom trudniej jest {g|Encyclopedia:Spell_Resistance}oprzeć się twoim czarom{/g}.\nKorzyść: Gdy działa twoja właściwość klasowa zguby, stworzenia otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim {g|Encyclopedia:Spell}czarom{/g}."
   },
   "ff5997f8-9b04-48bd-a27d-485e25ac8693": {
     "src": "ebe9917ee277",
