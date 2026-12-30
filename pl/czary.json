@@ -1,4 +1,12 @@
 {
+  "004878b6-d91b-40fe-86ee-82b68ecd221e": {
+    "src": "e3699119ea7d",
+    "pl": "Gęsty popiół ogranicza widoczność na tym obszarze. To stworzenie otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g}."
+  },
+  "0061251d-936b-412f-9c65-4df5b2e35911": {
+    "src": "89acedab6dfb",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku {g|Encyclopedia:Dice}1k3{/g} zwykłych lampartów. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "009f7ed0-8602-4c9c-b044-adcceb41e0fb": {
     "src": "5275729bceac",
     "pl": "Sprowadzasz kulę ubitego lodu i śniegu, którą możesz rzucić w jeden cel dystansowym {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g}. Trafienie śnieżką zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k6), a cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
@@ -66,6 +74,10 @@
   "0c843535-3f3d-4c05-9ac4-dfeb781f906f": {
     "src": "cc124d272f25",
     "pl": "Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
+  "0db8a765-8bd4-430a-899d-17da9eaac222": {
+    "src": "4aa3f204f493",
+    "pl": "Przekazujesz moc prawa, aby ukarać wrogów. Przybiera ona postać trójwymiarowej siatki energii. {g|Encyclopedia:Spell}Czar{/g} rani tylko {g|Encyclopedia:Alignment}chaotyczne i neutralne{/g} (nie praworządne) stworzenia.\nCzar zadaje chaotycznym stworzeniom {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każde dwa poziomy rzucającego (maksymalnie 5k8), a chaotycznym przybyszom 1k6 punktów obrażeń za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6), i {g|ConditionDaze}oszałamia{/g} je na 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} zmniejsza obrażenia o połowę i neguje oszołomienie.\nStworzeniom, które nie są ani chaotyczne, ani praworządne, czar zadaje tylko połowę obrażeń i ich nie oszałamia. Udany rzut obronny na Wolę zmniejsza te obrażenia o kolejną połowę (do jednej czwartej wyniku rzutu)."
   },
   "0e7c0803-ed79-4f7c-a834-84c2d72764fb": {
     "src": "cfd0f89e3830",
@@ -171,6 +183,10 @@
     "src": "71db0405839f",
     "pl": "Cel otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i premię +2 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Obie premie działają przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom {g|Encyclopedia:Alignment}dobrych{/g} stworzeń.\nPonadto czar chroni cel przed próbami dominacji i zauroczenia."
   },
+  "1c224fb0-7f5e-4634-b6c4-8ad336e2ee0a": {
+    "src": "c45d7d056420",
+    "pl": "Wydajesz rozdzierający krzyk, który ogłusza stworzenia na swojej drodze i zadaje im {g|Encyclopedia:Damage}obrażenia{/g}. Każde stworzenie na obszarze zostaje {g|ConditionStunned}ogłuszone{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} i otrzymuje {g|Encyclopedia:Dice}5k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny{/g} neguje ogłuszenie i zmniejsza obrażenia o połowę."
+  },
   "1d6b769c-1991-4d03-86e6-cb8fcd88979c": {
     "src": "dca99b2e1a2b",
     "pl": "Każdy sojusznik w promieniu 30 stóp staje się na pewien czas niewrażliwy na truciznę. Żadna trucizna, którą ma już w ciele lub z którą zetknie się podczas działania {g|Encyclopedia:Spell}czaru{/g}, nie działa na niego, dopóki czar się nie skończy. Opóźnienie trucizny nie {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Damage}obrażeń{/g}, które trucizna zdążyła już zadać."
@@ -215,6 +231,10 @@
     "src": "5a3735e21dbf",
     "pl": "Wywołujesz eksplozję rozkładu, która pustoszy wszystkie stworzenia na danym obszarze. Nawet istoty nieżywe, takie jak konstrukty i nieumarli, kruszą się lub więdną w tym złowrogim wybuchu gnijącej energii. Stworzenia na obszarze efektu otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 15k6) i są {g|ConditionStaggered}zachwiane{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę i neguje zachwianie. Rośliny są szczególnie podatne na ten efekt: otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do rzutu obronnego i 1 dodatkowy punkt obrażeń za każdą kość."
   },
+  "212902e1-7412-4280-91b4-c588f114b1c3": {
+    "src": "d728c7e417f5",
+    "pl": "Rzucając ten {g|Encyclopedia:Spell}czar{/g}, przybierasz aspekt wilka i niektóre jego cechy fizyczne. Twoja sylwetka staje się bardziej krzepka, uszy się wydłużają, a na ciele pojawiają się ostre kły i futro.\nOtrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię +2 z usprawnienia do {g|Encyclopedia:Attack}ataków{/g} podcinających. Możesz też wykonać {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Podcięcie to nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
   "21ab091f-4eeb-4298-81f0-66d2afb6d70c": {
     "src": "759c22624630",
     "pl": "Przywołanie"
@@ -243,13 +263,33 @@
     "src": "7dd8aaeb02f2",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} błyskawicznie zmniejsza humanoida: jego wysokość, długość i szerokość maleją o połowę, a waga ośmiokrotnie. {g|Encyclopedia:Size}Rozmiar{/g} stworzenia zmienia się na następny mniejszy. Cel otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} (minimalnie do 1) oraz premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Armor_Class}KP{/g} z powodu mniejszego rozmiaru. Broń do walki wręcz i dystansowa, której używa, zadaje mniejsze {g|Encyclopedia:Damage}obrażenia{/g}.\nMały humanoid, który zmalał do rozmiaru drobnego, zajmuje 2,5 stopy i ma naturalny {g|Encyclopedia:Reach}zasięg{/g} 0 stóp (aby zaatakować, musi więc wejść na miejsce przeciwnika). Duży humanoid, który zmalał do rozmiaru średniego, zajmuje 5 stóp i ma naturalny zasięg 5 stóp. Czar nie zmienia {g|Encyclopedia:Speed}szybkości{/g} celu.\nPomniejszenie osoby rozprasza {g|SpellsEnlargePerson}powiększenie osoby{/g}."
   },
+  "2479710f-703c-43b7-a8f5-644f4c6a883c": {
+    "src": "86c9c7c7c67d",
+    "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} (stan {g|ConditionStunned}ogłuszenia{/g})"
+  },
   "24f0a47c-b379-4d4a-8a0e-0ca033d85574": {
     "src": "99c7b0d0d7d3",
     "pl": "Cel zapada na dżumę. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nCzęstość: 1/dzień\nEfekt: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}, a cel jest {g|ConditionFatigued}zmęczony{/g}\nWyleczenie: 2 udane {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} z rzędu"
   },
+  "24fa1354-55ec-4259-9d58-913209e0285c": {
+    "src": "970c4cbe99f3",
+    "pl": "Rzucenie tego {g|Encyclopedia:Spell}czaru{/g} zsyła odłamki gorącej skały wulkanicznej i grudy popiołu, które zadają każdemu stworzeniu na obszarze {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} i 2k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Obrażenia te są zadawane tylko raz, w chwili rzucenia czaru. Przez pozostały czas działania na obszar pada gęsty popiół. Stworzenia na nim otrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}, a cały obszar liczy się jako trudny teren. Po zakończeniu czaru skały i popiół znikają i nie zostawiają żadnych skutków (oprócz zadanych obrażeń)."
+  },
+  "2523b7c2-a10e-4923-8a46-beb04aebd9d0": {
+    "src": "69b5088ce50b",
+    "pl": "Przyzywasz bluźnierczą moc, aby ukarać wrogów. Przybiera ona postać zimnego, mdlącego oparu tłustej ciemności. {g|Encyclopedia:Spell}Czar{/g} rani tylko {g|Encyclopedia:Alignment}dobre i neutralne{/g} (nie złe) stworzenia.\nCzar zadaje dobremu stworzeniu {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każde dwa poziomy rzucającego (maksymalnie 5k8), a dobremu przybyszowi 1k6 za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6), i sprawia, że jest {g|ConditionSickened}zamroczone{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rundy{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} zmniejsza obrażenia o połowę i neguje zamroczenie. Efektów nie można zanegować czarami {g|SpellsRemoveDisease}usunięcie choroby{/g} ani {g|SpellsHeal}uzdrowienie{/g}, ale działa {g|SpellsRemoveCurse}usunięcie klątwy{/g}.\nStworzeniom, które nie są ani złe, ani dobre, czar zadaje tylko połowę obrażeń i ich nie zamracza. Udany rzut obronny na Wolę zmniejsza te obrażenia o kolejną połowę (do jednej czwartej)."
+  },
+  "2615a0ce-0d49-4658-aef3-dcc83edba7c0": {
+    "src": "683938451c24",
+    "pl": "Zmniejsza {g|Encyclopedia:Damage}obrażenia{/g} o połowę, jeśli czar je zadaje"
+  },
   "267b187b-957e-4e39-8187-c9aca5dbcaf3": {
     "src": "a71dc64d21ad",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku małego żywiołaka ziemi. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
+  "26a46a95-6dce-4c45-9b01-4c56ea2f9c5f": {
+    "src": "84a6ed270fd8",
+    "pl": "Zmieniasz cel w psa. Nie może on {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Inteligencja{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} staje się niemożliwe. Za to jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp.\nJeśli cel nie oprze się efektom {g|SpellsBalefulPolymorph}zgubnej polimorfii{/g}, wszystkie działające na niego efekty polimorfii zostają automatycznie rozproszone. Dopóki trwa zgubna polimorfia, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubna polimorfia jest efektem klątwy. Stworzenia bezcielesne są na nią niewrażliwe."
   },
   "26aa562c-cbd7-4bc9-9e4d-27d383d6195e": {
     "src": "3eae1bda066d",
@@ -262,6 +302,10 @@
   "27d21fd7-4ec1-4504-94bf-66010a5b20bb": {
     "src": "db437bca3b94",
     "pl": "Poznajesz otoczenie, wydając wysokie dźwięki i nasłuchując ich echa. Zapewnia ci to ślepowidzenie w zasięgu 50 stóp."
+  },
+  "284e0f0f-d32f-40f6-9bfd-767554c8c7f5": {
+    "src": "0eea0c18f5f7",
+    "pl": "To stworzenie jest teraz psem. Nie może {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Inteligencja{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} wynoszą 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} jest niemożliwe. Jego {g|Encyclopedia:Speed}szybkość{/g} jest większa o 10 stóp.\nDopóki działa {g|SpellsBalefulPolymorph}zgubna polimorfia{/g}, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubną polimorfię można usunąć czarem {g|SpellsRemoveCurse}usunięcie klątwy{/g}."
   },
   "288fe54a-0e12-4c5f-aa3a-932e78eb567d": {
     "src": "aa5659fb2d02",
@@ -283,6 +327,10 @@
     "src": "fffb9766a1b3",
     "pl": "Cel otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł, które opierają się na negatywnych emocjach (takim jak {g|SpellsCrushingDespair}miażdżąca rozpacz{/g}, {g|SpellsRage}szał{/g} czy efekty strachu) lub zmuszają do krzywdzenia sojuszników (takim jak {g|SpellsConfusion}dezorientacja{/g}). Jeśli w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} cel jest już pod wpływem takiego efektu, zostaje on stłumiony na czas działania czaru. Czar nie wpływa na efekty umysłowe oparte na pozytywnych emocjach (takie jak {g|SpellsGoodHope}dobra nadzieja{/g} czy zdolność barda wzbudzenie odwagi). Stworzenie pod wpływem czaru nadal można magicznie kontrolować czarem {g|SpellsDominatePerson}dominacja nad osobą{/g}, ale będzie ono próbowało zrzucić dominację, wykonując w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} dwa rzuty obronne na Wolę i wybierając lepszy wynik."
   },
+  "29e1774c-fae3-46cc-b1da-2820a2406ae9": {
+    "src": "0c1a4bd78c10",
+    "pl": "Tę postać coś dusi jak sploty wielkiego węża. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której nie powiedzie się jej {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, otrzymuje {g|Encyclopedia:Dice}1k6{/g}+6 punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}."
+  },
   "2b26963a-50aa-4c2c-9fae-a9eb1d07a388": {
     "src": "2e083b201f8e",
     "pl": "Każde stworzenie ze znakiem Sithhuda, które wejdzie w zamieć, zyskuje efekt {g|BuffBlizzardAbyssIcyArmor}lodowego pancerza{/g}, który trwa, dopóki pancerz nie pęknie lub nie zostanie nałożony ponownie. Każde stworzenie bez znaku Sithhuda otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i karę –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, jego {g|Encyclopedia:Speed}szybkość{/g} zmniejsza się o 10 stóp, a w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Ponadto przy każdym rzucaniu czaru musi wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} = 15 + poziom {g|Encyclopedia:Spell}czaru{/g})."
@@ -302,6 +350,10 @@
   "2d46df6b-1922-4769-bd75-d9820c47551a": {
     "src": "d52ebdadb3d8",
     "pl": "Twój udany {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k6). Jeśli przeciwnik nosi metalowy pancerz, trzyma metalową broń lub jest zrobiony z metalu, przy porażeniu otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +3 do {g|Encyclopedia:Attack}rzutów na atak{/g}."
+  },
+  "2d4aa4da-9646-455c-a747-c9610fc872cb": {
+    "src": "abb5f3e267bf",
+    "pl": "Tworzysz na dłoni warstwę szlamu. Gdy wykonasz nim udany {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, szlam odrywa się od ciebie, przywiera do celu i działa jak zielony szlam: zadaje {g|Encyclopedia:Dice}1k3{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g} na {g|Encyclopedia:Combat_Round}rundę{/g}. Niszczą go mróz, ogień i {g|SpellsRemoveDisease}usunięcie choroby{/g}. Szlam nie może przejść na inne stworzenie niż pierwotny cel. Ginie, jeśli zostanie od niego oddzielony lub jeśli cel umrze. Celem {g|Encyclopedia:Spell}czaru{/g} może być tylko żywe stworzenie."
   },
   "2d9526e2-231a-4343-bc91-95fe572c8ab4": {
     "src": "9795b08e60fc",
@@ -330,6 +382,10 @@
   "2f1b2483-6867-45be-ac72-c2fd8fb3526d": {
     "src": "380bf033378e",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} rzuca na dotknięte stworzenie klątwę, która czyni je wrogiem świata natury. Wszystkie zwierzęta są początkowo wrogo nastawione do celu. Jeśli cel ma zwierzęcego towarzysza, nie staje się on wrogi, ale dopóki klątwa trwa, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Cel otrzymuje też karę –10 do testów umiejętności {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g}, bo nawet pogoda i otoczenie zdają się rzucać mu kłody pod nogi.\nWygnańca natury można usunąć czarami {g|SpellsBreakEnchantment}złamanie zaklęcia{/g}, ograniczone życzenie, cud, {g|SpellsRemoveCurse}usunięcie klątwy{/g} lub życzenie."
+  },
+  "2f7a9d83-b0ae-4e3e-9f61-c050243dadee": {
+    "src": "eb10ebfee92d",
+    "pl": "Skóra stworzenia pod wpływem tego czaru staje się śliska i lepka, a jego {g|Encyclopedia:Damage}obrażenia{/g} goją się w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Dopóki {g|Encyclopedia:Spell}czar{/g} działa, stworzenie ma {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do {g|Encyclopedia:CMD}Obrony przed Manewrami Bojowymi{/g}."
   },
   "30c2295a-8159-4d30-a355-5eac7b2c63c6": {
     "src": "15fbc74f4b11",
@@ -367,6 +423,10 @@
     "src": "0712f1ef1eae",
     "pl": "Charakter zły"
   },
+  "3679a54d-9da0-4fd8-a1d1-c885de182d36": {
+    "src": "105ac35a8e5d",
+    "pl": "Sojusznicy, którzy w chwili rzucenia są na obszarze tego {g|Encyclopedia:Spell}czaru{/g}, otrzymują {g|Encyclopedia:Bonus}premię{/g} sakralną +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu oraz 1 {g|Encyclopedia:Temporary_HP}tymczasowy punkt wytrzymałości{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 20)."
+  },
   "36beab13-cdff-4bbc-8cae-c17ef8b6f347": {
     "src": "424eb8f04336",
     "pl": "Zakłócasz zdolność celu do czerpania energii magicznej. Na czas działania {g|Encyclopedia:Spell}czaru{/g} cel otrzymuje skazę magiczną negacji. {g|Encyclopedia:Check}Testy{/g} rozproszenia, które mają ją usunąć, otrzymują {g|Encyclopedia:Penalty}karę{/g} –5, ponieważ czar zakłóca przepływ energii magicznej.\nRzucający dotknięty negacją ma zaburzoną zdolność władania energią magiczną. Zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 10 plus twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Nie może dobrowolnie obniżyć tej odporności. Ponadto przy każdym rzucaniu czaru musi wykonać test poziomu rzucającego ({g|Encyclopedia:Dice}1k20{/g} + jego poziom rzucającego) przeciwko tej odporności. Jeśli test się powiedzie, czar zostaje rzucony, a odporność na czary znika do początku następnej tury rzucającego. Niepowodzenie oznacza, że nie zdołał on zebrać dość energii, ale czar nie przepada i można spróbować ponownie. Wszelkie {g|Encyclopedia:Feat}atuty{/g} i zdolności, które pomagają pokonać odporność na czary, pomagają także w tym teście."
@@ -378,6 +438,10 @@
   "37f5e484-df7e-41af-b25f-ea80f34cf6a1": {
     "src": "40d945cbe092",
     "pl": "{g|Encyclopedia:Temporary_HP}Tymczasowe Punkty Wytrzymałości{/g} trwają 1 godzinę"
+  },
+  "382d8ea7-30f7-470d-a85e-84a63667bb99": {
+    "src": "abb5f3e267bf",
+    "pl": "Tworzysz na dłoni warstwę szlamu. Gdy wykonasz nim udany {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, szlam odrywa się od ciebie, przywiera do celu i działa jak zielony szlam: zadaje {g|Encyclopedia:Dice}1k3{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g} na {g|Encyclopedia:Combat_Round}rundę{/g}. Niszczą go mróz, ogień i {g|SpellsRemoveDisease}usunięcie choroby{/g}. Szlam nie może przejść na inne stworzenie niż pierwotny cel. Ginie, jeśli zostanie od niego oddzielony lub jeśli cel umrze. Celem {g|Encyclopedia:Spell}czaru{/g} może być tylko żywe stworzenie."
   },
   "383deee1-2bcd-4550-9ab3-a51196017498": {
     "src": "435214d87f43",
@@ -411,6 +475,10 @@
     "src": "cc06945d043f",
     "pl": "Broń o charakterze {g|Encyclopedia:Alignment}praworządnym{/g} może ominąć {g|Encyclopedia:Damage_Reduction}RO{/g} niektórych stworzeń."
   },
+  "3958ca90-5634-43f4-93a7-0ab2a330faa0": {
+    "src": "1318236f634c",
+    "pl": "Stożek zimna wychodzi z twojej dłoni i tworzy obszar przejmującego mrozu. Odbiera ciepło i zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 15k6)."
+  },
   "395f9007-f8f7-4fad-b2f3-c26ef65467f4": {
     "src": "d01c23585d2f",
     "pl": "Twój {g|Encyclopedia:TouchAttack}atak dotykowy{/g} boleśnie zniekształca ciało celu. Jego kończyny skręcają się i wyginają, a tułów wije się bezwładnie i zmienia kształt. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} cel cierpi potworny ból: otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów bezpośrednich {g|Encyclopedia:Damage}obrażeń{/g}, 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Dexterity}Zręczności{/g} i 1 punkt obrażeń {g|Encyclopedia:Constitution}Kondycji{/g}, a jego {g|Encyclopedia:Speed}szybkość{/g} zmniejsza się o 10 stóp. Raz na rundę, w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} w swojej turze, cel może wykonać nowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, aby oprzeć się czarowi na 1 rundę."
@@ -443,6 +511,10 @@
     "src": "0503e67b57c7",
     "pl": "Wydajesz potężny krzyk, który słyszy tylko jeden cel. Zostaje on {g|ConditionDaze}oszołomiony{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} i otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 5k6). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} neguje oszołomienie i zmniejsza obrażenia o połowę."
   },
+  "3c13dd71-0d76-47fb-a1c0-c2eded2b9bbc": {
+    "src": "b389e6b5de78",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} leczy {g|Encyclopedia:Dice}5k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +25).\nW odróżnieniu od innych czarów {g|Encyclopedia:Healing}leczących{/g} tchnienie życia może przywrócić życie niedawno zabitym stworzeniom. Jeśli rzucisz je na stworzenie, które zmarło w ciągu ostatnich 2 {g|Encyclopedia:Combat_Round}rund{/g}, leczenie czaru działa na to stworzenie. Jeśli po nim ujemna wartość {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia jest mniejsza niż jego {g|Encyclopedia:Constitution}Kondycja{/g}, wraca ono do życia, a jego stan stabilizuje się na nowej liczbie punktów wytrzymałości. Jeśli jest równa Kondycji lub od niej większa, stworzenie pozostaje martwe. Stworzenie przywrócone do życia tchnieniem życia zyskuje tymczasowy negatywny poziom, który trwa 1 dzień.\nTchnienie życia nie może uratować stworzeń zabitych efektami śmierci.\nTak jak inne czary leczące, tchnienie życia zadaje nieumarłym obrażenia, zamiast ich leczyć, i nie może przywrócić ich do życia."
+  },
   "3c22db5b-b23c-4e6d-8f08-89eb649f7a4f": {
     "src": "1ccea11d5d32",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłą olbrzymią żabę. Przywołany sojusznik pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
@@ -474,6 +546,10 @@
   "3faaa4bc-0692-49a5-aa18-cec96d891c82": {
     "src": "7182a8abf757",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsEntangle}oplątanie{/g}, ale rośliny przywierają do celów i wysysają z nich siły życiowe. Każde stworzenie, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciwko {g|ConditionEntangled}oplątaniu{/g} lub {g|Encyclopedia:Check}test{/g} uwolnienia się, otrzymuje 1k2 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "404446d4-5737-41c2-9baa-399aade5a54c": {
+    "src": "3cb1a94d4b53",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka ognia. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
   "40d604bf-1855-4f28-99f5-834f6ab44243": {
     "src": "68eb4c4630c4",
@@ -535,6 +611,14 @@
     "src": "35955d1deaff",
     "pl": "Pomniejsze przywrócenie rozprasza wszelkie tymczasowe efekty magiczne obniżające jeden z {g|Encyclopedia:Ability_Scores}atrybutów{/g} celu (nie usuwa trwałych efektów, takich jak klątwy i choroby) lub {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Dice}1k4{/g} punktów tymczasowych {g|Encyclopedia:AbilityDamage}obrażeń atrybutu{/g} w jednym z atrybutów celu. Usuwa też wszelkie {g|ConditionFatigued}zmęczenie{/g}. Nie przywraca trwale wyssanych atrybutów."
   },
+  "4bfab115-1ecf-4698-acc8-aabd6b3e60b0": {
+    "src": "f348da8234f5",
+    "pl": "To stworzenie jest przygniecione do ziemi stalaktytami i gruzem i próbuje się uwolnić."
+  },
+  "4bfe2913-a359-4df1-94f0-4ee9b45c451e": {
+    "src": "8e6b7d108cc3",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje złowieszczego wilka z innego planu, {g|Encyclopedia:Dice}1k3{/g} waranów z innego planu lub 1k4+1 wilków z innego planu. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "4c23c9af-56d3-4c4b-ba03-3e5d80b04959": {
     "src": "86c7aa2e0bf8",
     "pl": "Zaglądasz w naturę celu, aby poznać jego podatność na efekty magiczne, i przekazujesz tę wiedzę myślą sojusznikom. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} równą –1 za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie –10)."
@@ -542,6 +626,10 @@
   "4c51f897-96b5-485c-ac33-45e1059c8c54": {
     "src": "599598ee9f0b",
     "pl": "Niewidoczny strażnik"
+  },
+  "4d9cfd9b-e025-493b-8553-23f8986cb95a": {
+    "src": "9d8242e95471",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłego złowieszczego dzika, {g|Encyclopedia:Dice}1k3{/g} zwykłych lampartów lub 1k4+1 zwykłych olbrzymich żab. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
   "4df8ce12-a3ac-4e44-9969-8c0e2df40874": {
     "src": "b88019a11690",
@@ -574,6 +662,14 @@
   "4f050493-adc4-4904-92d2-9fb0d942a22a": {
     "src": "e8654203d74e",
     "pl": "Każde stworzenie pod wpływem efektu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} oraz nie może rzucać {g|Encyclopedia:Spell}czarów{/g}."
+  },
+  "4f2c6c02-8aca-447c-ae1f-5110be496d72": {
+    "src": "1c9db37f2299",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłego złowieszczego dzika. Przywołany sojusznik pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
+  "50877350-1442-4b75-b839-3954ef58c359": {
+    "src": "c78ee5ab94f3",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje złowieszczego wilka z innego planu. Pojawia się on we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
   "511453ae-5c18-42ee-85fa-abccd8db9aaa": {
     "src": "594cd4c5ff49",
@@ -611,6 +707,10 @@
     "src": "82547ea9aac3",
     "pl": "Każde stworzenie pod wpływem efektu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}. Poza tym efekt jest taki sam jak szał barbarzyńcy, ale po jego zakończeniu cele nie są {g|ConditionFatigued}zmęczone{/g}. Podczas szału cel nie może używać {g|Encyclopedia:Spell}czarów{/g}."
   },
+  "54a3f3f4-0141-4756-9bde-376129e79b9b": {
+    "src": "0e267f9eef5b",
+    "pl": "Chronione stworzenie zyskuje odporność na ciosy, cięcia i pchnięcia: {g|Encyclopedia:Damage_Reduction}RO{/g} 10/adamantyt. Ignoruje pierwsze 10 punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdym razem, gdy otrzymuje je od broni, choć adamantytowa broń pokonuje tę redukcję. Gdy {g|Encyclopedia:Spell}czar{/g} zapobiegnie łącznie 10 punktom obrażeń za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 150 punktom), wyładowuje się."
+  },
   "54fe91e7-df39-41b8-9d39-e7ebf8dfae6d": {
     "src": "6dc8cdcf36e2",
     "pl": "To stworzenie ma {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} przeciwko efektom, które {g|Encyclopedia:Healing}przywracają{/g} {g|Encyclopedia:HP}punkty wytrzymałości{/g} lub zapewniają {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}."
@@ -639,6 +739,10 @@
     "src": "7924db511698",
     "pl": "Zmieniasz cienką warstwę ziemi w płynne szkło, które szybko stygnie. Stworzenia na tym obszarze otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 10k6) i są {g|ConditionEntangled}oplątane{/g}, dopóki nie wykonają udanego {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Athletics}Atletyki{/g} lub {g|Encyclopedia:Mobility}Mobilności{/g} ({g|Encyclopedia:DC}ST{/g} jest równy ST {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko {g|Encyclopedia:Spell}czarowi{/g}). Stworzenie, które wykona udany rzut obronny na Refleks, otrzymuje połowę obrażeń i nie zostaje oplątane.\nZiemię pokrywają śliskie tafle i ostre odłamki obsydianu. Obszar liczy się jako trudny teren, a stworzenia na nim otrzymują {g|Encyclopedia:Penalty}karę{/g} –5 do testów {g|Encyclopedia:Skills}umiejętności{/g} Mobilność. Aby szarżować przez ten obszar, trzeba wykonać udany test Mobilności o ST 15. Stworzenie, które zostanie na nim {g|ConditionProne}powalone{/g}, otrzymuje 1k6 punktów obrażeń od ostrego obsydianu."
   },
+  "59109284-3d73-45f3-9ef8-5ff0e2968fe0": {
+    "src": "3caf6de75432",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka powietrza. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
   "595de5cb-7efb-4876-98b1-4d1c16402d6e": {
     "src": "fcb75b1b1506",
     "pl": "Niewidzialny stożek grozy sprawia, że każde żywe stworzenie na obszarze jest {g|ConditionFrightened}przerażone{/g}, chyba że wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Jeśli rzut się powiedzie, stworzenie jest {g|ConditionShaken}wstrząśnięte{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
@@ -658,6 +762,10 @@
   "5a2a2c29-7852-4afd-b1d1-8a5b802e1aad": {
     "src": "7f0f42391a15",
     "pl": "Rana; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość ({g|Encyclopedia:DC}ST{/g} 13)\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 4 rundy\nEfekt: 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Dexterity}Zręczności{/g}\nWyleczenie: 1 udany rzut"
+  },
+  "5b0cd922-948d-40b6-843d-ec7ae0c160f1": {
+    "src": "0e267f9eef5b",
+    "pl": "Chronione stworzenie zyskuje odporność na ciosy, cięcia i pchnięcia: {g|Encyclopedia:Damage_Reduction}RO{/g} 10/adamantyt. Ignoruje pierwsze 10 punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdym razem, gdy otrzymuje je od broni, choć adamantytowa broń pokonuje tę redukcję. Gdy {g|Encyclopedia:Spell}czar{/g} zapobiegnie łącznie 10 punktom obrażeń za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 150 punktom), wyładowuje się."
   },
   "5b30d25e-b28d-4028-a496-f2245698b2ba": {
     "src": "896f512e7615",
@@ -691,6 +799,10 @@
     "src": "cb6cdfa12bb8",
     "pl": "Gęsty śnieg i grad ograniczają widoczność na tym obszarze. To stworzenie otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g}."
   },
+  "5ec46668-de41-4f7d-ad90-aaba406f66db": {
+    "src": "ea30c2d1b639",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka ognia, wody, powietrza lub ziemi. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
   "5ede2cd4-1cd1-4023-b787-f376c6eb1ebe": {
     "src": "4b38010edc56",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłego lamparta, {g|Encyclopedia:Dice}1k3{/g} zwykłych olbrzymich żab lub 1k4+1 zwykłych lich. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -719,9 +831,17 @@
     "src": "9fa09bfac5db",
     "pl": "To stworzenie służy upadłemu władcy demonów Sithhudowi. Dopóki jest mu bezwzględnie wierne, chronią je lodowate wichry Otchłani."
   },
+  "654a5cd8-76e6-4914-8e1b-7ec21da47323": {
+    "src": "3b078c5d6ab9",
+    "pl": "Pod wpływem tego {g|Encyclopedia:Spell}czaru{/g} z twojej odsłoniętej skóry wyrastają kolce, które ranią atakujących. Każde stworzenie, które trafi cię bronią do walki wręcz, {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g} lub {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}, otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Czar nie działa na stworzenia używające broni do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g}.\nPonadto twoje naturalne {g|Encyclopedia:Attack}ataki{/g} i ciosy bez broni zadają dodatkowo 1k6 punktów obrażeń kłutych."
+  },
   "674b0012-b120-4c75-9352-a973a192925a": {
     "src": "117d3c5bad0c",
     "pl": "Podpalenie"
+  },
+  "674efbb8-8cca-42ff-b7fe-7203082c0072": {
+    "src": "35fd6964fcfe",
+    "pl": "Każde stworzenie, które trafi cię {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale samo otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Stworzenia z bronią o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g} nie otrzymują tych obrażeń, gdy cię {g|Encyclopedia:Attack}atakują{/g}."
   },
   "67ea2cb5-51e7-42f7-83ff-edef346d30dc": {
     "src": "ea39eb8859f5",
@@ -739,6 +859,10 @@
     "src": "173d0682d344",
     "pl": "Cel zapada na płomień umysłu. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nCzęstość: 1/dzień\nEfekt: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Inteligencji{/g}\nWyleczenie: 2 udane {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} z rzędu"
   },
+  "6a45d7fa-fcbf-4127-bb5d-f296542a8ba0": {
+    "src": "c1d51dc492aa",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} błyskawicznie zmniejsza wszystkich sprzymierzonych humanoidów: ich wysokość, długość i szerokość maleją o połowę, a waga ośmiokrotnie. {g|Encyclopedia:Size}Rozmiar{/g} stworzeń zmienia się na następny mniejszy. Cele otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} (minimalnie do 1) oraz premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Armor_Class}KP{/g} z powodu mniejszego rozmiaru. Broń do walki wręcz i dystansowa, której używają, zadaje mniejsze {g|Encyclopedia:Damage}obrażenia{/g}.\nMały humanoid, który zmalał do rozmiaru drobnego, zajmuje 2,5 stopy i ma naturalny {g|Encyclopedia:Reach}zasięg{/g} 0 stóp (aby zaatakować, musi więc wejść na miejsce przeciwnika). Duży humanoid, który zmalał do rozmiaru średniego, zajmuje 5 stóp i ma naturalny zasięg 5 stóp. Czar nie zmienia {g|Encyclopedia:Speed}szybkości{/g} celu.\nPomniejszenie osoby rozprasza {g|SpellsEnlargePerson}powiększenie osoby{/g}."
+  },
   "6a6e6b8e-be4c-40df-8b80-16234ca56a3b": {
     "src": "e18cd18b913d",
     "pl": "Dotknięte stworzenie staje się na krótko {g|ConditionInvisible}niewidzialne{/g}."
@@ -755,9 +879,17 @@
     "src": "8432fa468b55",
     "pl": "Przywołujesz rój os, który cię nie {g|Encyclopedia:Attack}atakuje{/g}. Gęsta chmura owadów zapewnia ci częściowe {g|Encyclopedia:Concealment}ukrycie{/g} przed {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}. Każde stworzenie, które trafi cię {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, otrzymuje {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od roju i truciznę os, ale zdolność roju do rozpraszania uwagi na nie nie działa."
   },
+  "6c47c8da-2e4c-4d41-b2ae-bf1d19c8b88c": {
+    "src": "88656c4eadde",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsCallLightning}wezwanie błyskawic{/g}, ale każdy piorun zadaje {g|Encyclopedia:Dice}5k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} w dalekim zasięgu, a możesz ściągnąć ich maksymalnie 15."
+  },
   "6c7c6230-6cff-437f-be18-54e08ba1595f": {
     "src": "967f09e00e39",
     "pl": "Zioniesz ogniem w linii o długości 60 stóp. Stworzenia na tym obszarze otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 12k6). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Efekt {g|Encyclopedia:Spell}czaru{/g} i rodzaj energii zależą od rodzaju smoka."
+  },
+  "6c9799c6-f7d1-4279-afb4-07308a899fc2": {
+    "src": "34659e6a7556",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Dice}4k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +25) i usuwa z ciebie wszystkie te stany: {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g}, {g|ConditionBlind}oślepienie{/g}, {g|ConditionConfusion}dezorientację{/g}, {g|ConditionDazzled}olśnienie{/g}, chorobę, {g|ConditionExhausted}wyczerpanie{/g}, {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionNauseated}mdłości{/g}, zatrucie i {g|ConditionSickened}zamroczenie{/g}."
   },
   "6c97fb32-9005-4a7d-b6bf-7c0e5bc7c104": {
     "src": "5045ff6ef654",
@@ -807,6 +939,10 @@
     "src": "c435d1dd72e8",
     "pl": "Przyzywasz siłę i mądrość bóstwa. Za każde trzy {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 ze szczęścia do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią (co najmniej +1, maksymalnie +3). Premia do obrażeń nie dotyczy obrażeń od {g|Encyclopedia:Spell}czarów{/g}."
   },
+  "7232cf2a-904b-423d-884b-a00e532164fb": {
+    "src": "a0edd7afe21e",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsHoldMonster}unieruchomienie potwora{/g}, ale cel jest duszony jakby splotami wielkiego węża i otrzymuje {g|Encyclopedia:Dice}1k6{/g}+6 punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której nie powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}. Udany rzut kończy zarówno {g|ConditionParalyzed}paraliż{/g}, jak i duszenie."
+  },
   "7264687e-5999-455d-a44c-3b5786e7531a": {
     "src": "d23793298b3b",
     "pl": "Przybierasz aspekt anielskiej istoty wraz z niektórymi jej cechami fizycznymi. Zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas i zimno 10 oraz {g|Encyclopedia:Damage_Reduction}RO{/g} 5/{g|Encyclopedia:Alignment}zło{/g}. Otrzymujesz też {g|Encyclopedia:Bonus}premię{/g} +2 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i premię +2 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom złych stworzeń. Ponadto twoja {g|Encyclopedia:NaturalAttack}broń naturalna{/g} i każda broń, którą władasz, liczy się jako dobra przy pokonywaniu redukcji obrażeń."
@@ -822,6 +958,10 @@
   "75086de4-af6b-4be0-a51d-f3e182e4e407": {
     "src": "19f7c6585356",
     "pl": "Wystrzeliwujesz ze swojego świętego symbolu lśniącą strzałę czystego ładu w jeden cel w zasięgu. Jest to dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. {g|Encyclopedia:Alignment}Chaotyczne{/g} stworzenie trafione strzałą prawa otrzymuje {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każde dwa poziomy rzucającego (maksymalnie 5k8). Chaotyczny przybysz otrzymuje zamiast tego 1k6 punktów obrażeń za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6) i jest {g|ConditionDaze}oszołomiony{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} zmniejsza obrażenia o połowę i neguje oszołomienie. Stworzeniom, które nie są ani chaotyczne, ani praworządne, {g|Encyclopedia:Spell}czar{/g} zadaje tylko połowę obrażeń i ich nie oszałamia. Na stworzenia praworządne strzała nie działa."
+  },
+  "75763527-8c12-4829-ac09-8ac4ae086a70": {
+    "src": "b2bad8f45a76",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka ziemi. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
   "7578406e-e0d5-47fe-b738-9a4389ced1c8": {
     "src": "edf796edb88f",
@@ -851,6 +991,10 @@
     "src": "ae3c4499dcad",
     "pl": "Ołowiane ostrza zwiększają pęd i gęstość twojej broni do walki wręcz w chwili trafienia wroga. Każda broń do walki wręcz, którą masz przy sobie w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g}, zadaje {g|Encyclopedia:Damage}obrażenia{/g} tak, jakby była o jeden {g|Encyclopedia:Size}rozmiar{/g} większa niż w rzeczywistości. Na przykład średni długi miecz zwykle zadaje {g|Encyclopedia:Dice}1k8{/g} punktów obrażeń, ale dzięki ołowianym ostrzom zada 2k6 punktów obrażeń. Z czaru korzystasz tylko ty. Jeśli ktoś inny wykona twoją bronią {g|Encyclopedia:Attack}atak{/g}, zada ona obrażenia zwykłe dla swojego rozmiaru."
   },
+  "7be17aaf-e32a-40d5-9e0c-69ea93127a35": {
+    "src": "1a9f3b2b49b4",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku średniego żywiołaka wody. Przywołany żywiołak pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
   "7be70050-6d89-4430-b88e-62cd0b14b6e2": {
     "src": "99dd9a227038",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} ożywia {g|Encyclopedia:Dice}1k4{/g}+2 nieumarłych szkieletowych czempionów. Pojawiają się oni we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -859,9 +1003,17 @@
     "src": "288b1f9db508",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku {g|Encyclopedia:Dice}1k3{/g} zwykłych lich. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "7c51eba9-c911-4f32-bf06-404b3bd3a347": {
+    "src": "23d8790f9298",
+    "pl": "Możesz ściągnąć z nieba pionowy piorun, który zadaje {g|Encyclopedia:Dice}5k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}. Piorun uderza pionowo w dowolny wybrany punkt w dalekim zasięgu."
+  },
   "7c543e5f-8bde-45e1-9d1b-bf09cc8269a1": {
     "src": "0edf2b660bb9",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłe licho. Przywołany sojusznik pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
+  "7c5e4deb-9170-4671-9a0b-2a198bcf7cb9": {
+    "src": "f08f63889cb0",
+    "pl": "Z ziemi wystrzelają {g|Encyclopedia:Damage_Type}ostre{/g} skalne iglice, które zadają {g|Encyclopedia:Dice}3k8{/g} punktów obrażeń kłutych i {g|ConditionProne}powalają{/g} stworzenie (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę i chroni przed powaleniem). Stalagmity działają potem jak {g|SpellsSpikeStones}kolczaste kamienie{/g} przez 1 minutę za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}, po czym rozsypują się w pył."
   },
   "7cbeefb6-1638-451f-903c-7d5cd2ceb7f1": {
     "src": "6ccc13db02ad",
@@ -894,6 +1046,10 @@
   "7effb0c5-f588-4ae2-81aa-cef753501152": {
     "src": "ce1eca2111f9",
     "pl": "Charakter praworządny"
+  },
+  "7f136d23-ede2-4bb4-8916-d7d130701e9a": {
+    "src": "8f4b67d4e045",
+    "pl": "Pod wpływem tego {g|Encyclopedia:Spell}czaru{/g} z twojej odsłoniętej skóry wyrastają kolce, które ranią atakujących. Każde stworzenie, które trafi cię bronią do walki wręcz, {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g} lub {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}, otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Czar nie działa na stworzenia używające broni do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g}. Stworzenie, które cię pochwyci, otrzymuje 2k6 punktów obrażeń kłutych + 1 punkt za każdy poziom rzucającego (maksymalnie +15).\nPonadto twoje naturalne {g|Encyclopedia:Attack}ataki{/g} i ciosy bez broni zadają dodatkowo 1k6 punktów obrażeń kłutych."
   },
   "7f56ef0d-0ca6-4986-8dc0-0b0b008b7cba": {
     "src": "fa8577429b02",
@@ -935,6 +1091,10 @@
     "src": "ecc98ef26255",
     "pl": "Wszyscy sojusznicy w promieniu 30 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} +2 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i premię +2 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Obie premie działają przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom {g|Encyclopedia:Alignment}chaotycznych{/g} stworzeń.\nPonadto czar chroni cel przed próbami dominacji i zauroczenia."
   },
+  "860cb89f-07a6-4f87-819b-4477e6ce6bae": {
+    "src": "96842ccb2c72",
+    "pl": "Czerpiesz energię z Planu Cienia, aby rzucić na poły rzeczywistą, iluzoryczną wersję {g|Encyclopedia:Spell}czaru{/g} {g|SpellsFireball}kula ognia{/g}, {g|SpellsLightningBolt}błyskawica{/g}, {g|SpellsShout}okrzyk{/g}, {g|SpellsVolcanicStorm}wulkaniczna burza{/g} lub {g|SpellsIceStorm}lodowa burza{/g}. Czary zadające {g|Encyclopedia:Damage}obrażenia{/g} działają normalnie, chyba że stworzenie wykona udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Niedowierzające stworzenie otrzymuje tylko jedną piątą obrażeń. Niezależnie od wyniku tego rzutu stworzeniu przysługuje też każdy rzut obronny (lub {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}), na jaki pozwala naśladowany czar, ale {g|Encyclopedia:DC}ST{/g} zależy od poziomu cienistego wywoływania (5.), a nie od zwykłego poziomu czaru."
+  },
   "86c3fda2-ce5b-4f64-aa98-10e523bd1b75": {
     "src": "5fb1dce3aa7c",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g}/poziom lub 1 runda (patrz opis)"
@@ -971,6 +1131,10 @@
     "src": "8ba44a6849dc",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku {g|Encyclopedia:Dice}1k3{/g} zwykłych olbrzymich żab. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "8bfb7c8a-85dd-4d73-af52-bfe0a9c89502": {
+    "src": "b3b7d07bcef3",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsCastigate}skarcenie{/g}, ale wpływa na wiele stworzeń."
+  },
   "8ca9d9e0-1e62-4988-86a7-cc757f725af9": {
     "src": "2ba06adfa670",
     "pl": "Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} oraz na wszelkie negatywne efekty Kuźni."
@@ -999,6 +1163,10 @@
     "src": "fd7516f2c1a4",
     "pl": "Zyskujesz intuicyjną wiedzę o działaniu pułapek. Dopóki {g|Encyclopedia:Spell}czar{/g} działa, otrzymujesz {g|Encyclopedia:Bonus}premię{/g} z intuicji równą połowie twojego {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} (maksymalnie +10) do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g} przy szukaniu pułapek."
   },
+  "901b0751-7cf6-48d6-a875-4a78aad7cdb3": {
+    "src": "32bd1bbb6b82",
+    "pl": "Tę runę uruchamiają tylko stworzenia {g|ConditionInvisible}niewidzialne{/g}, będące pod wpływem iluzji, o podtypie zmiennokształtny lub takie, które magicznie zmieniły postać. Zaczyna na nie działać czar {g|SpellsFaerieFire}baśniowy ogień{/g}, a efekt ten trwa 10 minut za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Poza tym symbol nie ujawnia ich prawdziwej postaci. Po uruchomieniu symbol ujawnienia działa przez 10 minut za każdy poziom rzucającego."
+  },
   "90519a83-c47f-4228-a8be-da0843d65714": {
     "src": "0d7113544c3e",
     "pl": "Wydajesz celowi jeden rozkaz, a on wykonuje go najlepiej, jak potrafi, przy najbliższej okazji. Masz do wyboru poniższe rozkazy.\nPodejdź: w swojej turze cel przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} idzie w twoją stronę najszybszą i najkrótszą drogą. W tej turze może się tylko poruszać i jak zwykle prowokuje tym ruchem {g|Encyclopedia:Attack_Of_Opportunity}ataki okazyjne{/g}.\nPadnij: w swojej turze cel pada na ziemię i pozostaje {g|ConditionProne}powalony{/g} przez 1 rundę. Może w tym czasie działać normalnie, ale otrzymuje odpowiednie {g|Encyclopedia:Penalty}kary{/g}.\nUciekaj: w swojej turze cel przez 1 rundę oddala się od ciebie najszybciej, jak potrafi. W tej turze może się tylko poruszać i jak zwykle prowokuje tym ruchem ataki okazyjne.\nStój: cel stoi w miejscu przez 1 rundę. Nie może wykonywać żadnych {g|Encyclopedia:CA_Types}akcji{/g}, ale nie liczy się jako {g|Encyclopedia:Helpless}bezbronny{/g}.\nJeśli cel nie może wykonać rozkazu w swojej następnej turze, {g|Encyclopedia:Spell}czar{/g} automatycznie się nie udaje."
@@ -1019,6 +1187,10 @@
     "src": "f2465f78e06e",
     "pl": "Gracja"
   },
+  "92fef3fd-ccf7-46bd-81c9-0d99839794f2": {
+    "src": "163f9a821bf5",
+    "pl": "To stworzenie może tworzyć pułapki ze stalaktytów"
+  },
   "93037007-358b-480f-baeb-13450649c06f": {
     "src": "f9402edf2496",
     "pl": "W swojej turze cel przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} oddala się od ciebie najszybciej, jak potrafi. W tej turze może się tylko poruszać i jak zwykle prowokuje tym ruchem {g|Encyclopedia:Attack_Of_Opportunity}ataki okazyjne{/g}."
@@ -1030,6 +1202,10 @@
   "939a1b14-1556-4537-a97c-e1cd95ffc188": {
     "src": "0d497518ae75",
     "pl": "Naśladujesz pociągnięcie za legendarny Splątany Węzeł Zielonej Matki, aby odrobinę odmienić swój los. Najbliższy {g|Encyclopedia:Attack}atak{/g} wymierzony w ciebie otrzymuje {g|Encyclopedia:Penalty}karę{/g} –10. Jeśli będzie {g|Encyclopedia:Critical}trafieniem krytycznym{/g}, liczy się jako zwykłe trafienie."
+  },
+  "93ecbedc-7782-464a-a667-8e76cd31e320": {
+    "src": "bf8d5bcc0d3e",
+    "pl": "To stworzenie nie może wykonywać {g|Encyclopedia:CA_Types}akcji{/g}, dopóki nie oczyści oczu z błota."
   },
   "94ac5afd-449a-44ce-bead-5c8cea2e790f": {
     "src": "e405e50ac020",
@@ -1047,9 +1223,17 @@
     "src": "352bcf1680af",
     "pl": "Przemienione stworzenie staje się roztropniejsze. {g|Encyclopedia:Spell}Czar{/g} zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Wisdom}Roztropności{/g}, co daje zwykłe korzyści do {g|Encyclopedia:Skills}umiejętności{/g} opartych na Roztropności. Kapłani, druidzi i łowcy (oraz inni rzucający polegający na Roztropności) nie zyskują dzięki sowiej mądrości dodatkowych czarów, ale {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko ich czarom rośnie."
   },
+  "965d66a5-8f97-412b-8756-9893f420d0b4": {
+    "src": "ca30f5d89d36",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje {g|Encyclopedia:Dice}1k4{/g}+1 wilków z innego planu. Pojawiają się one we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "96ce1a8e-ef0f-48b0-9033-be0425cf2948": {
     "src": "84ae1be6dc9e",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsChameleonStride}krok kameleona{/g}, ale zapewnia premie wszystkim sojusznikom, którzy w chwili rzucenia są w promieniu 10 stóp od ciebie. Stworzenie, które oddali się od ciebie o więcej niż 10 stóp, traci korzyści z czaru. Stworzenia, które wejdą na obszar po rzuceniu czaru, nie zyskują jego korzyści."
+  },
+  "96e9531d-e50e-460a-86ff-a667a035eabd": {
+    "src": "72916b4de574",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje {g|Encyclopedia:Dice}1k3{/g} waranów z innego planu. Pojawiają się one we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
   "97fbb64a-bbd8-45ca-900f-447fdd5be594": {
     "src": "651dc38b133c",
@@ -1179,6 +1363,10 @@
     "src": "095d89c83854",
     "pl": "Uderzasz w ziemię przed sobą i wypełniasz przestrzeń grzmotem bębnów. Każde stworzenie na tym obszarze otrzymuje {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k8) i zostaje {g|ConditionProne}powalone{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę i neguje powalenie."
   },
+  "a8d980ff-e818-4302-bdab-d1d94e1d2dac": {
+    "src": "efcb5244465e",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} tworzy kłąb żółtozielonej, trującej mgły. Jej opary automatycznie zabijają każde żywe stworzenie mające najwyżej 3 {g|Encyclopedia:Hit_Dice}KW{/g} (bez {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}). Żywe stworzenie mające od 4 do 6 KW ginie, chyba że wykona udany rzut obronny na Wytrwałość (wtedy w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} w chmurze otrzymuje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}).\nŻywe stworzenie mające więcej niż 6 KW otrzymuje w każdej rundzie w chmurze 1k4 punktów obrażeń Kondycji (udany rzut obronny na Wytrwałość zmniejsza te {g|Encyclopedia:Damage}obrażenia{/g} o połowę). Wstrzymanie oddechu nie pomaga, ale czar nie działa na stworzenia niewrażliwe na truciznę.\nZabójcza chmura oddala się od ciebie w kierunku, w którym patrzysz, z szybkością 10 stóp na rundę, tocząc się po ziemi."
+  },
   "a9ba8f37-71ea-4a56-a327-59888d2da727": {
     "src": "b0d07a3924e2",
     "pl": "Rzut kamieniem"
@@ -1255,6 +1443,10 @@
     "src": "d6bbb0deee62",
     "pl": "Podczas następnego {g|Encyclopedia:Attack}ataku{/g} zyskujesz chwilowy, intuicyjny wgląd w najbliższą przyszłość. Twój następny pojedynczy rzut na atak (jeśli wykonasz go przed końcem następnej {g|Encyclopedia:Combat_Round}rundy{/g}) otrzymuje {g|Encyclopedia:Bonus}premię{/g} +20 z intuicji. Ponadto nie dotyczy cię szansa na chybienie, która obowiązuje przy atakowaniu celu korzystającego z {g|Encyclopedia:Concealment}ukrycia{/g}."
   },
+  "b24c9baf-b0c5-4dae-89d8-6b087490f7a0": {
+    "src": "06dca2fefc93",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsCacophonousCall}kakofoniczne wezwanie{/g}, ale wpływa na wiele stworzeń."
+  },
   "b2915fc5-b630-414b-a50a-b1fbd6ffe0cc": {
     "src": "60f157ee6497",
     "pl": "Stworzenia objęte tą aurą otrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
@@ -1286,6 +1478,10 @@
   "b7c6ba3f-2e4f-419f-b8d4-252223ecf07a": {
     "src": "734172111889",
     "pl": "Twoje ramiona stają się długie, giętkie i silne jak u wielkiej małpy. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z kompetencji do {g|Encyclopedia:CMB}PMB{/g}."
+  },
+  "b7c70440-2e25-4f4e-8917-d2a3ac8bf4b7": {
+    "src": "7ceef296126e",
+    "pl": "Przekazujesz energię pozytywną, aby {g|Encyclopedia:Healing}wyleczyć{/g} każde stworzenie w promieniu działania z {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +25). Tak jak inne {g|Encyclopedia:Spell}czary{/g} leczące, zbiorowe leczenie lekkich ran zadaje nieumarłym na swoim obszarze obrażenia, zamiast ich leczyć. Nieumarły może skorzystać z {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} i wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby otrzymać połowę obrażeń."
   },
   "b83d61d7-87bf-41ca-b696-9eefd9f0e3ad": {
     "src": "de3e00c74147",
@@ -1319,6 +1515,14 @@
     "src": "412943971e4b",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłego lamparta. Przywołany sojusznik pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
   },
+  "bb8448b5-11bc-415f-b9cd-3743078bfdfc": {
+    "src": "1864118fe499",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g}, ale rozprasza też tymczasowe negatywne poziomy lub jeden trwały negatywny poziom.\nPrzywrócenie {g|Encyclopedia:Healing}leczy{/g} wszystkie tymczasowe {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g} i przywraca wszystkie punkty trwale wyssane z jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g}. Usuwa też wszelkie {g|ConditionFatigued}zmęczenie{/g} i {g|ConditionExhausted}wyczerpanie{/g} celu."
+  },
+  "bc0548d1-dbfc-4e54-b1d2-fe5bebadf1b4": {
+    "src": "8f8ca0dd76bd",
+    "pl": "To stworzenie pokrywa zielony szlam.\nCzęstość: 1/{g|Encyclopedia:Combat_Round}rundę{/g}\nEfekt: {g|Encyclopedia:Dice}1k3{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g}\nWyleczenie: {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, obrażenia od zimna, {g|SpellsRemoveDisease}usunięcie choroby{/g}"
+  },
   "bc09755b-3c09-4bc4-9482-2d83b28c8adf": {
     "src": "8d9e19290af0",
     "pl": "Przyzywasz boską moc swojego patrona i nasycasz się siłą oraz {g|Encyclopedia:Skills}biegłością{/g} w walce. Za każde trzy poziomy rzucającego otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 ze szczęścia do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Strength}Siły{/g} i testów umiejętności opartych na Sile (maksymalnie +6). Zyskujesz też 1 {g|Encyclopedia:Temporary_HP}tymczasowy punkt wytrzymałości{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Podczas pełnego ataku możesz wykonać dodatkowy atak z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} i odpowiednimi modyfikatorami. Atak ten nie kumuluje się z podobnymi efektami, takimi jak {g|SpellsHaste}przyspieszenie{/g} czy broń ze zdolnością specjalną {g|EnhancementSpeed}szybkość{/g}."
@@ -1326,6 +1530,10 @@
   "bc157e98-4b3b-41b2-a218-4abbfb5c7f42": {
     "src": "5275729bceac",
     "pl": "Sprowadzasz kulę ubitego lodu i śniegu, którą możesz rzucić w jeden cel dystansowym {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g}. Trafienie śnieżką zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 5k6), a cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej będzie {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "bc425ded-b0a1-452e-9053-0119d6887ad8": {
+    "src": "e1098e91ec49",
+    "pl": "To stworzenie brnie przez gęsty gruz i otrzymuje {g|Encyclopedia:Penalty}karę{/g} –5 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g} i karę –2 do testów {g|Encyclopedia:Stealth}Skradania się{/g}."
   },
   "bc68690b-7bd5-4293-a650-a2445d7df109": {
     "src": "8788fab673a9",
@@ -1335,6 +1543,10 @@
     "src": "e065b963f109",
     "pl": "Kładziesz dłoń na stworzeniu i przekazujesz energię negatywną, która zadaje {g|Encyclopedia:Dice}4k8{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +20).\nNieumarłych zasila energia negatywna, więc ten {g|Encyclopedia:Spell}czar{/g}, zamiast ich ranić, {g|Encyclopedia:Healing}leczy{/g} taką samą liczbę obrażeń."
   },
+  "bd95dd5a-bba7-4247-9f0a-680e0426cb65": {
+    "src": "1a157e398f2d",
+    "pl": "Utwórz pułapkę ze stalagmitów"
+  },
   "be1b650c-c839-4552-a939-c659fe20b6a6": {
     "src": "fb9b9bd927df",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje warana z innego planu, {g|Encyclopedia:Dice}1k3{/g} wilków z innego planu lub 1k4+1 psów z innego planu. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -1342,6 +1554,10 @@
   "be937064-2b6a-4d26-8f5e-ffccb6f3992f": {
     "src": "b6385611fa58",
     "pl": "Sieć tworzy wielowarstwową masę mocnych, lepkich nici, które więżą każdego, kto w nie wpadnie. Przypominają pajęczynę, ale są znacznie większe i wytrzymalsze. Złapane stworzenia zostają pochwycone przez lepkie włókna.\nKażdy, kto w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} znajduje się na jego obszarze, musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}. Jeśli rzut się powiedzie, stworzenie jest w sieci, ale nic więcej mu się nie dzieje. Jeśli się nie powiedzie, zostaje pochwycone. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może się uwolnić, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Combat_Maneuvers}manewru bojowego{/g}, {g|Encyclopedia:Athletics}Atletyki{/g} lub {g|Encyclopedia:Mobility}Mobilności{/g} przeciwko {g|Encyclopedia:DC}ST{/g} tego czaru. Cały obszar sieci liczy się jako trudny teren. Każdy, kto porusza się przez sieć, musi w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} wykonać rzut obronny na Refleks. W razie niepowodzenia traci ruch i zostaje pochwycony w pierwszym fragmencie sieci, w który wejdzie."
+  },
+  "bfd143c1-ed73-4418-a384-0ed363147d4d": {
+    "src": "6a7a7a4085af",
+    "pl": "Wypełniasz umysły celów spokojem. Ci, którzy próbują użyć przemocy, wiją się z bólu i otrzymują {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której próbują skrzywdzić inne stworzenie."
   },
   "c07219b9-d08d-442f-b466-34c4cf580c55": {
     "src": "71ac812bf949",
@@ -1403,6 +1619,10 @@
     "src": "a2e85a782733",
     "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} (stan {g|ConditionDaze}oszołomienia{/g})"
   },
+  "c8744d92-279d-463e-9cc9-2685e2f7b0a8": {
+    "src": "1babbd80937b",
+    "pl": "Stoi na kolczastych kamieniach."
+  },
   "c8d472a5-49c3-49b4-b182-9f5817c6ddfb": {
     "src": "4daa7923c102",
     "pl": "Z twojej dłoni wystrzeliwuje zielony promień. Aby trafić, musisz wykonać dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafione stworzenie lub przedmiot pokrywa migoczące szmaragdowe pole, które całkowicie blokuje podróże międzywymiarowe. Kotwica wymiarowa uniemożliwia między innymi migotanie, {g|SpellsDimensionDoor}drzwi przez wymiary{/g}, przejście przez przestrzeń, teleportację i podobne {g|Encyclopedia:Special_Abilities}zdolności czaropodobne{/g}.\nKotwica wymiarowa nie przeszkadza w ruchu stworzeniom, które w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} mają już postać eteryczną lub astralną. Nie blokuje też międzywymiarowego postrzegania ani {g|Encyclopedia:Attack}ataków{/g}. Nie zapobiega również znikaniu przywołanych stworzeń po zakończeniu czaru przywołującego."
@@ -1435,6 +1655,10 @@
     "src": "e19e946dca11",
     "pl": "To stworzenie ugrzęzło w płynnym szkle i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} próbuje się uwolnić, wykonując {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Mobility}Mobilności{/g}."
   },
+  "d44d2109-b508-4074-bab2-ba0ae4fb0d54": {
+    "src": "7dc086927ca8",
+    "pl": "Wybrane zwierzę staje się dwa razy {g|Encyclopedia:Size}większe{/g} i osiem razy cięższe. Jego rozmiar zmienia się na następny większy. Zwierzę otrzymuje {g|Encyclopedia:Bonus}premię{/g} +8 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g} (a więc dodatkowe 2 {g|Encyclopedia:HP}punkty wytrzymałości{/g} na każdą {g|Encyclopedia:Hit_Dice}KW{/g}) i {g|Encyclopedia:Penalty}karę{/g} –2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}. Jego premia z naturalnego pancerza do KP rośnie o 2.\nZmiana rozmiaru wpływa też na modyfikatory do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Attack}rzutów na atak{/g} oraz na bazowe {g|Encyclopedia:Damage}obrażenia{/g}. Zajmowane miejsce i {g|Encyclopedia:Reach}zasięg{/g} zwierzęcia zmieniają się odpowiednio do nowego rozmiaru, ale {g|Encyclopedia:Speed}szybkość{/g} pozostaje ta sama. Magiczne efekty zwiększające rozmiar się nie sumują."
+  },
   "d48f1fd6-d6eb-4463-8d01-ff209ea4e687": {
     "src": "3e283c72bc69",
     "pl": "Cele otacza blada poświata, która podkreśla ich kontury. Świecą one jak świece. Stworzenia otoczone baśniowym ogniem otrzymują {g|Encyclopedia:Penalty}karę{/g} –20 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}. Nie korzystają też z {g|Encyclopedia:Concealment}ukrycia{/g}, które zwykle zapewnia ciemność (choć efekty magicznej ciemności co najmniej 2. poziomu działają normalnie), {g|SpellsBlur}rozmycie{/g}, {g|SpellsDisplacement}przemieszczenie{/g}, {g|SpellsInvisibility}niewidzialność{/g} i podobne efekty. Światło jest zbyt słabe, aby w szczególny sposób wpływać na nieumarłych lub wrażliwe na światło stworzenia żyjące w ciemności."
@@ -1463,6 +1687,10 @@
     "src": "dc4aeda2182e",
     "pl": "Nieumarły trafiony promieniem zyskuje na 1 godzinę {g|Encyclopedia:Dice}1k4{/g} × 5 {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}."
   },
+  "d6adacc7-509c-477c-8663-c1b37b6f9dbf": {
+    "src": "464a7f571431",
+    "pl": "Przywołanie sojusznika natury IV (1k4+1 olbrzymich żab)"
+  },
   "d7486745-d397-42cd-9533-bfe610f0c772": {
     "src": "33dc9768e413",
     "pl": "Wywołujesz u celu bolesną, swędzącą wysypkę. Cel jest {g|ConditionSickened}zamroczony{/g} i otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g} (kara nie może obniżyć Zręczności poniżej 0)."
@@ -1478,6 +1706,10 @@
   "d8e9c69e-e4d8-4184-a6f0-c0ccf85395ec": {
     "src": "4aeb6ceea3e0",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku zwykłą olbrzymią żabę lub {g|Encyclopedia:Dice}1k3{/g} zwykłych lich. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
+  "d8f2e0ef-1891-4c1c-9a7a-bba2c13ee46d": {
+    "src": "79ba1782d3ab",
+    "pl": "Ochrona przed energią zapewnia wszystkim sojusznikom w promieniu 25 stóp tymczasową niewrażliwość na rodzaj energii wybrany przy rzucaniu (kwas, zimno, elektryczność, ogień lub dźwięk). Gdy {g|Encyclopedia:Spell}czar{/g} pochłonie 12 punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 120 punktów) zadanych danemu celowi, przestaje na niego działać."
   },
   "d90b63e7-035a-4ed7-a882-c675d93ce636": {
     "src": "e858b4a5c2ff",
@@ -1627,6 +1859,14 @@
     "src": "63db97739fd7",
     "pl": "Na czas działania tego {g|Encyclopedia:Spell}czaru{/g} otrzymujesz {g|Encyclopedia:Bonus}premię{/g} sakralną +2 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Obie premie działają tylko przeciwko {g|Encyclopedia:Attack}atakom{/g} i efektom przybyszów o podtypie {g|Encyclopedia:Alignment}zły{/g}. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz zakończyć czar, aby zadać wszystkim takim przybyszom w promieniu 5 stóp ({g|Encyclopedia:Dice}1k8{/g} + 1 punkt za każdy poziom paladyna) punktów {g|Encyclopedia:Damage}obrażeń{/g}. Udany rzut obronny na Wolę zmniejsza te obrażenia o połowę."
   },
+  "e587586c-ae15-4375-b813-620a04aa1845": {
+    "src": "d5779b0ce2ff",
+    "pl": "Tworzysz widmowy obraz najstraszniejszego stworzenia, jakie cel potrafi sobie wyobrazić. Lęki z jego podświadomości przybierają kształt, który umysł może zobaczyć: potwornej bestii. Widmowego zabójcę widzi tylko cel {g|Encyclopedia:Spell}czaru{/g}. Ty dostrzegasz jedynie niewyraźny kształt. Cel najpierw wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby rozpoznać, że obraz nie jest prawdziwy. Jeśli rzut się nie powiedzie, widmo dotyka celu, który musi wykonać udany rzut obronny na Wytrwałość, bo inaczej umrze ze strachu. Nawet udany rzut na Wytrwałość oznacza {g|Encyclopedia:Dice}3k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "e5a72d7a-b7f7-46d1-aa4f-1fca3e763201": {
+    "src": "5c92fe9ba2f2",
+    "pl": "Z góry spadają odłamki skał, które zadają {g|Encyclopedia:Dice}3k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych i kłutych{/g} ({g|Encyclopedia:Saving_Throw}Refleks{/g} zmniejsza je o połowę). Stworzenie, któremu nie powiedzie się rzut obronny na Refleks, zostaje przygniecione stalaktytami i gruzem i jest {g|ConditionEntangled}oplątane{/g}, dopóki nie uwolni się udanym {g|Encyclopedia:Check}testem{/g} {g|Encyclopedia:Strength}Siły{/g} o {g|Encyclopedia:DC}ST{/g} 15 lub {g|Encyclopedia:Mobility}Mobilności{/g} o ST 20."
+  },
   "e6a3b2c2-c691-4fe2-b666-3ffd9d2ea3f4": {
     "src": "895571e53fe0",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje wilka z innego planu lub {g|Encyclopedia:Dice}1k3{/g} psów z innego planu. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -1651,9 +1891,17 @@
     "src": "09d126ecc449",
     "pl": "Ta różdżka raz dziennie przywołuje do twojego boku morderczego kucyka z innego planu."
   },
+  "eb64cc49-35fb-41bf-bae0-a5708bd3b288": {
+    "src": "ef7047bf06d3",
+    "pl": "Z materii Planu Cienia kształtujesz na poły rzeczywiste iluzje stworzeń, przedmiotów lub mocy. Cieniste sprowadzanie może naśladować każdy {g|Encyclopedia:Spell}czar{/g} sprowadzania (przywołanie lub tworzenie) zaklinacza lub czarodzieja co najwyżej 3. poziomu. Jego efekty mają tylko jedną piątą (20%) siły prawdziwych, choć na stworzenia, które w nie wierzą, działają z pełną siłą. Każde stworzenie, które zetknie się z czarem, może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby rozpoznać jego prawdziwą naturę.\nCzary zadające {g|Encyclopedia:Damage}obrażenia{/g} działają normalnie, chyba że stworzenie wykona udany rzut obronny na Wolę. Niedowierzające stworzenie otrzymuje tylko jedną piątą (20%) obrażeń. Jeśli atak, w który nie wierzy, ma efekt specjalny inny niż obrażenia, efekt ten zachodzi tylko z 20% szansą. Niezależnie od wyniku tego rzutu stworzeniu przysługuje też każdy rzut obronny, na jaki pozwala naśladowany czar, ale {g|Encyclopedia:DC}ST{/g} zależy od poziomu cienistego sprowadzania (4.), a nie od zwykłego poziomu czaru. Ponadto każdy efekt cienistego sprowadzania podlega {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}, nawet jeśli naśladowany czar jej nie podlega. Cieniste przedmioty i substancje działają normalnie, chyba że ktoś w nie nie wierzy. Wobec niedowierzających działają z 20% szansą.\nCieniste stworzenie ma jedną piątą {g|Encyclopedia:HP}punktów wytrzymałości{/g} zwykłego stworzenia swojego rodzaju (niezależnie od tego, czy ktoś rozpoznał w nim cień). Zadaje zwykłe obrażenia i ma wszystkie zwykłe zdolności i słabości. Stworzeniu, które rozpoznało w nim cień, zadaje jednak tylko jedną piątą (20%) obrażeń, a jego {g|Encyclopedia:Special_Abilities}zdolności specjalne{/g}, które nie zadają śmiertelnych obrażeń, działają tylko z 20% szansą. ({g|Encyclopedia:Dice}Rzuca{/g} się osobno dla każdego użycia i każdej postaci). Ponadto {g|Encyclopedia:Bonus}premie{/g} cienistego stworzenia do {g|Encyclopedia:Armor_Class}KP{/g} wynoszą tylko jedną piątą zwykłych. Stworzenie, które wykonało udany rzut obronny, widzi efekty cienistego sprowadzania jako przezroczyste obrazy nałożone na niewyraźne, mroczne kształty. Przedmioty automatycznie wykonują udany rzut obronny na Wolę przeciwko temu czarowi."
+  },
   "ec0628d5-4596-4191-96f6-2dec6cffa58d": {
     "src": "64b727622977",
     "pl": "Stworzenie pod wpływem czaru staje się {g|ConditionFrightened}przerażone{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} sprawia, że jest tylko {g|ConditionShaken}wstrząśnięte{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Stworzenia mające co najmniej 6 {g|Encyclopedia:Hit_Dice}KW{/g} są niewrażliwe na ten efekt. Wywołanie strachu rozprasza {g|SpellsRemoveFear}usunięcie strachu{/g}."
+  },
+  "ec7d11e9-4770-4eea-8547-eaf37c8bc8ed": {
+    "src": "af72a78dcd47",
+    "pl": "Skalisty grunt, kamienne podłogi i podobne powierzchnie formują się w długie, ostre kolce, które wtapiają się w tło.\nKolczaste kamienie utrudniają ruch przez obszar i zadają {g|Encyclopedia:Damage}obrażenia{/g}. Każde stworzenie, które wchodzi pieszo na obszar {g|Encyclopedia:Spell}czaru{/g} lub się po nim porusza, ma połowę {g|Encyclopedia:Speed}szybkości{/g}. Otrzymuje też {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} za każde 5 stóp ruchu.\nStworzenie, które otrzyma obrażenia od tego czaru, musi też wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby nie zranić stóp i nóg. W razie niepowodzenia jego szybkość spada o połowę na 1 minutę."
   },
   "ed08f544-58bc-4c7b-981d-7a8a1c53f5e6": {
     "src": "15c14f8c45cb",
@@ -1666,6 +1914,14 @@
   "eda236ca-e525-4e67-bbeb-fd8205dd1832": {
     "src": "786f7ac36e72",
     "pl": "Z twojej dłoni wystrzeliwuje skrzący się promień. Aby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Strength}Siły{/g} równą {g|Encyclopedia:Dice}1k6{/g}+1 za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 1k6+5). Siła celu nie może spaść poniżej 1. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza karę o połowę. Kary z kilku promieni się nie sumują, działa tylko najwyższa."
+  },
+  "ee44ac56-fdd0-4d8a-80b7-6084987b4a1e": {
+    "src": "a7a5834916e6",
+    "pl": "To stworzenie może tworzyć pułapki ze stalagmitów"
+  },
+  "ef5956da-3604-438e-8062-d70b79eaf115": {
+    "src": "86c9c7c7c67d",
+    "pl": "1 {g|Encyclopedia:Combat_Round}runda{/g} (stan {g|ConditionStunned}ogłuszenia{/g})"
   },
   "efd558c1-529f-4e09-8ace-7ec6022dc4ae": {
     "src": "6e3c839890b3",
@@ -1699,6 +1955,10 @@
     "src": "1ab882f60207",
     "pl": "Jednym dotykiem zmieniasz stworzenie w niezdarnego błazna.\nCel otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} równą {g|Encyclopedia:Dice}1k6{/g} + 1 za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 1k6+5). Kara nie może obniżyć Zręczności celu poniżej 1.\nUdany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza karę do Zręczności o połowę."
   },
+  "f3c07d17-73ec-4bc7-a768-8f5600c79c91": {
+    "src": "bc91b0274bbb",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} przywołuje do twojego boku {g|Encyclopedia:Dice}1k4{/g}+1 zwykłych olbrzymich żab. Przywołani sojusznicy pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "f3c15a4f-c04d-4071-9c0c-259fe37e4762": {
     "src": "7d7654215fb7",
     "pl": "{g|Encyclopedia:Saving_Throw}Refleks{/g} częściowo, a Wytrwałość neguje"
@@ -1718,6 +1978,10 @@
   "f51110df-10db-48c2-9171-4cad892b4185": {
     "src": "59a25fdb81d3",
     "pl": "Uśmierzasz mdłości i złe samopoczucie celu. Otrzymuje on {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom oraz efektom {g|ConditionNauseated}mdłości{/g} i {g|ConditionSickened}zamroczenia{/g}.\nJeśli w chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} cel jest już pod wpływem jednego z tych efektów, zostaje on stłumiony na czas działania czaru."
+  },
+  "f57200d9-abe1-4f1c-bd49-ddcad2a5f19f": {
+    "src": "ef9f530c768d",
+    "pl": "Utwórz pułapkę ze stalaktytów"
   },
   "f57bab25-a084-4cc8-83c4-1068166e3822": {
     "src": "9efc5c7d0747",
@@ -1755,6 +2019,10 @@
     "src": "5073154c6cd9",
     "pl": "Kontury celu stają się zamazane, niestałe i rozedrgane. Zniekształcenie zapewnia mu {g|Encyclopedia:Concealment}ukrycie{/g} (20% szansy na chybienie).\nCzar {g|SpellsSeeInvisibility}widzenie niewidzialnego{/g} nie przeciwdziała efektowi rozmycia, ale {g|SpellsTrueSeeing}prawdziwe widzenie{/g} tak.\nPrzeciwnicy, którzy nie widzą celu, ignorują efekt czaru (choć walka z niewidocznym przeciwnikiem wiąże się z innymi karami)."
   },
+  "f8963dca-e981-4002-9d42-c24daad40e47": {
+    "src": "f4f9fd52d74f",
+    "pl": "Tworzysz na danym obszarze magiczną pułapkę, w której mordercze stalaktyty lub stalagmity „gryzą” intruza. Uruchamia się ona zawsze, gdy przez obszar przechodzi wrogie stworzenie. Efekt jaskiniowych kłów zależy od tego, czy tworzysz stalaktyty, czy stalagmity (patrz niżej). Dopóki {g|Encyclopedia:Spell}czar{/g} działa, możesz stawiać pułapki w dowolnym miejscu w bliskim zasięgu w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}. Promień pułapki to 5 stóp. Każda postawiona pułapka skraca czas działania czaru o 10 minut.\nStalaktyty: z góry spadają odłamki skał, które zadają {g|Encyclopedia:Dice}3k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych i kłutych{/g} ({g|Encyclopedia:Saving_Throw}Refleks{/g} zmniejsza je o połowę). Stworzenie, któremu nie powiedzie się rzut obronny na Refleks, zostaje przygniecione stalaktytami i gruzem i jest {g|ConditionEntangled}oplątane{/g}, dopóki nie uwolni się udanym {g|Encyclopedia:Check}testem{/g} {g|Encyclopedia:Strength}Siły{/g} o {g|Encyclopedia:DC}ST{/g} 15 lub {g|Encyclopedia:Mobility}Mobilności{/g} o ST 20.\nStalagmity: z ziemi wystrzelają ostre skalne iglice, które zadają 3k8 punktów obrażeń kłutych i {g|ConditionProne}powalają{/g} stworzenie (udany rzut obronny na Refleks zmniejsza obrażenia o połowę i chroni przed powaleniem). Stalagmity działają potem jak {g|SpellsSpikeStones}kolczaste kamienie{/g} przez 1 minutę za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}, po czym rozsypują się w pył."
+  },
   "f9114e33-b3e3-472e-8b86-b60b850cb8db": {
     "src": "1c6e7fead1ba",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} sprawia, że z twoich palców wystrzela łuk płomieni, który parzy jednego pobliskiego wroga oraz po jednym dodatkowym za każde 3 poziomy rzucającego. Każdy z nich musi być w promieniu 15 stóp od głównego celu.\nCzar zadaje głównemu celowi {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 10k6). Przy każdym kolejnym celu liczba kości {g|Encyclopedia:Damage}obrażeń{/g} zmniejsza się o połowę (zaokrąglając w dół).\nKażdy cel może wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby zmniejszyć obrażenia o połowę."
@@ -1775,6 +2043,10 @@
     "src": "79dd8d828c90",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} zwiększa twoją bazową {g|Encyclopedia:Speed}szybkość{/g} o 30 stóp. Zmiana ta liczy się jako {g|Encyclopedia:Bonus}premia{/g} z usprawnienia. Nie wpływa na inne sposoby poruszania się, takie jak kopanie, wspinaczka, latanie czy pływanie."
   },
+  "fb00b951-d54c-4547-b8e9-a000d24f3f70": {
+    "src": "5cc5b655bf8b",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} uwalnia ofiary od zauroczeń, przemian i klątw. Złamanie zaklęcia może odwrócić nawet efekt natychmiastowy. Dla każdego takiego efektu wykonujesz {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego, maksymalnie +15) o {g|Encyclopedia:DC}ST{/g} 11 + poziom rzucającego efektu. Sukces uwalnia stworzenie od czaru, klątwy lub efektu. Złamanie zaklęcia działa tylko na czary co najwyżej 5. poziomu."
+  },
   "fb0501c8-0469-413a-abe6-fc6a3dc037f1": {
     "src": "22f35479411d",
     "pl": "Zioniesz energią. Stworzenia na obszarze zionięcia otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 12k6). Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Efekt {g|Encyclopedia:Spell}czaru{/g} i rodzaj energii zależą od rodzaju smoka."
@@ -1791,6 +2063,10 @@
     "src": "ff34611a0888",
     "pl": "Pogrążasz jednego przeciwnika w głębokim żalu. Nie może on wykonywać żadnych {g|Encyclopedia:CA_Types}akcji{/g}, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} i traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} (jeśli ją ma). W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} może wykonać nowy {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, aby przerwać efekt {g|Encyclopedia:Spell}czaru{/g}."
   },
+  "fd26f13b-5150-4132-bfd1-d9382562d131": {
+    "src": "332ceeca9b6c",
+    "pl": "Lśniący wzór ze splecionych barw tęczy fascynuje wszystkich, którzy się w nim znajdą, maksymalnie stworzenia o łącznej liczbie 24 {g|Encyclopedia:Hit_Dice}KW{/g}. Stworzenie, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, jest zafascynowane wzorem i {g|ConditionDaze}oszołomione{/g}."
+  },
   "fd2b424b-fd5b-4fcd-b2a5-ba99a5046f90": {
     "src": "2020af20f31d",
     "pl": "Zależnie od {g|Encyclopedia:Hit_Dice}KW{/g} celów"
@@ -1802,5 +2078,13 @@
   "fed5478b-d050-4b9f-a2d4-318bf26c65f0": {
     "src": "f331d6dd0b15",
     "pl": "Tworzysz międzywymiarową dziurę o głębokości 10 stóp za każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 50 stóp). Dno i ściany dołu najeżone są ostrymi kolcami.\nKażde stworzenie dużego lub mniejszego rozmiaru, które stoi w miejscu powstania dołu, musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, aby odskoczyć na najbliższe wolne miejsce. Krawędzie dołu są pochyłe, więc każde stworzenie, które kończy turę tuż obok niego, musi wykonać rzut obronny na Refleks z {g|Encyclopedia:Bonus}premią{/g} +2, aby do niego nie wpaść. Stworzenia, na które podziałał efekt mający wepchnąć je do dołu (na przykład szarża byka), nie wykonują rzutu obronnego przeciwko wpadnięciu.\nStworzenia, które wpadną do dołu, otrzymują zwykłe {g|Encyclopedia:Damage}obrażenia{/g} od upadku ({g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na każde 10 stóp) oraz 2k6 punktów obrażeń kłutych od kolców. Aby wspiąć się po szorstkich kamiennych ścianach, trzeba wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Athletics}Atletyka{/g} lub {g|Encyclopedia:Mobility}Mobilność{/g} o {g|Encyclopedia:DC}ST{/g} 25. Gdy czas działania {g|Encyclopedia:Spell}czaru{/g} minie, dno dołu w ciągu jednej {g|Encyclopedia:Combat_Round}rundy{/g} unosi stworzenia na powierzchnię."
+  },
+  "ff7e8789-4f47-447b-8fda-a57bb1761f15": {
+    "src": "d270c8c20d72",
+    "pl": "Z twojej wyciągniętej dłoni tryska strumień kwasu, który zadaje każdemu stworzeniu na obszarze {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 15k6) ({g|Encyclopedia:Saving_Throw}Refleks{/g} zmniejsza je o połowę). Kwas pali jeszcze przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Na jej końcu każde stworzenie, któremu nie powiódł się rzut obronny przeciwko {g|Encyclopedia:Spell}czarowi{/g}, musi wykonać kolejny udany rzut obronny na Refleks, bo inaczej otrzyma 1k6 punktów obrażeń od kwasu za każde dwa poziomy rzucającego (maksymalnie 7k6)."
+  },
+  "ff95f947-7693-4534-914b-faac40141c7a": {
+    "src": "6f0a1f8aefbf",
+    "pl": "Możesz wykonać {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Podcięcie to nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   }
 }
