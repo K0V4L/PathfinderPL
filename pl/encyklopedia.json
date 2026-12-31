@@ -1,0 +1,1254 @@
+{
+  "0231dac5-169c-4c55-972b-9daff6e32d35": {
+    "src": "6404653d7737",
+    "pl": "Magiczny przypływ"
+  },
+  "025f5724-2e16-445a-94de-e0c76efd9227": {
+    "src": "41422d1988e1",
+    "pl": "Magiczny dar"
+  },
+  "03062e6b-40fc-4464-a5c2-faf2fb5da6c9": {
+    "src": "06767e0bfe31",
+    "pl": "Jaszczur piorunujący"
+  },
+  "03a32773-3128-4dc3-bbb7-b2e8046c3140": {
+    "src": "3c89b302f9fd",
+    "pl": "Ataki dystansowe"
+  },
+  "04917c1a-0010-4230-ab2e-fc074b4ce026": {
+    "src": "6f3aa89f152d",
+    "pl": "Golem kamienny"
+  },
+  "04a1f7dd-b93d-4180-b5ee-647cc5914aa2": {
+    "src": "6c9d60b4516b",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie losowy pozytywny efekt do końca wyprawy."
+  },
+  "05a57c62-dae1-40e6-991a-069b74e81df3": {
+    "src": "5d106b886c85",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Strength}Siła{/g}. Do {g|Encyclopedia:Check}testów{/g} tej umiejętności stosuje się {g|Encyclopedia:Penalty}kary{/g} z pancerza.\nAtletyka wyraża talent postaci do wyczynów wymagających sprawności fizycznej, takich jak skoki czy wspinaczka po murach.\nOto przykłady użycia umiejętności Atletyka:\n• Przesunięcie ciężkiego przedmiotu.\n• Wspięcie się na przeszkodę.\n• Skok."
+  },
+  "05b201ea-7a23-457d-ae12-778e9d080b31": {
+    "src": "a8ab62ec000b",
+    "pl": "Wzgórzowy olbrzym"
+  },
+  "07315eb2-1f26-4f75-bfb7-6edf1c0d71ae": {
+    "src": "6d96f721777e",
+    "pl": "Istotę z regeneracją trudno zabić. Istoty z regeneracją {g|Encyclopedia:Healing}leczą{/g} otrzymane {g|Encyclopedia:Damage}obrażenia{/g} w stałym tempie, jak przy {g|Encyclopedia:Fast_Healing}szybkim leczeniu{/g}, ale nie mogą zginąć, dopóki ich regeneracja działa (choć nadal tracą {g|Encyclopedia:Injury_Death}przytomność{/g}, gdy ich {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadną do 0 lub mniej).\nNiektóre rodzaje obrażeń, zwykle od kwasu i ognia, wyłączają regenerację istoty na jedną {g|Encyclopedia:Combat_Round}rundę{/g} po {g|Encyclopedia:Attack}ataku{/g}. W tej rundzie istota nie leczy obrażeń i może zginąć, jeśli ma ujemną liczbę punktów wytrzymałości."
+  },
+  "07ffa3d3-66ad-4d49-9c44-8d92b6586ee9": {
+    "src": "6b076f69b27f",
+    "pl": "Klasa to jedna z najważniejszych cech postaci. Jest źródłem większości jej mocy i wyznacza jej rolę w drużynie poszukiwaczy przygód.\nKlasa postaci odpowiada profesji, takiej jak wojownik czy czarodziej. Nowa postać zaczyna na 1. poziomie wybranej klasy. Zdobywając {g|Encyclopedia:XP}punkty doświadczenia{/g} (PD) za pokonywanie potworów, postać awansuje na kolejne poziomy i zyskuje nowe moce.\nJeśli twoja postać przygotowuje {g|Encyclopedia:Spell}czary{/g} (jak czarodziej), trzeba wybrać czary, z którymi rozpocznie grę."
+  },
+  "086b8624-d712-49a4-bc7c-bd42762b2885": {
+    "src": "ba8af0f48026",
+    "pl": "Jeleń"
+  },
+  "09c6dc94-2504-4159-a50f-129a54ad3532": {
+    "src": "39dd1638df31",
+    "pl": "Olbrzymi orzeł"
+  },
+  "09f77c73-c323-4f65-a128-43d705993537": {
+    "src": "94942dcf8088",
+    "pl": "Zręczność określa zwinność, refleks i równowagę.\nOto przykłady użycia modyfikatora ze Zręczności:\n• Testy {g|Encyclopedia:RangedAttack}ataków dystansowych{/g}, w tym {g|Encyclopedia:Attack}ataków{/g} z łuków, kusz i toporów do rzucania oraz wielu dystansowych ataków {g|Encyclopedia:Spell}czarami{/g}, takimi jak {g|SpellsScorchingRay}palący promień{/g}.\n• {g|Encyclopedia:Armor_Class}Klasa Pancerza{/g} (KP), o ile obecnej {g|Encyclopedia:Bonus}premii{/g} nie ogranicza {g|Encyclopedia:Max_Dex_Bonus}maksymalna premia ze Zręczności{/g} pancerza.\n• {g|Encyclopedia:Saving_Throw}Rzuty obronne na Refleks{/g}, które pozwalają uniknąć kul ognia i innych ataków, przed którymi można uciec szybkim ruchem.\n• {g|Encyclopedia:Check}Testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Trickery}Złodziejstwo{/g}, {g|Encyclopedia:Mobility}Mobilność{/g} i {g|Encyclopedia:Stealth}Skradanie się{/g}.\nTen atrybut jest kluczowy dla postaci, które chcą się wyróżniać w walce bronią dystansową, taką jak łuk. Większość łotrzyków, pogromców, myśliwych, mnichów i łowców potrzebuje wysokiej Zręczności."
+  },
+  "0a318aa9-5556-499c-8eb8-2d5e4daec747": {
+    "src": "2b73480d86a7",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} Wywoływania kształtują energię magiczną lub czerpią z niewidzialnego źródła mocy, by osiągnąć pożądany skutek. W praktyce tworzą dzięki magii coś z niczego. Wiele z nich daje widowiskowe efekty, a część potrafi zadać ogromne {g|Encyclopedia:Damage}obrażenia{/g}."
+  },
+  "0af1ea48-e6f0-4af2-a229-b25112ed8819": {
+    "src": "d18d14fdd5a2",
+    "pl": "Po otrzymaniu {g|Encyclopedia:Damage}obrażeń{/g} możesz odzyskać utracone {g|Encyclopedia:HP}punkty wytrzymałości{/g} dzięki leczeniu, naturalnemu lub magicznemu.\n<b>Leczenie naturalne</b>\nDzięki całonocnemu {g|Encyclopedia:Rest}odpoczynkowi{/g} (co najmniej 8 godzin snu) odzyskujesz 1 punkt wytrzymałości na {g|Encyclopedia:Character_Level}poziom postaci{/g}.\n<b>Leczenie magiczne</b>\nPunkty wytrzymałości przywracają różne zdolności i {g|Encyclopedia:Spell}czary{/g}, takie jak {g|SpellsCureLightWounds}leczenie lekkich ran{/g}, {g|SpellsHeal}uzdrowienie{/g} czy nakładanie rąk.\n<b>Leczenie obrażeń atrybutów</b>\nTymczasowe {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g} znikają w tempie 1 punktu na noc odpoczynku (8 godzin) dla każdego uszkodzonego {g|Encyclopedia:Ability_Scores}atrybutu{/g}."
+  },
+  "0c42ff0d-33a5-41b2-b0bc-4a2cd930eae1": {
+    "src": "dff7e723e448",
+    "pl": "Golem mosiężny"
+  },
+  "0cb4ea73-80e2-4a97-84f1-7d877560b0fb": {
+    "src": "e04f27576626",
+    "pl": "Wyspa skarbów"
+  },
+  "0e5c7cee-4f6d-4933-be3d-2c4b0de66f0b": {
+    "src": "128f2ae84d6f",
+    "pl": "Olbrzymia muchołówka"
+  },
+  "0e600437-21b9-49b4-8eb4-8e19dc338e46": {
+    "src": "e3e6f1fbb650",
+    "pl": "Buleta"
+  },
+  "0ee539d4-318d-43bf-bab7-f491b3e6ab86": {
+    "src": "ec78671a9204",
+    "pl": "Wyspa samotności"
+  },
+  "102eb124-5bbd-4e01-9db2-a3935a0b9fe6": {
+    "src": "eef1bf6917d5",
+    "pl": "Akcje darmowe wymagają bardzo mało czasu i wysiłku. Możesz wykonać jedną lub więcej darmowych {g|Encyclopedia:CA_Types}akcji{/g} w trakcie wykonywania innej akcji.\nNiektóre możliwości w walce to akcje darmowe, które łączy się z {g|Encyclopedia:Attack}atakiem{/g}. Często są to {g|Encyclopedia:Feat}atuty{/g}, takie jak Doskonałe uderzenie, z ograniczeniami podanymi w opisie atutu. Akcje darmowe są stosunkowo rzadkie."
+  },
+  "147708dc-e55b-46e0-8e59-41f7abbdb54a": {
+    "src": "ec1e5d4c6d0b",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} z Kondycji zwiększa {g|Encyclopedia:HP}punkty wytrzymałości{/g} postaci, więc atrybut ten jest ważny dla wszystkich klas.\nOto przykłady użycia modyfikatora z Kondycji:\n• {g|Encyclopedia:Saving_Throw}Rzuty obronne na Wytrwałość{/g}, które pozwalają oprzeć się efektom śmierci, truciznom, chorobom i podobnym zagrożeniom.\n• Punkty wytrzymałości, które postać otrzymuje przy awansie na kolejny poziom.\nJeśli Kondycja postaci zmieni się na tyle, że zmieni się modyfikator z Kondycji, punkty wytrzymałości postaci odpowiednio wzrosną lub zmaleją."
+  },
+  "17989d31-4cff-42db-8691-705af3245ea6": {
+    "src": "1122b5a26ac5",
+    "pl": "Stan bezbronności"
+  },
+  "17c57056-c622-4219-9a6c-b738b2092f04": {
+    "src": "0ea218eda16c",
+    "pl": "Golem żelazny"
+  },
+  "17f22dfd-9647-447c-b483-991146fd2ac4": {
+    "src": "352958cfae6f",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} tego {g|Encyclopedia:NaturalAttack}ataku naturalnego{/g} rosną o jeden stopień według poniższej listy, tak jakby {g|Encyclopedia:Size}rozmiar{/g} istoty zwiększył się o jedną kategorię. {g|Encyclopedia:Dice}Kości{/g} obrażeń rosną następująco: 1k2, 1k3, 1k4, 1k6, 1k8, 2k6, 3k6, 4k6, 6k6, 8k6, 12k6.\nBroń lub {g|Encyclopedia:Attack}atak{/g} zadający 1k10 obrażeń rośnie następująco: 1k10, 2k8, 3k8, 4k8, 6k8, 8k8, 12k8."
+  },
+  "191b20a7-7778-438d-b45b-82ca33fa0a38": {
+    "src": "c51da462f705",
+    "pl": "<b>Przymus</b>\n{g|Encyclopedia:Spell}Czar{/g} przymusu zmusza cel do określonego działania lub zmienia sposób działania jego umysłu. Niektóre czary przymusu z góry określają działania celu lub wywierany na niego wpływ, inne pozwalają ci wskazać działania celu w chwili rzucania, a jeszcze inne dają ci stałą kontrolę nad celem."
+  },
+  "19cd6aba-01d4-4024-9289-fecb708b2755": {
+    "src": "3ade19e2a5f0",
+    "pl": "Ograniczone działanie"
+  },
+  "1bb4ae1a-5c58-4d28-82d2-8c00b6101eb4": {
+    "src": "666e62dca15f",
+    "pl": "Wybór czaru"
+  },
+  "1c182525-f586-4967-91c9-177f89711516": {
+    "src": "2f0d29f663aa",
+    "pl": "Ta wyspa kryje wiele tajemnic i niebezpieczeństw. Za jej zdobycie otrzymasz dodatkowe {g|Encyclopedia:XP}punkty doświadczenia{/g}."
+  },
+  "1c6f52ba-d61a-4b9c-b002-f6716c71f168": {
+    "src": "6a4e246f69ec",
+    "pl": "Znawstwo (religia)"
+  },
+  "1ca981fa-59ca-4041-9760-a3b0e1d2ea0d": {
+    "src": "1a34860ecc30",
+    "pl": "Testy koncentracji"
+  },
+  "1cf2a349-5642-493d-9e09-28b9a54b049e": {
+    "src": "6188b0291e61",
+    "pl": "Akcja ruchu pozwala pokonać dystans do twojej {g|Encyclopedia:Speed}szybkości{/g} lub wykonać {g|Encyclopedia:CA_Types}akcję{/g} zajmującą podobny czas.\nZamiast {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać dodatkową akcję ruchu i pokonać dystans równy podwojonej szybkości."
+  },
+  "1d593aab-e282-4bab-aeb9-40d03c24675a": {
+    "src": "5ff4e22a0b74",
+    "pl": "Test ataku to próba trafienia przeciwnika.\nWynik testu ataku oblicza się według wzoru:\n{g|Encyclopedia:Dice}k20{/g} + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Ability_Scores}atrybutu{/g} (zwykle {g|Encyclopedia:Strength}Siły{/g} przy {g|Encyclopedia:MeleeAttack}atakach wręcz{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g} przy {g|Encyclopedia:RangedAttack}atakach dystansowych{/g}) + inne modyfikatory.\nJeśli wynik jest równy {g|Encyclopedia:Armor_Class}Klasie Pancerza{/g} celu lub od niej wyższy, atak trafia i zadaje {g|Encyclopedia:Damage}obrażenia{/g}.\nNaturalna 1 (na k20 wypada 1) w teście ataku zawsze oznacza chybienie. Naturalna 20 (na k20 wypada 20) zawsze oznacza trafienie. Naturalna 20 to także zagrożenie krytyczne, czyli szansa na {g|Encyclopedia:Critical}trafienie krytyczne{/g}."
+  },
+  "1e33c100-f9b9-4e04-87b0-5da00e2409dd": {
+    "src": "d8882c4d1518",
+    "pl": "W walce i {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Skills}umiejętności{/g} gra używa {g|Encyclopedia:Dice}rzutu{/g} kością dwudziestościenną. Walka toczy się w czasie rzeczywistym, ale w każdej chwili można zatrzymać grę, ocenić sytuację i wydać rozkazy towarzyszom. Aby zatrzymać lub wznowić grę, naciśnij <b>{bind|Pause}</b>. Kliknij przeciwnika, aby go {g|Encyclopedia:Attack}zaatakować{/g}."
+  },
+  "1e713bba-15d5-4e26-b5b4-eaceac07d5da": {
+    "src": "f7a74e3e8bd0",
+    "pl": "<b>Oczarowanie</b>\n{g|Encyclopedia:Spell}Czar{/g} oczarowania zmienia to, jak postrzega cię cel. Zwykle zaczyna on widzieć w tobie dobrego przyjaciela."
+  },
+  "1fac530e-a334-4a31-833b-d79d286fcafa": {
+    "src": "1e82c22ce1e2",
+    "pl": "Atak wręcz to próba trafienia przeciwnika w zasięgu walki wręcz bronią lub {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g} (czyli {g|Encyclopedia:Spell}czarem{/g}, który wymaga dotknięcia przeciwnika).\nTwoja {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}ataku{/g} wręcz to:\n{g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Strength}Siły{/g} + inne modyfikatory."
+  },
+  "1fe440a0-a092-42ab-80e9-4841618aa05c": {
+    "src": "5c3aec39b979",
+    "pl": "Łączenie efektów magicznych"
+  },
+  "200b024a-e918-4c70-a91a-1e70a889c8ef": {
+    "src": "8ba3d11dec0f",
+    "pl": "Trudny szlak"
+  },
+  "214c658f-7baf-4a38-9b83-94ea728cc35f": {
+    "src": "4880865f1922",
+    "pl": "Każdy pancerz cięższy niż skórzany, a także każda tarcza, utrudnia postaci korzystanie z {g|Encyclopedia:Skills}umiejętności{/g} opartych na {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Strength}Sile{/g}. {g|Encyclopedia:Penalty}Kary{/g} z pancerza i tarczy się kumulują.\nNa przykład postać w pełnej zbroi płytowej próbuje przesunąć ciężki głaz ({g|Encyclopedia:Check}test{/g} umiejętności {g|Encyclopedia:Athletics}Atletyka{/g}). Oznacza to, że końcowy wynik testu otrzyma karę –6, co znacznie go utrudni.\nKarę może też powodować obciążenie postaci. Średnie obciążenie daje karę –3 do testów umiejętności, a duże obciążenie karę –6."
+  },
+  "2153c7be-f4d3-4cf7-9a21-74c6c4f33d0f": {
+    "src": "5fcc5935c759",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Dexterity}Zręczność{/g}. Do {g|Encyclopedia:Check}testów{/g} tej umiejętności stosuje się {g|Encyclopedia:Penalty}kary{/g} z pancerza.\nMobilność wyraża talent postaci do utrzymywania równowagi i koordynacji ruchów, w tym akrobacje w powietrzu, gimnastykę i przewroty.\nOto przykłady użycia umiejętności Mobilność:\n• Mijanie przeciwników bez prowokowania {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}.\n• Przeciskanie się przez ciasne miejsca.\n• Wspinanie się i skakanie."
+  },
+  "218fd6fe-bdb5-4521-bfdb-48bb882a0c2a": {
+    "src": "5e19fc45c026",
+    "pl": "<b>Test {g|Encyclopedia:Attack}ataku{/g}:</b> atak to podjęta przez postać próba trafienia przeciwnika. Wynik testu ataku zależy od wielu czynników: używanej broni, zdolności walczącego itd. Atak jest udany, jeśli wynik testu ataku jest równy {g|Encyclopedia:Armor_Class}Klasie Pancerza{/g} celu lub od niej wyższy. Jeśli na {g|Encyclopedia:Dice}k20{/g} wypadnie 20, atak trafia automatycznie, niezależnie od KP celu."
+  },
+  "21db350a-7f9b-4f58-a61f-abfd78bb895f": {
+    "src": "7bf5b7eee598",
+    "pl": "Żywiołak wody"
+  },
+  "21f8d90b-f571-496e-82fa-6438409e81ab": {
+    "src": "9c69c2270d22",
+    "pl": "Następna postać, która wypłynie w rejs tym statkiem, zacznie z dodatkowym poziomem."
+  },
+  "2215e9fb-e114-4741-8d68-284ab3e88022": {
+    "src": "d5f415f3581b",
+    "pl": "Poruszanie się po mapie"
+  },
+  "22324b23-efff-478e-a3c5-bebe0639e50e": {
+    "src": "9c39220daccf",
+    "pl": "Baza piratów"
+  },
+  "22630522-b2b6-4f0b-a505-6d68d8abdfdf": {
+    "src": "1b58c82ac860",
+    "pl": "<b>{g|Encyclopedia:Initiative}Inicjatywa{/g}:</b> gdy zaczyna się bitwa, każdy walczący wykonuje {g|Encyclopedia:Check}test{/g} inicjatywy. Im wyższa inicjatywa, tym wcześniej postać może działać. Wartości inicjatywy można sprawdzić w dzienniku walki. Walka dzieli się na rundy, a każda {g|Encyclopedia:Combat_Round}runda{/g} trwa 6 sekund. Inicjatywę ustala się raz na całą walkę i nie zmienia się ona między rundami."
+  },
+  "2494c9ff-3973-4ce1-b1b0-d04ad9c81aff": {
+    "src": "13e7487985d0",
+    "pl": "Olbrzymie stonogi {g|Encyclopedia:Attack}atakują{/g} jadowitymi szczękami niemal wszystko, co żyje. Przystosowują się do wielu środowisk i żarłocznie pożerają miejscową faunę, w tym humanoidów. Ubarwienie olbrzymich stonóg jest takie jak u zwykłych i obejmuje całą gamę, od matowych odcieni po jaskrawe czerwienie i ogniste pomarańcze. Istnieją też inne gatunki olbrzymich stonóg. Niektóre są mniejsze, ale większość jest znacznie większa."
+  },
+  "25159589-fa46-45e7-b9f3-4284a1c35e83": {
+    "src": "dbe357ee06cf",
+    "pl": "Azata bralani"
+  },
+  "26149408-24e6-4015-8670-0242230c6b79": {
+    "src": "5ab9f9345f74",
+    "pl": "<b>Przyzywanie</b>\n{g|Encyclopedia:Spell}Czar{/g} przyzywający natychmiast sprowadza istotę lub przedmiot we wskazane miejsce. Gdy czar się skończy lub zostanie rozproszony, przyzwana istota natychmiast wraca tam, skąd przybyła, ale przyzwany przedmiot nie wraca, chyba że opis czaru wyraźnie tak mówi. Przyzwana istota znika także wtedy, gdy zostanie zabita lub jej {g|Encyclopedia:HP}punkty wytrzymałości{/g} spadną do 0 lub mniej, ale tak naprawdę nie ginie. Istota potrzebuje 24 godzin, by się odrodzić, i w tym czasie nie można jej ponownie przyzwać.\nGdy czar przyzwania się kończy i istota znika, przestają działać wszystkie rzucone przez nią czary. Przyzwana istota nie może używać własnych wrodzonych zdolności przyzywania."
+  },
+  "2690277b-5b19-4c02-9ad3-cd4f1b53da09": {
+    "src": "6ec6bcf14895",
+    "pl": "W tej części opisano najważniejsze pojęcia i etapy tworzenia postaci."
+  },
+  "2763d238-3616-4438-9943-b5771169ba2a": {
+    "src": "9e7e58e3844a",
+    "pl": "Każdy {g|Encyclopedia:Spell}czar{/g} należy do jednej z ośmiu szkół magii. Szkoły to właściwości czarów, które decydują o ich współdziałaniu z innymi elementami gry, takimi jak {g|Encyclopedia:Feat}atuty{/g} i magiczne przedmioty. Na przykład niektóre atuty zwiększają skuteczność czarów określonej szkoły."
+  },
+  "28d4f2b2-c703-422c-9940-5033bcaed8cc": {
+    "src": "a3704ebe1a95",
+    "pl": "Aby rzucić {g|Encyclopedia:Spell}czar{/g}, trzeba się skoncentrować. Otrzymanie {g|Encyclopedia:Damage}obrażeń{/g} podczas rzucania lub działanie niektórych czarów, takich jak {g|SpellsEntangle}oplątanie{/g}, może przerwać twoją koncentrację. Musisz wtedy wykonać {g|Encyclopedia:Check}test{/g} koncentracji, inaczej stracisz czar.\nWzór na wynik testu koncentracji:\nwynik rzutu {g|Encyclopedia:Dice}k20{/g} + {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} + modyfikator z {g|Encyclopedia:Ability_Scores}atrybutu{/g} (różne klasy rzucają czary dzięki różnym atrybutom: na przykład czarodzieje używają {g|Encyclopedia:Intelligence}Intelektu{/g}, a kapłani {g|Encyclopedia:Wisdom}Roztropności{/g}).\nIm więcej obrażeń otrzymujesz i im wyższy jest poziom rzucanego czaru, tym wyższy {g|Encyclopedia:DC}ST{/g} tego testu. Jeśli test się nie powiedzie, tracisz czar tak, jakby został rzucony bez żadnego efektu."
+  },
+  "2951663d-58b1-4233-9a50-4f56ee57e72a": {
+    "src": "a85f5760c8f7",
+    "pl": "Trafienia krytyczne pozwalają, przy odrobinie szczęścia, zadać większe {g|Encyclopedia:Damage}obrażenia{/g}.\nGdy wykonujesz test {g|Encyclopedia:Attack}ataku{/g} i wypadnie liczba mieszcząca się w zakresie zagrożenia twojej broni, uzyskujesz „zagrożenie krytyczne”, czyli trafienie może okazać się krytyczne. Dla każdej broni naturalna 20 zawsze oznacza zagrożenie, ale niektóre bronie mają zakres zagrożenia szerszy niż samo 20, na przykład 18–20 (aby uzyskać zagrożenie, atak nadal musi trafić). Zakres zagrożenia broni podano w jej opisie. Aby zamienić zagrożenie w prawdziwe trafienie krytyczne, natychmiast próbujesz je „potwierdzić”, czyli wykonujesz kolejny test ataku z tymi samymi modyfikatorami co przed chwilą. Jeśli {g|Encyclopedia:Dice}rzut{/g} potwierdzający trafia w {g|Encyclopedia:Armor_Class}KP{/g} celu, pierwotne trafienie staje się krytyczne. Rzut potwierdzający musi tylko trafić. Nie musi ponownie zmieścić się w zakresie zagrożenia.\nTrafienie krytyczne oznacza, że rzucasz na obrażenia więcej niż raz, ze wszystkimi zwykłymi {g|Encyclopedia:Bonus}premiami{/g}, i sumujesz wyniki. Większość broni pozwala rzucić na obrażenia dwa razy, ale niektóre, na przykład łuki, topory i większość broni {g|Encyclopedia:Light_Weapon}dwuręcznych{/g}, przy trafieniu krytycznym zadają więcej niż podwójne obrażenia. Jest to zaznaczone w ich opisie.\n<b>Obrażenia precyzyjne</b>\nObrażeń precyzyjnych (na przykład z ataku z zaskoczenia łotrzyka) i dodatkowych kości obrażeń ze specjalnych zdolności broni (takich jak płonąca) nie mnoży się przy trafieniu krytycznym.\n<b>{g|Encyclopedia:Spell}Czary{/g} a trafienia krytyczne</b>\nCzar wymagający testu ataku (zwykle {g|Encyclopedia:TouchAttack}ataku dotykowego{/g}) może trafić krytycznie i zadać podwójne obrażenia. Jeśli czar powoduje {g|Encyclopedia:AbilityDamage}obrażenia atrybutu{/g} lub jego wyssanie, przy trafieniu krytycznym są one podwajane."
+  },
+  "29898604-6459-4e93-a9e6-0e3a19e9f202": {
+    "src": "94e5fe6bc7d4",
+    "pl": "Akcja całorundowa zajmuje całą {g|Encyclopedia:Combat_Round}rundę{/g}. Nie można jej więc połączyć z {g|Encyclopedia:Standard_Actions}akcją standardową{/g} ani {g|Encyclopedia:Move_Action}akcją ruchu{/g}, choć można wykonać 5-stopowy krok. Można też wykonać {g|Encyclopedia:Free_Action}akcje darmowe{/g} i {g|Encyclopedia:Swift_Action}akcję szybką{/g}.\nKilka możliwości w walce to akcje całorundowe lub modyfikacje określonych akcji całorundowych."
+  },
+  "2a80e3ef-4640-49df-b686-6d118bfa2354": {
+    "src": "822c1fed7cd5",
+    "pl": "Czas poszastać pieniędzmi"
+  },
+  "2c3dfcc7-d457-46fb-aaf3-30d2ec86d360": {
+    "src": "3b21c6b52213",
+    "pl": "Runda z zaskoczenia"
+  },
+  "2d344862-a3bf-4c40-b29b-8772809e6d1a": {
+    "src": "8c578ed3e9d5",
+    "pl": "Niedźwiedź"
+  },
+  "2e4c7c08-3ec7-40f5-ad9f-cdd6ab74d18f": {
+    "src": "60be30239264",
+    "pl": "Istota z tą zdolnością potrafi wykryć węchem niewidocznych wrogów w określonym promieniu, tak jakby miała {g|Encyclopedia:Blindsense}ślepowyczucie{/g}."
+  },
+  "2ebcf659-dd49-4e05-b93f-4c2d0bb22f1c": {
+    "src": "b44f2738b370",
+    "pl": "Gargulec"
+  },
+  "2f5546ac-f940-4e58-882e-19c4fbc0e48d": {
+    "src": "d97a522b8089",
+    "pl": "Dweomerkot"
+  },
+  "2fc1c845-af38-471a-b6e2-350036a15abd": {
+    "src": "ca71250248aa",
+    "pl": "<b>{g|Encyclopedia:Healing}Leczenie{/g}</b>\nNiektóre czary objawień ze szkoły Sprowadzania leczą istoty, a nawet przywracają je do życia."
+  },
+  "3101aec4-e1c1-4865-b5f3-2762d4528e12": {
+    "src": "1432897a6136",
+    "pl": "Dziedzictwo"
+  },
+  "315f8400-ad99-46ad-b17b-5ae2063a7338": {
+    "src": "c8c6911a6ffe",
+    "pl": "Pomocna dłoń"
+  },
+  "3175cc91-2f64-4f85-89c6-f734670061f5": {
+    "src": "e891ef1875cd",
+    "pl": "Dla większości pancerz to najprostszy sposób ochrony w świecie pełnym zagrożeń i niebezpieczeństw. Wiele postaci może nosić tylko najprostsze pancerze, a tylko niektóre umieją posługiwać się tarczą. Aby skutecznie nosić cięższy pancerz, postać może wybrać {g|Encyclopedia:Feat}atuty{/g} biegłości w pancerzach, ale większość klas od początku biegle posługuje się pancerzami, które najbardziej im służą."
+  },
+  "31fbf077-a4a6-4d10-9ac0-5be221487279": {
+    "src": "7a081a753987",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} fizyczne zadaje się zwykle {g|Encyclopedia:MeleeAttack}atakami wręcz{/g} za pomocą broni, {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g}, {g|Encyclopedia:UnarmedAttack}atakami bez broni{/g} i {g|Encyclopedia:NaturalAttack}atakami naturalnymi{/g}.\nObrażenia fizyczne dzielą się na podtypy: {g|Encyclopedia:Damage_Type}obuchowe, kłute i cięte{/g}.\nNiektóre zdolności, przedmioty lub {g|Encyclopedia:Spell}czary{/g} mogą dać istocie {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}, która zmniejsza większość lub całość otrzymywanych obrażeń.\nDrugi główny rodzaj obrażeń to {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g}."
+  },
+  "33f1001f-a992-4c0d-a269-7bfc9292241f": {
+    "src": "592837ee36a5",
+    "pl": "W walce i {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Skills}umiejętności{/g} gra używa {g|Encyclopedia:Dice}rzutu{/g} kością dwudziestościenną. Walka toczy się w czasie rzeczywistym, ale w każdej chwili można zatrzymać grę, ocenić sytuację i wydać rozkazy towarzyszom. Aby zatrzymać lub wznowić grę, naciśnij <b>{console_bind|Func01}</b>. Najedź kursorem na przeciwnika i naciśnij <b>{console_bind|Confirm}</b>, aby go {g|Encyclopedia:Attack}zaatakować{/g}."
+  },
+  "3415af9f-a9ff-43b5-9b41-2830bc19cdea": {
+    "src": "1bbed3b6934f",
+    "pl": "Znawstwo (natura)"
+  },
+  "369afbbe-29be-4ad5-bd43-b941035b9d19": {
+    "src": "62862df9bd7d",
+    "pl": "Rasa w dużej mierze decyduje o tym, kim jest postać. To zarówno punkt wyjścia do tworzenia postaci, jak i coś, co nadaje jej ton na dalszej drodze. Rasa łączy biologię i kulturę, a potem przekłada je na {g|Encyclopedia:Trait}cechy{/g} rasowe. Ponieważ jednak biologia i kultura są zmienne, zwłaszcza gdy weźmie się pod uwagę potężne siły magii, cechy rasowe bywają tak różnorodne, że dwa elfy mogą się skrajnie różnić, a zarazem przejawiać wspólne dziedzictwo i kulturę. Cechy rasy, jej historia, stosunki z innymi rasami i wynikająca z tego wszystkiego kultura tworzą ramy twojej postaci."
+  },
+  "37b875b8-bf49-4064-9a31-bd030f28832c": {
+    "src": "cedb55c98fed",
+    "pl": "Każda runda odpowiada 6 sekundom w świecie gry. Runda zwykle pozwala działać każdej postaci biorącej udział w walce.\nKażda postać zaczyna walkę z czasem oczekiwania zależnym od {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}, wynoszącym do 6 sekund.\nGdy w trybie turowym zasady mówią o „pełnej rundzie”, zwykle chodzi o czas od danej pozycji inicjatywy w jednej rundzie do tej samej pozycji w następnej. Efekty trwające określoną liczbę rund kończą się tuż przed tą samą pozycją inicjatywy, na której się zaczęły.\nNa początku walki może wystąpić {g|Encyclopedia:Surprise}runda zaskoczenia{/g}."
+  },
+  "37f944a0-9608-4fe8-9b9a-a0b553c73f6c": {
+    "src": "909861735d1f",
+    "pl": "Wyspa piratów"
+  },
+  "38ce1c25-955c-412b-bcde-5a88cc500aa4": {
+    "src": "0b22205630e6",
+    "pl": "Na test {g|Encyclopedia:Attack}ataku{/g} może wpływać wiele czynników i stanów. Wiele takich sytuacji daje {g|Encyclopedia:Bonus}premię{/g} lub {g|Encyclopedia:Penalty}karę{/g} do testów ataku albo do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} obrońcy."
+  },
+  "399ca480-60ee-46c3-bb1b-6d1832af91bb": {
+    "src": "70169ce43412",
+    "pl": "Każdy {g|Encyclopedia:Spell}czar{/g} ze szkoły Sprowadzania należy do jednej z pięciu podszkół. Czary sprowadzania przenoszą istoty z innych planów na twój plan (wezwanie), tworzą na miejscu przedmioty lub efekty (tworzenie), {g|Encyclopedia:Healing}leczą{/g} (leczenie), sprowadzają do ciebie postacie przedmiotów, istot lub form energii (przywołanie) albo przenoszą istoty lub przedmioty na wielkie odległości (teleportacja).\nIstota lub przedmiot, które powstają lub zostają przeniesione za pomocą czaru Sprowadzania, nie mogą pojawić się wewnątrz innej istoty lub przedmiotu ani zawisnąć w pustej przestrzeni. Muszą pojawić się w wolnym miejscu na powierzchni, która je utrzyma.\nIstota lub przedmiot muszą pojawić się w zasięgu czaru, ale nie muszą w nim pozostawać."
+  },
+  "3abd9041-90e4-452b-985f-0c89d9e80a56": {
+    "src": "c22426375180",
+    "pl": "Intelekt określa, jak dobrze postać się uczy i rozumuje. Zwierzęcy towarzysze potrzebują Intelektu 3, by uzyskać dostęp do wielu nowych {g|Encyclopedia:Feat}atutów{/g}.\nOto przykłady użycia modyfikatora z Intelektu:\n• Liczba punktów {g|Encyclopedia:Skills}umiejętności{/g} otrzymywanych na każdym poziomie, przy czym postać zawsze dostaje co najmniej 1 punkt na poziom.\n• {g|Encyclopedia:Check}Testy{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}.\nAlchemicy, arkaniści, wiedźmy, magusi i czarodzieje otrzymują dodatkowe {g|Encyclopedia:Spell}czary{/g} zależnie od Intelektu. Minimalny Intelekt potrzebny do rzucania ich czarów wynosi 10 + poziom czaru."
+  },
+  "3df8482c-cc62-4961-b820-d52d5c841576": {
+    "src": "baa24b2df8d4",
+    "pl": "Rodzaj obrażeń"
+  },
+  "3fd771f3-794f-4081-8fcf-85bf3921a323": {
+    "src": "f1e1f6ebea14",
+    "pl": "Golem błotny"
+  },
+  "40762652-57ae-4a6e-83fa-bde83e63e357": {
+    "src": "a301f9361af2",
+    "pl": "{g|Encyclopedia:Race}Rasa{/g} w dużej mierze decyduje o tym, kim jest postać. To zarówno punkt wyjścia do tworzenia postaci, jak i coś, co nadaje jej ton na dalszej drodze. Rasa łączy biologię i kulturę, a potem przekłada je na {g|Encyclopedia:Trait}cechy{/g} rasowe. Ponieważ jednak biologia i kultura są zmienne, zwłaszcza gdy weźmie się pod uwagę potężne siły magii, cechy rasowe bywają tak różnorodne, że dwa elfy mogą się skrajnie różnić, a zarazem przejawiać wspólne dziedzictwo i kulturę. Cechy rasy, jej historia, stosunki z innymi rasami i wynikająca z tego wszystkiego kultura tworzą ramy twojej postaci. Przy każdej rasie podano języki, które postać tej rasy zna automatycznie, oraz dodatkowe języki, których może się nauczyć. Postać zna liczbę dodatkowych języków równą swojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Intelektu{/g}."
+  },
+  "40946368-6531-4783-a706-d82e0de4df28": {
+    "src": "68c677a3e2cc",
+    "pl": "Strzał lub rzut w walkę wręcz"
+  },
+  "4200b7cf-83b2-4ee4-9a46-4f4e219e3829": {
+    "src": "518b2bd079c6",
+    "pl": "Istota przyspieszona alchemicznie miewa napady manii. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +10 do {g|Encyclopedia:Speed}szybkości{/g}. Za każdym razem, gdy przemieści się o co najmniej 10 stóp, przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} działa na nią czar {g|SpellsBlur}rozmycie{/g}."
+  },
+  "4249a833-326b-483f-bd9b-0aed8bc8e4c1": {
+    "src": "1a191db843f2",
+    "pl": "{br}Istnieje wiele rodzajów ataków:\n{g|Encyclopedia:MeleeAttack}Ataki wręcz{/g}\n{g|Encyclopedia:UnarmedAttack}Ataki bez broni{/g}\n{g|Encyclopedia:RangedAttack}Ataki dystansowe{/g}\n{g|Encyclopedia:Attack_Of_Opportunity}Ataki okazyjne{/g}\n{g|Encyclopedia:NaturalAttack}Ataki naturalne{/g}\n{g|Encyclopedia:TouchAttack}Ataki dotykowe{/g}"
+  },
+  "429e9542-a893-41c0-819a-6fb4412a5d0e": {
+    "src": "736849b9a2ce",
+    "pl": "Pomyślny wiatr szału żywiołów"
+  },
+  "4339e56e-e393-4a91-8d41-76d89ed86e7f": {
+    "src": "3fbd169e9541",
+    "pl": "Efekt kryształu: wytrzymałość"
+  },
+  "4355ab7d-42de-495d-a99b-f8415bd85ca7": {
+    "src": "f4db13edb0b2",
+    "pl": "Dewa movanic"
+  },
+  "43e8c9a7-5e58-4aad-8e2b-417141621350": {
+    "src": "b5bcc16d7c98",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Wisdom}Roztropność{/g}. Nie można korzystać z tej umiejętności, jeśli postać nie ma w niej co najmniej jednej rangi.\nZnawstwo (religia) wyraża wiedzę postaci o sekretach bóstw, świętych podaniach i krainach pozaplanarnych.\nOto przykłady użycia umiejętności Znawstwo (religia):\n• Spisywanie zwojów z {g|Encyclopedia:Spell}czarami{/g} objawień podczas {g|Encyclopedia:Rest}obozowania{/g}.\n• Możliwość {g|Encyclopedia:Healing}leczenia{/g} chorób.\n• Przypominanie sobie wiadomości o planach lub religiach."
+  },
+  "45b6dbb9-9c79-467d-8eea-32cf61270698": {
+    "src": "7e6536471748",
+    "pl": "Zręczność (Zrc)"
+  },
+  "45fd59d4-11dd-4d47-adad-6a2294edd9eb": {
+    "src": "b3122a55f5bd",
+    "pl": "Jaszczuroludzie"
+  },
+  "467be67a-8d4d-44ba-8243-8d8bc7b854c8": {
+    "src": "446bfdbd7625",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} od energii zadają zwykle {g|Encyclopedia:Spell}czary{/g}. Czary lub efekty z {g|Encyclopedia:Spell_Descriptor}określnikami{/g} takimi jak [kwas], [dźwięk] czy [elektryczność] zadają obrażenia od energii.\nIstota musi mieć {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię, by zmniejszyć obrażenia z takiego źródła. {g|Encyclopedia:Special_Abilities}Zdolność specjalna{/g} {g|Encyclopedia:Energy_Immunity}Niewrażliwość{/g} na energię pozwala istocie całkowicie zanegować określony {g|Encyclopedia:Damage_Type}rodzaj obrażeń{/g} od energii.\nDrugi główny rodzaj obrażeń to {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g}."
+  },
+  "4700e2ee-3606-45cf-ab9e-1dc5a6b79df7": {
+    "src": "bac4b9bb889e",
+    "pl": "Lodowy olbrzym"
+  },
+  "48ef30b7-2e66-4885-bf4a-384581ee6f6c": {
+    "src": "6f41ebd1010a",
+    "pl": "Sękatość"
+  },
+  "498272fa-d8f0-4040-b39b-dc32edc6c688": {
+    "src": "5cdaa8945fe8",
+    "pl": "Gdy zaczyna się walka, wszystkie biorące w niej udział istoty wykonują {g|Encyclopedia:Check}test{/g} inicjatywy, by ustalić kolejność działania. Im wyższy wynik testu, tym wcześniej istota może działać.\nTest inicjatywy to rzut {g|Encyclopedia:Dice}k20{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + inne {g|Encyclopedia:Bonus}premie{/g}.\nNa początku walki każda postać jest w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}, dopóki nie wykona pierwszej {g|Encyclopedia:CA_Types}akcji{/g}."
+  },
+  "49880c79-07fd-4fe2-8c92-b5e65a4c3df7": {
+    "src": "c576732ed1e1",
+    "pl": "Postać, która w walce jeszcze nie działała, jest nieprzygotowana i nie może normalnie reagować na sytuację. Nieprzygotowana postać traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} (oraz wszystkie zależne od niej efekty, takie jak unik) i do {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} (OMB), o ile je ma. W tym stanie postacie są narażone na ataki z zaskoczenia łotrzyków i pogromców.\nNieprzygotowana postać nie może wykonywać {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
+  "4a030a1c-71e3-4a0a-b208-3f88e6eb739f": {
+    "src": "9eb1eb06ae27",
+    "pl": "Jeśli twój {g|Encyclopedia:Attack}atak{/g} się powiedzie, zadajesz celowi obrażenia. Obrażenia oblicza się, wykonując {g|Encyclopedia:Dice}rzut{/g} kośćmi z {g|Encyclopedia:Bonus}premiami{/g} i {g|Encyclopedia:Penalty}karami{/g} zależnymi od użytej broni i innych czynników. Obrażenia zmniejszają obecne {g|Encyclopedia:HP}punkty wytrzymałości{/g} celu.\n<b>Minimalne obrażenia</b>\nJeśli kary atakującego zmniejszą obrażenia poniżej 1, trafienie i tak zadaje 1 punkt obrażeń. Obrażenia te nadal mogą zmniejszyć zdolności wroga, takie jak {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g} lub {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię.\n<b>Premia z {g|Encyclopedia:Strength}Siły{/g}</b>\nGdy trafiasz bronią do walki wręcz lub bronią miotaną, dodaj do obrażeń modyfikator z Siły.\nGdy zadajesz obrażenia bronią trzymaną w drugiej ręce, dodajesz tylko połowę premii z Siły. Jeśli masz karę z Siły, stosuje się ją w całości.\nGdy zadajesz obrażenia bronią trzymaną {g|Encyclopedia:Light_Weapon}oburącz{/g}, dodajesz 1,5 premii z Siły (kar z Siły się nie mnoży). Tej wyższej premii z Siły nie otrzymujesz jednak, gdy trzymasz oburącz broń lekką.\n<b>Rodzaj obrażeń</b>\nSą dwa główne rodzaje obrażeń: {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} i {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g}."
+  },
+  "4a5811ef-dd34-44a7-9f8f-4171b5c1f807": {
+    "src": "c63d00064c0f",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie na stałe {g|Encyclopedia:Bonus}premię{/g} +1 do losowego {g|Encyclopedia:Ability_Scores}atrybutu{/g}."
+  },
+  "4c55ca80-c354-48dc-9120-5f6cc648b437": {
+    "src": "6e639713cb39",
+    "pl": "Kości"
+  },
+  "4ccde54e-fe79-4143-990d-ebbdd0365409": {
+    "src": "68c25b05d371",
+    "pl": "Efekt kryształu: zwinność"
+  },
+  "4cf48c7f-58a0-4fb2-9190-c8fd3fe40d8c": {
+    "src": "9b55fa90a42c",
+    "pl": "Łoś"
+  },
+  "4d839e1a-7c82-456c-aa2a-735752d44ea2": {
+    "src": "cb31d5e3c443",
+    "pl": "Sowoniedźwiedź"
+  },
+  "4dfd7d1e-4cc8-47a9-b611-c359732566d3": {
+    "src": "c2f1d9b815d8",
+    "pl": "Wiedza (o świecie)"
+  },
+  "4e317cb7-30fb-4cb8-8a80-88f6103de412": {
+    "src": "4cab63d413ad",
+    "pl": "Każda postać ma określoną liczbę {g|Encyclopedia:HP}punktów wytrzymałości{/g} (PW). Zasady różnią się w zależności od wybranego poziomu trudności.\nW trybie fabularnym twoje postacie nigdy nie giną. Gdy ich PW spadną do 0, tracą przytomność. Po zakończeniu walki postać wstanie i znów będzie można nią kierować. Przegrywasz tylko wtedy, gdy cała drużyna jest {g|Encyclopedia:Injury_Death}nieprzytomna{/g}.\nW trybie łatwym postać traci przytomność, gdy jej PW spadną do 0. Po zakończeniu walki postać wstanie i znów będzie można nią kierować. PW postaci mogą spaść poniżej zera, a ona nadal będzie żyła. Jeśli jednak ujemna liczba punktów wytrzymałości dorówna {g|Encyclopedia:Constitution}Kondycji{/g} postaci, postać ginie. Aby ją wskrzesić, potrzebny jest specjalny {g|Encyclopedia:Spell}czar{/g}.\nW trybie normalnym postać nie ginie po pierwszym śmiertelnym zranieniu. Zamiast tego otrzymuje stan Na progu śmierci. Jeśli postać w tym stanie znów zostanie śmiertelnie ranna, zginie. Gra się kończy, jeśli wszyscy członkowie drużyny zostaną śmiertelnie ranni.\nW trybie wymagającym lub trudniejszym postacie giną od śmiertelnych ran. Śmierć głównej postaci oznacza koniec gry.\nUtracone punkty wytrzymałości można odzyskać dzięki {g|Encyclopedia:Healing}leczącym{/g} czarom, miksturom lub {g|Encyclopedia:Rest}odpoczynkowi{/g}. Mikstury leczące można kupić u kupców lub zdobyć jako łup po walce. Czary leczące są dostępne dla klas: bard, druid, kapłan, inkwizytor i paladyn.\nAby używać przedmiotów jednorazowych, takich jak zwoje, mikstury i różdżki, otwórz ekwipunek i umieść je w miejscach szybkiego dostępu."
+  },
+  "4e665cee-5ba6-46b2-8e45-5ee4854204d2": {
+    "src": "f5d321229aae",
+    "pl": "Cyfrowe dodatki premium"
+  },
+  "4f138754-bf3b-40ca-826f-6baa05888aba": {
+    "src": "dcedcde41b7d",
+    "pl": "Sztuczki i modlitwy"
+  },
+  "4f532b96-e225-4b2e-b40c-7f9495b6fada": {
+    "src": "89b7461e2cfb",
+    "pl": "Akcja całorundowa"
+  },
+  "502ddd35-f413-4aa7-96f6-a05cb8a2d2d4": {
+    "src": "edbce9a06f44",
+    "pl": "Czasem {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} odbywają się w trakcie rozmowy, na przykład gdy próbujesz kogoś do czegoś przekonać. Wynik testu decyduje o tym, jak potoczy się rozmowa. Zwykle taki test wykonuje postać z drużyny, która ma najwyższą rangę potrzebnej umiejętności."
+  },
+  "517944b2-4dc3-4c4a-a97a-462ef10e8e0f": {
+    "src": "b3cca133c344",
+    "pl": "Wiedza (tajemna)"
+  },
+  "51c5e790-5b58-4621-9d10-29536f81d74c": {
+    "src": "ce07935e6e84",
+    "pl": "W tej części opisano podstawowe zasady walki."
+  },
+  "52d4e9fe-eb2d-44c8-80b8-44870fb22044": {
+    "src": "2b0f1056c4d8",
+    "pl": "Jeśli w danym miejscu nie ma zagrożeń, może ono służyć za coś w rodzaju kwatery głównej, w której przygotujesz drużynę do nowej wyprawy. W takich miejscach towarzysze nie chodzą za tobą, tylko zajmują się własnymi sprawami. Możesz z nimi swobodnie rozmawiać, by lepiej ich poznać. Gdy opuścisz to miejsce i wrócisz na mapę świata, będziesz móc wybrać, których towarzyszy chcesz zabrać, a reszta zostanie tutaj. Gdy spotkasz nowego towarzysza, ale nie zechcesz od razu przyjąć go do drużyny, sam przybędzie do tego miejsca."
+  },
+  "5490b5c3-1f23-4805-8e2a-96d8402a462e": {
+    "src": "5cb47a9bbad3",
+    "pl": "Kucyk"
+  },
+  "54edf990-cd46-4ef7-9b3c-52221822cd30": {
+    "src": "7e45d96b9de5",
+    "pl": "Zasięg {g|Encyclopedia:Spell}czaru{/g}, podany w jego opisie, określa, jak daleko od ciebie czar może sięgnąć. Zasięg czaru to największa odległość od ciebie, na jaką może zadziałać jego efekt, a także największa odległość, w jakiej możesz wskazać punkt początkowy czaru. Jeśli jakakolwiek część obszaru czaru wykracza poza ten zasięg, przepada."
+  },
+  "5528dd03-cc67-4708-b305-a6f7ac6e9970": {
+    "src": "efab30dba04e",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} wtajemniczeń poziomu 0 nazywa się {g|Encyclopedia:Cantrips_Orisons}sztuczkami{/g}, a czary objawień poziomu 0 modlitwami. W odróżnieniu od innych czarów można je rzucać dowolną liczbę razy dziennie.\nUwaga: Kliknij czar na pasku akcji prawym przyciskiem myszy, aby włączyć jego automatyczne rzucanie. Jest to szczególnie przydatne w przypadku sztuczek i modlitw."
+  },
+  "56e41420-f3ae-4c1d-95d6-18b5995bb221": {
+    "src": "97e0728cc536",
+    "pl": "Glewie i długie włócznie to bronie o zwiększonym zasięgu. Broń o zwiększonym zasięgu to broń do walki wręcz, która pozwala atakować cele z większej odległości niż zwykle. Większość takich broni podwaja naturalny zasięg posługującego się nimi, więc typowa mała lub średnia istota może {g|Encyclopedia:Attack}zaatakować{/g} istotę oddaloną o 6 stóp. Typowa duża postać z taką bronią odpowiedniego {g|Encyclopedia:Size}rozmiaru{/g} sięga jeszcze dalej."
+  },
+  "57887a75-b7a0-4dae-919b-59a8fae00ca3": {
+    "src": "cfa53e256bb8",
+    "pl": "Zdrowie i śmierć"
+  },
+  "57b6e608-7828-4f63-81c3-ddf467790ea5": {
+    "src": "f2b4ab1c28d3",
+    "pl": "To Klasa Pancerza na sytuacje, w których jesteś w stanie {g|Encyclopedia:Flat_Footed}nieprzygotowania{/g}. Nieprzygotowana postać traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g} (oraz wszystkie zależne od niej efekty, takie jak {g|Encyclopedia:Feat}atut{/g} Unik) i do {g|Encyclopedia:CMD}obrony przed manewrami bojowymi{/g} (OMB), o ile je ma. Jeśli postać nie ma premii ze Zręczności, jej KP się nie zmienia."
+  },
+  "5a201f17-123c-4b8c-9707-ac15cc67a242": {
+    "src": "a8146f3d9e67",
+    "pl": "Aksjomita"
+  },
+  "5a6471fb-e766-4a22-8e99-7558b79e336a": {
+    "src": "265a71f5496c",
+    "pl": "Istota niewrażliwa na energię nigdy nie otrzymuje {g|Encyclopedia:Damage}obrażeń{/g} od tego jej rodzaju (jak zimno czy elektryczność, zobacz {g|Encyclopedia:Spell_Descriptor}określniki czarów{/g}). Na przykład większość demonów jest niewrażliwa na elektryczność."
+  },
+  "5b839006-dea0-430f-9c62-97ad7d870fac": {
+    "src": "350424174e71",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Charisma}Charyzma{/g}.\nPerswazja wyraża talent postaci do wpływania na innych przez negocjacje, oszustwo lub zastraszanie.\nOto przykłady użycia umiejętności Perswazja:\n• Zmiana nastawienia lub zdania innych."
+  },
+  "5c5046a6-2718-46fc-bbce-be0562635120": {
+    "src": "6d225c21e367",
+    "pl": "Dewa monadyczna"
+  },
+  "5efde047-9edd-42b0-8d4c-f8d12b624863": {
+    "src": "ab92832e0cb5",
+    "pl": "Azata ghael"
+  },
+  "5f7cbc80-b927-4ef1-9bc4-892719c6e33d": {
+    "src": "b9a02d042ec6",
+    "pl": "Akcja darmowa"
+  },
+  "611e5a63-490c-4e56-8405-28b7ad874f0c": {
+    "src": "8e0e67d41031",
+    "pl": "Gdy {g|Encyclopedia:HP}punkty wytrzymałości{/g} postaci spadną poniżej zera do wartości równej jej {g|Encyclopedia:Constitution}Kondycji{/g} lub niższej, postać ginie. Postać może też zginąć od {g|Encyclopedia:AbilityDamage}obrażeń atrybutów{/g} lub wyssania atrybutu, które obniżą jej Kondycję do 0.\nNiektóre rodzaje potężnej magii, takie jak {g|SpellsRaiseDead}wskrzeszenie zmarłych{/g} i {g|SpellsResurrection}zmartwychwstanie{/g}, mogą przywrócić martwą postać do życia."
+  },
+  "620945d0-ec65-41e5-a2b9-1e43833726b9": {
+    "src": "849ffe7ab3b5",
+    "pl": "Na tej wyspie jest stara piracka skrytka. Znajdziesz tu mnóstwo złota."
+  },
+  "644f76ff-d958-4849-b176-15543478ed6c": {
+    "src": "14bc4deb461a",
+    "pl": "Hodag"
+  },
+  "65ddb29c-e463-4673-ab24-3c19f15cf40a": {
+    "src": "ad24aa2015a9",
+    "pl": "Członkowie drużyny mogą użyć {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo, by zbadać wrogą istotę i spróbować określić jej podstawowe cechy, obronę, {g|Encyclopedia:Attack}ataki{/g} i {g|Encyclopedia:Special_Abilities}zdolności specjalne{/g}. Podczas pierwszego spotkania z istotą każdy członek drużyny wykonuje {g|Encyclopedia:Check}test{/g} odpowiedniej umiejętności Wiedza lub Znawstwo. Od najwyższego wyniku zależy, ile dowie się drużyna. Jeśli testy się nie powiodły, kolejną szansę na zbadanie istoty dostaniesz po jej zabiciu lub po zwiększeniu rangi umiejętności przy awansie.\nAby zobaczyć, co drużyna wie o istocie, naciśnij [{bind|Inspect}] lub przycisk „Zbadaj”."
+  },
+  "664a77d7-2b89-4a7d-a755-ae290b2ea794": {
+    "src": "18c32e58779c",
+    "pl": "Aby wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny{/g} i złagodzić negatywne efekty {g|Encyclopedia:Spell}czaru{/g}, wynik rzutu musi być równy {g|Encyclopedia:DC}ST{/g} wrogiego czaru lub od niego wyższy.\nST czaru to 10 + poziom czaru + {g|Encyclopedia:Bonus}premia{/g} rzucającego z odpowiedniego {g|Encyclopedia:Ability_Scores}atrybutu{/g} ({g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Charisma}Charyzmy{/g} lub {g|Encyclopedia:Wisdom}Roztropności{/g}, zależnie od klasy). Poziom czaru może się różnić w zależności od klasy rzucającego.\n<b>Automatyczne porażki i sukcesy</b>\nNaturalna 1 (na {g|Encyclopedia:Dice}k20{/g} wypada 1) w rzucie obronnym zawsze oznacza porażkę. Naturalna 20 (na k20 wypada 20) zawsze oznacza sukces.\nZ opisu czaru dowiesz się, co daje rzut obronny. Udany rzut obronny ma różne skutki w zależności od czaru:\n<b>Neguje</b>\nCzar nie działa na cel, któremu powiódł się rzut obronny.\n<b>Częściowy</b>\nCzar działa na cel. Udany rzut obronny oznacza, że zachodzi słabszy efekt.\n<b>Połowa</b>\nCzar zadaje {g|Encyclopedia:Damage}obrażenia{/g}, a udany rzut obronny zmniejsza je o połowę (zaokrąglając w dół).\n<b>Brak</b>\nPrzeciw efektom czaru nie przysługuje rzut obronny."
+  },
+  "667a9c18-e5a6-4cb2-bc8a-a0dba9bff4f3": {
+    "src": "7acb3cb65e50",
+    "pl": "Jeśli strzelasz, rzucasz bronią dystansową lub rzucasz wymagający testu ataku czar w cel związany walką wręcz, otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –4 do testu {g|Encyclopedia:Attack}ataku{/g}. Dwie postacie są związane walką wręcz, jeśli są wrogami i któraś z nich {g|Encyclopedia:Threatened_Area}zagraża{/g} drugiej.\n<b>Precyzyjny strzał</b>\nJeśli masz {g|Encyclopedia:Feat}atut{/g} Precyzyjny strzał, nie otrzymujesz tej kary.\n<b>Dystansowe ataki dotykowe</b>\nDotyczy to też dystansowych {g|Encyclopedia:TouchAttack}ataków dotykowych{/g} (czyli {g|Encyclopedia:Spell}czarów{/g}, które wymagają dystansowego ataku dotykowego)."
+  },
+  "66ade054-5aa7-40bd-b79a-469e1bb268c3": {
+    "src": "1b4d37842899",
+    "pl": "Niektóre istoty, na przykład duchy, potrafią wykonywać bezcielesne {g|Encyclopedia:TouchAttack}ataki dotykowe{/g}. {g|Encyclopedia:Attack}Ataki{/g} te ignorują przedmioty stałe, takie jak pancerze i tarcze, i przez nie przenikają. Bezcielesne ataki dotykowe działają podobnie do zwykłych, ale ignorują także {g|Encyclopedia:Bonus}premie{/g} z osłony. Nie ignorują premii z pancerza zapewnianych przez efekty mocy, takie jak czar {g|SpellsMageArmor}pancerz maga{/g} czy karwasze pancerza."
+  },
+  "66e288cc-213d-4089-a350-4b6659cb6114": {
+    "src": "672155043ad9",
+    "pl": "Broń dzieli się według rodzaju zadawanych {g|Encyclopedia:Physical_Damage}obrażeń fizycznych{/g}: obuchowe, kłute i cięte. Niektóre potwory mogą być odporne lub niewrażliwe na {g|Encyclopedia:Attack}ataki{/g} zadające określony rodzaj obrażeń. Niektóre bronie zadają obrażenia kilku rodzajów."
+  },
+  "67217fb1-ee91-4c1a-bffb-4dfebf17d9a5": {
+    "src": "edc513403366",
+    "pl": "Koń"
+  },
+  "683122d6-b5bd-45cc-9515-448447940356": {
+    "src": "6d004900e1ab",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Wisdom}Roztropność{/g}.\n{g|Encyclopedia:Perception}Percepcja{/g} wyraża czujność zmysłów postaci. Pozwala zauważać drobne szczegóły, dostrzegać nadchodzące niebezpieczeństwo i rozpoznać, czy ktoś zachowuje się podejrzanie.\nOto przykłady użycia umiejętności Percepcja:\n• Zauważanie pułapek i ukrytych przedmiotów.\n• Określanie szans na to, że nagły {g|Encyclopedia:Attack}atak{/g} na {g|Encyclopedia:Rest}obóz{/g} nie będzie dla ciebie {g|Encyclopedia:Surprise}zaskoczeniem{/g}."
+  },
+  "68609c11-ce43-4dcd-9719-f3b7fd51b90b": {
+    "src": "592837ee36a5",
+    "pl": "W walce i {g|Encyclopedia:Check}testach{/g} {g|Encyclopedia:Skills}umiejętności{/g} gra używa {g|Encyclopedia:Dice}rzutu{/g} kością dwudziestościenną. Walka toczy się w czasie rzeczywistym, ale w każdej chwili można zatrzymać grę, ocenić sytuację i wydać rozkazy towarzyszom. Aby zatrzymać lub wznowić grę, naciśnij <b>{console_bind|Func01}</b>. Najedź kursorem na przeciwnika i naciśnij <b>{console_bind|Confirm}</b>, aby go {g|Encyclopedia:Attack}zaatakować{/g}."
+  },
+  "69c108c2-e2e5-40a0-ab51-88b875fb6fea": {
+    "src": "e64e6a4fad61",
+    "pl": "Przepustka sezonowa"
+  },
+  "6bb3bfbc-1cc9-442e-adaa-36c36fe2525a": {
+    "src": "0eb129bf9459",
+    "pl": "Pies"
+  },
+  "6bd2652a-00bb-4aad-949e-575a8f6d2eac": {
+    "src": "d1748313eab9",
+    "pl": "Gdy działa na ciebie coś niezwykłego lub magicznego, często możesz wykonać rzut obronny, by uniknąć efektu lub go osłabić.\nTwój rzut obronny to:\nrzut {g|Encyclopedia:Dice}k20{/g} + bazowa {g|Encyclopedia:Bonus}premia{/g} do rzutu + modyfikator z {g|Encyclopedia:Ability_Scores}atrybutu{/g} + inne modyfikatory.\n{g|Encyclopedia:Saving_Throws_Results}Wyniki rzutów obronnych{/g}\nTrzy rodzaje rzutów obronnych to Wytrwałość, Refleks i Wola:\n<b>Wytrwałość</b>\nOkreśla twoją zdolność do znoszenia fizycznych trudów oraz ataków na twoją żywotność i zdrowie. Do rzutów obronnych na Wytrwałość dodawaj modyfikator z {g|Encyclopedia:Constitution}Kondycji{/g}.\n<b>Refleks</b>\nOkreśla twoją zdolność do unikania ataków obszarowych i nieprzewidzianych sytuacji. Do rzutów obronnych na Refleks dodawaj modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g}.\n<b>Wola</b>\nOkreśla twoją odporność na wpływ na umysł i na wiele efektów magicznych. Do rzutów obronnych na Wolę dodawaj modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "6c6b5ed4-6c70-440d-9293-5f7792432e20": {
+    "src": "d78807f0ad3a",
+    "pl": "Czarny smok"
+  },
+  "6cb13003-4315-4385-8de9-ffa054c2244f": {
+    "src": "c98f45d39d75",
+    "pl": "Ślepowyczucie"
+  },
+  "6d79e280-eab1-4fb9-b761-259737832597": {
+    "src": "cb89eef256c4",
+    "pl": "Purpurowy robak"
+  },
+  "6df04e7e-1f43-4d52-977e-ac09210cce19": {
+    "src": "6b81ce72426a",
+    "pl": "Ta istota jest większa i silniejsza niż jej pobratymcy zwykłego rozmiaru. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Size}rozmiaru{/g} +4 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +3 do naturalnego pancerza oraz {g|Encyclopedia:Penalty}karę{/g} z rozmiaru –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} (minimum 1). Broń do walki wręcz i dystansowa, której używa, zadaje większe {g|Encyclopedia:Damage}obrażenia{/g}."
+  },
+  "6e4d5f14-c09e-4e69-9a35-7b055cb52015": {
+    "src": "fa22c4c6f70c",
+    "pl": "<b>Ruch podczas szarży</b>\nMusisz się poruszyć przed {g|Encyclopedia:Attack}atakiem{/g}, a nie po nim. Musisz pokonać co najmniej 10 stóp, a możesz przebyć dystans równy podwojonej {g|Encyclopedia:Speed}szybkości{/g}, prosto w kierunku wybranego przeciwnika. Jeśli pokonujesz dystans równy swojej szybkości lub mniejszy, możesz podczas szarży również dobyć broni, o ile twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} wynosi co najmniej +1.\nDroga do przeciwnika musi być wolna i nic nie może utrudniać ci ruchu (na przykład trudny teren czy przeszkody). Musisz dotrzeć do najbliższego miejsca, z którego możesz zaatakować przeciwnika. Jeśli to miejsce jest zajęte lub w inny sposób zablokowane, nie możesz szarżować. Jeśli jakakolwiek linia między miejscem startu a miejscem docelowym przechodzi przez obszar, który blokuje lub spowalnia ruch albo w którym znajduje się istota (nawet sojusznik), nie możesz szarżować. {g|Encyclopedia:Helpless}Bezbronne{/g} istoty nie zatrzymują szarży.\nJeśli na początku tury nie masz przeciwnika w polu widzenia, nie możesz na niego szarżować.\nJeśli w swojej turze możesz wykonać tylko {g|Encyclopedia:Standard_Actions}akcję standardową{/g}, nadal możesz szarżować, ale wolno ci pokonać dystans najwyżej równy twojej szybkości (zamiast podwojonej szybkości) i nie możesz dobyć broni, chyba że masz {g|Encyclopedia:Feat}atut{/g} Szybkie dobycie. Z tej możliwości możesz skorzystać tylko wtedy, gdy w swojej turze masz do dyspozycji wyłącznie akcję standardową."
+  },
+  "6f2ff815-4662-4f5f-8c12-2c0f5d5d48ad": {
+    "src": "7c1ae0158334",
+    "pl": "Żywodrzew"
+  },
+  "6fa70835-db0f-4786-9533-81d65c56ddf9": {
+    "src": "030043533321",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} wtajemniczeń poziomu 0 nazywa się {g|Encyclopedia:Cantrips_Orisons}sztuczkami{/g}, a czary objawień poziomu 0 modlitwami. W odróżnieniu od innych czarów można je rzucać dowolną liczbę razy dziennie."
+  },
+  "7067defd-92f1-4063-ae9b-e6e976d06383": {
+    "src": "4aea45158ed9",
+    "pl": "Atak dystansowy to próba trafienia przeciwnika bronią dystansową: strzałem lub rzutem w dowolny cel, który znajduje się w maksymalnym zasięgu broni i w polu widzenia. Dotyczy to też dystansowych {g|Encyclopedia:TouchAttack}ataków dotykowych{/g} (czyli {g|Encyclopedia:Spell}czarów{/g}, które wymagają trafienia wroga magicznym pociskiem lub promieniem).\nTwoja {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}ataku{/g} dystansowego to:\n{g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + inne modyfikatory.\nUwaga: Strzał lub rzut w środek walki wręcz daje {g|Encyclopedia:Penalty}karę{/g} –4 do testu ataku."
+  },
+  "71706aaf-92ab-4573-9b57-2d08d921792a": {
+    "src": "42c515047ab3",
+    "pl": "Ataki okazyjne to szczególne {g|Encyclopedia:MeleeAttack}ataki wręcz{/g}. Postać może wykonać taki atak podczas tury wroga, jeśli ten, znajdując się w obszarze jej zagrożenia, sprowokuje go i odsłoni się na cios. Liczba takich ataków w {g|Encyclopedia:Combat_Round}rundzie{/g} jest ograniczona. Zwykle istota nie może wykonać więcej niż jednego, nawet jeśli w tej samej turze znów zostanie sprowokowana.\nAtaki okazyjne prowokują następujące {g|Encyclopedia:CA_Types}akcje{/g}, jeśli wróg próbuje je wykonać, stojąc w {g|Encyclopedia:Threatened_Area}zagrożonym obszarze{/g}:\n* Próba opuszczenia walki wręcz\n* {g|Encyclopedia:RangedAttack}atak dystansowy{/g}\n* Próba wstania po {g|ConditionProne}powaleniu{/g}\n* rzucenie {g|Encyclopedia:Spell}czaru{/g}\n* wypicie mikstury\nW większości przypadków ataku okazyjnego można uniknąć. Postać wycofująca się z walki wręcz może użyć {g|Encyclopedia:Special_Abilities}zdolności specjalnej{/g}, by wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Mobility}Mobilność{/g} i spróbować zrobić to bez prowokowania {g|Encyclopedia:Attack}ataku{/g}. W trybie turowym postać może wykonać 5-stopowy krok, by opuścić walkę wręcz bez prowokowania ataku. Postacie rzucające czary w walce wręcz automatycznie próbują rzucać je defensywnie."
+  },
+  "72c81026-5c26-4090-9f83-54cec4fd43a6": {
+    "src": "6e639713cb39",
+    "pl": "Kości"
+  },
+  "731737e0-3dca-4d56-a45f-9ae030001b77": {
+    "src": "864e8d565eac",
+    "pl": "Koszmar"
+  },
+  "7543e902-7652-467c-9ee5-0ea6358b8aa1": {
+    "src": "0116287c6a9e",
+    "pl": "Uzdrawiająca bryza"
+  },
+  "759da635-ed99-4590-96bc-69d6c574190f": {
+    "src": "4815c93adbe6",
+    "pl": "Jędza"
+  },
+  "75c93fa4-fd9f-4335-9e87-eaa0074aff1d": {
+    "src": "7d4e3afdc13b",
+    "pl": "Akcje w walce"
+  },
+  "7743be1d-f3c7-4206-91bf-62db3e7844f6": {
+    "src": "b34cc4b1ac37",
+    "pl": "Aby założyć przedmiot, otwórz ekwipunek klawiszem <b>{bind|OpenInventory}</b> i kliknij przedmiot dwukrotnie lub przeciągnij go na odpowiednie miejsce. Najedź kursorem na przedmiot, aby zobaczyć jego opis, statystyki i porównanie z tym, co znajduje się teraz w danym miejscu."
+  },
+  "781f0684-10ad-431d-9837-5b427036b867": {
+    "src": "518309790b8c",
+    "pl": "Na tej wyspie znajdziesz nahyndriański kryształ i podniesiesz swoją rangę mityczną."
+  },
+  "789e249d-bde8-4c46-b291-1e50828e6f49": {
+    "src": "8dcd7c510929",
+    "pl": "Niezwykła aura tej wyspy pozwoli ci podczas {g|Encyclopedia:Rest}odpoczynku{/g} pozbyć się efektów skażenia Otchłani."
+  },
+  "790ad56e-693f-4fe7-b329-dbe45d04c08f": {
+    "src": "aec67cdfcaa0",
+    "pl": "Intelekt (Int)"
+  },
+  "79145d9a-8561-4a7d-acea-e3872952e4b2": {
+    "src": "4972377dee25",
+    "pl": "Test ataku"
+  },
+  "79fa5a60-87c3-4eed-b8e1-9b771df32868": {
+    "src": "521bd62bfb0a",
+    "pl": "Ataki naturalne to {g|Encyclopedia:Attack}ataki{/g} wykonywane naturalną bronią, taką jak pazury, kły czy skrzydła. Istota nie otrzymuje dodatkowych ataków naturalnych za wysoką {g|Encyclopedia:BAB}bazową premię do ataku{/g}, ale może je zyskać dzięki różnym efektom, takim jak czar {g|SpellsHaste}przyspieszenie{/g}. Istoty takie jak zwierzęcy towarzysze mogą mieć jeden lub więcej ataków naturalnych, a wraz z poziomami zyskują kolejne (zależnie od dostępnych kończyn).\nSą dwa główne rodzaje ataków naturalnych: podstawowe, na przykład pazury lub ugryzienie, i drugorzędne, na przykład kopyta lub skrzydła.\nPodstawowe ataki naturalne dodają do zadawanych {g|Encyclopedia:Damage}obrażeń{/g} modyfikator z {g|Encyclopedia:Strength}Siły{/g}. Jeśli to jedyny atak istoty, dodaje ona do obrażeń 1,5 modyfikatora z Siły.\nDrugorzędne ataki naturalne mają {g|Encyclopedia:Penalty}karę{/g} –5 do testów ataku i dodają do obrażeń połowę modyfikatora z Siły.\nJeśli istota ma ataki bronią i ataki naturalne, ataki bronią zawsze są pierwsze i działają normalnie (z dodatkowymi atakami za bazową premię do ataku), a wszystkie ataki naturalne działają jak drugorzędne. Kończyną, która trzyma broń, nie można wykonać ataku naturalnego."
+  },
+  "7b271589-c54a-432a-a1f7-dc0820cc3b4a": {
+    "src": "db5ad26888dc",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie na stałe 10 {g|Encyclopedia:HP}punktów wytrzymałości{/g}."
+  },
+  "7c8b7928-1e75-45e3-943f-c79a26bb6dfa": {
+    "src": "649f958e5e21",
+    "pl": "Błogosławieństwo Otchłani"
+  },
+  "7cbfe6e1-c32d-4c6e-b422-59102e4d37d2": {
+    "src": "5cb5ec665a98",
+    "pl": "Rzut bronią rozpryskową"
+  },
+  "7eba7f89-f800-4eb3-a390-3cbe8423993b": {
+    "src": "8e4a95b55458",
+    "pl": "Podczas walki możesz próbować wykonywać różne manewry, które utrudnią wrogowi działanie, a nawet go obezwładnią. Choć skutki tych manewrów są bardzo różne, o powodzeniu wszystkich decyduje podobna zasada.\nWynik manewru bojowego oblicza się według wzoru:\nwynik rzutu {g|Encyclopedia:Dice}1k20{/g} + {g|Encyclopedia:CMB}PMB{/g} + inne modyfikatory.\nAby manewr się udał, wynik {g|Encyclopedia:Check}testu{/g} PMB musi być równy {g|Encyclopedia:CMD}OMB{/g} atakowanej istoty lub od niej wyższy.\nDo manewrów bojowych należą między innymi Podcięcie, Rozbrojenie i Rozbicie pancerza. Niektóre istoty potrafią wykonywać część tych manewrów, a niektóre manewry stają się dostępne dzięki odpowiednim {g|Encyclopedia:Feat}atutom{/g}."
+  },
+  "7f0744a3-93b5-424f-936a-add17650cb1b": {
+    "src": "e0a5fc8fe462",
+    "pl": "Żywiołak ognia"
+  },
+  "7f25375b-d618-459a-88ed-8f83b531388f": {
+    "src": "da65a8aa92ab",
+    "pl": "Tryb wymagający"
+  },
+  "7f543eeb-3746-4b64-9a0e-79d9ff436f26": {
+    "src": "5fe0306f47ab",
+    "pl": "Poziom postaci w określonej klasie. W przypadku postaci z poziomami tylko w jednej klasie poziom klasy i {g|Encyclopedia:Character_Level}poziom postaci{/g} są takie same."
+  },
+  "7f9936ac-e729-436f-9f93-d7e35f79ff01": {
+    "src": "55cce2fbafb7",
+    "pl": "Podatność na energię"
+  },
+  "824061f1-d257-42c6-bedc-71d0b07f0bb9": {
+    "src": "4198e370a11f",
+    "pl": "Żywiołak powietrza"
+  },
+  "82503571-7e66-4769-bdb5-1cff705b172b": {
+    "src": "bc45578c5853",
+    "pl": "<b>{g|Encyclopedia:Attack_Of_Opportunity}Atak okazyjny{/g}</b>\nNiektóre {g|Encyclopedia:CA_Types}akcje{/g} wykonywane blisko uzbrojonego przeciwnika mogą sprowokować dodatkowy {g|Encyclopedia:Attack}atak{/g} na twoją postać, bez czekania na turę przeciwnika. Do takich akcji należą między innymi rzucanie {g|Encyclopedia:Spell}czarów{/g}, próby odejścia od przeciwnika i strzelanie z broni dystansowej."
+  },
+  "83183f2c-351e-4b18-87ba-cba9e266d220": {
+    "src": "7382d6f9fdba",
+    "pl": "Ruch w walce"
+  },
+  "8387b8be-0905-4fee-874f-4b400adc1313": {
+    "src": "2abb5362f24c",
+    "pl": "Każda postać i istota ma obronę przed manewrami bojowymi (OMB), która określa jej zdolność do opierania się {g|Encyclopedia:Combat_Maneuvers}manewrom bojowym{/g}. OMB istoty oblicza się według wzoru:\nOMB = 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Strength}Siły{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + specjalny modyfikator z {g|Encyclopedia:Size}rozmiaru{/g} + pozostałe modyfikatory.\nIstota dodaje do OMB wszystkie swoje {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z okoliczności, z odbicia, z uniku, z intuicji, ze szczęścia, z morale oraz premie profanacyjne i sakralne. Wszelkie {g|Encyclopedia:Penalty}kary{/g} do KP istoty dotyczą również jej OMB. {g|Encyclopedia:Flat_Footed}Nieprzygotowana{/g} istota nie dodaje do OMB premii ze Zręczności."
+  },
+  "86c893b4-3896-4c2b-8789-1f156a47f562": {
+    "src": "af391e089fc4",
+    "pl": "Przyspieszenie alchemiczne"
+  },
+  "88958d75-d541-421b-8a34-93af9fdf1ab4": {
+    "src": "27a4ec30c209",
+    "pl": "Aby założyć przedmiot, wybierz go i naciśnij <b>{console_bind|Confirm}</b> albo otwórz menu kontekstowe i wybierz „Załóż”. Wybierz przedmiot i naciśnij <b>{console_bind|Func02}</b>, aby zobaczyć jego opis, statystyki i porównanie z noszonym ekwipunkiem."
+  },
+  "89789a96-ed3f-4dd2-affb-48d0fb0ce282": {
+    "src": "1a649b102f94",
+    "pl": "Obrażenia fizyczne"
+  },
+  "8a8b4f43-1e8a-4e86-a024-f7d3cef1c09b": {
+    "src": "a7377ee96196",
+    "pl": "Drzewo kosowe"
+  },
+  "8b0faa4c-a6da-4186-b3c9-92b2a77c7d65": {
+    "src": "1ed25a42f252",
+    "pl": "Obrażenia od energii"
+  },
+  "8ba593ba-1bae-4352-9f09-b7c360d933c7": {
+    "src": "280a973573fb",
+    "pl": "Punkty wytrzymałości określają, jak trudno cię zabić. Postać najczęściej ponosi szkodę, gdy traci punkty wytrzymałości z powodu {g|Encyclopedia:Damage}obrażeń{/g}.\nNiektóre zdolności i {g|Encyclopedia:Spell}czary{/g} dają {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}, które znikają po określonym czasie. Gdy istota otrzymuje obrażenia, najpierw traci tymczasowe punkty wytrzymałości.\nGdy punkty wytrzymałości istoty spadną do 0 lub mniej, traci ona {g|Encyclopedia:Injury_Death}przytomność{/g}. Gdy ujemne punkty wytrzymałości istoty dorównają jej {g|Encyclopedia:Constitution}Kondycji{/g}, istota ginie."
+  },
+  "8bb7b3c2-3896-45f0-8dd7-805d3f31feee": {
+    "src": "5ec2daff9fb9",
+    "pl": "Bezcielesny atak dotykowy"
+  },
+  "8ca68544-44aa-4f12-ba0c-4f4a9c974271": {
+    "src": "84637286c5b7",
+    "pl": "Klasy"
+  },
+  "8d311cf9-f8aa-4b99-acab-5271bc2c743c": {
+    "src": "984de0aea58f",
+    "pl": "Czerwony kapturek"
+  },
+  "8d65cd82-7ca8-4c3e-aab5-f2faf494c180": {
+    "src": "05b3f20e893f",
+    "pl": "Z upływem czasu postacie męczą się i działają mniej skutecznie. Pokazują to ikony stanów „{g|ConditionFatigued}zmęczenie{/g}” i „{g|ConditionExhausted}wyczerpanie{/g}” na portretach. Dlatego potrzebują regularnego {g|Encyclopedia:Rest}odpoczynku{/g}.\nAby odzyskać siły, rozbij obóz i odpocznij. Aby rozbić obóz, użyj funkcji „Obóz”: naciśnij <b>{console_bind|RightBottom}</b> i wybierz „Odpoczynek”. Następnie wskaż miejsce na obóz. Obóz zajmuje dużo miejsca, więc znajdź odpowiednie.\nPodczas odpoczynku wszystkie postacie odzyskują część utraconych {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Postacie rzucające {g|Encyclopedia:Spell}czary{/g} odzyskują też swoje czary.\nOdpoczynek pomaga również pozbyć się niektórych negatywnych stanów. Trwa co najmniej 8 godzin."
+  },
+  "8f68b6fc-3fff-4497-8599-e9e6ae7b251a": {
+    "src": "aaca0a7b5a4b",
+    "pl": "<b>Teleportacja</b>\n{g|Encyclopedia:Spell}Czar{/g} teleportacji przenosi jedną lub więcej istot albo przedmiotów na dużą odległość. Najpotężniejsze z tych czarów pozwalają przekraczać granice planów. W odróżnieniu od przyzywania przeniesienie działa (o ile nie zaznaczono inaczej) w jedną stronę i nie można go rozproszyć.\nTeleportacja to natychmiastowa podróż przez Plan Astralny. Wszystko, co blokuje podróż astralną, blokuje też teleportację."
+  },
+  "8f740d23-1df1-400d-b5a0-84c3da554004": {
+    "src": "7e5624e344bd",
+    "pl": "Dziennik zawiera twoje obecne zadania i sprawy do załatwienia. Gdy ich stan się zmieni, zobaczysz też powiadomienie na głównym ekranie. Aby otworzyć dziennik, naciśnij<b>{console_bind|RightBottom}</b> i wybierz „Dziennik”."
+  },
+  "8fda3a52-3e48-44d9-9988-6b526b788f4a": {
+    "src": "6e441af95674",
+    "pl": "Podstawowe pojęcia"
+  },
+  "91647fb0-48ae-4251-8669-7f5ba60b10b8": {
+    "src": "7443f039d441",
+    "pl": "Atuty to zdolności niezwiązane z {g|Encyclopedia:Race}rasą{/g}, klasą ani {g|Encyclopedia:Skills}umiejętnościami{/g}, na przykład wyjątkowo szybki refleks, który pozwala prędzej reagować na niebezpieczeństwo, wprawa w zadawaniu potężnych ciosów bronią do walki wręcz albo talent do odbijania wystrzelonych w ciebie strzał.\nNiektóre atuty są bardziej przydatne dla określonych postaci niż dla innych. Wiele z nich zmienia lub wzmacnia zdolności klasowe albo łagodzi ograniczenia klas, a inne dają {g|Encyclopedia:Bonus}premie{/g} do statystyk lub pozwalają wykonywać {g|Encyclopedia:CA_Types}akcje{/g}, które normalnie są niedozwolone.\nWybierając atuty, dostosujesz postać do siebie i uczynisz ją jedyną w swoim rodzaju."
+  },
+  "95079738-a763-492a-8f68-2e8c27564fb6": {
+    "src": "dedf4138f940",
+    "pl": "Akcja ruchu"
+  },
+  "96da2bc9-e16b-4d7c-92fd-a26f858e30c0": {
+    "src": "26c9189ff200",
+    "pl": "Baśniowy smok"
+  },
+  "97d60242-1baf-48ee-9dd4-e41fd2617fab": {
+    "src": "5dc3396ac5c6",
+    "pl": "Poszukiwacze przygód"
+  },
+  "99372625-b0de-400e-8284-baf00c9dea34": {
+    "src": "28e5178de4ec",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Wisdom}Roztropność{/g}. Nie można z niej korzystać, jeśli postać nie jest w niej wyszkolona.\nZnawstwo (natura) wyraża wiedzę postaci o świecie przyrody oraz jej zdolność do kierowania dzikimi stworzeniami i ich tresury.\nOto przykłady użycia umiejętności Znawstwo (natura):\n• Przypominanie sobie wiadomości o podziemiach lub naturze.\n• Opóźnianie {g|ConditionFatigued}zmęczenia{/g} podczas podróży po mapie świata."
+  },
+  "99407765-8f66-4053-b8aa-42ed3da9e3b4": {
+    "src": "dbaf731ddb07",
+    "pl": "Na tej wyspie spotkasz samotnego najemnika, który stracił już wszelką nadzieję na ratunek. Z radością dołączy do twojej wyprawy."
+  },
+  "9a2b1bba-75f5-436f-8ee9-ed1da341c108": {
+    "src": "3f8e471850cc",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie na stałe {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}."
+  },
+  "9a9cb8e8-3d65-407a-baa4-1996382f8b51": {
+    "src": "35e8bfca2413",
+    "pl": "Badanie istoty"
+  },
+  "9afee245-bb01-472a-91f0-a9dd61526477": {
+    "src": "91151eec1d3c",
+    "pl": "Olbrzymia żaba"
+  },
+  "9b90ec9f-61cc-4820-80ab-b9792abf9847": {
+    "src": "16ddde3f3b1f",
+    "pl": "Przeklęta nagroda"
+  },
+  "9beb48b1-b5e4-4c54-90f6-cfd6889cbd2f": {
+    "src": "5dc3396ac5c6",
+    "pl": "Poszukiwacze przygód"
+  },
+  "9c520f78-5bb9-4ce6-a28c-9921d410ab65": {
+    "src": "e954a1269b8a",
+    "pl": "Rany i śmierć"
+  },
+  "9cae1315-cb75-4926-a0f5-939229eeaed4": {
+    "src": "7d3f0b0bd955",
+    "pl": "Tę istotę niesłychanie trudno zranić. Otrzymuje rangę mityczną, {g|Encyclopedia:Energy_Resistance}odporność{/g} 15 na wszystkie rodzaje energii, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 15/epicka, {g|Encyclopedia:Bonus}premię{/g} +4 do naturalnego pancerza, a pierwszy {g|Encyclopedia:Attack}atak{/g} wymierzony w tę istotę nie zadaje {g|Encyclopedia:Damage}obrażeń{/g}. Ponadto za każdym razem, gdy istota wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, {g|Encyclopedia:Dice}rzuca{/g} dwukrotnie i wybiera lepszy wynik."
+  },
+  "9cd159f0-fab8-47ed-b8dd-7f12bc708212": {
+    "src": "bf10a5ee1fab",
+    "pl": "Dzik"
+  },
+  "9d278e0f-e79b-44c8-a737-ca45737efb4e": {
+    "src": "51a345399e48",
+    "pl": "Podatność na energię sprawia, że istota otrzymuje o 50% więcej {g|Encyclopedia:Damage}obrażeń{/g} od tego jej rodzaju (jak zimno czy elektryczność, zobacz {g|Encyclopedia:Spell_Descriptor}określniki czarów{/g}). Jeśli istota ma zarówno podatność, jak i {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię, a {g|Encyclopedia:Spell}czar{/g} pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, efekty stosuje się w następującej kolejności:\n1. rzut obronny; 2. podatność na energię; 3. odporność na energię."
+  },
+  "9d9917e2-fddf-4a86-80a4-682fcf696d35": {
+    "src": "77942dd5bfe4",
+    "pl": "Kobold"
+  },
+  "9da57fef-f638-46d3-a261-df3e83053b64": {
+    "src": "2a0ecde022c8",
+    "pl": "Driada"
+  },
+  "9daada06-2d13-47bb-91e2-34df43ff1565": {
+    "src": "055768e288c2",
+    "pl": "Athach"
+  },
+  "9db6e7cf-4dfa-4e87-a42d-44ed906bd732": {
+    "src": "810141e78379",
+    "pl": "Ta wyspa kryje szczególny skarb: wyjątkowy magiczny przedmiot."
+  },
+  "9dbcb1c8-c4be-4ca8-bc6f-30cce2791f4c": {
+    "src": "02705f386b86",
+    "pl": "Każdy członek twojej drużyny na stałe otrzymuje efekt zwiększający o 25% wszystkie {g|Encyclopedia:Damage}obrażenia{/g} zadawane jednym losowo wybranym żywiołem z listy: kwas, zimno, elektryczność, ogień, dźwięk."
+  },
+  "9e851c12-d011-4b60-97f4-88db02de4523": {
+    "src": "9a0579bd0c45",
+    "pl": "Linnorm"
+  },
+  "9fd3e63c-6f9e-4a17-b59a-f427824bfb6c": {
+    "src": "aa675b7a4867",
+    "pl": "Manewry bojowe"
+  },
+  "a08a693a-7752-4032-8cf1-55355090ff1d": {
+    "src": "16f5a31d06fc",
+    "pl": "Wraz z poziomami istota zyskuje dodatkowe kości wytrzymałości. Kości wytrzymałości służą do określenia maksymalnych {g|Encyclopedia:HP}punktów wytrzymałości{/g} istoty.\nW przypadku postaci graczy liczba kości wytrzymałości jest równa {g|Encyclopedia:Character_Level}poziomowi postaci{/g}. Aby poznać kości wytrzymałości istoty, możesz ją zbadać.\nOd kości wytrzymałości często zależą efekty {g|Encyclopedia:Spell}czarów{/g}."
+  },
+  "a0e6385f-11c0-4ea4-bb4b-fa83128ee13b": {
+    "src": "a0c10b8c60f7",
+    "pl": "Widmowe zbroje powstają ze zwłok rycerzy i żołnierzy zabitych zdradziecko, a nie w bitwie, albo w starciach uważanych za zbrodnię nawet w ogniu wojny. Wyglądają jak ożywione pancerze, które chodzą lub unoszą się w powietrzu z własnej woli. Większość z nich nawiedza komnaty i spustoszone pola bitew, na których zginęły, i szuka zemsty na swoich mordercach, a jeśli to niemożliwe, staje do walki z każdą żywą istotą, która może dać im okazję, by raz jeszcze stoczyć bój. Nikczemni nekromanci odkryli też sposób wiązania gwałtownych duchów ze zbrojami. Tak powstają upiorni słudzy, którzy łączą nieskończoną cierpliwość z zimną brutalnością. Widmowe zbroje mają różne kształty i rozmiary. Niektóre wydają się jedynie ożywionymi hełmami, inne przypominają opancerzonych olbrzymów."
+  },
+  "a178c12f-591f-4fb5-b986-373496e025f5": {
+    "src": "1279deada95c",
+    "pl": "Bezpieczna przystań"
+  },
+  "a1df8d90-2764-46b6-9ff5-5a08f722f14d": {
+    "src": "9096c731962f",
+    "pl": "Niektóre efekty magiczne zapewniają ukrycie przed {g|Encyclopedia:Attack}atakami{/g}.\n<b>Szansa na chybienie z powodu ukrycia</b>\nUkrycie daje celowi udanego {g|Encyclopedia:Attack}ataku{/g} 20% szans na to, że atakujący jednak chybił. Efekty ukrycia się nie kumulują.\n<b>Całkowite ukrycie</b>\nUdany atak na wroga z całkowitym ukryciem ma 50% szans na chybienie. Przeciw przeciwnikowi z całkowitym ukryciem nie można wykonać {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}.\n<b>Ignorowanie ukrycia</b>\nUkrycie nie zawsze jest skuteczne. Na przykład {g|SpellsInvisibility}niewidzialność{/g} zapewnia całkowite ukrycie, ale przeciwnicy mogą użyć czarów takich jak {g|SpellsSeeInvisibility}widzenie niewidzialnego{/g}, {g|SpellsTrueSeeing}prawdziwe widzenie{/g} lub {g|SpellsEcholocation}echolokacja{/g}, by zignorować efekty ukrycia."
+  },
+  "a1e01a23-53f3-4a64-8e14-2b425b216032": {
+    "src": "37b7cd4249fa",
+    "pl": "Członkowie drużyny mogą użyć {g|Encyclopedia:Skills}umiejętności{/g} Wiedza i Znawstwo, by zbadać wrogą istotę i spróbować określić jej podstawowe cechy, w tym obronę, {g|Encyclopedia:Attack}ataki{/g} i {g|Encyclopedia:Special_Abilities}zdolności specjalne{/g}. Podczas pierwszego spotkania z istotą każdy członek drużyny wykonuje {g|Encyclopedia:Check}test{/g} odpowiedniej umiejętności Wiedza lub Znawstwo. Od najwyższego wyniku zależy, ile dowie się drużyna. Jeśli testy się nie powiodły, kolejną szansę na zbadanie istoty dostaniesz po jej zabiciu lub po zwiększeniu rangi umiejętności przy awansie.\nAby zobaczyć, co drużyna wie o istocie, najedź na nią kursorem i naciśnij <b>{console_bind|DpadDown}</b>."
+  },
+  "a27a0390-e384-4bff-8457-1dcdf47ca3da": {
+    "src": "7def2d5ca100",
+    "pl": "Meduza"
+  },
+  "a2b11b17-7078-4b4d-8a34-2788418418db": {
+    "src": "b2718100f050",
+    "pl": "W tej części znajdziesz artykuły o podstawach rozgrywki."
+  },
+  "a5670814-4138-4258-818f-93d76437f75d": {
+    "src": "d60f8380fdd4",
+    "pl": "<b>Obrażenia:</b> {g|Encyclopedia:Damage}Obrażenia{/g} zadane przy udanym {g|Encyclopedia:Attack}ataku{/g} zależą od statystyk broni i innych czynników, na przykład wzmacniających {g|Encyclopedia:Spell}czarów{/g}. Wyniki testów ataku i wysokość obrażeń znajdziesz w dzienniku walki."
+  },
+  "a58e3c92-114a-4615-b0ab-9d822ed9230a": {
+    "src": "b0e863bae34d",
+    "pl": "Istota z tą zdolnością otrzymuje dwa dodatkowe ataki pazurami, których może użyć tylko przeciw pochwyconemu wrogowi. Aby użyć {g|Encyclopedia:Rake}rozorania{/g}, istota musi zacząć turę z pochwyconym wrogiem."
+  },
+  "a66cb15b-1515-42d0-be7e-aa543f263900": {
+    "src": "642c65091b21",
+    "pl": "W twojej drużynie może być maksymalnie pięcioro towarzyszy. Aby wybrać jedną postać, kliknij jej portret lub naciśnij odpowiedni klawisz. Aby wybrać kilka postaci naraz i wydać im ten sam rozkaz, przytrzymaj lewy przycisk myszy i narysuj wokół nich ramkę. Aby wybrać wszystkie postacie, naciśnij [{bind|SelectAllCharacters}]."
+  },
+  "a6d63358-c570-4212-8d64-25514d091f99": {
+    "src": "65fbe86aa2b8",
+    "pl": "Wiatry przypadku"
+  },
+  "a7c8fc8f-7ba1-4220-9b5c-351943b0dc9a": {
+    "src": "0875978a80eb",
+    "pl": "Mandragora"
+  },
+  "aa4b9724-db3f-4c71-9157-0a1e049e042d": {
+    "src": "d1e081cb0af6",
+    "pl": "Rok"
+  },
+  "ab68136b-8222-4a81-bf1e-8f281f9d0706": {
+    "src": "dbacc8ccae71",
+    "pl": "Ataki wręcz"
+  },
+  "ab6fcb68-ccd0-4ec2-8574-4e0d1951424b": {
+    "src": "e49baa8b4ec7",
+    "pl": "Na tej wyspie piraci ukrywają swoje nieuczciwie zdobyte łupy. Odwiedziny u nich mogą przynieść ci fortunę, ale nie licz na to, że łatwo ją oddadzą!"
+  },
+  "abdce2af-6b1b-473f-a7a1-279fefae1ec9": {
+    "src": "5d8556cdc023",
+    "pl": "Kliknij miejsce, do którego chcesz pójść, a postać ruszy w jego kierunku. Miejsce to oznaczy specjalny symbol. Jeśli nie da się tam dojść, symbol pojawi się w najbliższym dostępnym miejscu."
+  },
+  "ad41048c-c5bc-4849-8c2f-527081ba1a07": {
+    "src": "927878ac9c94",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Intelligence}Intelekt{/g}. Nie można z niej korzystać, jeśli postać nie jest w niej wyszkolona.\n{g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g} wyraża wiedzę postaci o {g|Encyclopedia:Spell}czarach{/g}, magicznych przedmiotach i rozmaitych tajnikach magii.\nOto przykłady użycia umiejętności Wiedza (tajemna):\n• Spisywanie zwojów z czarami wtajemniczeń podczas {g|Encyclopedia:Rest}obozowania{/g}.\n• Identyfikowanie znalezionych magicznych przedmiotów.\n• Uczenie się czarów z ksiąg i zwojów."
+  },
+  "aeacd8dd-8b83-423f-bafc-c367063cffa2": {
+    "src": "7076ce874b1d",
+    "pl": "Rozoranie"
+  },
+  "af03d428-d16b-4998-9590-e31d40eef2d3": {
+    "src": "da8f7e086212",
+    "pl": "Bezpieczne miejsce"
+  },
+  "b0519955-3bc2-4237-8344-c2219824ebcf": {
+    "src": "683b4ce27b2e",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie na stałe {g|Encyclopedia:Bonus}premię{/g} +1 do losowego {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
+  },
+  "b1943822-b6dc-4702-ac41-0ac58c81c2fc": {
+    "src": "e8ba8d3d827a",
+    "pl": "Żywiołak ziemi"
+  },
+  "b2fa2754-51a9-4b3c-a56c-70af7ea7961a": {
+    "src": "745261d6c656",
+    "pl": "Dobry szyk to połowa zwycięstwa. System szyków pomaga utrzymać linię w walce. Kliknij ten przycisk, aby wybrać jeden ze standardowych szyków, na przykład trójkąt, albo stworzyć własny."
+  },
+  "b304da29-747b-4e60-b7d9-60407c52cdfb": {
+    "src": "ada70946ea8e",
+    "pl": "Erynia"
+  },
+  "b31a7935-7658-4939-bd8a-cda2aaefdd5c": {
+    "src": "48331ade3113",
+    "pl": "<b>{g|Encyclopedia:Armor_Class}Klasa Pancerza{/g}:</b> im wyższa Klasa Pancerza postaci, tym trudniej ją skutecznie {g|Encyclopedia:Attack}zaatakować{/g}. Składa się na nią podstawowa obrona 10 i inne czynniki, takie jak statystyki ekwipunku, {g|Encyclopedia:Bonus}premia{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g}, zdolności bierne itd."
+  },
+  "b57b2ba6-2761-49d2-a332-9773251f614e": {
+    "src": "92fe800d08d3",
+    "pl": "<b>{g|Encyclopedia:Attack}Atak{/g} podczas szarży</b>\nPo ruchu możesz wykonać pojedynczy {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do testu ataku i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} do początku swojej następnej tury.\nSzarżująca postać otrzymuje premię +2 do testów ataku {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} przy szarży byka na przeciwnika.\nNawet jeśli masz dodatkowe ataki, na przykład dzięki wysokiej {g|Encyclopedia:BAB}bazowej premii do ataku{/g} lub walce kilkoma broniami, podczas szarży wykonujesz tylko jeden atak."
+  },
+  "b76908ca-eb89-43f9-a84a-95b087cf9850": {
+    "src": "759ece97a5ea",
+    "pl": "Tu dowiesz się, jak działa magia w grze."
+  },
+  "b781e920-bef6-4bf8-804a-7a399dc2509f": {
+    "src": "bfe94281206d",
+    "pl": "Zwoje to przedmioty jednorazowe, które pozwalają jeden raz użyć zapisanego na nich {g|Encyclopedia:Spell}czaru{/g}. Aby użyć zwoju, postać musi umieć rzucić zapisany czar, znać {g|Encyclopedia:Skills}umiejętność{/g} {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} albo mieć ten czar na liście czarów jednej ze swoich klas. Dla wygody rzeczy takie jak zwoje najlepiej umieścić w miejscach szybkiego dostępu postaci."
+  },
+  "b79f8f57-e353-485a-9119-c6c832a836f4": {
+    "src": "9d60841e0a78",
+    "pl": "Test"
+  },
+  "b8618e86-6647-4a69-b216-24b40c77260b": {
+    "src": "ac0fdf1d02b7",
+    "pl": "To maksymalna {g|Encyclopedia:Bonus}premia{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, na jaką pozwala ten rodzaj pancerza (i tarcze wieżowe). Przy ustalaniu KP noszącego premię ze Zręczności wyższą od tej liczby obniża się do tej liczby. Cięższe pancerze ograniczają swobodę ruchów i utrudniają noszącemu uchylanie się przed ciosami. Ograniczenie to nie dotyczy innych zdolności związanych ze Zręcznością.\nNa przykład postać z premią ze Zręczności +4 nosi pełną zbroję płytową. Ponieważ maksymalna premia ze Zręczności pełnej zbroi płytowej wynosi +1, do KP postaci dodaje się tylko +1 ze Zręczności.\nMaksymalną premię ze Zręczności do Klasy Pancerza może też ograniczać obciążenie postaci (ilość noszonego ekwipunku, wliczając pancerz). Przy średnim obciążeniu maksymalna premia ze Zręczności do KP wynosi +3, a przy dużym tylko +1."
+  },
+  "b86daac1-47fe-4aa0-8a1b-95ef423c58fd": {
+    "src": "801930049c32",
+    "pl": "<b>Skutki utraty punktów wytrzymałości</b>\nJeśli punkty wytrzymałości postaci wynoszą 0 lub mniej, ale ich ujemna wartość jest mniejsza niż jej {g|Encyclopedia:Constitution}Kondycja{/g}, postać jest nieprzytomna.\nGdy ujemne punkty wytrzymałości dorównają twojej Kondycji, giniesz. W trybie fabularnym postacie nigdy nie giną.\n<b>Nieprzytomność</b>\nNieprzytomność to jeden ze stanów {g|Encyclopedia:Helpless}bezbronności{/g}, w których nie można wykonywać żadnych {g|Encyclopedia:CA_Types}akcji{/g}. Po bitwie nieprzytomne postacie {g|Encyclopedia:Healing}leczą{/g} część {g|Encyclopedia:HP}punktów wytrzymałości{/g}, odzyskują przytomność i wstają.\n<b>Próg śmierci</b>\nGdy postać ginie po raz pierwszy, po bitwie wraca do życia, ale otrzymuje efekt „na progu śmierci”. Następnym razem zginie naprawdę i trzeba będzie ją wskrzesić. Dzieje się tak tylko na poziomie śmiałym lub łatwiejszym albo gdy włączono specjalną opcję.\n<b>Śmierć</b>\nMartwe postacie można wskrzesić niektórymi {g|Encyclopedia:Spell}czarami{/g} lub zwojami, takimi jak {g|SpellsRaiseDead}wskrzeszenie zmarłych{/g} lub {g|SpellsResurrection}zmartwychwstanie{/g}. Jeśli nie masz postaci, która zna potrzebny czar, w bezpiecznym miejscu, na przykład w {g|Encyclopedia:Rest}obozie{/g} lub mieście, możesz znaleźć kogoś, kto go dla ciebie rzuci."
+  },
+  "bc3dddac-7325-496d-ab33-9471ec596738": {
+    "src": "afa829a7c6fc",
+    "pl": "To nie jest akcja"
+  },
+  "bca855bc-52ed-4e4b-bb76-2088f30ea662": {
+    "src": "ec4fa569c942",
+    "pl": "Broń lekka, jednoręczna i dwuręczna"
+  },
+  "bd65e576-4ca4-494a-957e-e71d08d790c0": {
+    "src": "aa2f1e1d5401",
+    "pl": "Ataki naturalne"
+  },
+  "bdfc093c-8039-4baf-aaa0-be4458d05fbf": {
+    "src": "ca8536ee1b2d",
+    "pl": "Charyzma (Cha)"
+  },
+  "bea76062-e4ef-41c5-b23c-21c36581399e": {
+    "src": "23067188f33b",
+    "pl": "Astradaemon"
+  },
+  "bf568e44-2535-4ee1-a75f-b5583b3fbc6d": {
+    "src": "454a3244fdfb",
+    "pl": "Aby wyruszyć do jakiegoś miejsca, wybierz kursorem kierunek lub miejsce i naciśnij <b>{console_bind|Confirm}</b>. O położeniu ważnych miejsc dowiesz się z rozmów z postaciami albo natrafisz na nie w podróży. Gdy dowiesz się o jakimś miejscu, drogę do niego musisz znaleźć samodzielnie. Po drodze czekają cię losowe spotkania. Mogą cię {g|Encyclopedia:Attack}zaatakować{/g} potwory albo możesz zawrzeć nowe znajomości. Po opuszczeniu miejsca losowego spotkania nie da się tam wrócić.\nKliknij tę ikonę, aby opuścić obszar."
+  },
+  "c08e0958-b2ed-41c2-a454-1ccf27cd8976": {
+    "src": "cab7506c9007",
+    "pl": "Stan nieprzygotowania"
+  },
+  "c12835f4-6161-477e-bf21-a6b2d613b36b": {
+    "src": "4221e847d68c",
+    "pl": "Bonus za zamówienie przedpremierowe"
+  },
+  "c1534ab5-1f73-4e89-9dec-e037cc651e52": {
+    "src": "498f5d3dd82b",
+    "pl": "Ta istota żywiła się mocą nahyndriańskiego kryształu. Jest szybka i zabójcza, a jej prędkość i zwinność są niewiarygodne. Istota otrzymuje 2 rangi mityczne, {g|Encyclopedia:Bonus}premię{/g} +20 do {g|Encyclopedia:Initiative}inicjatywy{/g} i premię z uniku +1 do {g|Encyclopedia:Armor_Class}KP{/g}. Zyskuje też zdolność uchylania się, a jej {g|Encyclopedia:Speed}szybkość{/g} rośnie o 30 stóp, ale najwyżej do podwojonej bazowej szybkości istoty. Ponadto za każdym razem, gdy istota wykonuje {g|Encyclopedia:Check}test{/g} inicjatywy, {g|Encyclopedia:Dice}rzuca{/g} dwukrotnie i wybiera lepszy wynik."
+  },
+  "c3ffdcf0-6c8a-4b9c-8e0a-f0f46e480e01": {
+    "src": "f60af8ec6665",
+    "pl": "Rój mandragor"
+  },
+  "c481d5e7-0f1f-407a-a36e-e7175bff2e21": {
+    "src": "d7d845abf74c",
+    "pl": "Tu dowiesz się przydatnych rzeczy o właściwościach ekwipunku, zarówno broni, jak i pancerzy."
+  },
+  "c70f3a6c-787a-4bff-baa5-5b84bcec8627": {
+    "src": "2fe14d86fe7f",
+    "pl": "Gdy istota próbuje wykonać {g|Encyclopedia:CA_Types}akcję{/g}, której powodzenie nie jest pewne, musi wykonać jakiś {g|Encyclopedia:Check}test{/g} (zwykle test {g|Encyclopedia:Skills}umiejętności{/g}). Aby się powiodło, wynik testu musi być równy stopniowi trudności (ST), czyli liczbie wyznaczonej dla tej akcji, lub od niego wyższy. Wyższy ST oznacza trudniejszy test."
+  },
+  "c7597172-d1d9-43c4-9598-7e55eb71f168": {
+    "src": "0561011b7369",
+    "pl": "Niewrażliwość na energię"
+  },
+  "c77e1c5c-7879-494c-ab8f-1fb982227df0": {
+    "src": "604cb929ec81",
+    "pl": "Ulepszony atak naturalny"
+  },
+  "ca80fa63-461d-4d74-a333-08942271cdfa": {
+    "src": "500e0894a43f",
+    "pl": "KP nieprzygotowanego"
+  },
+  "cb033918-cf33-4a60-b952-d30238b328ab": {
+    "src": "78c490c33e00",
+    "pl": "Czasem twoja postać musi podjąć trudną decyzję, kierując się sumieniem (lub jego brakiem). Takie decyzje wpływają na jej {g|Encyclopedia:Alignment}charakter{/g} i stopniowo przesuwają ją w stronę dobra lub zła, prawa lub chaosu. W niektórych dialogach są specjalne opcje, dostępne tylko dla postaci o określonym charakterze. Twoje wybory mogą też mieć dla postaci przykre skutki, zwłaszcza w przypadku klas silnie zależnych od bóstwa (paladynów, kapłanów, inkwizytorów, druidów itd.)."
+  },
+  "cb8c351e-e587-4844-a7c8-a56508b22d3a": {
+    "src": "24354ad96c49",
+    "pl": "Nixie"
+  },
+  "cbfd59fd-525a-4853-b3a3-5523d2db85ec": {
+    "src": "07c21d0ae607",
+    "pl": "Istota ze {g|Encyclopedia:Special_Abilities}zdolnością specjalną{/g} szybkie leczenie odzyskuje {g|Encyclopedia:HP}punkty wytrzymałości{/g} w wyjątkowym tempie, zwykle 1 lub więcej na {g|Encyclopedia:Combat_Round}rundę{/g}. Szybkie leczenie działa nawet wtedy, gdy istota jest {g|Encyclopedia:Injury_Death}nieprzytomna{/g}, aż do jej śmierci."
+  },
+  "cce0c18e-131f-41ee-8be1-a97036bbda96": {
+    "src": "388c985d6f38",
+    "pl": "W trakcie gry napotkasz wiele wyzwań. Czasem trzeba będzie przekonać kogoś, by zrobił to, czego chcesz, czasem wspiąć się po chybotliwej drabinie albo obronić się przed {g|Encyclopedia:Spell}czarem{/g} wroga. Wszystkie te wyzwania nazywamy testami. Najczęstsze rodzaje to {g|Encyclopedia:Attack}testy ataku{/g}, testy {g|Encyclopedia:Ability_Scores}atrybutów{/g}, testy {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Saving_Throw}rzuty obronne{/g}.\nAby zdać test i pomyślnie wykonać zamierzoną {g|Encyclopedia:CA_Types}akcję{/g}, trzeba rzucić {g|Encyclopedia:Dice}k20{/g} i zmodyfikować wynik różnymi wartościami, najczęściej {g|Encyclopedia:Bonus}premiami{/g} i {g|Encyclopedia:Penalty}karami{/g}, które pochodzą z rozmaitych zdolności i efektów twoich postaci, wrogów lub otoczenia. Test jest udany, jeśli jego wynik (suma rzutu k20 oraz wszystkich premii i kar) jest równy {g|Encyclopedia:DC}stopniowi trudności (ST){/g} testu lub od niego wyższy."
+  },
+  "ce326753-69f2-4030-852c-2a7b45141401": {
+    "src": "a80a16ab1242",
+    "pl": "Modyfikatory w walce"
+  },
+  "ce824506-af8f-43cf-918e-87039f612d01": {
+    "src": "4cc7149a2ba7",
+    "pl": "Charyzma określa siłę osobowości postaci, jej osobisty urok, zdolność przewodzenia i wygląd.\nOto przykłady użycia modyfikatora z Charyzmy:\n• {g|Encyclopedia:Check}Testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} i {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g}.\n• {g|Encyclopedia:DC}ST{/g} przekazywania energii kapłanów i paladynów, którzy próbują zranić nieumarłych.\nBardowie, paladyni, furiaci krwi, wyrocznie, skaldowie i zaklinacze otrzymują liczbę dodatkowych {g|Encyclopedia:Spell}czarów{/g} zależną od swojej Charyzmy. Minimalna Charyzma potrzebna do rzucenia ich czaru wynosi 10 + poziom czaru."
+  },
+  "cf20cb7c-eafc-4234-b645-22dc3f848a0a": {
+    "src": "907d2b0b182d",
+    "pl": "Olbrzymia stonoga"
+  },
+  "cfddda7e-db3a-40d5-bb98-bd81f6cd6feb": {
+    "src": "0b8286bf521d",
+    "pl": "Mit"
+  },
+  "cfe6d1bf-a7c6-4a3c-b64f-aac62dad9699": {
+    "src": "621585acde4d",
+    "pl": "Każda postać i istota ma premię do manewrów bojowych (PMB), która określa jej zdolność do wykonywania {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. PMB istoty oblicza się według wzoru:\nPMB = {g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Strength}Siły{/g} + specjalny modyfikator z {g|Encyclopedia:Size}rozmiaru{/g}."
+  },
+  "d0eb45ab-90e4-4f98-87aa-9a7c72d020f1": {
+    "src": "11d6fdf69d68",
+    "pl": "Większość mechaniki gry opiera się na zasadach papierowej gry fabularnej Pathfinder, w której o wyniku różnych działań decydują kości.\nNajczęściej używa się kości dwudziestościennej (w zasadach oznaczanej k20). Rzuca się nią podczas {g|Encyclopedia:Attack}ataków{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i w wielu innych sytuacjach. Gdy trzeba rzucić kośćmi, rodzaj rzutu zapisuje się jako XkN, gdzie N to liczba ścian użytej kości, a X to liczba rzucanych kości. Na przykład 1k20 oznacza wynik od 1 do 20 (jeden rzut kością dwudziestościenną), a 2k6 wynik od 2 do 12 (rzut dwiema kośćmi sześciościennymi i zsumowanie wyników).\nJest wiele rodzajów kości, ale najczęstsze to: k3, k4, k6, k8, k10, k12, k20."
+  },
+  "d11c06ad-c119-45a5-833e-ac54e6d87206": {
+    "src": "1f42d943e8d0",
+    "pl": "Ankou"
+  },
+  "d1fbff59-d317-4c66-864a-496e2892053d": {
+    "src": "5fbd0eedb676",
+    "pl": "W twojej drużynie może być maksymalnie pięcioro towarzyszy. Aby wybrać jedną postać, naciśnij <b>{console_bind|LeftBottom}</b>.\n{br}Aby połączyć kilka postaci i wydać im wszystkim to samo polecenie, naciśnij <b>{console_bind|LeftBottom}</b>, najedź kursorem na postać, którą chcesz dołączyć, i naciśnij <b>{console_bind|Func02}</b>.\n{br}Aby połączyć wszystkie postacie, przytrzymaj <b>{console_bind|Func02}</b>."
+  },
+  "d22337c9-83b0-45b6-b7d5-041ec3bc74a2": {
+    "src": "b397fd22e167",
+    "pl": "Nahyndriański kryształ"
+  },
+  "d27dceec-0d14-4da6-a8c1-823d1e154308": {
+    "src": "42f34c8f5b3c",
+    "pl": "Postać wykonująca {g|Encyclopedia:MeleeAttack}atak wręcz{/g} otrzymuje {g|Encyclopedia:Bonus}premię{/g} z oskrzydlania +2, jeśli przeciwnikowi {g|Encyclopedia:Threatened_Area}zagraża{/g} jej sojusznik."
+  },
+  "d2db19ba-ce65-43f5-934a-2ae58a8d3de6": {
+    "src": "9e411ce14969",
+    "pl": "Doświadczony kapitan"
+  },
+  "d2dedb0a-57b8-42f0-a43a-7ab222ae70c2": {
+    "src": "b77e7c5aa650",
+    "pl": "Za zwycięstwa w walce i inne sukcesy twoje postacie otrzymują {g|Encyclopedia:XP}punkty doświadczenia{/g}. Po zdobyciu odpowiedniej ilości doświadczenia postać awansuje na nowy poziom. Pozwala to wziąć nową klasę albo podnieść poziom w jednej z już posiadanych. Awans daje też inne korzyści, na przykład zwiększa maksymalne {g|Encyclopedia:HP}punkty wytrzymałości{/g} postaci. Jeśli dopiero zaczynasz i chcesz najpierw poznać grę, trzymaj się wybranej na początku klasy, dopóki nie poczujesz się na tyle pewnie, by wziąć kolejną."
+  },
+  "d3bac665-cb3b-4baa-9f88-866216f90f71": {
+    "src": "056651989b0d",
+    "pl": "Na tej wyspie osiedlili się piraci. Jeśli szukasz skarbów, warto odwiedzić to miejsce."
+  },
+  "d40d9fd9-3174-47e2-9af7-fb240099496b": {
+    "src": "bc0b7e930945",
+    "pl": "Runda walki"
+  },
+  "d50139bf-00a8-4c42-8966-b59194af8066": {
+    "src": "75e67397a67e",
+    "pl": "Golem adamantytowy"
+  },
+  "d506cd8b-c53c-424a-98d4-b5be5fc01925": {
+    "src": "d5e81b7dba6d",
+    "pl": "Ślepowyczucie pozwala istocie dostrzegać pobliskie istoty, których nie widzi. Istota ze ślepowyczuciem zwykle nie musi wykonywać {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}, by zauważyć i zlokalizować istoty w zasięgu tej zdolności. Przeciwnik, którego nie widać, ma całkowite {g|Encyclopedia:Concealment}ukrycie{/g} (50% szans na chybienie) przed istotą ze ślepowyczuciem. Stworzenie ze ślepowyczuciem i tak traci {g|Encyclopedia:Bonus}premię{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} przeciwko {g|Encyclopedia:Attack}atakom{/g} stworzeń, których nie widzi."
+  },
+  "d5b64eb2-274f-4c10-8f5c-8196bd15d433": {
+    "src": "0937493ec38f",
+    "pl": "Nimfa"
+  },
+  "d6a8c0ed-9a66-4cf2-a18a-909b66099cc4": {
+    "src": "e14476c81317",
+    "pl": "Golem złoty"
+  },
+  "d7666f54-2ebd-4275-b14b-fcce407138ba": {
+    "src": "4ee35dab55e0",
+    "pl": "Satyry"
+  },
+  "d80f16b7-331e-4254-b113-bf72beb16189": {
+    "src": "b7f94ab8952f",
+    "pl": "Poziom klasy"
+  },
+  "d85888ee-0969-4b50-9f0e-54ad31899a6b": {
+    "src": "a521928ae61c",
+    "pl": "Na tej wyspie znajdziesz przeklętą miksturę lub przeklęty zwój i dostaniesz szansę na zdobycie nowych mocy."
+  },
+  "da28ce8e-9f91-4ae3-b383-c72e41b8b698": {
+    "src": "60367408ba3b",
+    "pl": "Dziennik zawiera twoje obecne zadania i sprawy do załatwienia. Gdy ich stan się zmieni, zobaczysz też powiadomienie na głównym ekranie. Aby otworzyć dziennik, naciśnij <b>{bind|OpenJournal}</b>."
+  },
+  "dafb4571-146d-4c55-b054-c5e4c786ab82": {
+    "src": "2c99f4ec9ba4",
+    "pl": "Kary to wartości liczbowe, które odejmuje się od testu {g|Encyclopedia:Attack}ataku{/g}, innych {g|Encyclopedia:Check}testów{/g} lub {g|Encyclopedia:Ability_Scores}atrybutów{/g}. Kary nie mają typu i większość z nich się kumuluje, ale tylko wtedy, gdy pochodzą z różnych źródeł (na przykład z różnych {g|Encyclopedia:Spell}czarów{/g})."
+  },
+  "deba8ac3-385b-440c-8ffb-582e6f2b66ee": {
+    "src": "a150ce221602",
+    "pl": "Komponenty"
+  },
+  "df2b900e-f5dc-4d21-b289-9f480601885a": {
+    "src": "e6c9aaa1142e",
+    "pl": "Czary objawień"
+  },
+  "dfe7250e-37f8-42d6-8994-5309e5106364": {
+    "src": "567a22f77de3",
+    "pl": "Mefit"
+  },
+  "e024da72-91de-40fe-ac13-c0546c5edc3e": {
+    "src": "1839e58c86b5",
+    "pl": "Cyklop"
+  },
+  "e090c79c-9406-487f-b9db-fe302c9bb261": {
+    "src": "df406480e9a7",
+    "pl": "Broń rozpryskowa to broń dystansowa, która rozbija się przy uderzeniu i rozlewa lub rozrzuca swoją zawartość na cel oraz pobliskie istoty lub przedmioty. Rzucana broń rozpryskowa nie wymaga {g|Encyclopedia:Weapon_Proficiency}biegłości w broni{/g}, więc nie otrzymujesz {g|Encyclopedia:Penalty}kary{/g} –4 za brak biegłości. Trafienie zadaje celowi {g|Encyclopedia:Damage}obrażenia{/g} od bezpośredniego trafienia, a wszystkim istotom w promieniu 5 stóp od celu obrażenia od rozprysku. Broń rozpryskowa nie może zadawać obrażeń precyzyjnych (takich jak obrażenia z właściwości klasowej łotrzyka, czyli ataku z zaskoczenia).\nJeśli chybisz celu, {g|Encyclopedia:Attack}atak{/g} trafia w losowe miejsce w promieniu 5 stóp od niego."
+  },
+  "e20867b1-1d4e-41b3-adcb-6c0304479754": {
+    "src": "d56f3e079551",
+    "pl": "Widmowa zbroja"
+  },
+  "e2406116-210c-4d9e-9a81-245edc54024c": {
+    "src": "3657c27fa35e",
+    "pl": "Wybory moralne"
+  },
+  "e26dd4aa-8e26-4d34-8801-d37ee845b557": {
+    "src": "046afef77a93",
+    "pl": "Testy umiejętności w dialogach"
+  },
+  "e2a540e6-5958-4090-b6db-7b67cff52b20": {
+    "src": "d14c84a436a1",
+    "pl": "Upiorny zombie cyklopa"
+  },
+  "e3fb9975-1514-4a7f-a128-37f54634d115": {
+    "src": "f369279d3ee0",
+    "pl": "Tu znajdziesz najważniejsze pojęcia mechaniki systemu fabularnego Pathfinder."
+  },
+  "e488c5a4-8f8d-4be3-ba5d-0a6112ddeacf": {
+    "src": "9b1b0d0a47b3",
+    "pl": "Pancerze i tarcze"
+  },
+  "e673e2c5-735e-43cc-b839-b67fc7c65173": {
+    "src": "ac20e650c617",
+    "pl": "Niektóre istoty, w tym wiele demonów, dzięki {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} mogą zignorować pewną część ran. Tę wartość odejmuje się od zadanych im {g|Encyclopedia:Physical_Damage}obrażeń fizycznych{/g}. Większość rodzajów RO można ominąć określonym rodzajem broni. Zaznaczono to bezpośrednio w części z wyjątkami. Na przykład RO 5/zimne żelazo oznacza, że wszelkie fizyczne {g|Encyclopedia:Damage}obrażenia{/g} zadane bronią, która nie jest z zimnego żelaza, zmniejszają się o 5. Niektóre rodzaje RO działają na wszystkie fizyczne {g|Encyclopedia:Attack}ataki{/g}. Taką RO oznacza się symbolem „—” w części z wyjątkami.\nGdy redukcja obrażeń całkowicie zniweluje obrażenia ataku, niweluje też większość towarzyszących mu efektów specjalnych, takich jak trucizna działająca przez ranę, ogłuszająca pięść mnicha czy choroba przenoszona przez rany. Ataki, które nie zadają obrażeń z powodu redukcji obrażeń celu, nie przerywają {g|Encyclopedia:Spell}rzucania czarów{/g}.\nJeśli istota ma redukcję obrażeń z więcej niż jednego źródła, obie formy się nie kumulują. Zamiast tego istota korzysta z tej redukcji, która jest najlepsza w danej sytuacji."
+  },
+  "e6ed6295-c2c7-485c-8b9e-ef5b2c5fba85": {
+    "src": "db5bea376a0d",
+    "pl": "Olbrzym"
+  },
+  "e738edac-4d04-4029-af2e-a89254ae38fc": {
+    "src": "e2b188278c13",
+    "pl": "Kara pancerza do testów"
+  },
+  "e7a5c2ae-7cbc-4f56-8817-ce3c277ff32d": {
+    "src": "bb879a40f489",
+    "pl": "Bezbronny przeciwnik śpi, jest {g|ConditionParalyzed}sparaliżowany{/g}, {g|Encyclopedia:Injury_Death}nieprzytomny{/g} lub w inny sposób zdany na twoją łaskę.\n{g|Encyclopedia:MeleeAttack}Ataki wręcz{/g} przeciw bezbronnemu celowi otrzymują {g|Encyclopedia:Bonus}premię{/g} +4. Ponadto uznaje się, że bezbronna postać ma {g|Encyclopedia:Dexterity}Zręczność{/g} 0, co daje odpowiednią {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Armor_Class}KP{/g}. Łotrzykowie, pogromcy i inne postacie potrafiące wykonać atak z zaskoczenia mogą go użyć przeciw bezbronnym celom.\nPostać może bronią do walki wręcz zadać bezbronnemu wrogowi cios łaski."
+  },
+  "eadc0153-2266-4005-aa2c-a716e740db73": {
+    "src": "fe217ecb10f5",
+    "pl": "Ta istota, przesiąknięta skażeniem Otchłani, zgarbiła się i poskręcała, a jej ciało pokryły węzły mięśni i niekształtne kończyny. Jest wolniejsza i bardziej niezdarna niż jej pobratymcy, ale za to o wiele silniejsza i wytrzymalsza. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} z naturalnego pancerza +3 do {g|Encyclopedia:Armor_Class}KP{/g}, premię +2 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g} i {g|Encyclopedia:Constitution}Kondycja{/g} oraz zaciekłość zgodnie z ogólnymi zasadami potworów, ale też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, karę –4 do {g|Encyclopedia:Charisma}Charyzmy{/g}, a jej bazowa {g|Encyclopedia:Speed}szybkość{/g} zmniejsza się o 10 stóp."
+  },
+  "eb12038c-694c-45d0-8a97-6787a1ffa46c": {
+    "src": "1122d9c225c6",
+    "pl": "Zasady walki"
+  },
+  "ece23243-5e7e-429e-8e39-723162a6492b": {
+    "src": "114a1800ecd3",
+    "pl": "Żywiołaki wody to cierpliwe i nieustępliwe istoty z żywej słodkiej lub słonej wody. Wolą się ukrywać albo wciągać przeciwników do wody, by zyskać przewagę. Jak wszystkie żywiołaki, każdy żywiołak wody ma własny, niepowtarzalny kształt i wygląd. Większość przypomina falę z niewyraźną ludzką twarzą i mniejszymi falami „ramion” po bokach. Często przybierają też postać wodnych stworzeń, takich jak rekin czy ośmiornica, lecz złożonych w całości z wody."
+  },
+  "ed2d7e37-6bf4-46d8-85b6-bd92d6ced126": {
+    "src": "0815efe9d8ce",
+    "pl": "Hydra"
+  },
+  "ee48f9cf-410f-4f95-8d0b-ff00e659bb6c": {
+    "src": "ba39aabe5da5",
+    "pl": "Relacje"
+  },
+  "ee4a74c6-71c0-4202-a31e-e17d7fe3a72f": {
+    "src": "1be4b441a949",
+    "pl": "Piekielny ogar"
+  },
+  "ee566468-8097-4a8d-a079-ec0c267dfd96": {
+    "src": "c2e97dc92d5c",
+    "pl": "<b>Tworzenie</b>\n{g|Encyclopedia:Spell}Czar{/g} tworzenia kształtuje materię, by w miejscu wskazanym przez rzucającego powstał przedmiot lub istota. Jeśli czas działania czaru jest inny niż natychmiastowy, wytwór utrzymuje magia, a gdy czar się skończy, sprowadzona istota lub przedmiot znika bez śladu. Jeśli czar działa natychmiastowo, magia służy jedynie do złożenia przedmiotu lub istoty. Taki wytwór istnieje bezterminowo i jego istnienie nie zależy od magii."
+  },
+  "ee84c329-7c38-4f61-9ddc-fa7ad6673fd2": {
+    "src": "5d2846cf393c",
+    "pl": "Premia do manewrów bojowych"
+  },
+  "ee9492e9-d31c-4a34-ac3b-a78272267522": {
+    "src": "8de958989f9f",
+    "pl": "Klasa broni określa, ile wysiłku wymaga posługiwanie się daną bronią w walce.\n<b>Broń lekka</b>\nBroń lekką trzyma się w jednej ręce, a w drugiej ręce łatwiej jej używać niż broni jednoręcznej. Przy {g|Encyclopedia:MeleeAttack}atakach wręcz{/g} główną ręką do testów {g|Encyclopedia:Damage}obrażeń{/g} dodaje się modyfikator z {g|Encyclopedia:Strength}Siły{/g} posługującego się nią, a przy {g|Encyclopedia:Attack}atakach{/g} drugą ręką połowę jego {g|Encyclopedia:Bonus}premii{/g} z Siły. Gdy broń lekką trzyma się oburącz, premia z Siły działa tak, jakby broń była trzymana tylko w głównej ręce.\n{g|Encyclopedia:UnarmedAttack}Uderzenie bez broni{/g} zawsze uznaje się za broń lekką.\n<b>Broń jednoręczna</b>\nBroni jednoręcznej można używać w głównej lub drugiej ręce. Przy atakach wręcz główną ręką do testów obrażeń dodaje się modyfikator z Siły posługującego się nią, a przy atakach drugą ręką połowę jego premii z Siły. Jeśli w walce wręcz broń jednoręczną trzyma się oburącz, do testów obrażeń dodaje się 1,5 premii z Siły postaci.\n<b>Broń dwuręczna</b>\nSkuteczne posługiwanie się dwuręczną bronią do walki wręcz wymaga obu rąk. Przy atakach wręcz taką bronią do testów obrażeń dodaje się 1,5 premii z Siły postaci."
+  },
+  "ef42d4e6-4bc6-49e5-a78e-a430f134a8ac": {
+    "src": "5d2846cf393c",
+    "pl": "Premia do manewrów bojowych"
+  },
+  "efc35282-9006-4895-ac9f-f96ecd7a53cd": {
+    "src": "35d0dfd33cc7",
+    "pl": "{g|Encyclopedia:Spell}Czary{/g} zauroczenia oddziałują na umysły innych, wpływając na ich zachowanie lub przejmując nad nim kontrolę.\nWszystkie czary Zauroczenia wpływają na umysł. Dwie podszkoły Zauroczenia dają ci wpływ na wybraną istotę."
+  },
+  "f10b2947-de3e-4032-81aa-dbb2aec2c940": {
+    "src": "f7bb26fac3a8",
+    "pl": "Żaberzwłok"
+  },
+  "f193883e-c86b-4efb-91da-8cc66513f291": {
+    "src": "5960e3bccd0c",
+    "pl": "Płochliwe i czujne jelenie żyją od Arktyki po tropiki. To bardzo elastyczne istoty, które łatwo dostosowują się do klimatu i potrafią przetrwać niemal wszędzie poza miejscami o najsurowszych temperaturach. Równie elastyczna jest ich dieta: mogą żywić się roślinami, owadami, rybami, a nawet martwymi ptakami. Jelenie świetnie pływają i zdarzało się, że pokonywały w wodzie nawet pięć mil. Statystyki te opisują typowego jelenia wirginijskiego, ale można ich też użyć dla innych podobnych zwierząt, takich jak karibu i antylopy."
+  },
+  "f1b44c7b-5331-4be4-a969-b5400fcc1785": {
+    "src": "641eb34a3e30",
+    "pl": "Klasy prestiżowe"
+  },
+  "f1c20ac6-9b40-4f42-9d54-0e998bfc2bd5": {
+    "src": "5ae38f83c265",
+    "pl": "Istota odporna na energię ma zdolność (zwykle nadzwyczajną) ignorowania części {g|Encyclopedia:Damage}obrażeń{/g} określonego rodzaju przy każdym {g|Encyclopedia:Attack}ataku{/g}, ale nie jest na nie całkiem niewrażliwa. Odporności tego samego rodzaju się nie kumulują.\nKażdą odporność określa rodzaj energii (jak zimno czy elektryczność) oraz liczba punktów obrażeń, które powstrzymuje. Na przykład „Odporność na energię (ogień) 10” zmniejsza otrzymywane {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} o 10. Nie ma znaczenia, czy obrażenia pochodzą ze zwykłego, czy z magicznego źródła.\n{g|Encyclopedia:Spell}Czary{/g} nie zostają przerwane, jeśli odporność rzucającego na energię całkowicie zniweluje obrażenia z wrogiego ataku energią."
+  },
+  "f22366f3-9e8e-4860-bf1f-36e1b6cd9487": {
+    "src": "a285ad828d79",
+    "pl": "Kondycja (Kon)"
+  },
+  "f28a2f0a-34aa-4db6-b9a5-345892046cab": {
+    "src": "b5f52b90c181",
+    "pl": "Na tej wyspie uzupełnisz zapasy. Tajemniczy kupiec chętnie zaoferuje ci swoje towary w przyjemnych cenach."
+  },
+  "f31f8103-dc6f-4931-874c-a8b41932c439": {
+    "src": "745261d6c656",
+    "pl": "Dobry szyk to połowa zwycięstwa. System szyków pomaga utrzymać linię w walce. Kliknij ten przycisk, aby wybrać jeden ze standardowych szyków, na przykład trójkąt, albo stworzyć własny."
+  },
+  "f3e598aa-bcb6-4e89-8fcf-e9847d978113": {
+    "src": "0ed0346b3b1c",
+    "pl": "Węch"
+  },
+  "f5a5fe40-9bc4-4f8e-9bea-77da8c5d2d81": {
+    "src": "de829e9a25ad",
+    "pl": "Choroby, trucizny, {g|Encyclopedia:Spell}czary{/g} i inne efekty mogą zadawać {g|Encyclopedia:Damage}obrażenia{/g} bezpośrednio twoim {g|Encyclopedia:Ability_Scores}atrybutom{/g}. Obrażenia te tymczasowo obniżają atrybut i nakładają {g|Encyclopedia:Penalty}karę{/g} na {g|Encyclopedia:Skills}umiejętności{/g} i statystyki, które od niego zależą.\nZa każde 2 punkty obrażeń jednego atrybutu otrzymujesz karę –1 do umiejętności, {g|Encyclopedia:HP}punktów wytrzymałości{/g} (w przypadku {g|Encyclopedia:Constitution}Kondycji{/g}) oraz statystyk związanych z tym atrybutem.\nJeśli suma obrażeń atrybutu dorówna jego wartości lub ją przekroczy, natychmiast tracisz {g|Encyclopedia:Injury_Death}przytomność{/g}, dopóki obrażenia nie spadną poniżej wartości atrybutu, a w przypadku Kondycji natychmiast giniesz. O ile nie zaznaczono inaczej, obrażenia atrybutów {g|Encyclopedia:Healing}leczą się{/g} w tempie 1 punktu dziennie dla każdego uszkodzonego atrybutu. Obrażenia atrybutów można leczyć czarami, takimi jak {g|SpellsRestorationLesser}pomniejsze przywrócenie{/g}.\n<b>Wyssanie atrybutu</b>\nWyssanie atrybutu to cięższa odmiana obrażeń atrybutu. Nie leczy się naturalnie, ale można je wyleczyć czarami takimi jak {g|SpellsRestoration}przywrócenie{/g}."
+  },
+  "f5cc11d8-afa1-4b10-b65c-6b86f5ba5aa2": {
+    "src": "6d684eb82f62",
+    "pl": "Pozostałe akcje"
+  },
+  "f5f4a110-7eab-46eb-8bd2-ee66097162cc": {
+    "src": "0540333c0c33",
+    "pl": "Po pokonaniu tej wyspy ty i cała twoja drużyna otrzymacie losowy {g|Encyclopedia:Feat}atut{/g}."
+  },
+  "f9029dc3-d606-4e2d-91dc-510782a1cd73": {
+    "src": "89aca6b2cb56",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Intelligence}Intelekt{/g}. Nie można z niej korzystać, jeśli postać nie jest w niej wyszkolona.\n{g|Encyclopedia:Knowledge_World}Wiedza (o świecie){/g} wyraża wiedzę postaci o ludziach, systemach, dzięki którym działa cywilizacja, i wydarzeniach historycznych, które ukształtowały dzisiejsze społeczeństwa.\nOto przykłady użycia umiejętności Wiedza (o świecie):\n• Warzenie mikstur podczas {g|Encyclopedia:Rest}obozowania{/g}.\n• Odczytywanie tekstów w obcych językach.\n• Przypominanie sobie wiadomości (o geografii, historii, miejscach lub szlachcie)."
+  },
+  "fafef5ca-29ed-42a8-b133-2c53152ac499": {
+    "src": "df1bc4984a05",
+    "pl": "Duch"
+  },
+  "fc058d8f-79eb-4053-9881-5a70b9916764": {
+    "src": "658c88d62427",
+    "pl": "Aby wyruszyć do jakiegoś miejsca, kliknij jedną ze strzałek obok znacznika drużyny. O położeniu ważnych miejsc dowiesz się z rozmów z postaciami albo natrafisz na nie w podróży. Gdy dowiesz się o jakimś miejscu, drogę do niego musisz znaleźć samodzielnie. Po drodze czekają cię losowe spotkania. Mogą cię {g|Encyclopedia:Attack}zaatakować{/g} potwory albo możesz zawrzeć nowe znajomości. Po opuszczeniu miejsca losowego spotkania nie da się tam wrócić.\nKliknij tę ikonę, aby opuścić obszar."
+  },
+  "fc6e77dc-f0de-46ce-b412-2030fa8743e6": {
+    "src": "f457fc7d9fed",
+    "pl": "Z upływem czasu postacie męczą się i działają mniej skutecznie. Pokazują to ikony stanów „{g|ConditionFatigued}zmęczenie{/g}” i „{g|ConditionExhausted}wyczerpanie{/g}” na portretach. Dlatego potrzebują regularnego {g|Encyclopedia:Rest}odpoczynku{/g}.\nAby odzyskać siły, rozbij obóz i odpocznij. Obóz rozbijesz funkcją {ui|Restcamp} (klawisz <b>[{bind|OpenRestCamp}]</b>). Po użyciu tej funkcji wskaż miejsce na obóz.\nObóz zajmuje dużo miejsca, więc znajdź odpowiednie.\nPodczas odpoczynku wszystkie postacie odzyskują część utraconych {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Postacie rzucające czary odzyskują też swoje {g|Encyclopedia:Spell}czary{/g}.\nOdpoczynek pomaga również pozbyć się niektórych negatywnych stanów. Trwa co najmniej 8 godzin."
+  },
+  "fe27daad-0f54-477d-b843-223f766f2089": {
+    "src": "ac42dce92775",
+    "pl": "Szarża to specjalna {g|Encyclopedia:Full_Round_Action}akcja całorundowa{/g}, która pozwala pokonać dystans do podwojonej {g|Encyclopedia:Speed}szybkości{/g} i {g|Encyclopedia:Attack}zaatakować{/g} w ramach tej samej {g|Encyclopedia:CA_Types}akcji{/g}. Szarża nakłada jednak ścisłe ograniczenia na sposób poruszania się."
+  },
+  "fe679d5c-7da9-41ef-8a74-9875ecbde90f": {
+    "src": "8e4b706e6868",
+    "pl": "<b>Pokonywanie RO</b>\nRedukcję obrażeń można pokonać bronią ze specjalnych materiałów (jak zimne żelazo czy adamantyt), bronią magiczną (każdą bronią z {g|Encyclopedia:Bonus}premią{/g} z usprawnienia +1 lub wyższą, z wyjątkiem mistrzowskiej), określonymi rodzajami broni (jak {g|Encyclopedia:Damage_Type}cięta lub obuchowa{/g}) oraz bronią przesyconą {g|Encyclopedia:Alignment}charakterem{/g} (na przykład dobrą).\nBroń z premią z usprawnienia +3 lub wyższą potrafi ignorować niektóre rodzaje redukcji obrażeń niezależnie od faktycznego materiału czy charakteru.\nBroń +3 pokonuje RO typu zimne żelazo/srebro, broń +4 pokonuje RO typu adamantyt, a broń +5 pokonuje RO związaną z charakterem."
+  }
+}

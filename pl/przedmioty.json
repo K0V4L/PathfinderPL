@@ -1,0 +1,1238 @@
+{
+  "014072fa-9ad9-41a5-9bb5-9a6673451795": {
+    "src": "ae60324b2f3e",
+    "pl": "Większość określników czarów sama nie wpływa na grę, ale decyduje o tym, jak {g|Encyclopedia:Spell}czar{/g} współdziała z innymi czarami, {g|Encyclopedia:Special_Abilities}zdolnościami specjalnymi{/g}, niezwykłymi istotami, różnymi {g|Encyclopedia:Alignment}charakterami{/g} i tak dalej. Na przykład {g|Encyclopedia:Damage}obrażenia{/g} od czaru z określnikiem [ogień] zostaną częściowo powstrzymane przez istotę z {g|Encyclopedia:Energy_Resistance}odpornością{/g} na energię (ogień).\nOkreślniki to między innymi ogień, zimno, dźwięk, kwas, elektryczność, święty i zły. Czar może mieć więcej niż jeden określnik."
+  },
+  "014280ce-9c84-4c69-96bd-6fb6d5b69c4a": {
+    "src": "06461d947113",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Dexterity}Zręczność{/g}. Do {g|Encyclopedia:Check}testów{/g} tej umiejętności stosuje się {g|Encyclopedia:Penalty}kary{/g} z pancerza.\n{g|Encyclopedia:Stealth}Skradanie się{/g} wyraża talent postaci do unikania wykrycia. Pozwala prześlizgnąć się obok wrogów lub uderzyć z ukrycia.\nOto przykłady użycia umiejętności Skradanie się:\n• Unikanie losowych spotkań na mapie świata lub podczas {g|Encyclopedia:Rest}odpoczynku{/g}.\n• Przemykanie obok wrogów niezauważenie."
+  },
+  "0152df1b-8595-4a5e-a303-7572d9f4b54c": {
+    "src": "6308a44484e7",
+    "pl": "Antymagia"
+  },
+  "02ef2e32-b0bc-46cf-915d-de817026b0f0": {
+    "src": "528af3cc875b",
+    "pl": "Krzyż Xavorna"
+  },
+  "0335f572-2861-4815-8ada-c96b694116bc": {
+    "src": "beb5214206c9",
+    "pl": "Niektóre postacie w drużynie potrafią rzucać {g|Encyclopedia:Spell}czary{/g}. Aby użyć czaru lub zdolności, wybierz jej miejsce na panelu akcji lub w menu Czary, najedź kursorem na cel (towarzysza lub wroga, zależnie od pożądanego efektu) i naciśnij <b>{console_bind|Confirm}</b>. Czary mają różne właściwości, takie jak zasięg, czas działania, szkoła itd.\nAby zobaczyć wszystkie czary dostępne dla postaci, otwórz jej księgę czarów: naciśnij <b>{console_bind|RightBottom}</b> i wybierz odpowiednią pozycję menu. Niektóre klasy, takie jak kapłani, druidzi, magusi, paladyni, łowcy i czarodzieje, wybierają w księdze czarów zestaw czarów na dany dzień. Rzucone czary się zużywają. Inne klasy, takie jak bardowie, inkwizytorzy i zaklinacze, mogą używać każdego znanego czaru kilka razy dziennie, ale ich repertuar jest ograniczony. Większość postaci ma też zdolności do użycia, których liczbę użyć mogą ograniczać ładunki, zależnie od zdolności. Aby ponownie rzucić czar, postać musi {g|Encyclopedia:Rest}odpocząć{/g}."
+  },
+  "04faa022-75dd-4eef-91d6-69ed4b2057b9": {
+    "src": "29c8508c8820",
+    "pl": "Ten medalion zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i pozwala dwa razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} błogosławieństwo szczęścia i determinacji jak kapłan 3. poziomu."
+  },
+  "0524f963-1a0a-42bc-9004-8b02fc3f8b5c": {
+    "src": "4185004006dc",
+    "pl": "Dzięki temu amuletowi wszystkie ochronne zdolności i {g|Encyclopedia:Spell}czary{/g} (te, które mają w nazwie słowo „ochrona”) dają dodatkowo +1 do {g|Encyclopedia:Armor_Class}KP{/g} i zostają przedłużone, tak jakby użyto {g|Encyclopedia:Feat}atutu{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}."
+  },
+  "07dc7b4e-4e72-4051-84f0-9b873e33f207": {
+    "src": "51b1c584ab63",
+    "pl": "Amulet bezlitosnych żywiołów"
+  },
+  "08602851-c186-4303-845f-bb8296559de6": {
+    "src": "7676bf501864",
+    "pl": "Słuch absolutny"
+  },
+  "095f49a5-eda4-45ec-af24-0dac84da3cc2": {
+    "src": "db26758da1c4",
+    "pl": "Dziki Gon"
+  },
+  "0a94ba1e-4eab-4ae0-8fdc-aa1142b18093": {
+    "src": "421ceb98e915",
+    "pl": "<b>Trudny teren</b>\nTrudny teren, taki jak gęste zarośla, nierówny grunt czy strome schody, utrudnia ruch. Przez trudny teren nie można biec ani szarżować.\nTrudny teren nie przeszkadza istotom latającym i bezcielesnym."
+  },
+  "0d041dd5-b4ae-44c8-b9a7-4ded7a12a867": {
+    "src": "37fcb20c0a4f",
+    "pl": "Amulet zwinnych pięści +3"
+  },
+  "0f321b30-3e8f-428e-8e57-a4039d8634ac": {
+    "src": "ffb682730431",
+    "pl": "Jeśli noszący ma {g|Encyclopedia:Feat}atut{/g} Finezja w broni, dzięki temu amuletowi może dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} (zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}) do {g|Encyclopedia:Damage}testów obrażeń{/g} wszystkich {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:UnarmedAttack}bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do testów ataku i obrażeń przy atakach bez broni i bronią naturalną."
+  },
+  "102433dd-f102-45e5-a12b-1ef53e9229c9": {
+    "src": "e639834b230c",
+    "pl": "Każdy {g|Encyclopedia:Spell}czar{/g} ma własny rodzaj celu. Niektóre czary rzuca się na istotę, inne na punkt na ziemi, a ich obszar działania ma kształt koła, linii lub stożka. W obrębie tego obszaru czar może działać na określoną grupę celów: sojuszników, wrogów lub jednych i drugich."
+  },
+  "1080b57f-c35c-4154-9f5b-f1f52a6c0d3c": {
+    "src": "3965a0c2d94e",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +3 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "10a62dbb-4241-4788-b437-207c20d8dcc4": {
+    "src": "2983e64275c7",
+    "pl": "Amulet sczerniałego lustra"
+  },
+  "10c1c73e-23fe-48d6-a254-ce4323a7f9b8": {
+    "src": "98f087cc5605",
+    "pl": "<b>Zdolności czaropodobne</b>\nZdolność czaropodobna działa zwykle tak samo jak {g|Encyclopedia:Spell}czar{/g} o tej samej nazwie. Zdolność czaropodobna nie może zawieść z powodu powodowanej przez pancerz {g|Encyclopedia:Spell_Fail_Chance}szansy na niepowodzenie czaru wtajemniczeń{/g}, nawet jeśli przypomina taki czar.\n{g|Encyclopedia:Casting_Time}Czas rzucania{/g} zdolności czaropodobnej to 1 {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, chyba że opis zdolności lub czaru mówi inaczej. Pod każdym innym względem, w tym {g|Encyclopedia:Concentration}koncentracji{/g}, zdolność czaropodobna działa dokładnie jak czar.\nZdolności czaropodobne podlegają {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} i {g|SpellsDispelMagic}rozproszeniu magii{/g} tak samo jak czar, na którym się opierają."
+  },
+  "10cbe49c-ad02-4262-bdbe-50c99cc8a5c3": {
+    "src": "2e5a81b053a9",
+    "pl": "Amulet złej zagłady"
+  },
+  "10d9eaeb-4088-4b9b-aa38-dcdb0f2cd2ff": {
+    "src": "a300ec4e9065",
+    "pl": "Twoje postacie mają na pasku akcji mnóstwo różnych zdolności i {g|Encyclopedia:Spell}czarów{/g}. Na przykład, aby rzucić czar {g|Encyclopedia:Healing}leczący{/g}:\n1. Naciśnij <b>{console_bind|LeftBottom}</b> i wybierz towarzysza.\n2. Wybierz czar na pasku akcji i naciśnij <b>{console_bind|Confirm}</b>.\n3. Najedź kursorem na towarzysza, którego chcesz uleczyć, i naciśnij <b>{console_bind|Confirm}</b>.\nNiektórych czarów można używać tylko na sojusznikach, innych tylko na wrogach, a jeszcze inne działają na dowolny cel. Część zdolności działa tylko na postać, która ich używa, i daje efekt natychmiast. Zdolności przełączane, takie jak występy barda, pozostają aktywne, dopóki ich nie wyłączysz, a jeśli można ich używać tylko przez określoną liczbę {g|Encyclopedia:Combat_Round}rund{/g} dziennie, dopóki te rundy się nie wyczerpią."
+  },
+  "130ce7cd-f6ec-47ab-9421-11f616cf7925": {
+    "src": "e5f704fad926",
+    "pl": "Tasiemki tego amuletu kołyszą się na niewyczuwalnym wietrze."
+  },
+  "13b3dd83-418f-4774-ac67-9b6fd7260c4b": {
+    "src": "24c377ac90e5",
+    "pl": "Za każdym razem, gdy noszący ten amulet używa uroku, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciw niemu wzrasta o 1."
+  },
+  "14b853c9-4294-4722-8972-b04265721b40": {
+    "src": "f2f4c3b14a47",
+    "pl": "Ten amulet zapewnia noszącemu niewrażliwość na {g|Encyclopedia:Spell}czary{/g} ze szkoły Nekromancja podczas Demonicznego szału."
+  },
+  "15eee1ab-7e08-41de-b554-9d88acbd25e5": {
+    "src": "066977a16822",
+    "pl": "Spriggan"
+  },
+  "16052429-d1cc-4b7f-84a4-c8015f1f6e12": {
+    "src": "c380c852c053",
+    "pl": "Amulet zwinnych pięści +4"
+  },
+  "1648a590-71d7-471e-9fb1-dbb1a86e7531": {
+    "src": "89a127948695",
+    "pl": "Klasa Pancerza (KP) określa, jak trudno przeciwnikom zadać ci porządny, bolesny cios.\nAby cię trafić, przeciwnik musi uzyskać w teście {g|Encyclopedia:Attack}ataku{/g} wynik równy twojej KP lub wyższy.\nTwoja KP to:\n10 + {g|Encyclopedia:Bonus}premia{/g} z pancerza + premia z tarczy + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + inne modyfikatory.\nUwaga: Niektóre pancerze ograniczają {g|Encyclopedia:Max_Dex_Bonus}maksymalną premię ze Zręczności{/g} noszącego."
+  },
+  "16ba293b-2bf1-47b9-8161-782b62a7ca5c": {
+    "src": "baef593c81fd",
+    "pl": "Każda istota ma bazową premię do ataku, która wyraża jej siłę bojową. Rośnie ona wraz z poziomami lub {g|Encyclopedia:Hit_Dice}kośćmi wytrzymałości{/g} istoty. Gdy bazowa premia do ataku istoty osiągnie +6, +11 lub +16, istota otrzymuje w walce dodatkowy {g|Encyclopedia:Attack}atak{/g} przy pełnym ataku. W różnych klasach bazowa premia do ataku rośnie w różnym tempie.\nKażdy kolejny atak uzyskany dzięki bazowej premii do ataku ma kumulującą się {g|Encyclopedia:Penalty}karę{/g} –5. Na przykład jeśli twoja bazowa premia do ataku wynosi +12, pierwszy atak ma {g|Encyclopedia:Bonus}premię{/g} +12, drugi +7, a trzeci +2."
+  },
+  "16ca85b5-c9c5-4c75-bd14-8e6f7d6e1932": {
+    "src": "8f68fc8f64b8",
+    "pl": "Ta część zawiera główne tematy samouczka. Obejmuje podstawowe zasady systemu fabularnego Pathfinder oraz sterowanie w grze Pathfinder: Wrath of the Righteous."
+  },
+  "180d5475-02c5-42f7-b3f7-1ca65d4f7c4e": {
+    "src": "df47213dfdc5",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +6 do {g|Encyclopedia:Constitution}Kondycji{/g} i premię z odbicia +5 do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "185fac9c-14c5-4ad4-97b1-cb90f2d34e62": {
+    "src": "095afd1a71ed",
+    "pl": "Odporność na czary to {g|Encyclopedia:Special_Abilities}nadzwyczajna zdolność{/g} unikania działania {g|Encyclopedia:Spell}czarów{/g}. Ma ją wiele demonów. Odporność na czary dają też niektóre czary i przedmioty.\nAby wpłynąć na istotę odporną na czary, rzucający musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego) i uzyskać wynik równy jej odporności na czary lub wyższy. Odporność na czary chroni przed czarami tak, jak {g|Encyclopedia:Armor_Class}Klasa Pancerza{/g} przed zwykłymi {g|Encyclopedia:Attack}atakami{/g}. Jeśli test rzucającego się nie powiedzie, czar nie działa na istotę.\nOdporności na czary podlegają tylko czary i zdolności czaropodobne. Nie podlegają jej zdolności nadzwyczajne i nadnaturalne (w tym {g|Encyclopedia:Bonus}premie{/g} z usprawnienia magicznych broni).\nOdporność na czary nigdy nie przeszkadza istocie w korzystaniu z jej własnych czarów, przedmiotów i zdolności. Odporność na czary nie działa na przyjazne i korzystne efekty."
+  },
+  "197ba416-d72c-4f5d-a27c-6e6d475484ec": {
+    "src": "8f6566cd26f1",
+    "pl": "Zadawanie {g|Encyclopedia:Damage}obrażeń{/g} pięściami, kopniakami i uderzeniami głową to różne odmiany {g|Encyclopedia:Attack}ataków{/g} bez broni.\nW większości przypadków atakowanie bez broni to zły pomysł, chyba że atakujący jest mnichem, zwierzęciem itp. U takich istot ataki bez broni liczą się jak ataki z bronią i działają jak zwykłe {g|Encyclopedia:MeleeAttack}ataki wręcz{/g}.\nW pozostałych przypadkach postać, zanim zada cios bez broni, prowokuje {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} (tylko ze strony celu).\nAtak bez broni działa jak zwykły atak wręcz, ale zadaje {g|Encyclopedia:Damage_Type}obrażenia obuchowe{/g} zależne od {g|Encyclopedia:Size}rozmiaru{/g} istoty: 1k2 dla małej, {g|Encyclopedia:Dice}1k3{/g} dla średniej, 1k4 dla dużej postaci."
+  },
+  "19c2d79a-b081-4b37-9cb5-69f58dca900d": {
+    "src": "2a0a55cbc12d",
+    "pl": "Amulet naturalnego pancerza +3"
+  },
+  "1ae54d0e-b00e-4c45-803c-3854d7afeff9": {
+    "src": "b751d1fa0810",
+    "pl": "Łączny poziom postaci, czyli suma poziomów wszystkich jej klas."
+  },
+  "1ae85b61-5217-4fb8-8462-6eb6f0a8f9e6": {
+    "src": "2925944afbd8",
+    "pl": "Teren i przeszkody"
+  },
+  "1c55d948-7c34-4c61-872a-9881f056b31c": {
+    "src": "1cbd2d465f1d",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z kompetencji +1 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Knowledge_World}Wiedza (o świecie){/g}."
+  },
+  "1d55b91a-54e3-4ba5-94b3-d2ab407d727d": {
+    "src": "90a9794c4859",
+    "pl": "Gdy {g|Encyclopedia:HP}punkty wytrzymałości{/g} postaci spadną poniżej zera do wartości równej jej {g|Encyclopedia:Constitution}Kondycji{/g} lub niższej, postać otrzymuje stan {g|Encyclopedia:Injury_Death}Na progu śmierci{/g}. Jeśli już ma ten stan, ginie. Postać może też zginąć od {g|Encyclopedia:AbilityDamage}obrażeń atrybutów{/g} lub wyssania atrybutu, które obniżą jej Kondycję do 0.\nNiektóre rodzaje potężnej magii, takie jak {g|SpellsRaiseDead}wskrzeszenie zmarłych{/g} i {g|SpellsResurrection}zmartwychwstanie{/g}, mogą przywrócić martwą postać do życia."
+  },
+  "1d91df29-3034-4ec5-bcf3-cb876a439b46": {
+    "src": "8ca17fd66c6e",
+    "pl": "Zardzewiały łańcuch"
+  },
+  "1f0571f0-749f-43cf-8ec2-52c92e17264f": {
+    "src": "78660b8af1d8",
+    "pl": "Czary wtajemniczeń"
+  },
+  "1f5ba86b-e8bf-4fd3-8b10-42474d804aab": {
+    "src": "85c3e013b813",
+    "pl": "Niepowodzenie czaru"
+  },
+  "1f74dd2f-8c34-4fba-bbf1-4746e9a7bd29": {
+    "src": "24401772feeb",
+    "pl": "Szklany amulet jasności"
+  },
+  "1f77f5ed-e313-42fe-a24b-e233e08d914a": {
+    "src": "804c98369059",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +7 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza. Ponadto zapewnia noszącemu {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—."
+  },
+  "20362ddd-c406-4654-9401-4bea8165ea69": {
+    "src": "3a20604739f9",
+    "pl": "Ten amulet, stworzony z odłamka tarczy Arodena, poległego boga ludzkości, zawiera ucieleśnienie gniewu na wszystkich wrogów rodzaju ludzkiego. Amulet zapewnia noszącemu następujące zdolności:\nPo pierwsze, każdy {g|Encyclopedia:Attack}atak{/g} noszącego zadaje wszystkim istotom innym niż ludzie dodatkowe {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g}.\nPo drugie, 7 razy dziennie, gdy noszący potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g}, amulet uwalnia gniew ostatniego Azlantyjczyka i zadaje 20k6 świętych obrażeń wszystkim wrogom innym niż ludzie w promieniu 30 stóp (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} zmniejsza {g|Encyclopedia:Damage}obrażenia{/g} o połowę). Jeśli noszący podąża mityczną ścieżką licza, {g|Encyclopedia:Damage_Type}rodzaj obrażeń{/g} zmienia się na bluźniercze.\nPo trzecie, amulet zachował wspomnienie czasów, gdy Aroden był jeszcze śmiertelnym arcymagiem, i to wspomnienie prowadzi noszącego: wszystkie jego {g|Encyclopedia:Spell}czary{/g} z {g|Encyclopedia:Spell_Descriptor}określnikami{/g} żywiołów (kwas, zimno, elektryczność, ogień lub dźwięk) zadają wszystkim celom 2 dodatkowe punkty obrażeń na każdą rzuconą kość, a ich {g|Encyclopedia:DC}ST{/g} rzutów obronnych wzrasta o 2.\nPo czwarte, gdy noszący zostaje po raz pierwszy w {g|Encyclopedia:Combat_Round}rundzie{/g} trafiony {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, amulet niweluje wszystkie {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g} tego ataku.\nWreszcie, gdy noszący rzuca na {g|Encyclopedia:Initiative}inicjatywę{/g}, rzuca dwukrotnie i wybiera lepszy wynik."
+  },
+  "2237ad7a-40b3-46c6-8cd7-7814da0990e4": {
+    "src": "98ed0c3a2c76",
+    "pl": "Możesz wchodzić w interakcję z różnymi obiektami, na przykład zwłokami przeciwników, klikając je. Interaktywne obiekty podświetlają się obrysem, gdy najedziesz na nie kursorem lub przytrzymasz klawisz <b>Tab</b>.\nUkryty obiekt można znaleźć po udanym {g|Encyclopedia:Dice}rzucie{/g} w {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Znalezione w ten sposób obiekty są podświetlone fioletowym obrysem. Wszystkie wyniki udanych testów znajdziesz w dzienniku walki."
+  },
+  "2268281b-b811-404e-9725-ecd169fd2a2e": {
+    "src": "7d68938cbbce",
+    "pl": "Obszar zagrożenia"
+  },
+  "22c25ac0-450a-43aa-9e7a-6a7b16133989": {
+    "src": "603b9360961d",
+    "pl": "Ten naszyjnik zapewnia noszącemu {g|Encyclopedia:Damage_Reduction}RO{/g} 10/{g|Encyclopedia:Alignment}dobro{/g}."
+  },
+  "23d1e37c-e3d7-4083-bb2f-415469802937": {
+    "src": "701e7dd9fd57",
+    "pl": "To amulet naturalnego pancerza +2. Ponadto, jeśli noszący ma zdolność klasową Występ barda, amulet daje mu 6 dodatkowych {g|Encyclopedia:Combat_Round}rund{/g} tego występu dziennie."
+  },
+  "2417d1bd-68e3-4d34-809b-8efdde5a32e5": {
+    "src": "d06589ac68e6",
+    "pl": "Ten amulet zapewnia noszącemu niewrażliwość na ślepotę i ataki spojrzeniem."
+  },
+  "24563319-1ac8-4756-ac6e-f0501b4e57d2": {
+    "src": "e631931ff52b",
+    "pl": "Noszący ten naszyjnik staje się niewrażliwy na zmęczenie i wyczerpanie i może otoczyć się aurą nicości. Gdy aura jest aktywna, istoty sąsiadujące z noszącym otrzymują {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Combat_Round}rundę{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} o {g|Encyclopedia:DC}ST{/g} 17, inaczej się zmęczą."
+  },
+  "245f6aac-31a2-4cbe-9629-3a3fdd4a65d1": {
+    "src": "2e7f49fb15a9",
+    "pl": "Klasa postaci"
+  },
+  "26014b79-0d30-4899-962a-c703fad8be1e": {
+    "src": "ddefe3062b89",
+    "pl": "Dopóki na noszącego ten amulet działa {g|Encyclopedia:Spell}czar{/g} ochrona przed śmiercią, otrzymuje on {g|Encyclopedia:Bonus}premię{/g} z morale +2 do {g|Encyclopedia:Armor_Class}KP{/g} przeciw {g|Encyclopedia:Attack}atakom{/g} nieumarłych. Jeśli rzuci czar leczenia ran działający na jeden cel, którego obecne {g|Encyclopedia:HP}PW{/g} wynoszą 0 lub mniej, cel {g|Encyclopedia:Healing}leczy{/g} dodatkową liczbę PW równą liczbie swoich {g|Encyclopedia:Hit_Dice}kości wytrzymałości{/g}."
+  },
+  "2637a80c-8f34-426e-894b-3c6cb66f87fa": {
+    "src": "9f3cecff336e",
+    "pl": "Płonący amulet"
+  },
+  "26c79502-89ff-4838-9ad7-07b59045c1bb": {
+    "src": "a3ed4af18588",
+    "pl": "Amulet Gyronny"
+  },
+  "26eed2fb-2f30-4e07-9312-1645bb851da7": {
+    "src": "8e526d363b5f",
+    "pl": "Trolle"
+  },
+  "27786b1d-5522-4e28-8f86-f6da4d8e0152": {
+    "src": "b9999578b463",
+    "pl": "Ten amulet dodaje +4 do {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} noszącego, gdy rzuca on następujące {g|Encyclopedia:Spell}czary{/g}: płonący łuk, płonące dłonie, kontrolowana kula ognia, ognisty wąż, kula ognia, ognista burza, kolumna ognia, promień piekielnego ognia, palący promień."
+  },
+  "280df5e4-cb3e-40e9-acfa-818648e9dc5d": {
+    "src": "758d3e732728",
+    "pl": "Amulet zwinnych pięści +2"
+  },
+  "2865785e-eeff-4868-b6d4-aa4144be2b96": {
+    "src": "9a7a5c60ff68",
+    "pl": "Przy niektórych {g|Encyclopedia:Attack}atakach{/g} wystarczy dotknąć wroga, by zadziałały w pełni. W takich przypadkach atakujący wykonuje test ataku dotykowego przeciw {g|Encyclopedia:Touch_AC}dotykowej KP{/g} wroga, która zwykle jest znacznie niższa niż pełna {g|Encyclopedia:Armor_Class}KP{/g}. Ataki dotykowe służą głównie do rzucania {g|Encyclopedia:Spell}czarów{/g}.\nSą dwa rodzaje ataków dotykowych: dotykowe ataki wręcz i dystansowe ataki dotykowe.\nAtaki dotykowe takie jak czar {g|SpellsShockingGrasp}porażający uścisk{/g} są atakami wręcz, więc do testu ataku dodaje się modyfikator z {g|Encyclopedia:Strength}Siły{/g} atakującego. Aby trafiać dystansowymi atakami dotykowymi, takimi jak czar {g|SpellsScorchingRay}palący promień{/g}, rzucający powinni zwiększać {g|Encyclopedia:Dexterity}Zręczność{/g} i wybrać {g|Encyclopedia:Feat}atut{/g} Precyzyjny strzał.\nTrafienie przeciwnika czarem dotykowym uznaje się za atak z bronią, więc nie prowokuje ono {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Samo rzucenie czaru prowokuje jednak atak okazyjny.\nUwaga: Czary zadające {g|Encyclopedia:Damage}obrażenia{/g} dowolnym rodzajem ataku dotykowego mogą {g|Encyclopedia:Critical}trafić krytycznie{/g}."
+  },
+  "28fcf27c-8d3b-4306-b994-89c1d2c0b4a6": {
+    "src": "d44f0294292f",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z intuicji +5 do {g|Encyclopedia:Armor_Class}KP{/g} i korzyści {g|Encyclopedia:Spell}czaru{/g} lustrzane odbicie."
+  },
+  "2abdae29-8d5c-4c28-8550-5bdc4c4a6c10": {
+    "src": "0834a4cad94f",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +1 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "2abef3cf-8b44-4ba7-97f2-f2f2a60c236a": {
+    "src": "9b80f1ceb303",
+    "pl": "Amulet potężnych pięści +3"
+  },
+  "2b4c5cbf-d994-4b73-b378-9abdf145aa10": {
+    "src": "50593b53890f",
+    "pl": "Jednorożec"
+  },
+  "2c30229e-b3b7-4a6f-8438-1986867fb4bc": {
+    "src": "e42069210e25",
+    "pl": "Po powierzchni tego naszyjnika pełzają drobne cienie, podobne do nieuchwytnych owadów."
+  },
+  "2d2473de-03b1-4f6c-aedc-358781263f17": {
+    "src": "985d241218ff",
+    "pl": "Amulet zwinnych pięści"
+  },
+  "2e21e642-e0a1-4ca1-9641-88e7f389ea53": {
+    "src": "2dd724481540",
+    "pl": "Ten amulet naturalnego pancerza +1 zapewnia też noszącemu {g|Encyclopedia:Bonus}premię{/g} z morale +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw truciznom."
+  },
+  "2e5f9733-74f4-4536-8177-932fa682429c": {
+    "src": "09a39e0c24a7",
+    "pl": "Strażnik życia"
+  },
+  "2ef28ddf-adec-4b43-8fd6-d0369400c0e5": {
+    "src": "76e1c4ea30ba",
+    "pl": "Skromny amulet ozdobiony parą rogów jelenia."
+  },
+  "2f50726d-2aa5-4129-8412-06f5991bf3a0": {
+    "src": "56036df3fb88",
+    "pl": "Równowaga"
+  },
+  "30e9927a-a0c4-476d-8cb9-9bab1c625b6a": {
+    "src": "bf3a9e417047",
+    "pl": "Na tym naszyjniku wyryto sentencję z nauk mądrego Avalo: „Nawet dla najnikczemniejszego złoczyńcy jest nadzieja na odkupienie. W ponurych głębinach zła biegnie ścieżka ku dobru”."
+  },
+  "3108af59-18bc-46e2-b022-1a05f4a6cc60": {
+    "src": "214661bea501",
+    "pl": "Amulet zwinnych pięści +1"
+  },
+  "312c3ca5-a5a3-4a5c-b13a-3ddc679606fd": {
+    "src": "1a34559fae34",
+    "pl": "Epizody z ilustrowanej księgi"
+  },
+  "31db21b0-a1be-4191-883e-79aad36c14e4": {
+    "src": "6438169ef95d",
+    "pl": "Tryb normalny"
+  },
+  "3252fd53-8d45-4467-b630-d396b11b55b7": {
+    "src": "28c7a82fd220",
+    "pl": "Doskonały amulet naturalnego pancerza +7"
+  },
+  "349ff26b-79e8-442a-b8d5-66c6a2a46229": {
+    "src": "370d6cf39829",
+    "pl": "Amulet potężnych pięści +4"
+  },
+  "3591f4a9-2e85-4a77-8711-7411d3cba705": {
+    "src": "dd2fa97c82c5",
+    "pl": "Gdy ktoś ginie w promieniu 10 stóp od noszącego ten amulet naturalnego pancerza +3, na noszącego przez {g|Encyclopedia:Dice}2k3{/g} {g|Encyclopedia:Combat_Round}rund{/g} działa czar {g|SpellsHaste}przyspieszenie{/g}. Efekt odnawia się za każdym razem, gdy ktoś zginie. Gdy efekt się skończy, przez 1k3 rundy noszący nie może atakować bronią ani {g|Encyclopedia:UnarmedAttack}bez broni{/g}."
+  },
+  "35b94f05-11d3-4035-acac-dbbcc2e2b667": {
+    "src": "e41193fee337",
+    "pl": "Złoty język"
+  },
+  "37b4688b-77ef-41d8-a684-e82e1fea6f8e": {
+    "src": "7578f7512026",
+    "pl": "Ozdobny wisior cicho dzwoni przy każdym dotknięciu. Dźwięk ten jest ponury i przygnębiający."
+  },
+  "394fef69-7d05-4b5c-80a9-c8fdea0e0942": {
+    "src": "1572be9f5e2f",
+    "pl": "Zamiana czarów"
+  },
+  "3bcdfbb7-8ea2-4350-8b05-8bc5f3d768a7": {
+    "src": "2964c4cc2db4",
+    "pl": "Pająk"
+  },
+  "3c75fcfc-f20a-454a-9ca5-8deda251e4d9": {
+    "src": "a7a4f73dcc3c",
+    "pl": "Groza śmierci: nie można atakować"
+  },
+  "3cbd9185-dbb0-458e-b199-e4e3160854be": {
+    "src": "a2a5639765ce",
+    "pl": "Wilkołak"
+  },
+  "3dc6d2e5-09a1-45ea-856e-6d3352fc5cb1": {
+    "src": "f4dbb85d21c6",
+    "pl": "Ataki czarami"
+  },
+  "3dd5e607-d5a8-4bca-8c34-163d5b784e91": {
+    "src": "7407d3ab8a9f",
+    "pl": "Jeśli walczysz dwiema broniami, po jednej w każdej ręce, normalnie masz {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Attack}ataku{/g} główną ręką i karę –10 do ataku drugą ręką. Jeśli w drugiej ręce trzymasz {g|Encyclopedia:Light_Weapon}broń lekką{/g}, kary zmniejszają się odpowiednio do –4 i –8.\nAby zmniejszyć je jeszcze bardziej, wybierz {g|Encyclopedia:Feat}atut{/g} Walka dwiema broniami. Obniża on obie kary do –2, jeśli w drugiej ręce trzymasz broń lekką."
+  },
+  "3e80e5e9-ef58-4f0b-a8e2-ebce22a9f735": {
+    "src": "5cd72a11c8e4",
+    "pl": "3 razy dziennie noszący może cisnąć tym amuletem we wroga. Jeśli celowi nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} o {g|Encyclopedia:DC}ST{/g} 24, zostaje spętany łańcuchem. Spętana istota otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g}, karę –2 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Attack}ataku{/g} oraz {g|Encyclopedia:Dice}1k6{/g}+5 {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Ponadto za każdym razem, gdy noszący otrzyma {g|Encyclopedia:Damage}obrażenia{/g}, łańcuch zadaje spętanej istocie połowę ich wartości."
+  },
+  "3e9d92aa-1bdd-4753-b59f-8b456f97cc6e": {
+    "src": "3f7c6368ba44",
+    "pl": "Za każdym razem, gdy noszący ten amulet zada zabójczy cios, na 3 {g|Encyclopedia:Combat_Round}rundy{/g} otrzymuje {g|Encyclopedia:Damage_Reduction}RO{/g} 10/{g|Encyclopedia:Damage_Type}obuchowe{/g}. Ponadto amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Spell}czarom{/g} ze szkoły Iluzje."
+  },
+  "3eec410c-328d-4293-b35d-87f478041136": {
+    "src": "07ff9d1870bd",
+    "pl": "Amulet naturalnego pancerza +7"
+  },
+  "3f43ee3b-f3e0-4f22-967e-8612e4d95cfa": {
+    "src": "9ebf056f91e3",
+    "pl": "Ta obroża chroni noszącego przed utratą głowy, i to nie tylko w łóżku. Raz dziennie, gdy wróg zada noszącemu zabójczy cios, obroża przywraca mu 50 {g|Encyclopedia:HP}PW{/g} i zmusza wszystkich wrogów w promieniu 10 stóp do udanego {g|Encyclopedia:Saving_Throw}rzutu obronnego na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 26), inaczej zostają powaleni na 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "3fe980d4-f1be-4164-9aa7-27a67dc0c554": {
+    "src": "39fe47789363",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Charisma}Charyzma{/g}. Nie można z niej korzystać, jeśli postać nie jest w niej wyszkolona.\nUżywanie magicznych urządzeń wyraża talent postaci do uruchamiania magicznych przedmiotów, nawet jeśli nie szkolono jej w ich używaniu.\nOto przykłady użycia umiejętności Używanie magicznych urządzeń:\n• Uruchamianie różdżek i zwojów, których normalnie nie można by użyć."
+  },
+  "41d6ff6e-7864-49c3-a7b8-77c24122fa8a": {
+    "src": "665b2a3395e9",
+    "pl": "Oko cyklonu"
+  },
+  "4334cb6f-b4ab-462c-a115-242177fcb37e": {
+    "src": "76684a765a49",
+    "pl": "Pokonując wyzwania i potwory oraz wykonując zadania, postać zdobywa punkty doświadczenia. Punkty te gromadzą się z czasem, a gdy osiągną lub przekroczą określoną wartość, postać awansuje na nowy poziom."
+  },
+  "43a52c7d-46a8-413b-a3ef-b9cb73a0f59d": {
+    "src": "cd95ba20ce73",
+    "pl": "Amulet potężnych pięści +2"
+  },
+  "45e9439a-c194-472e-822c-c40923cfdc1d": {
+    "src": "a247f7fc81ad",
+    "pl": "Rodzaje akcji"
+  },
+  "464dc1c0-231a-4cc9-bfdc-1c40c15d86b1": {
+    "src": "6a1bec7cf1e8",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +2 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} przy {g|Encyclopedia:UnarmedAttack}atakach bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "46574902-8d90-4d27-b7a4-7dfdc7bfc94a": {
+    "src": "ca02d386044a",
+    "pl": "Za każdym razem, gdy noszący ten amulet rzuca {g|Encyclopedia:Spell}czar{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} ogień, elektryczność, zimno lub kwas, czar zadaje dodatkowo 1 punkt {g|Encyclopedia:Damage}obrażeń{/g} na każdą {g|Encyclopedia:Dice}rzuconą{/g} kość."
+  },
+  "46ed6a69-0c3c-405c-b85f-7a442a9f8120": {
+    "src": "8ad3f2b6f425",
+    "pl": "Thanadaemon"
+  },
+  "47526cd3-7542-46a4-8cba-ab0fa81127ce": {
+    "src": "9893eaafa1de",
+    "pl": "Periapt placebo"
+  },
+  "4764c231-047d-48be-9a9a-77acefd1670f": {
+    "src": "efa36e170171",
+    "pl": "Amulet epickich pieśni"
+  },
+  "47bc6f2e-7380-4848-9aa9-765c7927b3f7": {
+    "src": "afee7517d761",
+    "pl": "Cechy to zdolności związane z określonymi rasami i historiami postaci."
+  },
+  "48907212-319c-4dd7-b489-ba82797883c1": {
+    "src": "e08b4200a05c",
+    "pl": "Vilderavn"
+  },
+  "49377813-7864-4b7e-a2a6-98c3fa70f7b5": {
+    "src": "0a57826ba49a",
+    "pl": "Amulet naturalnego pancerza +2"
+  },
+  "493d0380-e94e-4e45-8b85-c6582eb524a8": {
+    "src": "434b8a6326ca",
+    "pl": "Medalion mistrzostwa magicznych pocisków"
+  },
+  "4954da7e-f4f1-4cf6-adad-e1a8b8eb3a84": {
+    "src": "3167d6958cfd",
+    "pl": "Amulet naturalnego pancerza +5"
+  },
+  "4a05bec4-6d99-4fd5-a7bf-9827d72f358a": {
+    "src": "ddcdd8a652b4",
+    "pl": "Śmiertelne podniecenie"
+  },
+  "4a201594-ad7d-460a-8d3c-79fdac372fd3": {
+    "src": "9a729159602d",
+    "pl": "Jeśli noszący ma {g|Encyclopedia:Feat}atut{/g} Finezja w broni, dzięki temu amuletowi może dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} (zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}) do {g|Encyclopedia:Damage}testów obrażeń{/g} wszystkich {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:UnarmedAttack}bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +2 do testów ataku i obrażeń przy atakach bez broni i bronią naturalną."
+  },
+  "4af70d5e-d576-40fc-b540-8427f9cfa8a9": {
+    "src": "7546250ebf94",
+    "pl": "Widzący wiatr"
+  },
+  "4cc67d4a-3823-44eb-978d-09e6c1bd7194": {
+    "src": "7070bb4c686e",
+    "pl": "Widmo"
+  },
+  "513b8fe7-4936-443b-af41-9405c42f2af0": {
+    "src": "c7fabe086caf",
+    "pl": "Napis na naszyjniku głosi: „Innym potencjalnym królom: za każde dobro odpłacę dobrem, a za każde zło, gdy przyjdzie czas. Vilmund”. Legenda mówi, że naszyjnik stworzył rytualista Vilmund, używając krwi nuckelavee, głowy kaczki i lewej dłoni paladyna. Pośrodku tego naszyjnika z najczystszego srebra tkwi pojedynczy ciemnozielony klejnot. Nie wiadomo, skąd pochodzi. Żaden jubiler nie zdołał ustalić jego źródła ani tego, czym właściwie jest. Imię każdego właściciela pojawia się wyryte na naszyjniku, gdy ten go nosi i używa."
+  },
+  "529e1b82-89ec-4802-94b8-90d932abcc5d": {
+    "src": "dafc9020d7d7",
+    "pl": "Rój pająków"
+  },
+  "54f2effa-11fe-4f4c-b0f0-0042bda673c7": {
+    "src": "065f534bb136",
+    "pl": "Ten naszyjnik zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Armor_Class}KP{/g}. Zapewnia dodatkową premię +2 do KP i wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Attack}atakom{/g} wszystkich złych istot. Za każdym razem, gdy noszący trafi {g|Encyclopedia:Alignment}dobrą{/g} istotę, otrzymuje negatywny poziom. Amulet można zdjąć dopiero po rzuceniu na noszącego usunięcia klątwy i udanym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} o {g|Encyclopedia:DC}ST{/g} 25."
+  },
+  "5691a329-2ce7-4038-abc1-f58a6ef733b9": {
+    "src": "c515f252a80b",
+    "pl": "<b>Polimorfia</b>\n{g|Encyclopedia:Spell}Czar{/g} polimorfii przekształca twoje ciało i nadaje mu postać innej istoty. Każdy taki czar pozwala przybrać postać istoty określonego typu i daje {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Ability_Scores}atrybutów{/g} oraz do naturalnego pancerza. Może też zapewniać inne korzyści, w tym rodzaje ruchu, odporności i zmysły. Jeśli wybrana postać daje taką korzyść lub silniejszą zdolność tego samego rodzaju, otrzymujesz korzyść podaną w opisie. Jeśli postać daje słabszą zdolność tego samego rodzaju, otrzymujesz tę słabszą. Twoja bazowa {g|Encyclopedia:Speed}szybkość{/g} zmienia się na szybkość przybranej postaci. {g|Encyclopedia:DC}ST{/g} wszystkich tych zdolności jest równy twojemu ST czaru polimorfii, który zmienił cię w tę postać.\nPonadto otrzymujesz wszystkie {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} istoty bazowej wraz z biegłością w tych {g|Encyclopedia:Attack}atakach{/g}. Ataki te opierają się na twojej {g|Encyclopedia:BAB}bazowej premii do ataku{/g}, zmodyfikowanej odpowiednio o {g|Encyclopedia:Strength}Siłę{/g} lub {g|Encyclopedia:Dexterity}Zręczność{/g}, a premię do {g|Encyclopedia:Damage}obrażeń{/g} wyznacza modyfikator z Siły.\nJeśli czar polimorfii zmienia twój rozmiar, zastosuj odpowiednie modyfikatory z rozmiaru do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, premii do ataku, {g|Encyclopedia:CMB}premii do manewrów bojowych{/g} i {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Stealth}Skradanie się{/g}. Ta zmiana nie wpływa na atrybuty, chyba że opis czaru mówi inaczej.\nO ile nie zaznaczono inaczej, czarów polimorfii nie można użyć, by zmienić się w konkretną osobę. Choć masz wpływ na wiele drobnych szczegółów, zawsze wyglądasz jak przeciętny przedstawiciel danego typu istot.\nGdy rzucasz czar polimorfii, który zmienia cię w zwierzę, smoka, żywiołaka, magiczną bestię, roślinę lub robactwo, cały twój ekwipunek stapia się z ciałem. Przedmioty, które dają stałe premie i nie wymagają aktywacji, nadal działają (z wyjątkiem premii z pancerza i z tarczy, które przestają działać). W tej postaci nie możesz używać przedmiotów wymagających aktywacji. Nie możesz też rzucać czarów wymagających komponentów materialnych, a czary z komponentami somatycznymi lub werbalnymi tylko wtedy, gdy wybrana postać potrafi wykonywać takie ruchy lub mówić, jak na przykład smok. Jeśli w nowej postaci ekwipunek nie stapia się z ciałem, dopasowuje się on do twojego nowego {g|Encyclopedia:Size}rozmiaru{/g}.\nPod wpływem czaru polimorfii tracisz wszystkie zdolności nadzwyczajne i {g|Encyclopedia:Special_Abilities}nadnaturalne{/g} zależne od pierwotnej postaci (takie jak wyostrzone zmysły, {g|Encyclopedia:Scent}węch{/g} i widzenie w ciemności), a także ataki naturalne i rodzaje ruchu, które miała. Tracisz też właściwości klasowe zależne od postaci, ale te, które pozwalają dodawać nowe cechy (jak u zaklinaczy, którym mogą wyrosnąć pazury), nadal działają. Nowa postać może przywrócić część tych zdolności, jeśli sama je posiada.\nNaraz może działać na ciebie tylko jeden czar polimorfii. Jeśli zostanie na ciebie rzucony nowy (lub użyjesz efektu polimorfii, takiego jak zwierzęca postać), decydujesz, czy ma na ciebie zadziałać i zastąpić poprzedni. Ponadto pod wpływem czaru polimorfii nie działają na ciebie inne czary zmieniające rozmiar."
+  },
+  "577db27f-a14b-4fe1-b664-b4de54cf3f58": {
+    "src": "fd6968d80948",
+    "pl": "Ten amulet dodaje +2 do {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw używanym przez noszącego zdolnościom wpływającym na umysł. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z morale +4 do rzutów obronnych przeciw efektom wpływającym na umysł i przymusom."
+  },
+  "5798f302-9c24-4c62-91b6-217d61b61319": {
+    "src": "b749879c355c",
+    "pl": "Zapinka zguby rojów"
+  },
+  "58aa82d8-18dc-411f-a775-169c9e4a01ae": {
+    "src": "855b63113b1a",
+    "pl": "Wynik czaru"
+  },
+  "5a2a1c95-b930-4dfc-9d43-a85484f017f3": {
+    "src": "1cc7540deffe",
+    "pl": "Wreszcie rozumiesz to wszystko, co warto było pojąć wiele lat temu... Co po tej wiedzy teraz, gdy jest już o wiele za późno?"
+  },
+  "5a4b9142-1bdb-40b6-81a4-3e5d8cd3a278": {
+    "src": "d90b0ee8ccef",
+    "pl": "Powiększający amulet Vellexii"
+  },
+  "5b066e46-1904-4846-afc0-eff15d7d6084": {
+    "src": "394fe1af0639",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z morale +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}."
+  },
+  "5cabfafe-2bd7-4383-9413-9dfdf2532d43": {
+    "src": "c3b86b5bb935",
+    "pl": "Ten amulet pozwala noszącemu raz dziennie rzucić przytłaczającą obecność jak czarodziej 11. poziomu. Zwiększa też pulę ki noszącego o 5."
+  },
+  "5ce7a02e-4864-4e79-b7b1-117e29aea444": {
+    "src": "1f702e5fa047",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z morale +5 do wszystkich {g|Encyclopedia:Skills}testów umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g}."
+  },
+  "5fc773ce-11a5-4491-853b-ebb90dbdb392": {
+    "src": "87b4ab6f51a7",
+    "pl": "Xavorn, syn upadłego paladyna, który go porzucił, i sukkuba, który go kochał, był od urodzenia skazany na wewnętrzną rozterkę. Włosy miał długie i złote jak anioł, ale jego dusza była nikczemna i wypaczona demoniczną skazą. Przede wszystkim jednak był po prostu zagubiony. Pragnął się wykazać, bo w głębi duszy był samotny. Modlił się do demonicznego władcy o boską moc, dzięki której mógłby porazić tych, którzy nie uznawali jego zdolności, a potem przywrócić ich do życia samą siłą woli. Biegłość w nekromancji zdobył po dziesięcioleciach nauki, poświęceń i ćwiczeń. Lecz nawet ta moc mu nie wystarczała. Zgłębiał zakazane rytuały, a gdy własnymi rękami zabił ojca, rozpoczął próby na drodze do zostania liczem. Jego dążenia nagle przerwali towarzysze, zanim zdołał sięgnąć szczytu potęgi. Dziś jest już tylko szeptem, zapomnianym kapłanem. Pozostał po nim jedynie krzyż zrobiony z jego własnych kości i skóry."
+  },
+  "60368d19-dc54-4e91-a051-d26dfb3b6c55": {
+    "src": "f6a9cebf7ae0",
+    "pl": "Slurk"
+  },
+  "606cb7a0-7f3b-45f0-9cf8-a93ad1262eaf": {
+    "src": "783a538579ef",
+    "pl": "Ten wisiorek zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} +10 do {g|Encyclopedia:Speed}szybkości{/g} poruszania się. Rzucane przez noszącego {g|Encyclopedia:Spell}czary{/g} spowolnienie i przyspieszenie działają o połowę dłużej, tak jakby użyto {g|Encyclopedia:Feat}atutu{/g} Przedłużenie czaru."
+  },
+  "6164d12d-79f3-4381-97f2-ed724f540fd1": {
+    "src": "231d13cf61d7",
+    "pl": "Medalion szarlatana"
+  },
+  "61b05f5d-47fd-4a77-8b7b-3c9378219b2f": {
+    "src": "79e300cd8f29",
+    "pl": "Amulet naturalnego pancerza +4"
+  },
+  "61f7958e-4575-4a2c-96ce-52056c408922": {
+    "src": "a0b49d2c6a41",
+    "pl": "Przeklęty amulet"
+  },
+  "629fce77-dab9-415a-bf9e-5f168061ea92": {
+    "src": "edbe162eb17b",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +6 do {g|Encyclopedia:Constitution}Kondycji{/g} i pozwala dwa razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} leczenie poważnych ran jak kapłan 5. poziomu."
+  },
+  "63227364-5ef5-4cd3-8ba0-2e421ee6af4b": {
+    "src": "1af233ce79e4",
+    "pl": "Zasady te dotyczą szczególnych sytuacji związanych z ruchem."
+  },
+  "63e89d36-afd3-4fa1-8123-5b9b23a32e87": {
+    "src": "80b2390e6a47",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z kompetencji +5 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Athletics}Atletyka{/g} oraz testów umiejętności {g|Encyclopedia:Persuasion}Perswazja{/g} wykonywanych w celu zastraszenia."
+  },
+  "63f9b6bc-99ad-4975-b18a-38d680050db7": {
+    "src": "bf6cfcf9f25f",
+    "pl": "Siła (Sił)"
+  },
+  "653f91a6-e5c7-466c-9acb-d45c7545963d": {
+    "src": "b7d7c41a3cea",
+    "pl": "Tworzenie postaci"
+  },
+  "65722b2a-4b38-4a7f-ad8c-da47ccc8cdff": {
+    "src": "c4439a9b8bbd",
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} noszącego ze szkół Zauroczenie i Iluzje wzrasta o 2, ale noszący otrzymuje {g|Encyclopedia:Penalty}karę{/g} -2 do {g|Encyclopedia:Strength}Siły{/g}. Amulet Mai mogą nosić tylko postacie o {g|Encyclopedia:Alignment}dobrym charakterze{/g}."
+  },
+  "65a32c3a-bf74-4529-9a7e-ed35a2901c3a": {
+    "src": "a54d3c4f4397",
+    "pl": "Olbrzymi ślimak"
+  },
+  "6616f658-9f96-4c31-8523-05de699903e0": {
+    "src": "7ebac74edfab",
+    "pl": "Drogocenny kamień w oprawie przyciąga wzrok."
+  },
+  "6640238b-7e89-4e8c-af5c-70e221e64e8c": {
+    "src": "1c6bbf19270a",
+    "pl": "Rzucanie czarów"
+  },
+  "66e37483-3261-453b-a607-2c6ef1c20946": {
+    "src": "c73b10f33e59",
+    "pl": "Lapis lazuli osadzono w srebrnej oprawie, splecionej z cienkich, nieustannie poruszających się nitek."
+  },
+  "67119dff-d768-4868-859f-7147508fa192": {
+    "src": "ce63879ebae2",
+    "pl": "Serce Iry"
+  },
+  "674bd9c3-39f8-4c24-991e-ea4f5681026b": {
+    "src": "4719f319291d",
+    "pl": "Określnik czaru"
+  },
+  "69398e42-6530-4bc2-9454-f8745ab400df": {
+    "src": "e80f658a6752",
+    "pl": "Wsparcie z tylnych szeregów"
+  },
+  "6941f2fc-7fec-49fa-b1e1-e050c26e315e": {
+    "src": "54358bd3cb7f",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +5 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Zapewnia też noszącemu niewrażliwość na {g|Encyclopedia:Combat_Maneuvers}manewry bojowe{/g} szarża byka i taranowanie oraz premię z kompetencji +3 do KP przeciw olbrzymim i większym wrogom."
+  },
+  "6a7ff290-678a-42ca-a014-f1785b4ef2e8": {
+    "src": "c6a3deb963cd",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z kompetencji +10 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Knowledge_World}Wiedza (o świecie){/g} i {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}."
+  },
+  "6ac964f9-c7b7-4308-930c-a838571bf9e9": {
+    "src": "87ab3288d4cb",
+    "pl": "Oddech wiatru"
+  },
+  "6b97a86f-84c2-49df-8ed0-a5696d0b34e6": {
+    "src": "d464fdb19535",
+    "pl": "Amulet mistrza ochrony"
+  },
+  "6c0ece83-02af-4477-8a5a-ffde16779345": {
+    "src": "8bf2708b5cec",
+    "pl": "Wszystkie postacie i istoty dzielą się według wielkości na kategorie {g|Encyclopedia:Size}rozmiaru{/g}: drobny, mały, średni, duży, olbrzymi i gigantyczny. Na przykład ludzie są średniego rozmiaru, a niziołki i gnomy małego.\nRóżne modyfikatory z rozmiaru stosuje się do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}, testów {g|Encyclopedia:Attack}ataku{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}, testów {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g} i różnych innych testów.\nModyfikator z rozmiaru do KP i testów ataku istoty wynosi:\ndrobny +2, mały +1, średni +0, duży –1, olbrzymi –2, gigantyczny –4\nSpecjalny modyfikator z rozmiaru do {g|Encyclopedia:CMB}premii do manewrów bojowych{/g} istoty wynosi:\ndrobny –2, mały –1, średni +0, duży +1, olbrzymi +2, gigantyczny +4\nIm większa istota, tym większy jej {g|Encyclopedia:Threatened_Area}obszar zagrożenia{/g}. U istot średnich i małych jest on równy {g|Encyclopedia:Weapon_Range}zasięgowi ich broni{/g} do walki wręcz.\nPostać może dosiadać tylko zwierzęcego towarzysza, który jest od niej większy."
+  },
+  "6c5caa00-4799-4838-b025-7cc0cea3182c": {
+    "src": "1ca86dce0404",
+    "pl": "Dziedzictwo ostatniego Azlantyjczyka"
+  },
+  "6d90e846-9f9a-4394-80e5-5a59cfa73aa9": {
+    "src": "6ad7b4efef20",
+    "pl": "Gdy tylko dotykasz wisiorka, zalewają cię wspomnienia.\n...młoda dziewczyna ruszyła już dalej, gdy kątem oka dostrzegła widok, od którego ścisnęło jej się serce. Odwróciła się i ujrzała swojego ulubionego poetę, Toppera Reda. Siedział samotnie na schodach tawerny „Pod Spadającą Gwiazdą” z butelką trunku. Podniósł wzrok i ich spojrzenia spotkały się na długą chwilę. Przechylił głowę i poczuła, że właśnie zaczął ją przenikać wzrokiem. Może chciał przyjrzeć jej się raz, a dobrze, żeby ją zapamiętać. Chwilę później między nimi przejechał wóz. Gdy ją minął, poety już nie było. Na schodach zostawił na wpół opróżnioną butelkę, wisiorek w kształcie srebrnego lisa i list. Rozejrzała się za nim, ale nigdzie go nie dostrzegła. Podeszła do schodów i ostrożnie podniosła list, który, ku jej zdziwieniu, był zaadresowany do niej.\nBrzmiał tak...\n„Svalo,\nniech to, co Cayden prawdziwie błogosławi, przyniesie ci wielką i psotną radość”.\n– Topper Red"
+  },
+  "72c61098-deb9-43a3-971e-09b01d6188d5": {
+    "src": "4c876e938c74",
+    "pl": "Zombie"
+  },
+  "740f0ea1-a75c-48a4-802b-966c8424166f": {
+    "src": "ce63879ebae2",
+    "pl": "Serce Iry"
+  },
+  "750afda9-384b-4e5c-a9b0-c675f12961db": {
+    "src": "76fc1b143f8e",
+    "pl": "Amulet krążącej krwi"
+  },
+  "757ee074-f4bc-42a2-a485-4dd142541e01": {
+    "src": "abdd813fd448",
+    "pl": "Dotykając tego amuletu, masz nieprzyjemne wrażenie, że ktoś cię obserwuje."
+  },
+  "79632d81-cc5a-43b1-9785-ba857cfb3459": {
+    "src": "6aab2a2b0eef",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} przy {g|Encyclopedia:UnarmedAttack}atakach bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "7b7f34d6-a52c-4c3a-b6d5-26d25e4692f1": {
+    "src": "ea5f6bdc79b8",
+    "pl": "Szkielet"
+  },
+  "7b99a89e-54fd-47d2-8ea1-53e439a39ea7": {
+    "src": "22a8e4a1c3c1",
+    "pl": "To twoja Klasa Pancerza na sytuacje, gdy ktoś próbuje trafić cię {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g}, na przykład {g|Encyclopedia:Spell}czarem{/g}.\nGdy jesteś celem ataku dotykowego, twoja {g|Encyclopedia:Armor_Class}KP{/g} nie obejmuje {g|Encyclopedia:Bonus}premii{/g} z pancerza, z tarczy i z naturalnego pancerza. Wszystkie inne modyfikatory, takie jak modyfikator z {g|Encyclopedia:Size}rozmiaru{/g}, modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} i premia z odbicia (jeśli je masz), działają normalnie.\nUwaga: Istnieje szczególny przypadek ataku dotykowego: {g|Encyclopedia:Incorporeal_Touch_Attack}bezcielesny atak dotykowy{/g}."
+  },
+  "7c03fbb5-f11a-4781-8033-1e9d680b4f4e": {
+    "src": "803bb4647043",
+    "pl": "Jeśli przyłożysz ten amulet do ucha, usłyszysz tykanie."
+  },
+  "7c7133e1-b7bb-4202-a239-602da8967d9a": {
+    "src": "3ce49d90df79",
+    "pl": "Gdy dwie istoty noszące różne połówki tego wisiorka znajdują się nie dalej niż 10 stóp od siebie, każda otrzymuje {g|Encyclopedia:Bonus}premię{/g} z okoliczności +2 do {g|Encyclopedia:Attack}testów ataku{/g} i premię z okoliczności +2 do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "7cdac8ab-7cc8-48ea-bca7-2a7c051190af": {
+    "src": "4b60efe71966",
+    "pl": "Ten medalion sprawia, że wszystkie rzucane przez noszącego {g|Encyclopedia:Spell}czary{/g} wtajemniczeń poziomu 0 są wzmocnione, przedłużone, zmaksymalizowane i mają zwiększony zasięg."
+  },
+  "7e613f4c-5739-40fe-861a-b40cc14f6a4a": {
+    "src": "b9e4e0bfcb0b",
+    "pl": "Welon życia"
+  },
+  "7e96f84a-5377-458c-88b8-ba20096981ed": {
+    "src": "113b79a7e28e",
+    "pl": "Ten amulet pozwala noszącemu raz dziennie rzucić {g|Encyclopedia:Spell}czar{/g} przyspieszenie jak czarodziej 5. poziomu."
+  },
+  "7f3915cc-8cbb-4489-9b08-14f957da5ece": {
+    "src": "a49d33a58698",
+    "pl": "Podczas walki możesz wykonywać różne akcje. Ruch, {g|Encyclopedia:Attack}atak{/g}, rzucenie {g|Encyclopedia:Spell}czaru{/g}, wypicie mikstury itd. to właśnie akcje. Są różne rodzaje akcji.\nRodzaj akcji określa w zasadzie, ile czasu ona zajmuje (w ramach 6-sekundowej {g|Encyclopedia:Combat_Round}rundy walki{/g}) i jak traktuje się ruch.\nJest pięć rodzajów akcji:\n• {g|Encyclopedia:Standard_Actions}Akcja standardowa{/g}\n• {g|Encyclopedia:Move_Action}Akcja ruchu{/g}\n• {g|Encyclopedia:Full_Round_Action}Akcja całorundowa{/g}\n• {g|Encyclopedia:Swift_Action}Akcja szybka{/g}\n• {g|Encyclopedia:Free_Action}Akcja darmowa{/g}\nW zwykłej rundzie możesz wykonać akcję standardową i akcję ruchu albo akcję całorundową. Możesz też wykonać jedną akcję szybką i kilka darmowych. Zawsze możesz zamiast akcji standardowej wykonać dodatkową akcję ruchu.\nW niektórych sytuacjach (na przykład w {g|Encyclopedia:Surprise}rundzie zaskoczenia{/g}) możesz mieć do dyspozycji tylko jedną akcję ruchu lub standardową."
+  },
+  "80fb0b02-d295-47e0-b142-d771d462f65b": {
+    "src": "8fdd2ee8475e",
+    "pl": "Podstawy"
+  },
+  "8196a3a5-1802-4189-929d-f65c9fbef59b": {
+    "src": "5737489b0087",
+    "pl": "Cel czaru"
+  },
+  "8260b487-4d0b-491f-bf6a-8ff2166115ca": {
+    "src": "d24b2dd5be24",
+    "pl": "Czas rzucania"
+  },
+  "83cb2d5f-58a6-4eec-af7d-720def5cdb6c": {
+    "src": "94c094430929",
+    "pl": "Roztropność (Roz)"
+  },
+  "83df8088-c2f9-4b70-8632-97761f6bed6d": {
+    "src": "75686887d43c",
+    "pl": "<b>Wzrost Kondycji a obecne {g|Encyclopedia:HP}punkty wytrzymałości{/g}</b>\nWzrost {g|Encyclopedia:Constitution}Kondycji{/g} postaci, nawet tymczasowy, może dać jej więcej punktów wytrzymałości (faktycznie je zwiększa), ale nie są to {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}. Można je odzyskać i nie traci się ich w pierwszej kolejności, jak tymczasowych."
+  },
+  "84612fef-f55b-4cda-9aa4-e10bc62136ae": {
+    "src": "b70f852b4d0d",
+    "pl": "Amulet jest ciepły w dotyku, jakby w środku uwięziono mistyczny płomień."
+  },
+  "85cfcdbd-138b-47ab-89f0-9dfcfe7f022a": {
+    "src": "18e1edc57db3",
+    "pl": "Ten łańcuch wzorowano na jednym z tych, które krępowały herolda Zon-Kuthona, Księcia w Łańcuchach."
+  },
+  "877f2aa5-596b-46a6-824d-174949210a68": {
+    "src": "1770b96be50b",
+    "pl": "Szczurołak"
+  },
+  "87e903bb-3ada-4d0b-a06b-5cc37473483f": {
+    "src": "2b84f96af3a5",
+    "pl": "Gdy noszący ten amulet rzuca Wyzwanie rycerza, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +3 do {g|Encyclopedia:Damage}obrażeń{/g} przeciw wyzwanemu wrogowi."
+  },
+  "88833e01-bbfd-41e1-8340-3b3ebd36e7f2": {
+    "src": "b29be97121db",
+    "pl": "Siła określa krzepę i moc fizyczną.\nOto przykłady użycia modyfikatora z Siły:\n• Testy {g|Encyclopedia:MeleeAttack}ataków wręcz{/g}.\n• {g|Encyclopedia:Damage}Testy obrażeń{/g} przy użyciu broni do walki wręcz lub broni miotanej.\n• {g|Encyclopedia:Check}Testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Athletics}Atletyka{/g}.\nWiększość wojowników, barbarzyńców i kawalerzystów potrzebuje wysokiej Siły.\nOd Siły zależy też maksymalny ciężar, jaki postać może unieść."
+  },
+  "8af612e7-daef-4c2b-a6f1-b4e4d88da657": {
+    "src": "d9b9b24263ed",
+    "pl": "Wiele klas i istot zyskuje dostęp do zdolności specjalnych, z których część działa jak {g|Encyclopedia:Spell}czary{/g}."
+  },
+  "8b158bc4-49e5-4a0d-8de7-f75921af91eb": {
+    "src": "8eefa2b710df",
+    "pl": "Maya była słynną istotą baśniową, która wciąż próbowała chronić przyrodę i swoich sojuszników przed wszelką krzywdą. Choć fizycznie słaba, była wyśmienitą czarodziejką i nigdy nie próbowała wspierać swojej sprawy szkodliwą magią. Maya stworzyła ten naszyjnik, by wesprzeć swoją krucjatę o lepszy świat, ale straciła go podczas nocnej zasadzki. Odtąd amulet Mai uważano za stracony na zawsze."
+  },
+  "8c00d8b1-b6ef-40ef-98ba-1f378251d019": {
+    "src": "2af263b606f0",
+    "pl": "Te buty zapewniają noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Dexterity}Zręczność{/g}. Ruch noszącego nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Jeśli nosi się je razem z Sowim kapturem, premia z usprawnienia wzrasta do +6, a noszący otrzymuje też premię +5 do wszystkich {g|Encyclopedia:Dice}rzutów{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g}."
+  },
+  "8cc8216e-e4c2-4ddc-b7a7-52adf7050af9": {
+    "src": "52ef04c0e901",
+    "pl": "<b>Zdolności nadnaturalne</b>\nZdolności nadnaturalne są magiczne, ale nie są czaropodobne.\nNie podlegają {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}, a ich efektów nie można rozproszyć. Nie można ich też przerwać w walce i na ogół nie prowokują {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
+  "8e4f2f47-35e0-4c55-9741-1fa58d759588": {
+    "src": "f0386c5166e2",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +1 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} przy {g|Encyclopedia:UnarmedAttack}atakach bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "8e589e4f-b1c9-4c78-b32d-8de9fdb0e770": {
+    "src": "8967e7c4931e",
+    "pl": "Amulet czterech żywiołów"
+  },
+  "8f351c32-bd9b-4ebe-a36b-775813e00023": {
+    "src": "31b42c2af059",
+    "pl": "W tej ozdobnej bursztynowej zapince tkwi pradawny skamieniały owad, przebity długą złotą szpilą, która spina płaszcz noszącego. Broń noszącego oraz jego {g|Encyclopedia:UnarmedAttack}ataki bez broni{/g} i {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} zadają rojom pełne {g|Encyclopedia:Damage}obrażenia{/g}, niezależnie od ich niewrażliwości na obrażenia od broni (jeśli ją mają, choć {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g} działa normalnie). Jeśli rój zrani noszącego, ten automatycznie wykonuje udany {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciw jego zdolności rozproszenia uwagi."
+  },
+  "8f4cb509-f010-408d-83d8-67acdbf3d6c2": {
+    "src": "db31ce1373b7",
+    "pl": "Szaleńcza zemsta"
+  },
+  "8f5caf67-5407-40bb-969c-8ea756877b1e": {
+    "src": "85246986a437",
+    "pl": "Opisy czarów"
+  },
+  "90f9781c-dbe6-4163-80a2-be1cf1fb7e03": {
+    "src": "17fc093ef57c",
+    "pl": "Pęta księcia"
+  },
+  "91534efc-09f7-40d9-bd87-de0a06e275e4": {
+    "src": "5787a84dfc3e",
+    "pl": "Ataki dotykowe"
+  },
+  "91741f64-9d1c-44b8-9fd3-af2e19f16b35": {
+    "src": "410e2146a413",
+    "pl": "Sarzaksys Payza"
+  },
+  "9278cadf-3e24-453d-8279-adc201492128": {
+    "src": "8a7f36eedb86",
+    "pl": "Akcja szybka trwa bardzo krótko, ale wymaga więcej wysiłku i energii niż {g|Encyclopedia:Free_Action}akcja darmowa{/g}. Na turę można wykonać tylko jedną szybką {g|Encyclopedia:CA_Types}akcję{/g}.\nNiektóre możliwości w walce to akcje szybkie, które modyfikują jeden lub więcej {g|Encyclopedia:Attack}ataków{/g} wykonanych po nich. Przykładem akcji szybkiej jest zdolność paladyna Ugodzenie zła."
+  },
+  "943a7df1-451b-4531-ab9c-cdc27a7b6816": {
+    "src": "351a0a4cfd4d",
+    "pl": "Twoje postacie mają na pasku akcji mnóstwo różnych zdolności i {g|Encyclopedia:Spell}czarów{/g}. Na przykład, aby rzucić czar {g|Encyclopedia:Healing}leczący{/g}:\n1. Kliknij portret towarzysza, który może rzucić ten czar.\n2. Kliknij ikonę czaru na pasku akcji.\n3. Kliknij <b>[LPM]</b> portret towarzysza, którego chcesz uleczyć.\nNiektórych czarów można używać tylko na sojusznikach, innych tylko na wrogach, a jeszcze inne działają na dowolny cel. Część zdolności działa tylko na postać, która ich używa, i daje efekt natychmiast. Zdolności przełączane, takie jak występy barda, pozostają aktywne, dopóki ich nie wyłączysz, a jeśli można ich używać tylko przez określoną liczbę {g|Encyclopedia:Combat_Round}rund{/g} dziennie, dopóki te rundy się nie wyczerpią."
+  },
+  "94deee3d-8f0d-4c25-87ac-0596e2f8fe5c": {
+    "src": "e6f3ea560a93",
+    "pl": "Jest broń do walki wręcz, na przykład miecze i buzdygany, oraz broń dystansowa, na przykład łuki. Kilka broni do walki wręcz ma większy zasięg niż inne. To tak zwana broń o {g|Encyclopedia:Reach}zwiększonym zasięgu{/g}. Każda broń dystansowa ma inny zasięg."
+  },
+  "950be0f3-15d4-44c1-96d4-3add714543c4": {
+    "src": "1539f138d5de",
+    "pl": "Połówka pary"
+  },
+  "95941929-3055-435c-99ae-e028cf07ad02": {
+    "src": "5fad2366ed52",
+    "pl": "Specjalne efekty czarów"
+  },
+  "9599d561-4fdb-4d28-8447-2891def01783": {
+    "src": "38e56d41302c",
+    "pl": "Tatzlwyrm"
+  },
+  "95aee321-0b63-4b75-ac6c-9bf9297b2087": {
+    "src": "c0932de32062",
+    "pl": "Groza śmierci"
+  },
+  "97123535-7f3e-46a0-95db-71e706f860a3": {
+    "src": "0139d638909d",
+    "pl": "Samouczek krucjaty"
+  },
+  "97173efb-7405-4d4d-8346-5ffa60bdefc6": {
+    "src": "f9d74b7ae32a",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} zależy od {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Dexterity}Zręczność{/g}. Nie można z niej korzystać, jeśli postać nie jest w niej wyszkolona. Do {g|Encyclopedia:Check}testów{/g} tej umiejętności stosuje się {g|Encyclopedia:Penalty}kary{/g} z pancerza.\nOto przykłady użycia umiejętności Złodziejstwo:\n• Rozbrajanie pułapek i urządzeń.\n• Otwieranie zamków w drzwiach i skrzyniach."
+  },
+  "978b139c-59b3-47b2-bef4-b269820a7a91": {
+    "src": "8fb19059d194",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g}, czas działania i ogólna skuteczność {g|Encyclopedia:Spell}czaru{/g} często zależą od poziomu rzucającego, który u większości postaci rzucających czary jest równy ich {g|Encyclopedia:Character_Level}poziomowi postaci{/g}. W przypadku postaci wieloklasowych jest równy {g|Encyclopedia:Class_Level}poziomowi klasy{/g}, której używają do rzucenia czaru. Magiczne przedmioty, które rzucają czary, mają zwykle stały poziom rzucającego, podany w opisie.\nPoziomu rzucającego używa się też w {g|Encyclopedia:Check}testach{/g} pokonywania {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu."
+  },
+  "99bb2013-1da0-4297-a80d-418c91734a14": {
+    "src": "61517bfc134a",
+    "pl": "Ten naszyjnik zapewnia noszącemu wrodzoną {g|Encyclopedia:Bonus}premię{/g} z uniku +2 do {g|Encyclopedia:Armor_Class}KP{/g} przeciw {g|Encyclopedia:Attack}atakom{/g} potworów z podtypem olbrzym."
+  },
+  "9a48b009-9862-42f0-9a13-91d9dc170db1": {
+    "src": "31bb2f784355",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +6 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "9a72c594-3614-4665-8491-787a1a867ad4": {
+    "src": "582b5bd25fa4",
+    "pl": "Ten przejrzysty kamień w oprawie zdobią cienkie igiełki rutylu, podobne do miniaturowych błyskawic."
+  },
+  "9b5b2174-1579-406f-b63e-198227d816ed": {
+    "src": "f61129c78731",
+    "pl": "<b>Przeszkody</b>\nPodobnie jak trudny teren, przeszkody mogą utrudniać ruch. Jeśli zostało ci za mało ruchu, by pokonać przeszkodę, nie możesz jej przekroczyć. Pokonanie niektórych przeszkód może też wymagać {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g}.\nSą też przeszkody, które całkowicie blokują ruch. Postać nie może przejść przez blokującą przeszkodę.\nIstoty latające i bezcielesne potrafią ominąć większość przeszkód."
+  },
+  "9b6394e3-8b67-43b1-ba8e-458d3288bb06": {
+    "src": "be02d3f8d2ce",
+    "pl": "Noszący Pamiątkowy wisiorek Rzecznej Lisicy otrzymuje {g|Encyclopedia:Bonus}premię{/g} z kompetencji +5 do wszystkich testów {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Trickery}Złodziejstwa{/g} oraz zadaje dodatkowe {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} wszystkim {g|Encyclopedia:Flanking}oskrzydlonym{/g} przeciwnikom i pozbawia ich premii ze {g|Encyclopedia:Dexterity}Zręczności{/g}, jak przy ataku z zaskoczenia. Obrażenia te rosną o dodatkowe 3k6 przeciw celom, które nie biorą udziału w walce."
+  },
+  "9b6bb33e-3d37-42d3-847d-84f7093cb0b1": {
+    "src": "09d101ecd2a9",
+    "pl": "Błędny ognik"
+  },
+  "9bc3fa6c-d4ab-4189-95b2-15fb47e28554": {
+    "src": "348f0f525ef9",
+    "pl": "Tygrysołak"
+  },
+  "9c272e92-f311-451e-b47a-6aeec4bf7648": {
+    "src": "6966c6747c17",
+    "pl": "Ten naszyjnik zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}testów ataku{/g} i premię +4 do {g|Encyclopedia:Damage}testów obrażeń{/g} przeciw zwierzętom i magicznym bestiom."
+  },
+  "9d2044b0-786c-4a5a-b640-f1fd324571f1": {
+    "src": "9f4f328fad5c",
+    "pl": "Noszący ten amulet otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Armor_Class}KP{/g}. Za każdym razem, gdy sojusznik w promieniu 30 stóp straci {g|Encyclopedia:Injury_Death}przytomność{/g} lub zginie, noszący przez dwie rundy otrzymuje dwa dodatkowe {g|Encyclopedia:Attack}ataki{/g} na {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "9e450eaa-4e4b-43d2-998c-d03d0f4bfeaf": {
+    "src": "c26982b1425d",
+    "pl": "Samouczek"
+  },
+  "9f883311-5ed3-4115-bce7-4e9f6d680e91": {
+    "src": "1bc57ec5469b",
+    "pl": "Zasięg broni"
+  },
+  "a046e03c-2a68-40b5-976d-2eb723ace391": {
+    "src": "48a026ad9509",
+    "pl": "<b>Utrudniony ruch</b>\nTrudny teren, przeszkody i słaba widoczność mogą utrudniać ruch."
+  },
+  "a04c12fd-f553-4e24-b18e-a64433886b3b": {
+    "src": "34dd09b89259",
+    "pl": "Ten amulet w kształcie węża zwiększa o 2 {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} noszącego związanych z trucizną, a wszystkie jego czary promieni zadają dodatkowo ({g|Encyclopedia:Dice}1k6{/g} + 5) {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}."
+  },
+  "a09cfeca-981b-4b12-b2ca-6c85836c492e": {
+    "src": "cef831a93649",
+    "pl": "Prosty wisiorek z drewna i skóry."
+  },
+  "a0d3adae-bb5e-4de0-a6c4-272a73d00251": {
+    "src": "86d03f5d2193",
+    "pl": "Twoja {g|Encyclopedia:Speed}szybkość{/g} zależy od {g|Encyclopedia:Race}rasy{/g} i pancerza. Twoja szybkość bez pancerza to bazowa szybkość na lądzie."
+  },
+  "a1bad2bb-2ddb-40f1-b4aa-b39a47c11795": {
+    "src": "0fde442f2092",
+    "pl": "<b>Nazwa</b>\nPierwszy wiersz opisu każdego {g|Encyclopedia:Spell}czaru{/g} zawiera jego powszechnie znaną nazwę."
+  },
+  "a2177fb9-c826-441d-8132-3123fb670b1c": {
+    "src": "b06f7ced273d",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na {g|Encyclopedia:Energy_Damage}obrażenia od dźwięku{/g} i {g|Encyclopedia:Bonus}premię{/g} z kompetencji +5 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}."
+  },
+  "a347a3c7-b391-44bc-a378-4d25a19630e8": {
+    "src": "c1b52fd0ea31",
+    "pl": "Noszący czuje na sobie cały ciężar starości. Otrzymuje profanacyjną {g|Encyclopedia:Penalty}karę{/g} –3 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, ale też profanacyjną {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "a47c9093-b7e1-4407-9ebe-b6272e0a0b1d": {
+    "src": "3bc4a3a02da7",
+    "pl": "Roztropność określa siłę woli, zdrowy rozsądek, spostrzegawczość i intuicję postaci. Jeśli chcesz, by twoja postać miała wyostrzone zmysły, zadbaj o wysoką Roztropność.\nOto przykłady użycia modyfikatora z Roztropności:\n• {g|Encyclopedia:Saving_Throw}Rzuty obronne na Wolę{/g} (pozwalają oprzeć się czarowi oczarowanie osoby i innym {g|Encyclopedia:Spell}czarom{/g}).\n• {g|Encyclopedia:Check}Testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}, {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g} i {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}.\nKapłani, druidzi, inkwizytorzy, kapłani wojenni, myśliwi, szamani i łowcy otrzymują dodatkowe czary zależnie od Roztropności. Minimalna Roztropność potrzebna do rzucenia ich czaru wynosi 10 + poziom czaru."
+  },
+  "a485847f-2b84-4f34-8431-df786db84159": {
+    "src": "330274e8c5d4",
+    "pl": "Amulet potężnych pięści +5"
+  },
+  "a745bfb5-4c8e-4aee-87ed-dfadde955a8f": {
+    "src": "6a88445bbf65",
+    "pl": "Naszyjnik"
+  },
+  "a85a47ae-022e-4eaa-8675-01b93924a56d": {
+    "src": "8a925df9f049",
+    "pl": "Trofea"
+  },
+  "a9302f00-2357-4b86-adae-27a0de5c79ff": {
+    "src": "dc4f6ee3b5ec",
+    "pl": "Gdy na noszącego ten amulet działa Szał krwi, otrzymuje on na czas trwania efektu {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5. Amulet może nosić tylko furiat krwi."
+  },
+  "aa2f7c2f-67b9-41be-9050-3f4eda502bf6": {
+    "src": "399f97372320",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +7 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "ab95d23a-415b-49d0-84db-4173f5582f53": {
+    "src": "1acc45a9eaf3",
+    "pl": "Niektóre efekty dają postaci {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}. Dodaje się je do obecnych {g|Encyclopedia:HP}punktów wytrzymałości{/g} postaci, a wszelkie otrzymane {g|Encyclopedia:Damage}obrażenia{/g} odejmuje się najpierw od nich. Obrażenia przekraczające tymczasowe punkty wytrzymałości odejmuje się normalnie od obecnych punktów wytrzymałości postaci. Jeśli efekt, który dał tymczasowe punkty wytrzymałości, się skończy lub zostanie rozproszony, wszystkie pozostałe tymczasowe punkty znikają. Obrażenia, które przyjęły, nie przechodzą na obecne punkty wytrzymałości postaci.\nUtraconych tymczasowych punktów wytrzymałości nie można odzyskać tak jak prawdziwych, nawet za pomocą magii."
+  },
+  "ae79d14d-4722-4f7c-8627-7dea571bec0d": {
+    "src": "eafd171d60e4",
+    "pl": "Akcja szybka"
+  },
+  "b1a71d9c-a082-4444-9f2a-cae09187c122": {
+    "src": "9a301058af97",
+    "pl": "Oprócz zwykłych {g|Encyclopedia:Attack}ataków{/g}, rzucania {g|Encyclopedia:Spell}czarów{/g} i używania innych zdolności klasowych w walce można wykonywać różne standardowe manewry. Niektóre z tych ataków specjalnych można wykonać w ramach innej {g|Encyclopedia:CA_Types}akcji{/g} (na przykład ataku) lub jako {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}."
+  },
+  "b1d12e18-8810-4fee-a504-3d7563dd7224": {
+    "src": "aa1dc1ba5253",
+    "pl": "Amulet czujności w boju"
+  },
+  "b2347970-2040-485b-aeb0-7dc3e9eb23b2": {
+    "src": "c8be3c7d1681",
+    "pl": "Amulet pieśni rzeki"
+  },
+  "b37723b1-ae15-4c7b-a1c6-78e4efd4a7e7": {
+    "src": "9faf467658c3",
+    "pl": "Niektóre wydarzenia w grze mają postać epizodów z ilustrowanej księgi. Decyzje podjęte w ich trakcie mogą mocno wpłynąć na rozwój fabuły. Podobnie jak w dialogach, często trzeba w nich wykonywać różne {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Zależnie od okoliczności czasem trzeba wskazać członka drużyny, który wykona działanie, a czasem automatycznie robi to postać z najwyższą rangą umiejętności."
+  },
+  "b37ae1aa-4402-4008-934c-358a4b9bdfa4": {
+    "src": "24ecca5096ee",
+    "pl": "Zranienie"
+  },
+  "b4a2a2b3-3da0-4099-be85-54dc8f46093a": {
+    "src": "51ea3385bed4",
+    "pl": "Czar to jednorazowy efekt magiczny. Czary potrafią bardzo wiele: zadają {g|Encyclopedia:Damage}obrażenia{/g}, nakładają na wrogów klątwy i negatywne efekty, ograniczają ich ruch, wzmacniają ciebie i sojuszników, {g|Encyclopedia:Healing}leczą{/g} i usuwają negatywne efekty, teleportują i nie tylko.\nSą dwa rodzaje czarów: czary wtajemniczeń (rzucane przez bardów, zaklinaczy, czarodziejów itd.) i czary objawień (rzucane przez kapłanów, druidów, inkwizytorów itd.).\nCzary mają różne poziomy, od 1 (najsłabsze) do 9 (najpotężniejsze). Niektóre postacie mają dostęp do wszystkich 9 poziomów czarów, inne najwyżej do 6 lub 4. Od poziomu czaru zależy {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciw niemu (im wyższy, tym lepiej dla rzucającego, a gorzej dla celu) oraz {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Concentration}koncentracji{/g}.\nNiektórzy rzucający wybierają czary z ograniczonej listy znanych czarów, a inni mają bardzo szeroki wybór.\nNiektórzy przygotowują czary z wyprzedzeniem, z księgi czarów lub przez modlitwę, a inni rzucają je spontanicznie, bez przygotowania. Mimo tych różnic w sposobach uczenia się i przygotowywania czarów samo ich rzucanie wygląda bardzo podobnie.\nCzary wtajemniczeń poziomu 0 nazywa się {g|Encyclopedia:Cantrips_Orisons}sztuczkami{/g}, a czary objawień poziomu 0 modlitwami. W odróżnieniu od innych czarów można je rzucać dowolną liczbę razy dziennie.\nUwaga: Większość czarów pozwalających na rzut obronny nie wymaga {g|Encyclopedia:Attack}ataku{/g} i nie musi pokonać {g|Encyclopedia:Touch_AC}dotykowej KP{/g}.\nPamiętaj też: możesz wybrać czar, otworzyć menu kontekstowe i zaznaczyć „Używaj automatycznie”, by włączyć automatyczne rzucanie. Jest to szczególnie przydatne w przypadku sztuczek."
+  },
+  "b636cecf-be74-4aa0-947d-b73c0a09dd8d": {
+    "src": "23d2281cbf9b",
+    "pl": "W klejnotach zdobiących ten medalion tańczą maleńkie iskry."
+  },
+  "b7c97b35-9574-4eb7-8d79-c9c7a8b5fe77": {
+    "src": "5219d6ae6693",
+    "pl": "W trakcie przygód czeka na ciebie wiele pułapek. Gdy któraś z twoich postaci zbliży się do pułapki, automatycznie wykona {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli się powiedzie, zobaczysz położenie pułapki, a gra automatycznie się zatrzyma. Pułapki różnią się zarówno efektem, jak i {g|Encyclopedia:DC}trudnością{/g} wykrycia. Po znalezieniu pułapki możesz wejść z nią w interakcję i polecić jednej z postaci wykonanie testu umiejętności {g|Encyclopedia:Trickery}Złodziejstwo{/g}, by ją rozbroić. W razie powodzenia pułapka zostanie rozbrojona. W razie niepowodzenia pozostanie na miejscu. Jeśli jednak wynik {g|Encyclopedia:Dice}rzutu{/g} na umiejętność będzie niższy od trudności pułapki o 5 lub więcej, pułapka zadziała tak, jakby postać ją uruchomiła. Wszystkie wyniki testów znajdziesz w dzienniku walki."
+  },
+  "b93606f1-53e6-4c58-b7e5-a1c22086e0e8": {
+    "src": "bd826c45450c",
+    "pl": "Amulet pożerania"
+  },
+  "b9519e71-a0d5-42a4-8fc5-2696c85744ef": {
+    "src": "2d9b818f0e78",
+    "pl": "Pożeracz dusz"
+  },
+  "b9a6499a-10cb-4043-8a23-e4e48a91526c": {
+    "src": "dcf8bfdf7bc5",
+    "pl": "Aby poruszać kamerą, użyj klawiszy [{bind|CameraUp}], [{bind|CameraDown}], [{bind|CameraLeft}] i [{bind|CameraRight}] albo naciśnij i przytrzymaj środkowy przycisk myszy. Kółkiem myszy możesz przybliżać i oddalać widok."
+  },
+  "ba51cb9a-8194-4411-82d6-924f9ecdf433": {
+    "src": "0d29acb5d339",
+    "pl": "Klasa to jedna z najważniejszych cech postaci. Jest źródłem większości jej mocy i wyznacza jej rolę w drużynie poszukiwaczy przygód."
+  },
+  "bbb27f52-31de-4afe-8971-706ee3dae889": {
+    "src": "8d0e731f47ee",
+    "pl": "Na postacie mogą działać różne efekty i stany, zarówno pozytywne, jak i negatywne. Gdy na postać działa efekt lub stan, przy jej portrecie pojawia się odpowiedni symbol. Aby dowiedzieć się więcej o efektach i stanach działających na postać, otwórz jej ekran postaci."
+  },
+  "bbf8e4dd-0ac0-4caa-8437-3f241e22b598": {
+    "src": "1cf03871cad7",
+    "pl": "Drzewiec"
+  },
+  "bf2d4af0-b06a-4a60-ac72-562427eb0601": {
+    "src": "d8511f7a4331",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "bfc62e39-99ad-4f66-8f46-ca472a4b9837": {
+    "src": "79fffa7f6881",
+    "pl": "Oprócz ruchu większość zwykłych {g|Encyclopedia:CA_Types}akcji{/g} postaci to akcje standardowe. Najczęstsze przykłady to {g|Encyclopedia:Attack}atak{/g} i rzucenie {g|Encyclopedia:Spell}czaru{/g}."
+  },
+  "c01e4fd0-033c-4a39-beb8-04f2fd048233": {
+    "src": "84e07a882548",
+    "pl": "Naszyjnik wiecznego myśliwego"
+  },
+  "c0a90e0d-cb21-425f-bce0-15b1b24d8f80": {
+    "src": "efbb8eabe512",
+    "pl": "Masywny wisior pokrywają dziwne inskrypcje, które wyglądają jak wyszukane pismo klinowe."
+  },
+  "c0d204fb-ae80-4d39-8d64-4a4b5aaec6bd": {
+    "src": "bc81ca75fcbd",
+    "pl": "Specjalne zasady ruchu"
+  },
+  "c18a0971-cc24-406f-aedd-a9593a8a1aa5": {
+    "src": "f0f7234ab714",
+    "pl": "Wisiorek"
+  },
+  "c4a35290-b499-4320-9a87-39873bbd7464": {
+    "src": "644b5c6dad8d",
+    "pl": "Amulet naturalnego pancerza +6"
+  },
+  "c77f9812-dad3-4feb-8f90-839560ff2efb": {
+    "src": "7456622adebf",
+    "pl": "Turniejowy amulet"
+  },
+  "c788f4ab-200e-42cd-9444-586cc6142fa4": {
+    "src": "c443c15708d3",
+    "pl": "Ruch taktyczny"
+  },
+  "c7b1a1d3-f5b6-417a-b73b-d61a0c8cf079": {
+    "src": "0b94e5e6ea15",
+    "pl": "Amulet gasnącej mądrości"
+  },
+  "c802f875-6e7a-4c17-b21b-3d06c261c66b": {
+    "src": "50850f229516",
+    "pl": "Typy premii"
+  },
+  "c886a834-26cc-44da-9aa2-14d64cd2c6f8": {
+    "src": "5a272af44855",
+    "pl": "Umiejętność wyraża zdolność istoty do wykonania określonego zadania, takiego jak wspięcie się na mur, otwarcie zamkniętej skrzyni czy dostrzeżenie ukrytego skarbu. Liczba rang istoty w danej umiejętności określa jej biegłość i pozwala wykonywać trudniejsze zadania.\nPostacie otrzymują rangi umiejętności zależnie od klasy i modyfikatora z {g|Encyclopedia:Intelligence}Intelektu{/g} (oraz innych {g|Encyclopedia:Bonus}premii{/g}, takich jak premia przysługująca ludziom).\nKażda klasa ma zestaw umiejętności klasowych. Postać otrzymuje premię +3 do {g|Encyclopedia:Check}testów{/g} takich umiejętności, jeśli jest w nich wyszkolona. Wyszkolenie oznacza, że postać ma w tej umiejętności co najmniej 1 rangę.\nGdy próbujesz użyć umiejętności, o powodzeniu decyduje test umiejętności. Jeśli wynik testu jest równy {g|Encyclopedia:DC}stopniowi trudności{/g} (ST) wykonywanego zadania lub od niego wyższy, udaje ci się.\nTest umiejętności oblicza się według wzoru:\n{g|Encyclopedia:Dice}1k20{/g} + rangi umiejętności + modyfikator z atrybutu + modyfikator rasowy + modyfikator z umiejętności klasowej.\nNiektórych testów umiejętności nie można wykonać, jeśli postać nie ma w danej umiejętności co najmniej jednej rangi."
+  },
+  "ca1a2a8d-696f-41d9-88a8-75a9e9e65f9c": {
+    "src": "9cad97665bb6",
+    "pl": "Amulet imponującej postury"
+  },
+  "ca3a6726-f972-4558-a0f5-0c30d8c07e5b": {
+    "src": "c7215025125b",
+    "pl": "Aspekt żmii"
+  },
+  "cadc8bc8-2584-4be4-8045-84c9e222500c": {
+    "src": "640a2d5c91bc",
+    "pl": "Na twój ruch może wpływać wiele cech terenu, od splątanych roślin po potrzaskane skały."
+  },
+  "cb58c914-9b7c-418b-b549-b8b2087fb925": {
+    "src": "a1ec4fadccbf",
+    "pl": "W trakcie przygód czeka na ciebie wiele pułapek. Gdy któraś z twoich postaci zbliży się do pułapki, automatycznie wykona {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Jeśli się powiedzie, zobaczysz położenie pułapki, a gra automatycznie się zatrzyma. Pułapki różnią się zarówno efektem, jak i {g|Encyclopedia:DC}trudnością{/g} wykrycia. Po znalezieniu pułapki możesz ją kliknąć i polecić jednej z postaci wykonanie testu umiejętności {g|Encyclopedia:Trickery}Złodziejstwo{/g}, by ją rozbroić. W razie powodzenia pułapka zostanie rozbrojona. W razie niepowodzenia pozostanie na miejscu. Jeśli jednak wynik {g|Encyclopedia:Dice}rzutu{/g} na umiejętność będzie niższy od trudności pułapki o 5 lub więcej, pułapka zadziała tak, jakby postać ją uruchomiła. Wszystkie wyniki testów znajdziesz w dzienniku walki."
+  },
+  "cc920a63-e083-4ae9-90f2-4032f1866fb2": {
+    "src": "a476e1e63001",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +3 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} przy {g|Encyclopedia:UnarmedAttack}atakach bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "ce906c5a-1814-4ff1-a3ac-5b8e8669890f": {
+    "src": "87a0ee2d1729",
+    "pl": "Zegarowy wisiorek"
+  },
+  "cf38e57b-bbcf-44fb-9e17-d730f1e86410": {
+    "src": "a539ac29c455",
+    "pl": "Jeśli noszący ma {g|Encyclopedia:Feat}atut{/g} Finezja w broni, dzięki temu amuletowi może dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} (zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}) do {g|Encyclopedia:Damage}testów obrażeń{/g} wszystkich {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:UnarmedAttack}bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +3 do testów ataku i obrażeń przy atakach bez broni i bronią naturalną."
+  },
+  "cfcaf74f-768f-41cc-9d85-21249cbc1c7d": {
+    "src": "afc0f7ce98b2",
+    "pl": "Kościany krzyż"
+  },
+  "d0881429-3eac-4297-bbed-b6d7eab1ccdb": {
+    "src": "056eaafb06c0",
+    "pl": "Amulet aptekarza"
+  },
+  "d21e923a-53e7-45ad-aaf9-465676c7619d": {
+    "src": "543067363b78",
+    "pl": "Amulet oszukiwania czasu"
+  },
+  "d221e7db-4f57-4e99-bb95-8085ebe14949": {
+    "src": "77de6e55bb60",
+    "pl": "Różne {g|Encyclopedia:Spell}czary{/g} mają różny czas rzucania. W czasie rzeczywistym rzucenie czaru będącego {g|Encyclopedia:Standard_Actions}akcją standardową{/g} trwa 3 sekundy, a {g|Encyclopedia:Full_Round_Action}akcją całorundową{/g} 6 sekund. Niektóre czary można rzucić natychmiast. W trybie turowym czary zużywają {g|Encyclopedia:CA_Types}akcje{/g} zgodnie ze swoim rodzajem."
+  },
+  "d30c6530-1ed2-447a-8380-a8bd200d2332": {
+    "src": "2be12932d2b1",
+    "pl": "Worg"
+  },
+  "d32da405-8450-4359-93af-17634426f28c": {
+    "src": "e789d7addc29",
+    "pl": "Ataki bez broni"
+  },
+  "d406f0e7-dbb7-4186-8417-c9630beab85d": {
+    "src": "ec7dfa5cff8e",
+    "pl": "Zapinka zabójcy olbrzymów"
+  },
+  "d546265c-be7e-43c2-86fd-1cfcec3f8aae": {
+    "src": "a036ee088d7c",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +5 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "d550882c-7fca-40b2-b331-fe06dd30e36c": {
+    "src": "8d35b4f24f2a",
+    "pl": "To, co na pierwszy rzut oka wydaje się pięknym klejnotem na długim srebrnym łańcuszku, jest w istocie oszlifowanym i wypolerowanym bezoarem. Periapt placebo to magiczny przedmiot popularny wśród alchemików i doktorów plagi. Wielu z nich błędnie wierzy, że chroni ich przed groźnymi warunkami, w których pracują. Ten naszyjnik, często mylony z potężniejszym przedmiotem, budzi w noszącym niezachwiane przekonanie, że jest odporny na choroby i trucizny. Choć nie daje prawdziwej ochrony, sama siła wiary zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z morale +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw chorobom i truciznom. To efekt wpływający na umysł."
+  },
+  "d68b8465-9992-43fd-baa6-53474938ad5f": {
+    "src": "d5684f1118c7",
+    "pl": "Jeśli rozpoczniesz {g|Encyclopedia:Attack}atak{/g} na wroga, który wcześniej cię nie widział, na przykład pod osłoną {g|SpellsInvisibility}niewidzialności{/g} lub {g|Encyclopedia:RangedAttack}atakiem dystansowym{/g}, przed zwykłymi rundami następuje runda zaskoczenia.\nW kolejności {g|Encyclopedia:Initiative}inicjatywy{/g} (od najwyższej do najniższej) walczący, którzy na początku bitwy byli świadomi obecności przeciwników, wykonują w tej {g|Encyclopedia:Combat_Round}rundzie{/g} po jednej akcji standardowej lub {g|Encyclopedia:Move_Action}akcji ruchu{/g}. W rundzie zaskoczenia można też wykonać {g|Encyclopedia:Free_Action}akcje darmowe{/g}."
+  },
+  "d8544fa0-b42e-4fcc-b798-6375e56a858c": {
+    "src": "229cdea57414",
+    "pl": "Niektóre postacie w drużynie potrafią rzucać {g|Encyclopedia:Spell}czary{/g}. Aby użyć czaru lub zdolności, kliknij jej ikonę na panelu akcji lub w menu Czary, a potem cel (towarzysza lub wroga, zależnie od pożądanego efektu). Czary mają różne właściwości, takie jak zasięg, czas działania, szkoła itd.\nAby zobaczyć wszystkie czary dostępne dla postaci, otwórz jej księgę czarów klawiszem <b>{bind|OpenSpells}</b>. Kapłani, druidzi, magusi, paladyni, łowcy i czarodzieje wybierają w księdze czarów zestaw czarów na dany dzień. Rzucenie czaru zużywa jego dzienne miejsce w księdze i postać musi {g|Encyclopedia:Rest}odpocząć{/g}, zanim rzuci go ponownie. Bardowie, inkwizytorzy i zaklinacze mogą używać swoich czarów kilka razy dziennie, ale ich repertuar jest ograniczony. Większość postaci ma też zdolności do użycia, których liczbę użyć mogą ograniczać ładunki, zależnie od zdolności."
+  },
+  "d85f5af7-d343-4885-a074-c4653dd51dfa": {
+    "src": "baf1fe076f0f",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno i ogień. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z odbicia +6 do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "d8a5ad2f-e984-4692-acb3-a18f78bd9da6": {
+    "src": "b751d1fa0810",
+    "pl": "Łączny poziom postaci, czyli suma poziomów wszystkich jej klas."
+  },
+  "da1e24e8-843f-408b-a750-0605b8c87084": {
+    "src": "bfe3e3ecdd4f",
+    "pl": "Trollogar"
+  },
+  "da44cdc1-2207-4f87-89f8-e83cf8f5a597": {
+    "src": "edbf5ee0ec5d",
+    "pl": "Premie to wartości liczbowe, które dodaje się do {g|Encyclopedia:Check}testów{/g} i statystyk, takich jak {g|Encyclopedia:Armor_Class}KP{/g}.\nWiększość premii ma typ i zasadniczo premie tego samego typu do tej samej rzeczy się nie sumują (nie „kumulują”). Liczy się tylko najwyższa. Przykładowe typy premii to: z {g|Encyclopedia:Size}rozmiaru{/g}, ze szczęścia, z usprawnienia, z morale itd."
+  },
+  "db934367-cc47-4bda-86b4-088b58bd0468": {
+    "src": "d1db41dc125a",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z intuicji +2 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} bronią dystansową przeciw dużym i większym wrogom. Zapewnia też premię +4 do {g|Encyclopedia:Dice}rzutów{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g}."
+  },
+  "dc17458c-8b64-46b8-a8da-2d6251f080b6": {
+    "src": "e3a938dca4bd",
+    "pl": "Wilk workowaty"
+  },
+  "dd457248-5a83-475c-9f1e-de5e9d605b02": {
+    "src": "bfd1386e6fae",
+    "pl": "Broń można dzielić na różne sposoby. Jednym z nich jest podział według biegłości. Istnieją {g|Encyclopedia:Feat}atuty{/g} i zdolności, które pozwalają używać broni wymagającej określonej biegłości lub zwiększają jej skuteczność. Pod względem biegłości broń dzieli się na prostą, żołnierską i egzotyczną. Wiele klas od początku może używać broni prostej i żołnierskiej."
+  },
+  "ddacf318-07eb-4d47-9bc8-135e0875c52e": {
+    "src": "72582f3bf6ae",
+    "pl": "Amulet głębokich korzeni"
+  },
+  "de4bd5e5-8367-4a7a-a2ff-bbdfda9eb0ad": {
+    "src": "267a78b9b5d5",
+    "pl": "Gdy noszący ten medalion rzuca czar magiczny pocisk lub pocisk mocy, czar zostaje przyspieszony i wzmocniony, tak jakby użyto {g|Encyclopedia:Feat}atutów{/g} {g|FeatureQuickenSpell}Przyspieszenie czaru{/g} i {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}."
+  },
+  "dfb34498-61df-49b1-af18-0a84ce47fc98": {
+    "src": "857348c5a7ab",
+    "pl": "Poziom rzucającego"
+  },
+  "e15b550e-47d3-4085-8180-ae86787309b8": {
+    "src": "25cb26028799",
+    "pl": "Amulet wewnętrznego wzroku"
+  },
+  "e1a9f465-a4be-466f-854e-3cf8861e3725": {
+    "src": "261e47a1a0ed",
+    "pl": "Broń to główny sposób pokonywania wrogów. Każda broń wymaga udanego {g|Encyclopedia:Attack}testu ataku{/g} przeciw {g|Encyclopedia:Armor_Class}KP{/g} celu, a potem {g|Encyclopedia:Damage}testu obrażeń{/g}, który określa, ile {g|Encyclopedia:HP}punktów wytrzymałości{/g} atak odejmuje trafionej istocie. Każdy atak bronią może {g|Encyclopedia:Critical}trafić krytycznie{/g}.\nBroń dzieli się na kilka nakładających się kategorii. Kategorie te określają, jakiego szkolenia wymaga biegłość w danej broni (prosta, żołnierska lub egzotyczna), czy broń sprawdza się w zwarciu (do walki wręcz), czy na odległość (dystansowa, czyli miotana i strzelająca), jak jest poręczna ({g|Encyclopedia:Light_Weapon}lekka{/g}, jednoręczna lub dwuręczna) oraz jaki ma {g|Encyclopedia:Size}rozmiar{/g} (mały, średni lub duży)."
+  },
+  "e1cc25fa-ef4f-41d1-983e-4f3bea1c92b2": {
+    "src": "8f51f1da0f36",
+    "pl": "Wąska ścieżka"
+  },
+  "e304c992-7296-4813-b7ea-0c8202c03517": {
+    "src": "8fd1affaafb9",
+    "pl": "Ataki specjalne"
+  },
+  "e4418c33-7078-4e0e-b1d8-2d93f3f642eb": {
+    "src": "c16e2c745027",
+    "pl": "To obszar wokół istoty, na którym może ona wykonywać {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} bez przemieszczania się. Wszystkim wrogom na tym obszarze istota zagraża {g|Encyclopedia:Attack_Of_Opportunity}atakami okazyjnymi{/g}, dlatego poruszanie się w jej pobliżu jest niebezpieczne. {g|Encyclopedia:Size}Rozmiar{/g} tego obszaru zależy od {g|Encyclopedia:Weapon_Range}zasięgu broni{/g} i kategorii rozmiaru istoty."
+  },
+  "e4cdaebb-a1d1-4970-8d30-37a458e03958": {
+    "src": "8679c02e0e75",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +5 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} przy {g|Encyclopedia:UnarmedAttack}atakach bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "e5613422-d026-48fe-85b7-510e31f16825": {
+    "src": "be034c96c115",
+    "pl": "Pozłacany miedziany medalion z wygrawerowaną twarzą roześmianego cyrkowego magika."
+  },
+  "e59443c2-b74d-435d-93ff-8195a33525b7": {
+    "src": "030c926e794f",
+    "pl": "Poziom postaci"
+  },
+  "e671229a-4354-491b-9fd6-bd0f3561625c": {
+    "src": "d287bcf83627",
+    "pl": "Noszący ten amulet otrzymuje {g|Encyclopedia:Bonus}premię{/g} z kompetencji +3 do {g|Encyclopedia:Dice}rzutów{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}."
+  },
+  "e6942f0e-fe63-492c-83f7-0b59cb64e08c": {
+    "src": "d8a527dfa72f",
+    "pl": "Wewnętrzna cnota"
+  },
+  "e6e6f64c-1d9e-4261-8fd8-1ad281bfa9be": {
+    "src": "2e784078ac83",
+    "pl": "<b>Podwójny koszt ruchu</b>\nGdy coś utrudnia ci ruch, zwykle kosztuje on dwa razy tyle."
+  },
+  "e784b91f-2ad2-4810-9f51-d5511fc6f72d": {
+    "src": "832fc731173e",
+    "pl": "Żarłoczny duch"
+  },
+  "e792f565-34dd-48a8-b716-6273a7bf50b2": {
+    "src": "98c1975852f3",
+    "pl": "Akcja standardowa"
+  },
+  "e8cfede0-c795-4b61-ad11-5f6804daa1ec": {
+    "src": "ce50ff33a8da",
+    "pl": "Gdy noszący ten amulet rzuca {g|Encyclopedia:Spell}czar{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} elektryczność, jego {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} wzrasta o 1 na potrzeby obliczania wszystkich efektów czaru zależnych od poziomu. {g|Encyclopedia:DC}ST{/g} wszystkich rzucanych przez noszącego czarów z określnikiem elektryczność wzrasta o 1."
+  },
+  "e98bb210-78c3-4d58-a719-9d24f940c262": {
+    "src": "23148e7cdcf4",
+    "pl": "Amulet naturalnego pancerza +1"
+  },
+  "eb406a2c-442d-4dd1-b9f0-1566a601576d": {
+    "src": "09e1739b5ae1",
+    "pl": "Możesz wchodzić w interakcję z różnymi obiektami, na przykład zwłokami przeciwników: podejdź do nich lub najedź na nie kursorem i naciśnij <b>{console_bind|Confirm}</b>. Aby podświetlić interaktywne obiekty, naciśnij <b>{console_bind|LeftStickButton}</b>.\nUkryty obiekt można znaleźć po udanym {g|Encyclopedia:Dice}rzucie{/g} w {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Perception}Percepcja{/g}. Znalezione w ten sposób obiekty są podświetlone fioletowym obrysem. Wszystkie wyniki udanych testów znajdziesz w dzienniku walki."
+  },
+  "ec030c57-2d86-42ac-941d-e1dc15525e9b": {
+    "src": "790730a0eb2a",
+    "pl": "Jeśli noszący ma {g|Encyclopedia:Feat}atut{/g} Finezja w broni, dzięki temu amuletowi może dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} (zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}) do {g|Encyclopedia:Damage}testów obrażeń{/g} wszystkich {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:UnarmedAttack}bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}. Zapewnia też {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +1 do testów ataku i obrażeń przy atakach bez broni i bronią naturalną."
+  },
+  "ee679ec3-00b1-4cdf-8761-079bb9579993": {
+    "src": "dcee1f8d72cb",
+    "pl": "Czar to jednorazowy efekt magiczny. Czary potrafią dokonać wielu zdumiewających rzeczy: zadają {g|Encyclopedia:Damage}obrażenia{/g}, nakładają na wrogów klątwy i negatywne efekty, ograniczają ich ruch, wzmacniają ciebie i sojuszników, {g|Encyclopedia:Healing}leczą{/g} i usuwają negatywne efekty, teleportują i nie tylko.\nSą dwa rodzaje czarów: czary wtajemniczeń (rzucane przez bardów, zaklinaczy, czarodziejów itd.) i czary objawień (rzucane przez kapłanów, druidów, inkwizytorów itd.).\nCzary mają różne poziomy, od 1 (najsłabsze) do 9 (najpotężniejsze). Niektóre postacie mają dostęp do wszystkich 9 poziomów czarów, inne najwyżej do 6 lub 4. Od poziomu czaru zależy {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciw niemu (im wyższy, tym lepiej dla rzucającego, a gorzej dla celu) oraz {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Concentration}koncentracji{/g}.\nNiektórzy rzucający wybierają czary z ograniczonej listy znanych czarów, a inni mają bardzo szeroki wybór.\nNiektórzy przygotowują czary z wyprzedzeniem, z księgi czarów lub przez modlitwę, a inni rzucają je spontanicznie, bez przygotowania. Mimo tych różnic w sposobach uczenia się i przygotowywania czarów samo ich rzucanie wygląda bardzo podobnie.\nCzary wtajemniczeń poziomu 0 nazywa się {g|Encyclopedia:Cantrips_Orisons}sztuczkami{/g}, a czary objawień poziomu 0 modlitwami. W odróżnieniu od innych czarów można je rzucać dowolną liczbę razy dziennie.\nUwaga: Większość czarów pozwalających na rzut obronny nie wymaga {g|Encyclopedia:Attack}ataku{/g} i nie musi pokonać {g|Encyclopedia:Touch_AC}dotykowej KP{/g}.\nPamiętaj też: Kliknij czar prawym przyciskiem myszy, aby włączyć jego automatyczne rzucanie. Jest to szczególnie przydatne w przypadku sztuczek."
+  },
+  "ee92e12a-7cf0-40c9-80ce-ff39fa5a29bf": {
+    "src": "4b8ba7a9a1af",
+    "pl": "Atrybuty wyznaczają najbardziej podstawowe cechy postaci i zależy od nich wiele innych szczegółów i statystyk. Wybór {g|Encyclopedia:Race}rasy{/g} może dać jedną lub więcej {g|Encyclopedia:Bonus}premii{/g} do atrybutów, a także {g|Encyclopedia:Penalty}kary{/g}."
+  },
+  "eec4b5a0-ec81-4883-b582-d3372f4aa3cd": {
+    "src": "0247c45f5bcd",
+    "pl": "Punkty doświadczenia (PD)"
+  },
+  "f00be7e4-33d5-422b-801a-775d3f0f1ad0": {
+    "src": "61dd54a5a289",
+    "pl": "Charakter wyraża podstawową postawę moralną i etyczną istoty. Składa się z dwóch elementów: pierwszy określa, czy istota jest praworządna, neutralna czy chaotyczna, a drugi, czy jest dobra, neutralna czy zła.\nKażda istota ma charakter, a od niego zależy skuteczność niektórych {g|Encyclopedia:Spell}czarów{/g} i magicznych przedmiotów. Zwierzęta i inne istoty niezdolne do działań moralnych są zawsze neutralne.\nPostać gracza może zmienić charakter, dokonując w grze wyborów moralnych. Na charakter mocno wpływa też wybór ścieżki mitycznej.\nCharakter zapisuje się zwykle pierwszymi literami obu elementów, na przykład „PN” to praworządny neutralny, a „CZ” chaotyczny zły. Istoty neutralne pod oboma względami oznacza się pojedynczym „N”."
+  },
+  "f0ca02ec-6be4-4ada-b141-2103c661bfdc": {
+    "src": "b0dc2f847b7b",
+    "pl": "Jeśli noszący ma {g|Encyclopedia:Feat}atut{/g} Finezja w broni, dzięki temu amuletowi może dodawać modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} (zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}) do {g|Encyclopedia:Damage}testów obrażeń{/g} wszystkich {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:UnarmedAttack}bez broni{/g} i {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}."
+  },
+  "f0f17a39-8ef0-4e80-b34a-993ff00f99e0": {
+    "src": "228038e3b689",
+    "pl": "Amulet potężnych pięści +1"
+  },
+  "f19a6c11-ce6e-4a35-a150-18d016cc44b9": {
+    "src": "909027f11c6f",
+    "pl": "Ta bluźniercza relikwia powstała w całości z kości, związanych sznurem i skórą. Dopóki właściciel ma ten przedmiot, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw jego przekazywaniu energii negatywnej wzrasta o 2 i może on przekazać energię jeden dodatkowy raz dziennie. Ponadto może raz dziennie rzucić stworzenie nieumarłego na 13 {g|Encyclopedia:Combat_Round}rund{/g}."
+  },
+  "f1ab8d26-9f5d-4001-b520-a46ca328cc12": {
+    "src": "663d996ddd65",
+    "pl": "<b>Zdolności nadzwyczajne</b>\nZdolności nadzwyczajne nie są magiczne, choć mogą łamać prawa fizyki.\nNie podlegają {g|Encyclopedia:Spell_Resistance}odporności na czary{/g}, a ich efektów nie można rozproszyć. Nie można ich też przerwać w walce i na ogół nie prowokują {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
+  "f2553e6e-2ba3-4e9a-a1fe-94f3cd959c14": {
+    "src": "cc6cfa7bc967",
+    "pl": "Jeśli noszący ten amulet trzyma broń dystansową, to za każdym razem, gdy sojusznik w promieniu 30 stóp trafi {g|Encyclopedia:Attack_Of_Opportunity}atakiem okazyjnym{/g}, noszący wykonuje darmowy {g|Encyclopedia:RangedAttack}atak dystansowy{/g} w ten sam cel. Efekt ten może wystąpić tylko raz na cel."
+  },
+  "f2c9b082-93f1-484d-b4f7-7f05eedadd92": {
+    "src": "58832ba545d8",
+    "pl": "Pamiątkowy wisiorek Rzecznej Lisicy"
+  },
+  "f34dd35e-4e71-46f6-8cf0-d6b64b47f060": {
+    "src": "fe11bb973348",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +4 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Premia ta nie kumuluje się z innymi premiami z usprawnienia naturalnego pancerza."
+  },
+  "f3b7c427-9695-49ab-986d-354c76054b11": {
+    "src": "6d523bded851",
+    "pl": "Wspaniały wisior zdobią rubin, szafir, topaz i szmaragd o wyjątkowej czystości."
+  },
+  "f44c6e0a-d82b-4177-b215-6ba87ad4cc98": {
+    "src": "615837b41e5a",
+    "pl": "Szybkość określa, jak prędko postać może się poruszać. Mierzy się ją liczbą stóp, które postać może przebyć w 3 sekundy (czyli w połowie swojej tury). Poza walką drużyna zawsze porusza się z szybkością najwolniejszego członka."
+  },
+  "f487d9ad-e52d-4c0a-90db-16f896b0d7c3": {
+    "src": "8283e1e14b5c",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z kompetencji +5 do wszystkich {g|Encyclopedia:Skills}testów umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} i {g|Encyclopedia:Athletics}Atletyka{/g} oraz {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20."
+  },
+  "f5f6d3ec-452d-429d-92fb-9831fad73e46": {
+    "src": "90442bd64a6d",
+    "pl": "W ciemnych miejscach, takich jak jaskinie, trudno rozejrzeć się po otoczeniu. Ciemność można rozproszyć na dwa sposoby. Pierwszy to rzucenie {g|Encyclopedia:Spell}czaru{/g} Światło na postać idącą na przedzie drużyny. Drugi to danie jednej z postaci pochodni."
+  },
+  "f859a970-d190-4898-9b49-d56dc6027546": {
+    "src": "dc1c7c08dadf",
+    "pl": "Wiele postaci rzucających {g|Encyclopedia:Spell}czary{/g} wtajemniczeń ryzykuje, że w pancerzu czar im się nie powiedzie. Liczba w opisie pancerza to procentowa szansa na niepowodzenie czaru (czyli zużycie go bez żadnego efektu). Jeśli postać nosi pancerz i używa tarczy, należy dodać do siebie obie liczby, by otrzymać łączną szansę na niepowodzenie czaru wtajemniczeń."
+  },
+  "f8850fef-1245-401e-90b7-7cc0cc20c034": {
+    "src": "dec5f693c6bb",
+    "pl": "Za każdym razem, gdy noszący ten amulet zada zabójczy cios {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g}, na 1 minutę otrzymuje {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} w liczbie równej swojemu {g|Encyclopedia:Character_Level}poziomowi postaci{/g}."
+  },
+  "f8d1500f-5200-4257-8da0-dcad1413191f": {
+    "src": "179e14a83897",
+    "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +5 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Zapewnia też noszącemu premię +2 do najwyższego obecnie {g|Encyclopedia:Ability_Scores}atrybutu{/g}."
+  },
+  "fbb72569-2257-4e7f-a802-8082de31ab74": {
+    "src": "1d7ad08ba92a",
+    "pl": "Amulet głębin"
+  },
+  "fbdb5abb-4917-4c33-b52f-47937d16af7b": {
+    "src": "7879d0147c61",
+    "pl": "<b>Minimalny ruch</b>\nBez względu na {g|Encyclopedia:Penalty}kary{/g} do ruchu możesz w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} przemieścić się o 5 stóp w dowolnym kierunku. Zasada ta nie pozwala przejść przez teren nie do przebycia ani poruszać się, gdy wszelki ruch jest zabroniony. Taki ruch normalnie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataki okazyjne{/g}."
+  },
+  "fc437f4e-f340-4a44-990d-19c94df2c968": {
+    "src": "0247c45f5bcd",
+    "pl": "Punkty doświadczenia (PD)"
+  },
+  "fcc6ab9c-62a5-4442-bb52-0ccade32d7f1": {
+    "src": "667eb53b6d80",
+    "pl": "Kumulowanie efektów"
+  },
+  "feaeb463-46aa-4804-ad82-1287b9d53ce4": {
+    "src": "03b29f558ca3",
+    "pl": "Amulet Mai"
+  },
+  "fefdbf96-b252-4b61-a3ea-554019b2c3db": {
+    "src": "d2b54c1cb38e",
+    "pl": "Gdy noszący ten amulet po raz pierwszy zada wrogowi {g|Encyclopedia:Spell}czarem{/g} {g|Encyclopedia:Energy_Damage}obrażenia{/g} od żywiołu (ognia, zimna, elektryczności lub kwasu), wróg musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 24), inaczej przez 3 {g|Encyclopedia:Combat_Round}rundy{/g} przy każdym nieudanym rzucie obronnym otrzyma {g|Encyclopedia:Dice}2k6{/g} obrażeń od tego żywiołu."
+  },
+  "ff03bfa6-0137-4fe1-a3b4-e52c641aa035": {
+    "src": "4f44a46d4827",
+    "pl": "{g|Encyclopedia:Skills}Umiejętność{/g} wyraża zdolność istoty do wykonania zwykłego zadania, takiego jak wspięcie się na mur, przemknięcie korytarzem czy dostrzeżenie intruza. Liczba rang istoty w danej umiejętności określa jej biegłość.\nLiczbę rang umiejętności, które otrzymuje postać, ustala się na podstawie jej klasy i modyfikatora z {g|Encyclopedia:Intelligence}Intelektu{/g} (oraz innych {g|Encyclopedia:Bonus}premii{/g}, takich jak premia przysługująca ludziom). Następnie rozdziel te rangi między wybrane umiejętności, ale pamiętaj, że w żadnej nie możesz mieć więcej rang, niż wynosi twój poziom (dla początkującej postaci to zwykle jedna ranga).\nNa każdym kolejnym poziomie postać otrzymuje liczbę rang umiejętności zależną od klasy plus modyfikator z Intelektu. Zainwestowanie rangi w umiejętność odpowiada pewnej ilości ćwiczeń."
+  },
+  "ff808f14-e07b-4adf-9315-ea34b77aa57c": {
+    "src": "221bd7df6355",
+    "pl": "Atrybuty"
+  }
+}
