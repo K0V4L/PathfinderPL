@@ -93,7 +93,7 @@
   },
   "1b8717a6-6f0e-4129-8fb9-36b688328765": {
     "src": "58007f129662",
-    "pl": "W bezpiecznych miejscach, takich jak {g|Encyclopedia:Rest}obóz{/g} lub miasto, znajdziesz kupca, który potrafi czytać zwoje z {g|Encyclopedia:Spell}czarami{/g}. Możesz na przykład poprosić go o odczytanie zwoju {g|SpellsRestoration}przywrócenia{/g}, aby pozbyć się ujemnych poziomów lub innych szkodliwych efektów. Ten sposób przydaje się szczególnie wtedy, gdy trzeba wskrzesić zmarłą postać zwojem {g|SpellsRaiseDead}wskrzeszenia zmarłych{/g}."
+    "pl": "W bezpiecznych miejscach, takich jak {g|Encyclopedia:Rest}obóz{/g} lub miasto, znajdziesz kupca, który potrafi czytać zwoje z {g|Encyclopedia:Spell}czarami{/g}. Możesz na przykład poprosić go o odczytanie zwoju {g|SpellsRestoration}przywrócenia{/g}, aby pozbyć się negatywnych poziomów lub innych szkodliwych efektów. Ten sposób przydaje się szczególnie wtedy, gdy trzeba wskrzesić zmarłą postać zwojem {g|SpellsRaiseDead}wskrzeszenia zmarłych{/g}."
   },
   "1b9bfef2-8d89-4f5d-9272-bfb323544f19": {
     "src": "77676577aa9d",
@@ -113,7 +113,7 @@
   },
   "251c7130-b426-4ff7-8931-7aae51c67bba": {
     "src": "cd129f9273a0",
-    "pl": "Twoja postać {t|TargetUnit} otrzymała ujemne poziomy, które bardzo zmniejszają jej skuteczność."
+    "pl": "Twoja postać {t|TargetUnit} otrzymała negatywne poziomy, które bardzo zmniejszają jej skuteczność."
   },
   "28313742-c97b-47b9-b34e-7164eee94ab5": {
     "src": "14e510a581ca",
@@ -533,7 +533,7 @@
   },
   "9b90c499-6e82-4423-9108-49cb1cf95b02": {
     "src": "c6f9d54f66b3",
-    "pl": "Niektóre {g|Encyclopedia:Spell}czary{/g}, a także nieumarli, potrafią wysysać życie i energię oraz nakładać ujemne poziomy. Za każdy z nich stworzenie otrzymuje –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:CMB}PMB{/g}, {g|Encyclopedia:CMD}OMB{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Ability_Scores}atrybutów{/g}, a jego maksymalne {g|Encyclopedia:HP}PW{/g} spadają o 5. Tymczasowe ujemne poziomy można usuwać po jednym udanym rzutem obronnym po {g|Encyclopedia:Rest}odpoczynku{/g}, ale nieudany rzut sprawia, że stają się trwałe. Trwałe ujemne poziomy można usunąć tylko czarami."
+    "pl": "Niektóre {g|Encyclopedia:Spell}czary{/g}, a także nieumarli, potrafią wysysać życie i energię oraz nakładać negatywne poziomy. Za każdy z nich stworzenie otrzymuje –1 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:CMB}PMB{/g}, {g|Encyclopedia:CMD}OMB{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Ability_Scores}atrybutów{/g}, a jego maksymalne {g|Encyclopedia:HP}PW{/g} spadają o 5. Tymczasowe negatywne poziomy można usuwać po jednym udanym rzutem obronnym po {g|Encyclopedia:Rest}odpoczynku{/g}, ale nieudany rzut sprawia, że stają się trwałe. Trwałe negatywne poziomy można usunąć tylko czarami."
   },
   "9b93ea3c-34c5-4204-801f-9e9b8403fc13": {
     "src": "0b9ee73040f6",
@@ -569,7 +569,7 @@
   },
   "ab5f8f9d-7931-4092-9d60-4c205baaedae": {
     "src": "83cce9641979",
-    "pl": "Aby usunąć ujemne poziomy, użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g} albo czegoś potężniejszego."
+    "pl": "Aby usunąć negatywne poziomy, użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g} albo czegoś potężniejszego."
   },
   "ab8895dc-9567-448b-a7e0-44708532ec3c": {
     "src": "2d140ca2062f",
@@ -577,7 +577,7 @@
   },
   "aedb4e58-b0bf-4463-97a6-ca219f85866c": {
     "src": "8a419b883b63",
-    "pl": "Użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g}, aby usunąć ujemne poziomy:"
+    "pl": "Użyj czaru (lub zwoju z czarem) {g|SpellsRestoration}przywrócenie{/g}, aby usunąć negatywne poziomy:"
   },
   "af93e6bb-3c76-44fb-a43b-d27927d38bba": {
     "src": "b72127120080",
@@ -721,7 +721,7 @@
   },
   "cc36e009-68a3-41fb-8c71-fd8d85f43bbe": {
     "src": "b2142c26b7ad",
-    "pl": "Ujemne poziomy"
+    "pl": "Negatywne poziomy"
   },
   "cce940c8-8f1d-431b-bbfa-42f10007f02c": {
     "src": "3438b7612f3c",

@@ -27,6 +27,8 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Knowledge (Arcana / World) | Wiedza (tajemna / o świecie) |
 | Lore (Religion / Nature) | Znawstwo (religia / natura) |
 | Mobility / Athletics | Mobilność / Atletyka |
+| Negative level | negatywny poziom |
+| Huge / Gargantuan / Colossal | olbrzymi / gigantyczny / kolosalny |
 | Mythic Path | ścieżka mityczna |
 | Persuasion / Perception | Perswazja / Percepcja |
 | Saving throw | rzut obronny |
