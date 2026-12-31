@@ -135,6 +135,10 @@
     "src": "742c9d8e6c33",
     "pl": "Na twoim sercu ciąży przekleństwo zewu Otchłani.\nStworzenia instynktownie ci nie ufają: otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –3 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy dyplomacji.\nOtrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do testów umiejętności Perswazja przy zastraszaniu lub blefie. Perswazja staje się twoją umiejętnością klasową.\nNa 5. poziomie otrzymujesz premię +4 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu.\nNa 10. poziomie zyskujesz niewrażliwość na trucizny.\nNa 15. poziomie każda broń, którą władasz, liczy się jako {g|Encyclopedia:Alignment}chaotyczna i zła{/g} przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
   },
+  "0152aa3e-4e88-4cde-b245-422b2916753b": {
+    "src": "ce109d41391a",
+    "pl": "Od 7. poziomu, gdy zelota modliszki używa Czerwonego całunu, staje się częściowo eteryczny. Daje mu to 20% szans na uniknięcie {g|Encyclopedia:Attack}ataku{/g} lub wycelowanego w niego {g|Encyclopedia:Spell}czaru{/g}.\nNa 10. poziomie i co 3 kolejne poziomy ta {g|Encyclopedia:Bonus}premia{/g} rośnie o 10%."
+  },
   "01671598-ae77-4d0c-971e-f74ae2baf091": {
     "src": "1a0efc8d65f9",
     "pl": "Na 10. poziomie władca mieczy może w ramach natychmiastowej {g|Encyclopedia:CA_Types}akcji{/g} wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciwko przeciwnikowi, który trafił go {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, o ile stworzenie to jest w jego {g|Encyclopedia:Reach}zasięgu{/g}."
@@ -202,6 +206,10 @@
   "01fb5de3-02db-406e-ad0f-2d47b1d1fb84": {
     "src": "32747f4d225b",
     "pl": "Runa wybuchu ognia"
+  },
+  "01fd1a42-60f4-4edf-b3cd-c5d47d9addcd": {
+    "src": "9a016097242e",
+    "pl": "Rój modliszek"
   },
   "020bfa5a-2947-44b4-b6cf-c92c290983fa": {
     "src": "3516b0fac4aa",
@@ -439,6 +447,10 @@
     "src": "6105a28d506e",
     "pl": "Od 1. poziomu możesz w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wykonać {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, który sprawia, że żywa istota jest {g|ConditionShaken}wstrząśnięta{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu zaklinacza (minimum 1). Jeśli dotkniesz tą zdolnością wstrząśniętej istoty, będzie ona {g|ConditionFrightened}przerażona{/g} przez 1 rundę, o ile ma mniej {g|Encyclopedia:Hit_Dice}Kostek Wytrzymałości{/g} niż wynosi twój poziom zaklinacza. Możesz używać tej zdolności dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "048c9239-0917-4adf-afd9-2c79cb7d6dc7": {
+    "src": "fce6d1e67d6b",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go błogosławieństwem społeczności. Na 1 minutę zyskuje on {g|Encyclopedia:Bonus}premię{/g} z morale +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}.\nOd 10. poziomu możesz poderwać sojuszników do wspólnej walki. Gdy przez następną minutę trafisz wroga atakiem wręcz lub {g|Encyclopedia:RangedAttack}dystansowym{/g}, sojusznicy do końca działania efektu zyskują przeciw niemu premię z intuicji +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} tego samego rodzaju ({g|Encyclopedia:MeleeAttack}ataki wręcz{/g} po ataku wręcz, a dystansowe po ataku dystansowym). Po {g|Encyclopedia:Critical}trafieniu krytycznym{/g} premia ta na 1 {g|Encyclopedia:Combat_Round}rundę{/g} rośnie do +4."
+  },
   "049424fb-3eed-4925-8b20-53d08fea3948": {
     "src": "2262686cb6ba",
     "pl": "{g|Encyclopedia:Size}Rozmiar{/g}: średni\n{g|Encyclopedia:Speed}Szybkość{/g}: 40 stóp\n{g|Encyclopedia:Armor_Class}KP{/g}: +6 z naturalnego pancerza\n{g|Encyclopedia:Attack}Ataki{/g}: ugryzienie ({g|Encyclopedia:Dice}1k6{/g}), 2 pazury (1k4)\n{g|Encyclopedia:Ability_Scores}Atrybuty{/g}: {g|Encyclopedia:Strength}Siła{/g} 17, {g|Encyclopedia:Dexterity}Zręczność{/g} 13, {g|Encyclopedia:Constitution}Kondycja{/g} 13, {g|Encyclopedia:Intelligence}Inteligencja{/g} 2, {g|Encyclopedia:Wisdom}Roztropność{/g} 13, {g|Encyclopedia:Charisma}Charyzma{/g} 6\nNa 7. poziomie złowieszczy niedźwiedź staje się duży i zyskuje Siłę +4, Zręczność –2, Kondycję +4, +4 do {g|Encyclopedia:Bonus}premii{/g} z naturalnego pancerza do KP i zdolność {g|FeatureGrab}chwyt{/g} przy atakach pazurami.\nNiedźwiedzi uścisk: Gdy złowieszczemu niedźwiedziowi powiedzie się {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} pochwycenia, zadaje wrogowi 2k8 + jego modyfikator Siły {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}."
@@ -554,6 +566,10 @@
   "061036e4-c2a2-40b5-88d2-d839ace7d58c": {
     "src": "224954308caf",
     "pl": "Skupiający atak: zamroczenie"
+  },
+  "0616eccf-d093-413b-a320-ec25659736b8": {
+    "src": "2aed9e92d181",
+    "pl": "Odczarowujący"
   },
   "061f7b99-fa81-49be-a4c5-825394ed2954": {
     "src": "73ecf258615b",
@@ -755,9 +771,17 @@
     "src": "55fa785c1e1c",
     "pl": "Bogowie światła uczą, że każdy ma prawo do odkupienia. Każdy oprócz demonów. Nawrócone czarty to demony, które weszły na ścieżkę dobra, choć w oczach większości żywych nadal wyglądają jak potwory. Nikt jednak nie ośmieli się wątpić, że wściekłość, z jaką walczą z istotami zła, to siła, której świat najbardziej potrzebuje w tych trudnych czasach."
   },
+  "07dd654a-0ac8-4ef7-a36a-3e0fb1a95228": {
+    "src": "1f66b9aaafe9",
+    "pl": "Gniew rzemieślnika"
+  },
   "07f0de1b-30f3-4978-8c2c-cdfb349bc75a": {
     "src": "68a5b82e9cdc",
     "pl": "Masz teraz postać olbrzymiego żywiołaka powietrza. Masz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +6 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na kwas. Masz też dwa ataki uderzeniem ({g|Encyclopedia:Dice}2k6{/g}) i zdolność Wir. Nie działają na ciebie {g|Encyclopedia:Critical}trafienia krytyczne{/g} ani ataki z zaskoczenia. Masz też {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 30 stóp."
+  },
+  "07f1d787-934d-4162-88a2-09098f67b584": {
+    "src": "fcd6fea72de7",
+    "pl": "Śmierć"
   },
   "07ff88a7-9471-4673-88f6-823a0f52462c": {
     "src": "46a058a50df3",
@@ -842,6 +866,10 @@
   "08fee098-58dc-4fa5-bb25-7b16c13cb3b6": {
     "src": "4979baa163d7",
     "pl": "Pieśń szału (akcja szybka)"
+  },
+  "090a717b-1cf8-4297-be7e-77dc9c81a618": {
+    "src": "1aad79eb8b67",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i nadać mu zwierzęce cechy. Sojusznik zyskuje 2 ataki pazurami, z których każdy zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}, jeśli jest on {g|Encyclopedia:Size}średni{/g}, lub 1k4, jeśli jest mały. Są to główne {g|Encyclopedia:NaturalAttack}ataki naturalne{/g}, które zastępują wszystkie podobne główne ataki naturalne sojusznika. Efekt trwa 1 minutę.\nOd 10. poziomu możesz przywołać towarzysza bitwy. Zdolność ta działa jak {g|SpellsSummonNaturesAllyV}przywołanie sojusznika natury V{/g} o czasie działania 1 minuty. Może przywołać tylko jedno zwierzę, bez względu na użytą listę. Na każde 2 poziomy powyżej 10. poziom {g|Encyclopedia:Spell}czaru{/g} przywołanie sojusznika natury rośnie o 1 (maksymalnie do {g|SpellsSummonNaturesAllyIX}przywołania sojusznika natury IX{/g} na 18. poziomie)."
   },
   "09135541-25e3-4902-894b-ddbf8c99585d": {
     "src": "3cc8df3fdb45",
@@ -1167,6 +1195,10 @@
     "src": "ec4f924e3121",
     "pl": "Na 15. poziomie zyskujesz niewrażliwość na pochwycenie, {g|SpellsEntangle}oplątanie{/g}, spowolnienie i trudny teren."
   },
+  "0c438325-d990-4f96-b390-56bac8579bfe": {
+    "src": "588a3c81296f",
+    "pl": "Wybrany charakter"
+  },
   "0c584c28-11d5-4a16-b106-dd40d8f4003d": {
     "src": "8ed9adbf93a9",
     "pl": "Łuskowata dusza"
@@ -1190,6 +1222,10 @@
   "0c9688be-f9dd-4ee4-9343-2de6f3b29b32": {
     "src": "a8d1c248b636",
     "pl": "Trening finezji (elficki zakrzywiony miecz)"
+  },
+  "0cc82282-3fcc-424c-a11f-b95116ce59a1": {
+    "src": "46a2ed9a1cf7",
+    "pl": "Od 1. poziomu możesz wzmocnić rzucany {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g}. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} sprawiasz, że następny czar leczący będzie wzmocniony (jak przy użyciu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}) i wyleczy o 50% więcej {g|Encyclopedia:Damage}obrażeń{/g} (lub zada o 50% więcej obrażeń nieumarłym). Zdolność ta nie kumuluje się sama ze sobą ani z atutem Wzmocnienie czaru."
   },
   "0cd6f34d-4ecc-467a-a444-fd248d65db4c": {
     "src": "8a906793502e",
@@ -1270,6 +1306,10 @@
   "0e0d0c7b-a5df-48d1-b63f-b614005e8a81": {
     "src": "d70fdbc98e6a",
     "pl": "Śmiałek otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą połowie swoich {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g}."
+  },
+  "0e131c73-6c46-4b60-84d0-b9b6fbbcece2": {
+    "src": "bff0a195607c",
+    "pl": "Oślepiająca"
   },
   "0e176ecf-9426-4762-87f3-f0732c0a58c0": {
     "src": "a98d39a22283",
@@ -1431,6 +1471,14 @@
     "src": "a76a6f68ab04",
     "pl": "Na 1. poziomie skald otrzymuje dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy."
   },
+  "0ffdb2bc-2cdd-4619-8747-140c19ac7437": {
+    "src": "5e9904f53e1d",
+    "pl": "Zbroja tarczy"
+  },
+  "10004a57-6f93-4960-9348-3b0f33482400": {
+    "src": "57a1f43b634d",
+    "pl": "Przywódca kultu"
+  },
   "1009f9e8-0565-4227-84f1-9880ec8ba7bc": {
     "src": "d97bf0bcb202",
     "pl": "Biegłości stygijskiego pogromcy"
@@ -1446,6 +1494,10 @@
   "104411ed-beca-405b-a064-5ce611907122": {
     "src": "63230ddd3fa5",
     "pl": "Na 5. poziomie paladyn tworzy boską więź ze swoim bogiem. Może ona przybrać jedną z dwóch postaci. Wybranej postaci więzi nie można zmienić.\nPierwszy rodzaj więzi pozwala paladynowi związać się ze swoją bronią. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może wezwać na pomoc niebiańskiego ducha na 1 minutę na poziom paladyna.\nNa 5. poziomie duch daje broni {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia. Za każde trzy poziomy powyżej 5. broń otrzymuje kolejną premię +1 z usprawnienia, maksymalnie do +6 na 20. poziomie. Premie te można dodać do broni. Kumulują się z jej obecnymi premiami, maksymalnie do +5.\nMożna je też wykorzystać, aby dodać dowolne z następujących właściwości broni: {g|EnhancementAxiomatic}aksjomatyczna{/g}, {g|EnhancementBrilliantEnergy}świetlista energia{/g}, {g|EnhancementDisruption}unicestwiająca{/g}, {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementHoly}święta{/g}, {g|EnhancementKeen}ostra{/g} i {g|EnhancementSpeed}szybka{/g}. Dodanie tych właściwości zużywa premię równą ich kosztowi. Dochodzą one do właściwości, które broń już ma, ale takie same zdolności się nie kumulują.\nNa 5. poziomie paladyn może używać tej zdolności raz dziennie i jeden raz więcej za każde cztery poziomy powyżej 5., łącznie do czterech razy dziennie na 17. poziomie.\nDrugi rodzaj więzi daje paladynowi niezwykle inteligentnego, silnego i wiernego rumaka, który służy mu w krucjacie przeciwko złu. Wierzchowcem tym jest ciężki koń. Działa on jak zwierzęcy towarzysz druida, przy czym poziom paladyna liczy się jako efektywny poziom druida.\nNa 11. poziomie wierzchowiec zyskuje szablon prosty niebiańskiego stworzenia.\nNa 15. poziomie wierzchowiec paladyna zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą poziomowi paladyna + 11."
+  },
+  "104618c4-3d29-42ed-b093-798a522cf494": {
+    "src": "3cc90b18d42b",
+    "pl": "Aspekt modliszki"
   },
   "10469d9b-7638-4cd8-8b53-1c593a4be5f7": {
     "src": "ef0af9153c28",
@@ -1498,6 +1550,10 @@
   "1098aaa3-f56f-46c1-819c-a1d549358c73": {
     "src": "945d10392489",
     "pl": "Od 4. poziomu, gdy łotrzyk zadaje wrogowi {g|Encyclopedia:Damage}obrażenia{/g} z ataku z zaskoczenia, może też osłabić cel {g|Encyclopedia:Attack}ataku{/g} i nałożyć na niego {g|Encyclopedia:Penalty}karę{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} (oprócz wszelkich kar wynikających z talentu łotrzyka lub innej {g|Encyclopedia:Special_Abilities}zdolności specjalnej{/g}).\nOszołomienie zmysłów: Cel otrzymuje karę –2 do rzutów na atak. Do wszystkich rzutów na atak przeciwko łotrzykowi otrzymuje dodatkową karę –2. Na 10. i 16. poziomie kara do rzutów na atak przeciwko łotrzykowi rośnie o –2 (łącznie maksymalnie do –8)."
+  },
+  "10b48aca-299a-47ed-bcfb-3e3a4fff79a8": {
+    "src": "6889372498d0",
+    "pl": "Zeloci modliszki biegle władają broniami prostymi i {g|Encyclopedia:Weapon_Proficiency}żołnierskimi{/g} oraz piłozębną szablą. Używają lekkich pancerzy, ale nie tarcz."
   },
   "10b85419-a0a9-44e7-9add-89f88251492a": {
     "src": "943b1f9df887",
@@ -1578,6 +1634,10 @@
   "119e7a83-95ea-4125-bce7-f11ce23ecdd5": {
     "src": "2225e09a39c4",
     "pl": "Smocze ugryzienie"
+  },
+  "11a0582a-f229-4c73-818e-63e7c39775e0": {
+    "src": "b3138c6dd67d",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni i nasycić ją potęgą ognia. Przez 1 minutę broń jest rozżarzona do czerwoności i każdym trafieniem zadaje dodatkowo {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}.\nOd 10. poziomu możesz dotknąć sojusznika, aby otoczyć go płomieniami. Dają mu one {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno równą twojemu poziomowi kapłana wojennego."
   },
   "11a868dd-78a7-4b40-b9c0-185c0409bfbb": {
     "src": "6daca0b480c6",
@@ -1806,6 +1866,10 @@
   "13862c14-02a8-4bc5-b84e-c3ca7ae73bca": {
     "src": "5f27578ab633",
     "pl": "Możesz zmienić się w wir i z powrotem. Wir ma 30 stóp szerokości, a każde stworzenie, które spędzi w nim {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, bo inaczej otrzyma {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. W postaci wiru nie możesz {g|Encyclopedia:Attack}atakować{/g}, ale możesz używać swoich zdolności."
+  },
+  "1388f233-61cf-4d61-814d-6c1f0297f484": {
+    "src": "921305835cef",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go hipnotyzującym błogosławieństwem. Przez 1 minutę sojusznik hipnotyzuje przeciwników, budząc w nich bezgraniczny podziw albo paraliżujący strach. Efekt działa jak {g|SpellsArchonsAura}aura archonta{/g}, ale kończy się, jeśli objęty nim przeciwnik trafi sojusznika {g|Encyclopedia:Attack}atakiem{/g}. To efekt wpływający na umysł."
   },
   "138a34da-ef6f-4719-bb0f-c665e26c6344": {
     "src": "326070f9087b",
@@ -2087,6 +2151,10 @@
     "src": "9b9690b2b580",
     "pl": "Zmysł taktyczny: wytrzymałość (magia)"
   },
+  "169e953f-000b-4e22-8c5f-c421e2dc4e01": {
+    "src": "81c4970f9d0c",
+    "pl": "Na 20. poziomie raz dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zelota modliszki może przywołać moc Boga Modliszki. Jego poziom liczy się wtedy jako {g|Encyclopedia:BAB}bazowa premia do ataku{/g} i zyskuje on {g|Encyclopedia:Damage_Reduction}RO{/g} 10/{g|Encyclopedia:Alignment}dobro{/g} oraz atak żuwaczkami {g|Encyclopedia:Dice}2k6{/g}. Gdy zada nimi {g|Encyclopedia:Damage}obrażenia{/g}, nakłada też 1 negatywny poziom.\nW aspekcie modliszki jego ataki piłozębnymi szablami wywołują krwawienie za tyle obrażeń, ile wynosi jego modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g}, a gdy zabije istotę piłozębną szablą, może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} pojawić się obok wroga w promieniu 30 stóp i wykonać przeciw niemu jeden atak.\nPonadto przywoływane w tym czasie błogosławieństwa nie wliczają się do dziennego limitu. Zdolność działa przez 1 minutę."
+  },
   "169f0e86-f7ca-456b-ab84-d957f82759ef": {
     "src": "37aa51e27ff5",
     "pl": "Magiczna celność"
@@ -2195,9 +2263,17 @@
     "src": "25cb1a9aeda0",
     "pl": "Na 19. poziomie wynik {g|Encyclopedia:Dice}rzutu{/g} świętego miecza na {g|Encyclopedia:Initiative}inicjatywę{/g} to automatycznie naturalne 20."
   },
+  "17a69206-17b0-46d3-b53a-7754adda52a2": {
+    "src": "5e95dbb41ba5",
+    "pl": "Ogniste uderzenie (główna ręka)"
+  },
   "17addc2d-912e-4984-bd63-067a8e72206a": {
     "src": "3abf94254d79",
     "pl": "Sojusznik w butelce III"
+  },
+  "17b6a199-6ce5-40f7-998d-e809ef2309c6": {
+    "src": "1aa5894dc66d",
+    "pl": "Dar zefiru"
   },
   "17c64d19-165c-49d9-b8c0-c8a9131fe380": {
     "src": "bcb7d8fca596",
@@ -2331,6 +2407,10 @@
     "src": "9c1606e00732",
     "pl": "Ta postać ma teraz smocze pazury."
   },
+  "188d7fb2-17f6-4b14-84d9-6613b69f3d44": {
+    "src": "26a18c322a4e",
+    "pl": "Od 2. poziomu głosiciel może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} unieść broń i wykrzyknąć imię swojego bóstwa. Wydaje wtedy jedno użycie Żarliwości i zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń świętych{/g} wszystkim {g|Encyclopedia:Alignment}złym{/g} przybyszom w promieniu 5 stóp. Na 5. poziomie i co 3 kolejne poziomy obrażenia te rosną o 1k6. Na 7. poziomie efekt obejmuje obszar w promieniu 10 stóp od głosiciela, a co 6 kolejnych poziomów powiększa się o 5 stóp. Głosiciel nie może używać Żarliwości do zadawania obrażeń nieumarłym ani do {g|Encyclopedia:Healing}leczenia{/g}."
+  },
   "1891caa5-ade4-4a00-95b0-aa43f409bd79": {
     "src": "277793f947fd",
     "pl": "Redukcja obrażeń (nawrócony czart)"
@@ -2390,6 +2470,18 @@
   "192f6cfc-fcaf-47a6-8c85-0f2dfa40d930": {
     "src": "d7251f4313b0",
     "pl": "Dotyk śmiechu"
+  },
+  "193a9b18-858b-4f45-9b1a-dec6bfefa4ec": {
+    "src": "f1ec612091e8",
+    "pl": "Dziki czempion musi wybrać błogosławieństwo zwierzęcia i nie zyskuje drugiego."
+  },
+  "193ca8a3-c907-44f4-88c3-8b2e3adcf7ef": {
+    "src": "fec55b02845c",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go mocą zniszczenia. Na 1 minutę zyskuje on do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią {g|Encyclopedia:Bonus}premię{/g} z morale równą połowie twojego poziomu (minimum 1).\nOd 10. poziomu możesz dotknąć sojusznika i obdarzyć go jeszcze większą mocą zniszczenia. Na 1 minutę zyskuje on premię z intuicji +4 do {g|Encyclopedia:Attack}rzutów na atak{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g} i 50% szans na to, że trafienie krytyczne lub atak z zaskoczenia przeciw niemu będzie zwykłym trafieniem."
+  },
+  "195346b1-3736-48d4-8911-e95da249d67c": {
+    "src": "cb202ce740ea",
+    "pl": "Zauroczenie"
   },
   "196a318f-1c17-4a4d-9f14-af81da3a3dfb": {
     "src": "be24dc5bdc7a",
@@ -2459,6 +2551,10 @@
     "src": "b81ffbeb1b09",
     "pl": "Szybkie pochłanianie"
   },
+  "1a0b8f48-a94c-4b20-8ab9-b8d2449b53b7": {
+    "src": "0a5e75229a03",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go aksjomatycznym błogosławieństwem. Przez 1 minutę sojusznik zadaje {g|Encyclopedia:Alignment}chaotycznym{/g} istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako praworządne na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
+  },
   "1a1f4813-c428-43ad-a98b-bef94b413564": {
     "src": "2a0cc18db1bf",
     "pl": "Jedność z burzą"
@@ -2494,6 +2590,10 @@
   "1a42f4cd-aa13-4a62-bea4-5842bdfc5066": {
     "src": "a35f67ddfce3",
     "pl": "Podczas krwawego szału wężowa natura napełnia cię złowrogim wdziękiem.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Rzucanie czarów w walce, Refleks bojowy, Oszukańczość, Błyskawiczny refleks, Ulepszone podcięcie, Biegłość w walce, Twardość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsExpeditiousRetreat}pospieszny odwrót{/g} (7. poziom), {g|SpellsCatsGrace}kocia gracja{/g} (10. poziom), {g|SpellsHoldPerson}unieruchomienie osoby{/g} (13. poziom), {g|SpellsTouchOfSlime}dotyk śluzu{/g} (16. poziom)."
+  },
+  "1a5a77da-5cc3-4654-8368-a78b6f76eca5": {
+    "src": "d8a60731a68c",
+    "pl": "Tarczownik wiary"
   },
   "1a676736-29ad-420e-949d-c3dc4f6c9a5e": {
     "src": "62c1d4172aea",
@@ -2547,6 +2647,10 @@
     "src": "a72388abdc10",
     "pl": "Dodatkowy czar: palący promień (elektryczność)"
   },
+  "1b3e8a72-0144-47b7-a6de-2c14dded6093": {
+    "src": "790c33b250c8",
+    "pl": "Tarcza z tą zdolnością na rozkaz właściciela do dwóch razy dziennie błyska jaskrawym światłem. Każdy poza właścicielem w promieniu 20 stóp musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} 14), inaczej będzie {g|ConditionBlind}oślepiony{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rund{/g}."
+  },
   "1b47640b-c761-4abf-b3b2-10297b1c1b8d": {
     "src": "26e52dba33bb",
     "pl": "Podmuch burzy"
@@ -2579,6 +2683,10 @@
     "src": "d8041d710344",
     "pl": "Od 1. poziomu, ilekroć otrzymasz {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, zyskujesz {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5 na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w tej klasie prestiżowej. Na 5. poziomie zyskujesz zamiast tego szybkie leczenie 10, a na 9. poziomie szybkie leczenie 15."
   },
+  "1b78b973-f860-48be-8327-0071af30401e": {
+    "src": "5b128ae381f4",
+    "pl": "Kwasowe uderzenie (główna ręka)"
+  },
   "1b7e31ab-954f-41e5-8a22-fffcd8a94cae": {
     "src": "0179a434af56",
     "pl": "Arkana smoczego rodowodu: mosiężny"
@@ -2606,6 +2714,14 @@
   "1bae9aad-2ba5-4436-b1ad-630ca212a32d": {
     "src": "a6b0f7ad1272",
     "pl": "Na 8. poziomie możesz ukryć pod osłoną niewidzialności siebie i dowolną liczbę sojuszników w promieniu 30 stóp na 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każdy poziom w klasie zapewniającej tę domenę. Rundy nie muszą następować po sobie."
+  },
+  "1bb59ab0-8643-4716-b4b5-1fe1f60d1e69": {
+    "src": "b0f702d133c3",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i na 1 minutę obdarzyć go darem lotu (jak Skrzydła). Gdy sojusznik trafi w szarży, {g|Encyclopedia:Attack}atak{/g} zadaje dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od elektryczności{/g} równe twojemu poziomowi."
+  },
+  "1bb5ee55-4196-48be-9ae7-cb9efeacab66": {
+    "src": "a3b3e372e999",
+    "pl": "Od 1. poziomu możesz tymczasowo posiąść mistrzowską wiedzę. Na 1 minutę zyskujesz zdolność barda {g|BardLoreMaster}Mistrz wiedzy{/g}.\nOd 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wykonać przeciw istocie {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Jeśli {g|Encyclopedia:Attack}atak{/g} trafi, poznajesz wszystkie słabości celu i zyskujesz przeciw niemu {g|Encyclopedia:Bonus}premię{/g} z intuicji +2 do rzutów na atak i {g|Encyclopedia:Damage}obrażenia{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i {g|Encyclopedia:Armor_Class}KP{/g} (premia do rzutów na atak podwaja się przy {g|Encyclopedia:Dice}rzutach{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g}). Efekt trwa 1 minutę."
   },
   "1bbf0945-1887-401d-96b6-0fccfa38a730": {
     "src": "ef71e4f817f2",
@@ -2843,6 +2959,10 @@
     "src": "408e1bda5f08",
     "pl": "Wśród mistycznych przywódców są tacy, którzy przemawiają w imieniu duchów ziemi, niosą wiedzę przodków i głosem dudniącym jak grom ściągają na wrogów gniew niebios."
   },
+  "1e225ae7-f9cb-4d74-8bb0-6cf98d2c2c52": {
+    "src": "4d7e0c8ae5f6",
+    "pl": "Od 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić obronę sojuszników przed {g|Encyclopedia:Alignment}złem{/g}. Na jedną {g|Encyclopedia:Combat_Round}rundę{/g} wszyscy sojusznicy w promieniu 30 stóp zyskują {g|Encyclopedia:Bonus}premię{/g} sakralną +4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw złym przeciwnikom."
+  },
   "1e2893e4-b60e-459e-bc36-b57ba506041a": {
     "src": "44d8e8fd7301",
     "pl": "Objawienia"
@@ -2943,6 +3063,10 @@
     "src": "68c687bdc8aa",
     "pl": "Ta sztuczka działa jak Lodowy pocisk, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Cel, któremu nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, pokrywa się wtedy szronem. Dopóki lód się utrzymuje (1 minutę na poziom), cel jest {g|ConditionEntangled}oplątany{/g} i na początku każdej swojej tury otrzymuje 1 punkt {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Dexterity}Zręczności{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} próbuje uwolnić się z lodu, wykonując {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Strength}Siły{/g} o {g|Encyclopedia:DC}ST{/g} 10 + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} arkanisty. Jeśli otrzyma {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, lód topnieje, a efekt się kończy. Aby wybrać tę sztuczkę, arkanista musi mieć Lodowy pocisk."
   },
+  "1f011670-98ff-45a4-8f9a-0612b51653f0": {
+    "src": "242f123676e4",
+    "pl": "Wybrany charakter: dobry"
+  },
   "1f0b8196-00f3-4849-a8d1-68cdf9f61825": {
     "src": "9787c3b47b56",
     "pl": "Wnikliwa kontemplacja"
@@ -2958,6 +3082,10 @@
   "1f2d7ae6-04dd-4b44-8e1e-841e2fe4dcff": {
     "src": "50e569f254ea",
     "pl": "Szaman, który wybierze ducha życia, wygląda na bardziej pełnego życia niż większość śmiertelników. Jego skóra zdaje się promienieć, a zęby są perłowobiałe. Gdy korzysta ze zdolności tego ducha, jego oczy i włosy migoczą w świetle."
+  },
+  "1f41f324-d052-4377-ad1b-964446c1fa4a": {
+    "src": "f30865971495",
+    "pl": "Od 10. poziomu możesz przywołać towarzysza bitwy. Zdolność ta działa jak {g|SpellsSummonMonsterIV}przywołanie potwora IV{/g} o czasie działania 1 minuty, ale może przywołać tylko demony. Może przywołać tylko jedną istotę, bez względu na użytą listę. Na każde 2 poziomy powyżej 10. poziom {g|Encyclopedia:Spell}czaru{/g} przywołanie potwora rośnie o 1 (maksymalnie do {g|SpellsSummonMonsterIX}przywołania potwora IX{/g} na 20. poziomie)."
   },
   "1f503fc9-0428-4537-b1dd-31fa4bae21c9": {
     "src": "bb70a2f0f9e3",
@@ -3083,6 +3211,10 @@
     "src": "adabba803d77",
     "pl": "Na 20. poziomie korsarz staje się mistrzem łowów. Może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wykonać z pełną {g|Encyclopedia:BAB}premią do ataku{/g} pojedynczy {g|Encyclopedia:Attack}atak{/g} przeciwko celowi zguby korsarza. Jeśli atak trafi, cel otrzymuje zwykłe {g|Encyclopedia:Damage}obrażenia{/g} i musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g}, bo inaczej umrze. {g|Encyclopedia:DC}ST{/g} tego rzutu obronnego jest równe 10 + 1/2 poziomu korsarza + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. Korsarz może używać tej zdolności cztery razy dziennie, ale przeciwko temu samemu stworzeniu nie częściej niż raz na 24 godziny."
   },
+  "21124d95-2d39-444f-996b-46a48ae2d555": {
+    "src": "ebfbe9945ade",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni do walki wręcz, aby lepiej niszczyła wytworzone przedmioty. Gdy przez następną minutę broń zadaje {g|Encyclopedia:Damage}obrażenia{/g} konstruktom lub przedmiotom, są to obrażenia bezpośrednie, które omijają twardość i {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}.\nOd 10. poziomu możesz dotknąć sojusznika i nadać mu niektóre cechy konstruktu. Na 1 minutę sojusznik zyskuje {g|Encyclopedia:Bonus}premię{/g} sakralną +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw krwawieniu, zauroczeniu, przymusowi, śmierci, strachowi, {g|ConditionParalyzed}paraliżowi{/g}, truciźnie, snowi, {g|ConditionStunned}ogłuszeniu{/g} i efektom wpływającym na umysł. Na każde 4 poziomy powyżej 10. premia ta rośnie o 1."
+  },
   "212e0568-9291-4913-b54a-97ec0fe12381": {
     "src": "4b3b820365ca",
     "pl": "Łaska: paraliż"
@@ -3102,6 +3234,10 @@
   "213a9dea-f170-4082-a841-80866441484f": {
     "src": "b7b8fe2ec517",
     "pl": "Zmiennokształtny smoczej krwi"
+  },
+  "21430f16-04a5-4826-a2e5-f1afe61ae236": {
+    "src": "6f7c09d6edd6",
+    "pl": "Walczcie jak jedność"
   },
   "215f7d31-1f2d-4dd5-ac58-870f482a2647": {
     "src": "260dd5b96137",
@@ -3138,6 +3274,10 @@
   "21b74be1-b3e5-45e6-bba4-0a1dd7876293": {
     "src": "8c31206bed20",
     "pl": "Smok: srebrny"
+  },
+  "21b85a54-0e73-4c08-980d-5ecd1b7b0038": {
+    "src": "49ca9c3acc27",
+    "pl": "Chwalebna obecność"
   },
   "21bf23c1-a8a8-426e-83b2-dd021aae23b0": {
     "src": "7b8200e63e75",
@@ -3275,6 +3415,10 @@
     "src": "a58005b21410",
     "pl": "Dopóki ta zdolność jest aktywna, zdolność klasowa mnicha nie pozwala dodawać {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Charisma}Charyzmy{/g} do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:CMD}OMB{/g}. Jeśli inna zdolność klasowa, na przykład Instynkt obronny zmiennokształtnego lub Przebiegła nieuchwytność barbarzyńcy, pozwala dodawać do KP i OMB premię z {g|Encyclopedia:Wisdom}Roztropności{/g}, nie jest już tłumiona i działa normalnie."
   },
+  "22f32e0b-a22d-4947-9eac-d6277fc01917": {
+    "src": "f6874fab6ad2",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go hipnotyzującym błogosławieństwem. Przez 1 minutę sojusznik hipnotyzuje przeciwników, budząc w nich bezgraniczny podziw albo paraliżujący strach. Efekt działa jak {g|SpellsArchonsAura}aura archonta{/g}, ale kończy się, jeśli objęty nim przeciwnik trafi sojusznika {g|Encyclopedia:Attack}atakiem{/g}. To efekt wpływający na umysł.\nOd 10. poziomu możesz na 1 minutę otoczyć się namacalną aurą majestatu. Dopóki aura działa, wszyscy wrogowie w promieniu 30 stóp muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, inaczej na 1 {g|Encyclopedia:Combat_Round}rundę{/g} padną ci do stóp z podziwu. Udany rzut obronny daje niewrażliwość na ten efekt."
+  },
   "23058580-7316-4d75-bc09-08cb475649a0": {
     "src": "65059ed88cf4",
     "pl": "Święty miecza"
@@ -3334,6 +3478,10 @@
   "2383f829-2fed-4243-9db0-8be3a71899bd": {
     "src": "f423909643db",
     "pl": "Błogosławione pismo: wzmocnienie świętej księgi"
+  },
+  "238de739-6450-44e7-bc3f-775cef7e9a64": {
+    "src": "2b93705b98cc",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika. Przez 1 minutę jego {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} nie prowokują {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   },
   "239048ad-0c65-47ef-b6aa-f8b056306972": {
     "src": "c9ead22d49a4",
@@ -3439,6 +3587,10 @@
     "src": "21ca014414f4",
     "pl": "Wzbudzenie szału: wszyscy"
   },
+  "24e0ff67-4656-47f7-b78d-88b5d913a3ce": {
+    "src": "0317747139f5",
+    "pl": "Choć inni nazywają ich fanatykami, szaleńcami lub opętańcami, kultyści uważają się za prawdziwych czcicieli swojego bóstwa. A hierarchowie tych wyznawców, przywódcy kultów, są z nich wszystkich najbardziej fanatyczni. Przywódcy kultów słyną z tego, że nakłaniają rozsądne serca do wypaczonych nauk i uderzają w tych, którzy stoją im na drodze."
+  },
   "24ef9ad4-26bc-4267-bb42-7147e5c30797": {
     "src": "dce54b450e9e",
     "pl": "Tajemnicza choroba"
@@ -3454,6 +3606,10 @@
   "2513dc11-c753-44d7-ab02-4fd9ca11eca6": {
     "src": "3dcc661705c9",
     "pl": "Boska intuicja"
+  },
+  "2534fbf8-9a01-49da-8c1e-170e348238be": {
+    "src": "5aa70315455d",
+    "pl": "Walka szablą"
   },
   "2539b2c4-83c4-4d5b-b474-eb14affccf0d": {
     "src": "b5fae435f762",
@@ -3726,6 +3882,10 @@
   "27a27e4a-b242-4418-91f5-fbfb7df2d0b4": {
     "src": "c84deb5d8d84",
     "pl": "Infuzja mrożąca"
+  },
+  "27ad6298-8338-4652-9803-21a42e3dbae5": {
+    "src": "285727071e9b",
+    "pl": "Oczyszczający ze zła"
   },
   "27b91e33-687f-4702-90f7-8a15fbd50019": {
     "src": "ec44bf67366e",
@@ -4003,6 +4163,10 @@
     "src": "f47f787d06ac",
     "pl": "Magiczna broń: porażająca"
   },
+  "29b0173c-ee77-42b4-baaf-555509585e16": {
+    "src": "43e71b9ac8cd",
+    "pl": "Rzemiosło"
+  },
   "29f51c98-f7a2-4b86-af27-af272a243446": {
     "src": "e9e578b4b7ba",
     "pl": "Umiejętność klasowa: Znawstwo (religia)"
@@ -4034,6 +4198,10 @@
   "2a5abdf1-9bd9-478c-aad5-41a0f4cd1200": {
     "src": "61f78818d2e5",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz przybrać postać {g|Encyclopedia:Size}małego{/g} żywiołaka ognia, jak czar {g|SpellsElementalBodyI}ciało żywiołu I{/g}. Na 9. poziomie możesz przybrać postać średniego żywiołaka ognia, jak czar {g|SpellsElementalBodyII}ciało żywiołu II{/g}. Na 11. poziomie możesz przybrać postać dużego żywiołaka ognia, jak czar {g|SpellsElementalBodyIII}ciało żywiołu III{/g}. Na 13. poziomie możesz przybrać postać olbrzymiego żywiołaka ognia, jak czar {g|SpellsElementalBodyIV}ciało żywiołu IV{/g}. Możesz używać tej zdolności raz dziennie, ale czas trwania to 1 godzina na poziom. Objawienie to można wybrać od 7. poziomu."
+  },
+  "2a5cbe31-6eff-4091-b58f-9182562d1fe5": {
+    "src": "1eba23d9ee6f",
+    "pl": "Wspólna pomoc"
   },
   "2a61eea5-f3be-42e3-9c12-5b4f2af7f36c": {
     "src": "77f5d4beee0e",
@@ -4191,6 +4359,10 @@
     "src": "0378c6f2f831",
     "pl": "Na 20. poziomie stajesz się awatarem bitwy. Zyskujesz zdolność {g|FeaturePounce}skok{/g}. Gdy potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g}, możesz zignorować dowolną {g|Encyclopedia:Damage_Reduction}RO{/g} celu. Gdy wróg próbuje potwierdzić trafienie krytyczne przeciwko tobie, w tym {g|Encyclopedia:Check}teście{/g} otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z intuicji do {g|Encyclopedia:Armor_Class}KP{/g}."
   },
+  "2bfa9941-47ac-4a53-84bc-e5cdf3fc0cca": {
+    "src": "59851ada6dce",
+    "pl": "Kwasowe uderzenie (druga ręka)"
+  },
   "2c0acb29-bde2-489e-97c3-bcfa66369c23": {
     "src": "f9cf6029eea3",
     "pl": "Magus może trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} zmieniony {g|Encyclopedia:Feat}atutem{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}."
@@ -4210,6 +4382,10 @@
   "2c29f2a2-fef3-4acb-a29f-ae4c8c4347c2": {
     "src": "88e6755b17d4",
     "pl": "Podmuch naelektryzowanej wody: kinetyczne ostrze"
+  },
+  "2c368123-7a76-41bf-9d19-d3701de8493e": {
+    "src": "98456e6c074b",
+    "pl": "Przekazanie energii negatywnej wywołuje falę, która {g|Encyclopedia:Healing}leczy{/g} wszystkich nieumarłych w stożku o długości 30 stóp wychodzącym od kapłana wojennego. Liczba wyleczonych {g|Encyclopedia:Damage}obrażeń{/g} wynosi {g|Encyclopedia:Dice}1k6{/g} punktów plus 1k6 punktów na każde 3 poziomy kapłana wojennego powyżej 2. (maksymalnie 7k6 na 20. poziomie)."
   },
   "2c3c1aaf-aa75-4467-9875-896efd074a1f": {
     "src": "d29999f41172",
@@ -4231,6 +4407,10 @@
     "src": "c1ed3de1058a",
     "pl": "Osiłek"
   },
+  "2c7c4feb-0756-4e53-9ab9-0548865daf2b": {
+    "src": "24bd12b83d12",
+    "pl": "Szturm z powietrza"
+  },
   "2c8f5783-064d-4821-a585-9c47c7169e98": {
     "src": "3065f17aacd3",
     "pl": "Niszczycielski skupiony szał"
@@ -4238,6 +4418,10 @@
   "2c90a26a-c3b0-4bca-bd51-49223e47ebcb": {
     "src": "16ff5aecb0b9",
     "pl": "Bolesne rytuały wiedźm mogą odmienić każdą istotę dość wytrwałą, aby je znieść. Ci, którzy przeżyją i nie zmienią się w wiedźmy, są pokryci bliznami i przesyceni magiczną mocą. Nazywa się ich wiedźmim pomiotem."
+  },
+  "2cb1a81e-9987-4caa-9262-652008ca16ad": {
+    "src": "bde910596bde",
+    "pl": "Od 4. poziomu każda broń w rękach orędownika wiary liczy się na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} tak, jakby miała jego wybrany {g|Encyclopedia:Alignment}charakter{/g}."
   },
   "2cbfd6f3-53fd-42a1-9b90-d5505305ec4e": {
     "src": "a1897451d294",
@@ -4347,6 +4531,10 @@
     "src": "3ffc99146a71",
     "pl": "Kostur porządku"
   },
+  "2e2b9337-4e46-4063-9a48-6fe04698b142": {
+    "src": "51c7380e1d2c",
+    "pl": "Wybrany charakter: praworządny"
+  },
   "2e2f112c-f038-4cf9-aa9a-51df16824154": {
     "src": "f5ed79ea7c52",
     "pl": "Od 4. poziomu, gdy łotrzyk zadaje wrogowi {g|Encyclopedia:Damage}obrażenia{/g} z ataku z zaskoczenia, może też osłabić cel {g|Encyclopedia:Attack}ataku{/g} i nałożyć na niego {g|Encyclopedia:Penalty}karę{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} (oprócz wszelkich kar wynikających z talentu łotrzyka lub innej {g|Encyclopedia:Special_Abilities}zdolności specjalnej{/g}).\nSkołowanie: Cel jest skołowany i otrzymuje karę –2 do {g|Encyclopedia:Armor_Class}KP{/g}. Przeciwko wszystkim atakom łotrzyka otrzymuje dodatkową karę –2 do KP. Na 10. i 16. poziomie kara do KP przeciwko atakom łotrzyka rośnie o –2 (łącznie maksymalnie do –8)."
@@ -4447,6 +4635,10 @@
     "src": "fedb3f4e8e8a",
     "pl": "Oprócz {g|Encyclopedia:Spell}czarów{/g} wynikających z tajemnicy podwójnie przeklęta wyrocznia zyskuje następujące czary dodatkowe: zły omen na 2. poziomie, brzemię wyroczni na 4. poziomie i {g|SpellsBestowCurse}rzucenie klątwy{/g} na 6. poziomie."
   },
+  "2f6823a1-6c9e-4f52-94c9-5d03deaad86c": {
+    "src": "8e19e413ecdc",
+    "pl": "Głosiciel"
+  },
   "2f6e8570-24e1-4a2f-8358-b28b3579251e": {
     "src": "1f92daf01db0",
     "pl": "Na 12. poziomie {g|Encyclopedia:Damage}obrażenia{/g} od Uderzeń żywiołu rosną do {g|Encyclopedia:Dice}2k6{/g}, a {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu rośnie o 2."
@@ -4470,6 +4662,10 @@
   "2f97ef6e-5500-4a15-ac78-14095cdbbb12": {
     "src": "7cb7d7a4c27b",
     "pl": "Trening finezji (piłozębna szabla)"
+  },
+  "2fa8243e-bcd3-4eed-b838-2bae640918c7": {
+    "src": "b8f7f8d8cd97",
+    "pl": "Gdy odczarowujący zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}, musi wybrać go z tej listy: Wielka wytrwałość, Ulepszony kontrczar, Żelazna wola, Błyskawiczny refleks, Skupienie na umiejętności ({g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}) lub Skupienie na szkole magii (odrzucanie). Na 9. poziomie dodaje do niej atuty: Synergia rozproszenia, Ulepszona wielka wytrwałość, Ulepszona żelazna wola i Ulepszony błyskawiczny refleks. Na 12. poziomie dodaje do niej atuty: Niszczycielskie rozproszenie i Osłona przed promieniami. Musi spełniać wymagania tych atutów."
   },
   "2fa997c9-eb5e-4751-b44b-2b0ae78945d5": {
     "src": "d0e8187fdec4",
@@ -4518,6 +4714,10 @@
   "2ff5d16d-cd18-4189-beb5-ac47aaa2add3": {
     "src": "7f9945feae4a",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "2ff87cf1-13a8-450f-b0bb-a5e64a371249": {
+    "src": "19e7d2e3773d",
+    "pl": "Na 1. poziomie orędownik wiary musi wybrać jeden z {g|Encyclopedia:Alignment}charakterów{/g}: chaos, zło, dobro lub prawo. Musi to być jeden z charakterów wspólnych dla orędownika wiary i jego bóstwa. Ponadto orędownik wiary otrzymuje błogosławieństwo odpowiadające wybranemu charakterowi, nawet jeśli nie ma go na liście domen bóstwa.\nPrzeciwieństwo wybranego charakteru nazywa się charakterem przeciwnym. Dobro i zło są sobie przeciwne, tak jak prawo i chaos."
   },
   "3009600d-0f6c-4bfc-b6d3-e9fd3bfffcd1": {
     "src": "6399ce6dc410",
@@ -4571,6 +4771,10 @@
     "src": "c52c706957eb",
     "pl": "Nawrócony czart"
   },
+  "3077fb57-2343-483c-982a-4c76f579e99f": {
+    "src": "00fa38965e59",
+    "pl": "Broń tarczy"
+  },
   "3089c93d-7881-471d-aeea-a872296e0d72": {
     "src": "5fd05669b1bb",
     "pl": "Na 4. poziomie baśniowy zmiennokształtny może za pomocą zwierzęcej postaci zmienić się w ankou, {g|Encyclopedia:Size}dużą{/g} istotę baśniową. Zdolność trwa 1 minutę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Użycie baśniowego kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Baśniowy zmiennokształtny może używać baśniowego kształtu dziennie tyle razy, ile wynosi jego poziom zmiennokształtnego + modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. W tej postaci otrzymuje {g|Encyclopedia:Bonus}premię{/g} +20 stóp do {g|Encyclopedia:Speed}szybkości{/g}, dwa ataki pazurami ({g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}), dwa ataki skrzydłami (1k4 obrażeń) i atak ogonem (1k4 obrażeń). W tej postaci może wykonywać ataki z zaskoczenia, jak zdolność łotrzyka o tej nazwie. Przy określaniu obrażeń jego poziom zmiennokształtnego liczy się jako efektywny poziom łotrzyka. Na 8. poziomie może wybrać talent łotrzyka. Przy spełnianiu wymagań jego poziom zmiennokształtnego liczy się jako efektywny poziom łotrzyka. Na 10. poziomie zyskuje Uchylanie się, jak właściwość klasowa łotrzyka o tej nazwie, a na 14. może wybrać kolejny talent łotrzyka.\nGłówne {g|Encyclopedia:NaturalAttack}ataki naturalne{/g}: pazur, skrzydło i ogon\nZmienia to zwierzęcą postać."
@@ -4578,6 +4782,10 @@
   "308bb279-794b-4bb6-ae40-4909479925f1": {
     "src": "5c21e99158eb",
     "pl": "Drugi osąd"
+  },
+  "308bd534-0c53-4e35-9ea9-ce47c110b998": {
+    "src": "2d096436317d",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go błogosławieństwem {g|Encyclopedia:Alignment}zła{/g}. Przez 1 minutę sojusznik zadaje dobrym istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako złe na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}.\nOd 10. poziomu możesz przywołać towarzysza bitwy. Zdolność ta działa jak {g|SpellsSummonMonsterIV}przywołanie potwora IV{/g} o czasie działania 1 minuty, ale pozwala przywołać tylko demony. Może przywołać tylko jedną istotę, bez względu na użytą listę. Na każde 2 poziomy powyżej 10. poziom {g|Encyclopedia:Spell}czaru{/g} przywołanie potwora rośnie o 1 (maksymalnie do {g|SpellsSummonMonsterIX}przywołania potwora IX{/g} na 20. poziomie)."
   },
   "308bec94-7397-4cdc-a854-a5bd4f165508": {
     "src": "87dfa5f3303d",
@@ -4598,6 +4806,10 @@
   "30c2619b-4d2f-46ad-b51f-9b61c2b23878": {
     "src": "ecb16366c26c",
     "pl": "Oprócz {g|Encyclopedia:Spell}czarów{/g}, które wyrocznia zyskuje wraz z poziomami, dodaje do listy znanych czarów wszystkie czary {g|Encyclopedia:Healing}leczące{/g} rany. Czary te dochodzą do listy, gdy tylko wyrocznia jest w stanie je rzucać."
+  },
+  "30d2fa15-5400-4635-a4ca-615ce744fe8c": {
+    "src": "888db47d3a16",
+    "pl": "Zza grobu"
   },
   "30e0d060-d945-4047-9562-fac5e00b4d69": {
     "src": "4cf17dfaf883",
@@ -4714,6 +4926,10 @@
   "31fe1e94-48da-4992-81eb-13683aeb2360": {
     "src": "4e094eff6e16",
     "pl": "W Ostrożnej postawie barbarzyńca otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}rzutom na atak{/g}, które mają potwierdzić {g|Encyclopedia:Critical}trafienie krytyczne{/g}. Aby wybrać tę moc szału, musi mieć moc szału Ostrożna postawa i co najmniej 8. poziom."
+  },
+  "3204c819-8770-43d2-b031-6a370570a1f2": {
+    "src": "848a1699b06e",
+    "pl": "Od 10. poziomu możesz wykonać przeciw przeciwnikowi {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, aby zadać mu ponure cierpienie. Trafienie nakłada na cel 1 tymczasowy negatywny poziom na 1 minutę. Zdolności można też użyć w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}: efekt nałoży wtedy twój następny {g|Encyclopedia:MeleeAttack}atak wręcz{/g} w ciągu minuty. Te tymczasowe negatywne poziomy się sumują. Nałożenie ich nie daje ci żadnych korzyści (takich jak {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}, które nieumarli zyskują dzięki {g|SpellsEnervation}osłabieniu energii{/g})."
   },
   "3210bef8-5571-4e4d-9fd9-b510ef67f257": {
     "src": "81ca05a0f467",
@@ -5135,6 +5351,10 @@
     "src": "f37c2ec7bc23",
     "pl": "Zimny umysł"
   },
+  "361ce2f0-fde4-4228-90a4-066d47cd34df": {
+    "src": "f91d3fd17033",
+    "pl": "Potężny uzdrowiciel"
+  },
   "361fc8d3-6f28-4550-9494-cc7c773b81c5": {
     "src": "c051436ee9dd",
     "pl": "Dodatkowy żywioł"
@@ -5427,6 +5647,10 @@
     "src": "533ea532c58e",
     "pl": "Domena leczenia"
   },
+  "38c8ec23-9dc2-4d9f-812c-a023a6b63f09": {
+    "src": "579de08eb890",
+    "pl": "Od 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić obronę sojuszników przed {g|Encyclopedia:Alignment}chaosem{/g}. Na jedną {g|Encyclopedia:Combat_Round}rundę{/g} wszyscy sojusznicy w promieniu 30 stóp zyskują {g|Encyclopedia:Bonus}premię{/g} sakralną +4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw chaotycznym przeciwnikom."
+  },
   "38d257cf-b99d-44e6-b7af-49dd7e254bdc": {
     "src": "690a36457524",
     "pl": "Arkana smoczego rodowodu: miedziany"
@@ -5530,6 +5754,10 @@
   "3a0fbf5f-1a5e-45f7-818a-79e50bcc8075": {
     "src": "db5645c4533f",
     "pl": "Wzywający heroldów może przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary przywołania, których wcześniej nie przygotował. Może poświęcić przygotowany czar, aby rzucić dowolny czar przywołania potwora tego samego poziomu."
+  },
+  "3a166d84-38fe-4dda-a230-04da17495af0": {
+    "src": "562e297922b0",
+    "pl": "Odbijająca"
   },
   "3a18bbb7-1cf7-4442-b7bf-cd0e6afb2689": {
     "src": "2e354a943d34",
@@ -6003,6 +6231,10 @@
     "src": "6cb944e2cd2f",
     "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}16k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 50 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę. Wrogów, którym nie powiedzie się rzut obronny, pokrywa magma, która topi ich pancerze. Otrzymują przez 1k4+1 {g|Encyclopedia:Combat_Round}rund{/g} {g|Encyclopedia:Penalty}karę{/g} –5 do {g|Encyclopedia:Armor_Class}KP{/g}."
   },
+  "3f2b5e2c-7b3d-44ef-a44f-fb4989341c1d": {
+    "src": "cca69d000fc7",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i na 1 minutę dać mu {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 3."
+  },
   "3f4c2658-bb4d-4770-a5fd-8884ee1176eb": {
     "src": "867fe6d09dd1",
     "pl": "Demonolog"
@@ -6075,6 +6307,10 @@
     "src": "c1995e06fdad",
     "pl": "Ostre zęby"
   },
+  "400f0785-2b7b-4540-bec5-28c8bb8e0b35": {
+    "src": "7f2413137ec9",
+    "pl": "Tarcza ta jest wypolerowana jak lustro, a jej powierzchnia odbija wszystko. Raz dziennie można jej użyć, aby {g|Encyclopedia:Spell}czar{/g} lub {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g} wymierzoną we właściciela odbić w tego, kto jej użył."
+  },
   "40144ad9-a72b-45b0-a34e-f3e66a98ad8a": {
     "src": "3946494abad1",
     "pl": "Na 11. poziomie {g|Encyclopedia:Damage}obrażenia{/g} kolców rosną do {g|Encyclopedia:Dice}1k8{/g} (1k6 przy {g|Encyclopedia:Size}małym{/g} rozmiarze)."
@@ -6090,6 +6326,10 @@
   "4021fdd1-9f0f-473e-970e-bc3a1ceb0a7e": {
     "src": "a0e07cefa487",
     "pl": "Piekielni rycerze Zakonu Bicza tropią zepsucie wśród stróżów ładu i prawa, które nie są godne praworządnych. Zadają pytania i starają się odróżnić to, co legalne, od tego, co służy większemu dobru. Nie służą żadnemu państwu ani władcy. W dążeniu do ładu często trafiają tam, gdzie inni piekielni rycerze nie mogą się zapuszczać, dosłownie i w sferze idei. Dlatego ich oddanie Mierze i Łańcuchowi musi być nieskazitelne.\nIlekroć zadasz śmiertelny cios, wszyscy wrogowie w promieniu 15 stóp otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g} na 3 {g|Encyclopedia:Combat_Round}rundy{/g}. Kara ta rośnie do –3 na 5. poziomie i do –4 na 9."
+  },
+  "403ab909-0b97-4dd9-9a0d-d39d3b7a1af9": {
+    "src": "476cdc820cc5",
+    "pl": "Święta tarcza"
   },
   "4041cbfd-8d03-4061-887f-8b8ddfda5bc7": {
     "src": "b8ea6a6ef9b4",
@@ -6271,6 +6511,10 @@
     "src": "edfcf6d0b9d1",
     "pl": "Niebiański pancerz"
   },
+  "421ee7bd-9e72-4b25-83c1-8fa60afb8bb8": {
+    "src": "c3c6682765d6",
+    "pl": "Niszczycielskie ataki"
+  },
   "42238b92-c5a7-4c13-9a0b-6c4c27683f32": {
     "src": "bc9d23a3c31d",
     "pl": "Podmuch lodu"
@@ -6286,6 +6530,10 @@
   "4233a831-6cec-44c8-a645-c47b55ec3fbb": {
     "src": "dd7a7ac1b0a4",
     "pl": "Na 16. poziomie raz dziennie, wpadając w krwawy szał, możesz przybrać postać żywiołu, jak {g|SpellsElementalBodyIV}ciało żywiołu IV{/g}."
+  },
+  "42456d79-d913-4d36-8bac-1757411acb61": {
+    "src": "070c36182f95",
+    "pl": "Spontaniczne rzucanie czarów"
   },
   "4250b9ef-1424-4d7d-b88c-5ed746573bc6": {
     "src": "90da87ebbd68",
@@ -6354,6 +6602,10 @@
   "42c04cd8-80d2-40ca-9e83-e5f4df6483b8": {
     "src": "a624072ef295",
     "pl": "Na 3. poziomie ilekroć myśliwy {g|Encyclopedia:Attack}atakuje{/g} wroga, który walczy wręcz z jego zwierzęcym towarzyszem, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z okoliczności do rzutów na atak i {g|Encyclopedia:Damage}obrażeń{/g}. Premia rośnie do +2 na 12. poziomie i +3 na 18."
+  },
+  "42ce4866-013a-4cc1-8ee6-ae054f28e2b3": {
+    "src": "888a92f200b9",
+    "pl": "Od 10. poziomu możesz przywołać towarzysza bitwy. Zdolność ta działa jak {g|SpellsSummonNaturesAllyV}przywołanie sojusznika natury V{/g} o czasie działania 1 minuty. Może przywołać tylko jedno zwierzę, bez względu na użytą listę. Na każde 2 poziomy powyżej 10. poziom {g|Encyclopedia:Spell}czaru{/g} przywołanie sojusznika natury rośnie o 1 (maksymalnie do {g|SpellsSummonNaturesAllyIX}przywołania sojusznika natury IX{/g} na 18. poziomie)."
   },
   "42d87e5c-1da7-4cb1-8e8b-468c9dd3a252": {
     "src": "fba43670a839",
@@ -6715,6 +6967,10 @@
     "src": "94dd83501e20",
     "pl": "Bomba mocy"
   },
+  "469a2a7c-6f45-4cd1-a1ff-7f52ef8bc79a": {
+    "src": "12ca7821b36b",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go mocą zniszczenia. Na 1 minutę zyskuje on do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią {g|Encyclopedia:Bonus}premię{/g} z morale równą połowie twojego poziomu (minimum 1)."
+  },
   "46a595bf-1f37-431e-b191-2259436b6985": {
     "src": "10f51711b431",
     "pl": "Od 1. poziomu taktyk potworów może rzucać {g|SpellsSummonMonsterI}przywołanie potwora I{/g} jako {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g} dziennie tyle razy, ile wynosi 3 + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. Może rzucić ten {g|Encyclopedia:Spell}czar{/g} w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}, a stworzenia pozostają przez 1 minutę na poziom (zamiast 1 {g|Encyclopedia:Combat_Round}rundy{/g} na poziom). Na 3. poziomie i co 2 następne poziomy inkwizytora moc tej zdolności rośnie o 1 poziom czaru, co pozwala przywoływać potężniejsze stworzenia (maksymalnie jak {g|SpellsSummonMonsterIX}przywołanie potwora IX{/g} na 17. poziomie). Taktyk potworów może mieć naraz tylko jeden aktywny czar przywołania potwora rzucony w ten sposób. Jeśli użyje kolejnego, poprzedni natychmiast się kończy."
@@ -6790,6 +7046,10 @@
   "47b1e0b4-6b05-43f0-92f3-17c4299e1a0f": {
     "src": "dc8694754533",
     "pl": "Żywioł: powietrze\nRodzaj: infuzja formy\nPoziom: 4\nPrzepalenie: 3\nPowiązane podmuchy: powietrze, zamieć, burza piaskowa, burza\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: Refleks zmniejsza o połowę\nWywołujesz kolisty pęd wiatru. Wszystkie stworzenia w rozbłysku o promieniu 20 stóp wokół ciebie otrzymują połowę zwykłych {g|Encyclopedia:Damage}obrażeń{/g} podmuchu.\n{g|Encyclopedia:DC}ST{/g} rzutu obronnego zależy od {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "47c369cf-0b07-4e25-b474-c8bda028bc6b": {
+    "src": "9bff6023a3ab",
+    "pl": "Strefa uświęcenia"
   },
   "47c56f30-f745-4003-9d92-25512fd0d896": {
     "src": "5ddb6f8bcf2c",
@@ -6919,6 +7179,10 @@
     "src": "031664510547",
     "pl": "Za mało napojów alkoholowych, aby użyć tej zdolności"
   },
+  "48ae056f-f446-4ee1-b25c-b51b9f938863": {
+    "src": "90a7dae39f6f",
+    "pl": "Od 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wykonać przeciw istocie {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Jeśli {g|Encyclopedia:Attack}atak{/g} trafi, poznajesz wszystkie słabości celu i zyskujesz przeciw niemu {g|Encyclopedia:Bonus}premię{/g} z intuicji +2 do rzutów na atak i {g|Encyclopedia:Damage}obrażenia{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i {g|Encyclopedia:Armor_Class}KP{/g} (premia do rzutów na atak podwaja się przy {g|Encyclopedia:Dice}rzutach{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g}). Efekt trwa 1 minutę."
+  },
   "48b87713-5bc1-48fb-b65b-f919c10ba37b": {
     "src": "a439a5d3734a",
     "pl": "Moce szału"
@@ -6986,6 +7250,10 @@
   "4970eff6-976d-484a-b4e9-6cbb41b588bb": {
     "src": "d84f0be1e475",
     "pl": "Władza nad wodą"
+  },
+  "49713056-6e7e-425e-ba50-a5fdca85eae9": {
+    "src": "7149c332e344",
+    "pl": "Towarzysz bitwy"
   },
   "497bfc8e-14f7-4e0b-9a39-99312ca0e0ca": {
     "src": "3c5814bb1e16",
@@ -7069,7 +7337,7 @@
   },
   "4a298adf-92e9-471b-90ee-f5fe4c94b53b": {
     "src": "2224516e2917",
-    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) może przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary {g|Encyclopedia:Healing}leczące{/g}, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
+    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) może przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary {g|Encyclopedia:Healing}leczące{/g}, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
   },
   "4a538398-52d5-4910-867d-bde829a8db89": {
     "src": "a3f0f0d1ce23",
@@ -7190,6 +7458,10 @@
   "4b338f35-aa44-4bfc-9cde-66e31d3439aa": {
     "src": "70b69ac8ac30",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} arkanista może zużyć 1 punkt z rezerwuaru magii, aby ochronić się przed {g|Encyclopedia:Energy_Damage}obrażeniami od energii{/g}. Wybiera jeden rodzaj energii i zyskuje na niego odporność 10 na 1 minutę na poziom arkanisty. Ochrona rośnie o 5 co 5 poziomów arkanisty (maksymalnie do 30 na 20. poziomie)."
+  },
+  "4b353cae-b5c1-4efc-86a3-053f4f4c615e": {
+    "src": "ba5fd8bc5621",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go aksjomatycznym błogosławieństwem. Przez 1 minutę sojusznik zadaje {g|Encyclopedia:Alignment}chaotycznym{/g} istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako praworządne na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}.\nOd 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić obronę sojuszników przed chaosem. Na jedną {g|Encyclopedia:Combat_Round}rundę{/g} wszyscy sojusznicy w promieniu 30 stóp zyskują {g|Encyclopedia:Bonus}premię{/g} sakralną +4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw chaotycznym przeciwnikom."
   },
   "4b3547ab-4b0d-4ba8-a378-f7892ae125ef": {
     "src": "a26b61fef1e3",
@@ -7675,6 +7947,10 @@
     "src": "f12c9a8b8c53",
     "pl": "Odporny dotyk"
   },
+  "50be9d4b-4cb3-476f-a91b-394572acb77c": {
+    "src": "9bf169729251",
+    "pl": "Serce rzezi"
+  },
   "50bfe419-e16b-40ae-a65a-8b7b2e12c0be": {
     "src": "686e92e19c99",
     "pl": "Od 5. poziomu duelista może wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciwko każdemu stworzeniu, którego {g|Encyclopedia:Attack}atak{/g} udało mu się sparować, o ile jest ono w jego {g|Encyclopedia:Reach}zasięgu{/g}."
@@ -7899,6 +8175,10 @@
     "src": "702dff204afa",
     "pl": "Kogo ogarnia pierwotny strach, ten traci niewrażliwość na {g|Encyclopedia:Spell}czary{/g} i stany wpływające na umysł."
   },
+  "530a8662-076e-414a-b4d3-2d014253f719": {
+    "src": "12eb5a7a8e8f",
+    "pl": "Święta broń: zaklęcie broni"
+  },
   "533cee1a-702a-49ea-8c58-dbd3a7b66306": {
     "src": "e414764a81fd",
     "pl": "Na 10. poziomie możesz w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} teleportować się na średnią odległość. Możesz się teleportować dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -7963,6 +8243,10 @@
     "src": "2bc27ecfa2d0",
     "pl": "Styl szajtana"
   },
+  "5430a07d-c0ae-432e-b69f-5ce786e27d05": {
+    "src": "cdda2bf18963",
+    "pl": "Adept tarczy"
+  },
   "54362960-4c3b-49c8-8e19-172f407db045": {
     "src": "8fe3ca753758",
     "pl": "Dziecięciu mantykory wyrastają z ciała kolce, którymi potrafi rzucać. Na 1. poziomie może rzucać kolcami z ciała jako naturalną bronią miotaną ({g|Encyclopedia:RangedAttack}atak dystansowy{/g}), która zastępuje atak pazurami. Poza tym zdolność działa jak właściwość klasowa pazury zmiennokształtnego i korzysta ze wszystkich jej ulepszeń oraz z furii zmiennokształtnego.\nDziecię mantykory w naturalnej postaci może bez ograniczeń w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zyskać dwa ataki kolcami i używać ich jako broni. Kolce są głównym {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g}, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} (1k3, jeśli dziecię jest {g|Encyclopedia:Size}małe{/g}). Wraz z poziomami moc kolców rośnie. Na 3. poziomie kolce omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro. Na 7. poziomie {g|Encyclopedia:Damage}obrażenia{/g} kolców rosną do 1k6 (1k4 przy małym rozmiarze). Na 11. poziomie obrażenia kolców rosną do 1k8 (1k6 przy małym rozmiarze). Na 13. poziomie obrażenia kolców rosną do 1k10 (1k8 przy małym rozmiarze). Na 17. poziomie kość obrażeń nie rośnie, ale mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wynosi ×3. Na 19. poziomie kolce omijają RO N/adamantyt i N/—."
@@ -7974,6 +8258,10 @@
   "5460c69a-b70a-45af-9a86-5a19137f5eb2": {
     "src": "442689c7417c",
     "pl": "Rodzaj energii: elektryczność"
+  },
+  "54619cab-55d5-424e-9ed7-ca3b431851d3": {
+    "src": "e871a6ee7f6d",
+    "pl": "Wielu kapłanów wojennych skupia się na zagrożeniach dla ciała, a odczarowujący na niebezpieczeństwach dla umysłu i duszy. Mocą swojego patrona stara się trzymać magię w ryzach."
   },
   "54644f1f-eff3-43ab-af28-0b7cd6e249d3": {
     "src": "5d6cba183951",
@@ -8038,6 +8326,10 @@
   "54cfef1d-644d-46a6-a735-fef35fcd0dd7": {
     "src": "85856091fe2c",
     "pl": "Zabójca doprowadził swój kunszt do perfekcji i potrafi zadać śmiertelny cios, zanim cel zareaguje. Zdolności Zabójstwo celu może teraz używać w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}. Dodaje też {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia, ilekroć trafi cel naznaczony Znamieniem śmierci, nawet jeśli nie ma nad nim przewagi liczebnej, a cel nie jest {g|Encyclopedia:Flat_Footed}nieprzygotowany{/g}."
+  },
+  "54e67d5a-3bf3-44c5-8493-5b60d17634af": {
+    "src": "c8be26cd47e7",
+    "pl": "Na 1. poziomie możesz dotknąć sojusznika i obdarzyć go błogosławieństwem ciemności. Przez 1 minutę spowijają go w walce cienie, które zapewniają mu {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie).\nOd 10. poziomu możesz osłonić całunem ciemności oczy jednego wroga w promieniu 30 stóp. Cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, inaczej będzie {g|ConditionBlind}oślepiony{/g} przez 1 minutę."
   },
   "54ea5847-c892-44c7-b5e1-11774d725d05": {
     "src": "3f5ba088dbf6",
@@ -8279,6 +8571,10 @@
     "src": "e7eaf46b9c09",
     "pl": "Pokolenia temu demon skaził twój ród swoim plugastwem. Nie objawia się ono u wszystkich twoich krewnych, ale u ciebie jest wyjątkowo silne. Czasem mogą nachodzić cię pragnienia {g|Encyclopedia:Alignment}chaosu lub zła{/g}, ale twój los (i charakter) zależy od ciebie. Niektórzy powiedzieliby, że to opętanie, ale ty wiesz swoje. Demoniczny wpływ w twojej krwi rośnie wraz z twoją mocą.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g} rodowodu Otchłani: Wzmocnione przywoływanie, Szarża byka, Rozpłatanie, {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}, Wielka wytrwałość, Potężny atak, Skupienie na umiejętności ({g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}), Rozbicie pancerza."
   },
+  "576dad61-190d-4a61-b786-819789d050c9": {
+    "src": "9150a2785d57",
+    "pl": "Święta broń: broń z charakterem"
+  },
   "5774c10f-acdf-40ac-a202-5d5ef4416a19": {
     "src": "257a9806a2d3",
     "pl": "Wiara jest twoją największą ochroną i możesz nią bronić innych. Ponadto otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Premia rośnie o 1 co 5 twoich poziomów w klasie zapewniającej tę domenę.\nOdporny dotyk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć sojusznika, aby na 1 minutę przekazać mu swoją premię z odporności. Tracisz wtedy na 1 minutę premię z odporności zapewnianą przez domenę ochrony. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nAura ochrony: Na 8. poziomie możesz roztaczać aurę ochrony o promieniu 30 stóp dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Ty i twoi sojusznicy w aurze otrzymujecie premię +1 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i odporność 5 na wszystkie żywioły (kwas, zimno, elektryczność, ogień i dźwięk). Premia z odbicia rośnie o +1 co cztery twoje poziomy powyżej 8. w klasie zapewniającej tę domenę. Na 14. poziomie odporność na wszystkie żywioły rośnie do 10. Rundy nie muszą następować po sobie.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsProtectionFromAlignment}ochrona przed charakterem{/g}, {g|SpellsBarkskin}korowa skóra{/g}, {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}, {g|SpellsCommunalProtectionFromEnergy}ochrona przed energią — wspólnie{/g}, {g|SpellsSpellResistance}odporność na czary{/g}, {g|SpellsCommunalStoneskin}kamienna skóra — wspólnie{/g}, {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}, {g|SpellsProtectionFromSpells}ochrona przed czarami{/g}, {g|SpellsSeamantle}morski płaszcz{/g}."
@@ -8314,6 +8610,10 @@
   "57e4fed8-d085-46e2-a2b8-77452e1632fd": {
     "src": "24c459289a58",
     "pl": "Na 20. poziomie przepływa przez ciebie moc Otchłani. Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na elektryczność i truciznę. Zyskujesz też {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 10, zimno 10 i ogień 10."
+  },
+  "57eb5a62-4458-49ff-b37b-001cd3801369": {
+    "src": "cc0bf5ea8c89",
+    "pl": "Zwierzęca furia"
   },
   "5806ff2b-a63f-44cb-bcd3-a68ee82354ab": {
     "src": "9b16568a97e6",
@@ -8458,6 +8758,10 @@
   "5978cc2a-0922-4522-845b-f55e63bcc65c": {
     "src": "f608adc16802",
     "pl": "Duch wojownika"
+  },
+  "597fb444-8606-4480-a1af-5e0e3a59f38c": {
+    "src": "b78c1618fd97",
+    "pl": "Prawo"
   },
   "5989c48a-312c-47cc-910c-59d743724733": {
     "src": "03a1335eef0c",
@@ -8659,6 +8963,10 @@
     "src": "3d956150539f",
     "pl": "Natarcie"
   },
+  "5bbd0fe2-24bd-4adc-b249-36b400af1ef0": {
+    "src": "003c577c084c",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika, aby otoczyć go płomieniami. Dają mu one {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno równą twojemu poziomowi kapłana wojennego."
+  },
   "5bd9a0a8-634f-47b9-a9cc-2e99affbc365": {
     "src": "86d8fd55c12a",
     "pl": "Przywołanie czarnego ostrza (główna ręka)"
@@ -8738,6 +9046,10 @@
   "5c8fdce7-6c07-4fb3-89c8-17abd8489ff8": {
     "src": "672178748188",
     "pl": "Radość osiłka"
+  },
+  "5c909a9c-d431-4db4-a040-a313ff1955aa": {
+    "src": "ffb2a9cd7235",
+    "pl": "Ogniste uderzenie"
   },
   "5ca1b161-41f2-473a-9894-f32352896344": {
     "src": "9c8d218a376a",
@@ -8891,6 +9203,10 @@
     "src": "c8cddf389688",
     "pl": "Na 4. poziomie druid zyskuje zdolność przemiany w wilka i z powrotem raz dziennie. Efekt trwa 1 godzinę na poziom druida albo do chwili powrotu do zwykłej postaci.\nZmiana postaci to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}. Na 6. poziomie i co dwa następne druid może użyć tej zdolności o jeden raz dziennie więcej, aż do ośmiu razy na 18. poziomie.\nNa 6. poziomie druid może dzięki zwierzęcej postaci zmienić się w lamparta. Na 8. poziomie druid może dzięki zwierzęcej postaci zmienić się w niedźwiedzia. Na 10. poziomie druid może dzięki zwierzęcej postaci zmienić się w smilodona.\nDla archetypu baśniomówcy wszystkie wymagane poziomy są wyższe o 2."
   },
+  "5db9639b-0ac6-4b3f-8f32-efbdfcfb3e87": {
+    "src": "bb501d7877eb",
+    "pl": "Społeczność"
+  },
   "5dbb0295-e8a5-4723-8133-16031475b747": {
     "src": "02d62ecd49ea",
     "pl": "Zmysł taktyczny: wytrzymałość (prawo)"
@@ -9023,6 +9339,10 @@
     "src": "9454d65c6f8f",
     "pl": "Żywioł: ogień"
   },
+  "5f3ecf55-74eb-41f8-8265-37f3a536c9f7": {
+    "src": "ff3cae59c249",
+    "pl": "Strażnik wiedzy"
+  },
   "5f471b36-9b79-488c-b36e-7e31ab56347c": {
     "src": "fa3d17c42ded",
     "pl": "Akrobatyka (Mobilność)"
@@ -9094,6 +9414,10 @@
   "5ffc9047-cf34-4c48-8a3e-541a44c0dc31": {
     "src": "8ff5e3b0c3a2",
     "pl": "Oddane ostrze"
+  },
+  "601fb80d-c5e8-419a-ab02-518b639cd101": {
+    "src": "6aef8eaf0346",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni i nasycić ją mocą kwasu. Przez 1 minutę broń wydziela gryzące opary i każdym trafieniem zadaje dodatkowo {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}."
   },
   "6022c5d2-1780-46c3-8425-5265d7c82f8d": {
     "src": "272405775d80",
@@ -9222,6 +9546,10 @@
   "61c40d9b-78f7-4732-8c39-008768dcfeea": {
     "src": "98cc554b567f",
     "pl": "Przerażająca dzikość"
+  },
+  "61e65ba2-193b-4886-ab35-3ff6a6640ea7": {
+    "src": "244cf2efff4d",
+    "pl": "Na 1. poziomie zelota modliszki zyskuje Skupienie na broni (piłozębna szabla) jako dodatkowy {g|Encyclopedia:Feat}atut{/g}. Na 4. poziomie zyskuje Specjalizację w broni (piłozębna szabla) jako dodatkowy atut. Na 8. poziomie zyskuje Większe skupienie na broni (piłozębna szabla) jako dodatkowy atut. Na 12. poziomie zyskuje Większą specjalizację w broni (piłozębna szabla) jako dodatkowy atut."
   },
   "61f21504-89d6-4daf-95dc-0ac43561b1d4": {
     "src": "69b7cb43621e",
@@ -9459,6 +9787,10 @@
     "src": "30de20131273",
     "pl": "Trwałe ostrze"
   },
+  "64b1b059-e240-405a-b24c-abe5a03771ec": {
+    "src": "32fef66db3de",
+    "pl": "Od 1. poziomu możesz tymczasowo posiąść mistrzowską wiedzę. Na 1 minutę zyskujesz zdolność barda {g|BardLoreMaster}Mistrz wiedzy{/g}."
+  },
   "64dc2e99-343f-4d0b-94a2-43591baad2ac": {
     "src": "7c817651cc5a",
     "pl": "Wysunięcie pazurów"
@@ -9687,6 +10019,10 @@
     "src": "ec547d8c3722",
     "pl": "Postać srebrnego smoka"
   },
+  "67254957-a69a-49de-929a-397ae4d73173": {
+    "src": "d7606a7c3665",
+    "pl": "Chwała"
+  },
   "67305378-4cdd-458f-957d-6925a8b3ca32": {
     "src": "06a316d7ed42",
     "pl": "Magus może wydać 1 dodatkowy punkt, aby dodać właściwość {g|EnhancementBane}zguba{/g} do broni wzmocnionej z puli magii. Dla tej broni wszyscy wrogowie liczą się jako wyznaczeni.\nBroń ze zgubą świetnie sprawdza się przeciwko określonym wrogom. Przeciwko wyznaczonemu wrogowi {g|Encyclopedia:Bonus}premia{/g} broni z usprawnienia jest o +2 wyższa niż zwykle. Zadaje też takim wrogom dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}."
@@ -9865,7 +10201,7 @@
   },
   "68d45080-0fc5-47df-9f7e-34765937fdcc": {
     "src": "cb35190e4824",
-    "pl": "{g|Encyclopedia:Alignment}Zły{/g} kapłan (lub neutralny kapłan złego bóstwa) może przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary zadające rany, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar zadający rany tego samego poziomu (czyli czar ze słowem „zadanie” w nazwie)."
+    "pl": "{g|Encyclopedia:Alignment}Zły{/g} kapłan (lub neutralny kapłan złego bóstwa) może przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary zadające rany, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g} ani czarem domeny, aby rzucić dowolny czar zadający rany tego samego poziomu (czyli czar ze słowem „zadanie” w nazwie)."
   },
   "68d65f99-c270-4781-8582-1cb5e6cc337f": {
     "src": "ecc745e8e93d",
@@ -9958,6 +10294,10 @@
   "69b7fa3e-62af-4037-af3e-c4d8a942ac18": {
     "src": "74f0a6dd2d04",
     "pl": "Wojownik korzysta z {g|Encyclopedia:Feat}atutu{/g} Finezja w broni z każdą bronią do walki wręcz z powiązanej grupy. Aby wybrać tę opcję, musi najpierw mieć atut Finezja w broni."
+  },
+  "69b9f983-7632-45fc-a9d4-9446f3a38af9": {
+    "src": "5e9904f53e1d",
+    "pl": "Zbroja tarczy"
   },
   "69bbf4c4-db48-4a24-baff-47d09945a627": {
     "src": "e335bca612fe",
@@ -10099,6 +10439,10 @@
     "src": "a6d5ab0e7fa0",
     "pl": "Demoniczne niewrażliwości"
   },
+  "6aec8374-5e3c-42a8-a80b-3ca89e78668c": {
+    "src": "344d6367a2d2",
+    "pl": "Odbijanie strzał"
+  },
   "6af0df08-c990-41c2-9e12-f413fd90ee7c": {
     "src": "3a2c6b0b3cb2",
     "pl": "Potężne ataki"
@@ -10110,6 +10454,10 @@
   "6b1419db-a051-450f-b394-6cb9ba0bf188": {
     "src": "8c662dac687c",
     "pl": "Na 1. poziomie, gdy dziecko zimy wybiera domenę, musi to być poddomena lodu. Zastępuje to więź z naturą."
+  },
+  "6b15a0e3-6d06-4a37-b419-3c2eda3d3a84": {
+    "src": "52b5683e8006",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i obdarzyć go jeszcze większą mocą zniszczenia. Na 1 minutę zyskuje on {g|Encyclopedia:Bonus}premię{/g} z intuicji +4 do {g|Encyclopedia:Attack}rzutów na atak{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g} i 50% szans na to, że trafienie krytyczne lub atak z zaskoczenia przeciw niemu będzie zwykłym trafieniem."
   },
   "6b182d27-78c4-4985-8d1b-1e1b7a134c30": {
     "src": "2ad7864f60d7",
@@ -10146,6 +10494,10 @@
   "6b5c8920-600c-486c-a6f1-aff9fe819cfb": {
     "src": "89905aeeb210",
     "pl": "Żywiołowy rodowód: ziemia"
+  },
+  "6b5d4033-f4a0-403f-bf00-0980a223e9a4": {
+    "src": "f78d287cbbb9",
+    "pl": "Zabójcza fascynacja"
   },
   "6b6333eb-6524-405f-b625-93039be08272": {
     "src": "09aef5e771f5",
@@ -10214,6 +10566,10 @@
   "6bfc3a77-671a-4298-a9f8-f58b7ff88bf0": {
     "src": "bc7b5915219a",
     "pl": "Na przeciwnika, któremu postać z tą zdolnością zada {g|Encyclopedia:Damage}obrażenia{/g} z ataku z zaskoczenia, działa {g|SpellsDispelMagicTarget}rozproszenie magii w trybie ukierunkowanym{/g}, które obejmuje jeden z aktywnych na nim efektów {g|Encyclopedia:Spell}czarów{/g}. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} tej zdolności jest równy poziomowi postaci."
+  },
+  "6bfff7a8-58d5-497c-805c-9f652116cf03": {
+    "src": "a6aafa3a8ccf",
+    "pl": "Na 6. poziomie odczarowujący uczy się skupiać swoją mistyczną ingerencję. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może zużyć dwa użycia Żarliwości, aby rzucić na jedną istotę w promieniu 30 stóp {g|SpellsDispelMagicTarget}rozproszenie magii na wybranym celu{/g}."
   },
   "6c05db6f-4609-4fd7-b540-62ea8882f6c5": {
     "src": "dd985b5851af",
@@ -10306,6 +10662,10 @@
   "6cc78965-00e4-489d-bfa9-88e5711e8bd7": {
     "src": "c87d6c5a6cb6",
     "pl": "Niosący prawo"
+  },
+  "6cd274d4-374f-49e7-bb32-bdc6f34b4ab2": {
+    "src": "a479bfe56a31",
+    "pl": "Bluźniercze uderzenie"
   },
   "6d0407db-016f-4d9a-b338-199f8f8860da": {
     "src": "f36335b5c0c0",
@@ -10411,6 +10771,14 @@
     "src": "c1b1d4655b80",
     "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} bojowy. Talent ten można wybrać wiele razy, za każdym razem z innym atutem."
   },
+  "6dbb30a4-80a1-4e46-85c9-1bc916c1a079": {
+    "src": "48509fb81e5e",
+    "pl": "Ogniste uderzenie (druga ręka)"
+  },
+  "6dcc62c4-8722-4b2b-b2fe-0770f2cacb16": {
+    "src": "82eafe87ec58",
+    "pl": "Święta broń: tarcza"
+  },
   "6dd2dfc1-eca7-4ab3-9cb1-f15389c78dfe": {
     "src": "e7d44675262d",
     "pl": "Kwasowa bomba"
@@ -10451,6 +10819,10 @@
     "src": "8533f98d0ab0",
     "pl": "Na 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów.\nDodatkowe atuty piekielnego rodowodu: Walka na ślepo, Biegłość w walce, Oszukańczość, {g|FeatureExtendSpell}Przedłużenie czaru{/g}, Rozbrojenie, Żelazna wola, Skupienie na umiejętności ({g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}), Przebicie odporności na czary."
   },
+  "6e54bfd0-7364-4df9-bafc-34cc2992f72d": {
+    "src": "12336571ab7b",
+    "pl": "Wybrany charakter: chaotyczny"
+  },
   "6e54e226-f048-44ab-83aa-37b77b641e31": {
     "src": "195f40c453b3",
     "pl": "Zwierzokrwisty berserker"
@@ -10486,6 +10858,10 @@
   "6eaee0dc-0e5b-401c-bbab-9f9bcd85c190": {
     "src": "f7ce1baa5e9c",
     "pl": "Magiczny pancerz: odporność na zimno 20"
+  },
+  "6eba4ef8-8f78-4a8b-a268-8235f073a718": {
+    "src": "f96212f6daf7",
+    "pl": "Tarczownicy wiary to boscy wojownicy, którzy stoją na pierwszej linii bitwy ramię w ramię z żołnierzami swojego ludu."
   },
   "6eba5c2f-0f47-4f01-b38c-e8183c49968d": {
     "src": "61a6f7967c94",
@@ -10755,6 +11131,10 @@
     "src": "bbc80518f162",
     "pl": "Więź z przedmiotem"
   },
+  "71b0c3ec-ca23-4f2d-9121-01ad271a400e": {
+    "src": "d7ec9d9538c9",
+    "pl": "Od 10. poziomu możesz osłonić całunem ciemności oczy jednego wroga w promieniu 30 stóp. Cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, inaczej będzie {g|ConditionBlind}oślepiony{/g} przez 1 minutę."
+  },
   "71b4971b-1889-4846-992b-ee20f3bd040d": {
     "src": "8abe44686cdd",
     "pl": "Na 4. poziomie szpitalnik zyskuje {g|Encyclopedia:Special_Abilities}zdolność nadprzyrodzoną{/g} przekazywania pozytywnej energii jak kapłan. Dziennie może używać tej zdolności tyle razy, ile wynosi 3 + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. W przeciwieństwie do innych paladynów nie zużywa na to użyć nakładania rąk. Energia ta zadaje lub {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Damage}obrażenia{/g}, zależnie od objętych nią stworzeń.\nSzpitalnik przekazuje pozytywną energię i może wybrać, czy zadaje obrażenia nieumarłym, czy leczy żywe stworzenia.\nPrzekazanie pozytywnej energii wywołuje wybuch, który obejmuje wszystkie stworzenia jednego rodzaju (nieumarłe albo żywe) w promieniu 30 stóp od szpitalnika. Liczba zadanych lub wyleczonych obrażeń wynosi {g|Encyclopedia:Dice}1k6{/g} punktów na 4. poziomie plus 1k6 punktów za każde dwa poziomy szpitalnika powyżej 4. (2k6 na 6., 3k6 na 8. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu obronnego jest równe 10 + 1/2 poziomu szpitalnika + jego modyfikator Charyzmy. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
@@ -10858,6 +11238,10 @@
   "7304d567-6995-4e09-9067-21e615ee54e0": {
     "src": "00e1a8bfecb2",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nNiepokojącą mgłę można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "730fb0e4-b98e-4e25-a1c6-f7a080312798": {
+    "src": "a0fa07c4dcb0",
+    "pl": "Przywódcy kultów biegle władają wszystkimi {g|Encyclopedia:Weapon_Proficiency}broniami prostymi{/g} oraz rapierem, krótkim łukiem i krótkim mieczem, a także ulubioną bronią swojego bóstwa. Używają lekkich pancerzy i lekkich tarcz. Przywódca kultu nie zyskuje dodatkowego {g|Encyclopedia:Feat}atutu{/g} Skupienie na broni, który zwykle otrzymuje kapłan wojenny."
   },
   "73168f7f-a83f-40f1-b1fd-20b9bfafeb38": {
     "src": "dae9b87ca161",
@@ -11033,7 +11417,7 @@
   },
   "74b34ee6-e821-4d3e-a41b-6beafa64c80c": {
     "src": "ff41ae38aa7c",
-    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) przekazuje energię pozytywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym lub {g|Encyclopedia:Healing}leczyć{/g} żywe stworzenia.\nPrzekazanie energii wywołuje falę, która leczy wszystkie żywe stworzenia lub rani wszystkich nieumarłych w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nDobry kapłan (lub neutralny kapłan dobrego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary leczące, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego lub niższego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
+    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan (lub neutralny kapłan dobrego bóstwa) przekazuje energię pozytywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym lub {g|Encyclopedia:Healing}leczyć{/g} żywe stworzenia.\nPrzekazanie energii wywołuje falę, która leczy wszystkie żywe stworzenia lub rani wszystkich nieumarłych w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nDobry kapłan (lub neutralny kapłan dobrego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary leczące, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g} ani czarem domeny, aby rzucić dowolny czar leczący tego samego lub niższego poziomu (czyli czar ze słowem „leczenie” w nazwie)."
   },
   "74bf39b3-fb34-4561-ba90-98b909c58d4b": {
     "src": "4e756da39007",
@@ -11130,6 +11514,10 @@
   "75816ba5-1135-46e6-82e5-d30161c2a55c": {
     "src": "ef0315b8ee71",
     "pl": "Zwierzęce skupienie: małpa"
+  },
+  "75945770-52b3-4027-aa47-2ef83afe0351": {
+    "src": "7bb2eddebaf7",
+    "pl": "Od 1. poziomu możesz wzmocnić rzucany {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g}. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} sprawiasz, że następny czar leczący będzie wzmocniony (jak przy użyciu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}) i wyleczy o 50% więcej {g|Encyclopedia:Damage}obrażeń{/g} (lub zada o 50% więcej obrażeń nieumarłym). Zdolność ta nie kumuluje się sama ze sobą ani z atutem Wzmocnienie czaru.\nOd 10. poziomu możesz dotknąć sojusznika i na 1 minutę dać mu {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 3."
   },
   "7599923a-4b12-4d6d-bb8e-4895ab316493": {
     "src": "807a67e98a69",
@@ -11595,6 +11983,10 @@
     "src": "e6c67adf96e2",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} bitewny śpiewak może wydać 2 {g|Encyclopedia:Combat_Round}rundy{/g} występu skalda, aby zadać {g|Encyclopedia:Damage}obrażenia{/g} jednemu wrogowi: {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} na poziom skalda (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza je o połowę). Nieudany rzut obronny sprawia też, że wróg jest {g|ConditionStunned}ogłuszony{/g} przez 1 rundę i {g|ConditionStaggered}zachwiany{/g} przez 1k4+1 rund. Po udanym rzucie obronnym cel jest zachwiany przez 1 rundę.\nOstatnia zwrotka wykonana w ciągu 2 rund od pierwszej kosztuje o 1 rundę występu skalda mniej, jest wzmocniona, a jej {g|Encyclopedia:DC}ST{/g} rośnie o 2.\nOstatnia zwrotka wykonana w ciągu 2 rund od drugiej kosztuje o 1 rundę występu skalda mniej, jest zmaksymalizowana, a jej ST rośnie o 2."
   },
+  "7b14a62a-2607-406f-a5bf-cd7ada502310": {
+    "src": "5e9904f53e1d",
+    "pl": "Zbroja tarczy"
+  },
   "7b1f9cd0-17af-473b-850a-20350d51676b": {
     "src": "52c829511371",
     "pl": "Zmysł taktyczny: zniszczenie"
@@ -11783,6 +12175,10 @@
     "src": "381667009835",
     "pl": "Potrafisz przywoływać ogień i rozkazywać stworzeniom z ognia, a twoje ciało nie płonie.\nOgnisty pocisk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wystrzelić z wyciągniętej dłoni palący pocisk boskiego ognia. Możesz nim zaatakować dowolnego jednego wroga w promieniu 30 stóp, wykonując dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafiony wróg otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} + 1 punkt za każde dwa twoje poziomy w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nOdporność na ogień: Na 6. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 10. Na 12. poziomie odporność ta rośnie do 20. Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsBurningHands}płonące dłonie{/g}, {g|SpellsScorchingRay}palący promień{/g}, {g|SpellsFireball}kula ognia{/g}, {g|SpellsControlledFireball}kontrolowana kula ognia{/g}, {g|SpellsFlameStrike}kolumna ognia{/g}, {g|SpellsSummonHugeFireElemental}przywołanie olbrzymiego żywiołaka ognia{/g}, {g|SpellsElementalBodyIVFire}ciało żywiołu IV (ogień){/g}, {g|SpellsSummonElderFireElemental}przywołanie pradawnego żywiołaka ognia{/g}, {g|SpellsFieryBody}ogniste ciało{/g}."
   },
+  "7cb3fbff-7824-44f4-a1ae-4b015ad3587f": {
+    "src": "e54b52ac33f7",
+    "pl": "Błogosławieństwa"
+  },
   "7cb49607-13f8-455f-a1c0-6a3de2b681df": {
     "src": "b6987f78a78a",
     "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nSłowo mocy: ogłuszenie: Wypowiadasz jedno słowo mocy, które natychmiast {g|ConditionStunned}ogłusza{/g} wybrane stworzenie bez względu na to, czy je słyszy. Czas działania czaru zależy od obecnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} celu. Słowo mocy: ogłuszenie nie działa na istoty, które mają obecnie co najmniej 151 punktów wytrzymałości."
@@ -11894,6 +12290,10 @@
   "7dd9800d-c9ce-4b85-82c9-ce90b033477c": {
     "src": "f75b5ee969c4",
     "pl": "Raz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy {g|Encyclopedia:Attack}atakujesz{/g} wroga stojącego obok twojego zwierzęcego towarzysza bronią dystansową z grupy łuków, kusz lub broni miotanej, wykonujesz {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} szarży byka z {g|Encyclopedia:Bonus}premią{/g} +4 z okoliczności, a do określenia {g|Encyclopedia:CMB}premii do manewrów bojowych{/g} używasz modyfikatora {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast {g|Encyclopedia:Strength}Siły{/g}.\nJeśli manewr się powiedzie, twój zwierzęcy towarzysz zużywa {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g}, aby wykonać przeciwko temu wrogowi {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, który automatycznie trafia."
+  },
+  "7ddc7188-6767-47c4-b5fb-85b0318417dc": {
+    "src": "593c5193931e",
+    "pl": "Bóstwo kapłana wojennego wpływa na jego {g|Encyclopedia:Alignment}charakter{/g}, dostępną magię, wartości i to, jak widzą go inni. Każdy kapłan wojenny może wybrać dwa błogosławieństwa spośród tych, które daje jego bóstwo (są one związane z domenami bóstwa).\nKażde błogosławieństwo daje mniejszą moc na 1. poziomie i większą na 10. poziomie. Kapłan wojenny może przywoływać moc swoich błogosławieństw (w dowolnej kombinacji) liczbę razy dziennie równą 3 + 1/2 jego poziomu kapłana wojennego (maksymalnie 13 razy dziennie na 20. poziomie). Każde użycie dowolnego błogosławieństwa wlicza się do dziennego limitu. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw tym błogosławieństwom wynosi 10 + 1/2 poziomu kapłana wojennego + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
   },
   "7de8f043-a516-4020-aa50-623fbf8a6672": {
     "src": "74028104c2ae",
@@ -12063,6 +12463,10 @@
     "src": "54eed40c2a37",
     "pl": "Na 9. poziomie zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu {g|Encyclopedia:Spell}czaru{/g} lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}. Na 15. poziomie premia do testów koncentracji rośnie do +3. Na 20. poziomie tę zdolność zastępuje Tajemna apoteoza."
   },
+  "7f8fb5bd-f031-4b9d-9987-72a35597f8ae": {
+    "src": "5e9904f53e1d",
+    "pl": "Zbroja tarczy"
+  },
   "7f907a1e-5030-4348-93cb-8f09f6e88ce5": {
     "src": "c5a185c07828",
     "pl": "Wielki mutagen: siła i zręczność"
@@ -12215,6 +12619,10 @@
     "src": "7e533baa549b",
     "pl": "Dworskie obycie"
   },
+  "81185ea0-5cfd-44a8-9a26-99c1705cb9c9": {
+    "src": "cd8ad5680ee0",
+    "pl": "Przyćmiony wzrok"
+  },
   "81325da4-97c0-4998-bf41-f24a16560a27": {
     "src": "ac6d59ad54ea",
     "pl": "W odróżnieniu od zwykłych zwierząt tego gatunku {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g}, atrybuty, {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Feat}atuty{/g} towarzysza rosną wraz z poziomem druida. Jeśli postać zyskuje zwierzęcego towarzysza z kilku źródeł, jej efektywne poziomy druida sumują się przy określaniu statystyk i zdolności towarzysza. {g|Encyclopedia:Size}Rozmiar{/g} większości zwierzęcych towarzyszy rośnie, gdy druid osiągnie 4. lub 7. poziom, zależnie od gatunku."
@@ -12298,6 +12706,10 @@
   "8214a3fe-8fa0-49df-8e20-f8d2cbcb0c4e": {
     "src": "bf3b05729a4d",
     "pl": "W ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} zabójca może wykonać specjalny {g|Encyclopedia:Attack}atak{/g} przeciwko celowi naznaczonemu Znamieniem śmierci. Cel nie może widzieć zabójcy. Zabójca próbuje trafić w najsłabszy punkt celu, co bardzo utrudnia zadanie i nakłada na atak {g|Encyclopedia:Penalty}karę{/g} –2. Trafiony cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + poziom zabójcy + jego modyfikator {g|Encyclopedia:Intelligence}Int{/g}). Jeśli rzut się nie powiedzie, cel natychmiast ginie. Jeśli się powiedzie, atak liczy się jako {g|Encyclopedia:Critical}trafienie krytyczne{/g} (które zabójca nadal musi potwierdzić). Cel uświadamia sobie też, że właśnie otarł się o śmierć, i jest {g|ConditionShaken}wstrząśnięty{/g} przez {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. Bez względu na wynik rzutu cel jest przez 24 godziny niewrażliwy na Zabójstwo celu tego zabójcy."
+  },
+  "821bbf34-e0ec-4064-b2c0-fafd6aba07d9": {
+    "src": "173cac2b4710",
+    "pl": "Demoralizująca chwała"
   },
   "82363997-4407-4b46-9d71-7a04b07e551d": {
     "src": "64d503c4b4bb",
@@ -12451,6 +12863,10 @@
     "src": "18dcd0c69b8f",
     "pl": "Mieszany rodowód"
   },
+  "83ac6613-3bf5-426a-9eef-fa4573d2383f": {
+    "src": "0b221ff6f21a",
+    "pl": "Wybrany charakter: zły"
+  },
   "83c89746-3968-4a43-bd10-42e2a6fa0811": {
     "src": "1161a37caeac",
     "pl": "Mutacja zarazy: Wyczerpanie ciała"
@@ -12470,6 +12886,10 @@
   "83fe8095-9e36-4ea9-8b5c-48d96a8944ed": {
     "src": "3df1604de9d4",
     "pl": "Tropiciel: ogar piekielny"
+  },
+  "8401369b-4ccd-47cb-aecf-55276392f682": {
+    "src": "371684be175b",
+    "pl": "Zanikanie"
   },
   "8403e9e8-01f3-4079-a4e4-b6934a9f4dd1": {
     "src": "1554226b35b4",
@@ -12514,6 +12934,10 @@
   "84c5154f-4139-4fce-b4c0-8eebcd79b837": {
     "src": "e74c20bdfdae",
     "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nPrzywołanie hamadriady: Ten czar przywołuje do twojego boku zwykłą hamadriadę. Przywołany sojusznik pojawia się we wskazanym przez ciebie miejscu i działa zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
+  "84d482c8-124a-4e55-b97a-cbdd73ff848b": {
+    "src": "0325cf08d009",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go błogosławieństwem {g|Encyclopedia:Alignment}chaosu{/g}. Przez 1 minutę sojusznik zadaje praworządnym istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako chaotyczne na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
   },
   "84f61418-27e6-4aea-8f3a-fc51526e5f4b": {
     "src": "d4bb8822620d",
@@ -12679,6 +13103,10 @@
     "src": "50733fd759b3",
     "pl": "Na 10. poziomie i co 4 następne poziomy inkwizytora łowca wiary może użyć ugodzenia o jeden raz dziennie więcej, maksymalnie cztery razy dziennie na 18. poziomie."
   },
+  "86561a2a-b17e-4e8f-bd51-99f7c9421bf8": {
+    "src": "f2df74bd99eb",
+    "pl": "Ugodzenie"
+  },
   "867829d9-4c0c-4cbd-9659-53e1e7231c27": {
     "src": "cccd40263761",
     "pl": "Zielone smoki mieszkają w pradawnych lasach świata i krążą pod wysokimi koronami drzew w poszukiwaniu zdobyczy. Ze wszystkich smoków chromatycznych z zielonymi chyba najłatwiej się dogadać."
@@ -12723,6 +13151,10 @@
     "src": "f062c4e3fa17",
     "pl": "Gdy łotrzyk trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} pazurem ({g|Encyclopedia:NaturalAttack}broń naturalna{/g}), dodaje do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} modyfikator {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Jeśli jakiś efekt nie pozwala mu dodać modyfikatora z Siły do rzutu na obrażenia, nie dodaje też modyfikatora ze Zręczności."
   },
+  "86c51479-14cd-4544-8373-5fb64acb5952": {
+    "src": "996a63186714",
+    "pl": "Dotyk śmierci"
+  },
   "86ce1db8-32c0-45dc-8c75-554ab87ed342": {
     "src": "3a6c96aee2d6",
     "pl": "Ulubiony teren: pustynia"
@@ -12738,6 +13170,10 @@
   "8702dfea-af11-4d7c-9f06-8a194929142f": {
     "src": "fef4daf1eb07",
     "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz roztoczyć aurę ognia. Obejmuje ona obszar o promieniu 5 stóp wokół ciebie i zadaje ({g|Encyclopedia:Dice}2k6{/g} + twój modyfikator {g|Encyclopedia:Constitution}Kondycji{/g}) punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} stworzeniom, które kończą na nim turę."
+  },
+  "8708020a-d095-4a58-8e9d-6fc2c8396be6": {
+    "src": "d13d1ab540ae",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni i nasycić ją potęgą ognia. Przez 1 minutę broń jest rozżarzona do czerwoności i każdym trafieniem zadaje dodatkowo {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
   },
   "87157831-bb7b-4ee8-9f61-91e8ba3e5697": {
     "src": "61fac0ba79a1",
@@ -13019,6 +13455,10 @@
     "src": "8109cb345564",
     "pl": "Barbarzyńca może skupić swoją zaciekłość. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną. Premia rośnie o 1 co 4 poziomy barbarzyńcy.\nTo moc szału typu postawa. Barbarzyńca może mieć naraz tylko jedną aktywną postawę. Jeśli aktywuje inną, obecna natychmiast się kończy."
   },
+  "89e0a989-38f9-4ed2-aeb9-47d4e5470409": {
+    "src": "fabce01a1b9f",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i nadać mu niektóre cechy konstruktu. Na 1 minutę sojusznik zyskuje {g|Encyclopedia:Bonus}premię{/g} sakralną +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw krwawieniu, zauroczeniu, przymusowi, śmierci, strachowi, {g|ConditionParalyzed}paraliżowi{/g}, truciźnie, snowi, {g|ConditionStunned}ogłuszeniu{/g} i efektom wpływającym na umysł. Na każde 4 poziomy powyżej 10. premia ta rośnie o 1."
+  },
   "89e97e72-985d-408a-a540-205931b5db88": {
     "src": "8ba1e4a13aff",
     "pl": "Ulepszona reanimacja"
@@ -13062,6 +13502,10 @@
   "8a8d0372-5b0b-4238-accf-b2cce306e122": {
     "src": "962c40fcd6ab",
     "pl": "Przyjęcie ciosu"
+  },
+  "8a9e8d96-35f8-4c56-a893-556dc5d361d4": {
+    "src": "4b8e0880605c",
+    "pl": "Dzikie błogosławieństwo"
   },
   "8aa7f8a2-4084-4c4d-9dee-0c52d5e58cd4": {
     "src": "17cbf8c857ff",
@@ -13326,6 +13770,10 @@
   "8c8d1518-2baa-4838-a6e4-77133cc2a59c": {
     "src": "f12c9a8b8c53",
     "pl": "Odporny dotyk"
+  },
+  "8ca95ec7-8255-4cf7-92a5-1aeeedf658fd": {
+    "src": "b995eda47361",
+    "pl": "Dobrze ukryty"
   },
   "8cbf66df-7ee5-440a-a202-cc08beea1819": {
     "src": "1f369bcaaa53",
@@ -13683,6 +14131,10 @@
     "src": "d7362fd770fb",
     "pl": "Niebiańskie odporności"
   },
+  "8fe8b3f5-9ce1-406d-a2a6-e1c47b7c78a9": {
+    "src": "7a6253b2e1b6",
+    "pl": "Od 1. poziomu możesz na 1 minutę przybrać trupi wygląd, który lepiej zastrasza i chroni przed krzywdą tak jak nieumarłych. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu oraz premię profanacyjną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw chorobom, efektom wpływającym na umysł, {g|ConditionParalyzed}paraliżowi{/g}, truciźnie i {g|ConditionStunned}ogłuszeniu{/g}."
+  },
   "8fea6db0-0df4-4dc9-b4ef-49b2e1718ede": {
     "src": "5b3b801dabc6",
     "pl": "Na 15. poziomie wszystkie stworzenia przywołane przez dziecko zimy zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 15, a ich {g|Encyclopedia:Attack}ataki{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}."
@@ -13718,6 +14170,10 @@
   "902a931c-b086-4ed6-b1e4-39f292f52468": {
     "src": "3855ca0d2772",
     "pl": "Wrodzona magia większości zaklinaczy czerpie z siły osobowości, ale ty panujesz nad swoją magią i zasilasz ją samą siłą woli. Wszystkie właściwości i efekty klasy zaklinacza, takie jak dodatkowe {g|Encyclopedia:Spell}czary{/g} dziennie, najwyższy poziom czarów, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw twoim czarom i liczba dziennych użyć mocy rodowodu, zależą u ciebie od {g|Encyclopedia:Wisdom}Roztropności{/g} zamiast {g|Encyclopedia:Charisma}Charyzmy{/g}. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g}."
+  },
+  "902ac318-0a58-4beb-96bd-4c7a49cd3ea4": {
+    "src": "7a85303a3ef2",
+    "pl": "Chaos"
   },
   "902ae24d-26a1-4171-9f56-ec9645ed1902": {
     "src": "7e1fb11e3e54",
@@ -13859,6 +14315,10 @@
     "src": "2049b6d678a0",
     "pl": "Zmaksymalizowana magia"
   },
+  "919c133c-8bd5-4566-b3af-7647b9b5b21f": {
+    "src": "8f9ce3419a9d",
+    "pl": "Od 10. poziomu możesz poderwać sojuszników do wspólnej walki. Gdy przez następną minutę trafisz wroga atakiem wręcz lub {g|Encyclopedia:RangedAttack}dystansowym{/g}, sojusznicy do końca działania efektu zyskują przeciw niemu {g|Encyclopedia:Bonus}premię{/g} z intuicji +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} tego samego rodzaju ({g|Encyclopedia:MeleeAttack}ataki wręcz{/g} po ataku wręcz, a dystansowe po ataku dystansowym). Po {g|Encyclopedia:Critical}trafieniu krytycznym{/g} premia ta na 1 {g|Encyclopedia:Combat_Round}rundę{/g} rośnie do +4."
+  },
   "919c2d14-4be3-49f9-b1fe-9114fba17822": {
     "src": "e8b5792aa1be",
     "pl": "Na 11. poziomie wszystkie {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} nawróconego czarta liczą się jako {g|Encyclopedia:Alignment}dobre{/g}."
@@ -13994,6 +14454,10 @@
   "93303ff2-5c83-4143-9c0c-1835d247732f": {
     "src": "3814901724ff",
     "pl": "Potok"
+  },
+  "933768e3-9a98-44a1-b88d-8bbec0645e00": {
+    "src": "3847f877ac86",
+    "pl": "Czerwony całun"
   },
   "933cda2f-f6e9-4026-a9a2-42828051229e": {
     "src": "82fcc01e3942",
@@ -14142,6 +14606,14 @@
   "94d656b2-abb8-46c3-847a-4414b2e44245": {
     "src": "a5db3bdc1be1",
     "pl": "Wzmocnienie świętej księgi: bluźniercza"
+  },
+  "94ef297c-3681-4c73-933e-1106c370d427": {
+    "src": "52e1ddaf8682",
+    "pl": "Przywódca kultu zyskuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}."
+  },
+  "95030f35-f0db-4f72-ae93-15c644f4567c": {
+    "src": "cfefeabafe1c",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika. Przez 1 minutę jego {g|Encyclopedia:RangedAttack}ataki dystansowe{/g} nie prowokują {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}.\nOd 10. poziomu możesz dotknąć sojusznika i na 1 minutę obdarzyć go darem lotu (jak Skrzydła). Gdy sojusznik trafi w szarży, {g|Encyclopedia:Attack}atak{/g} zadaje dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od elektryczności{/g} równe twojemu poziomowi."
   },
   "951c74be-ab6c-414a-9e61-b59c2229235f": {
     "src": "463d3ceab837",
@@ -14411,6 +14883,10 @@
     "src": "0b9ea9aaea12",
     "pl": "Ograniczone rzucanie czarów"
   },
+  "97d600a6-0816-4c3a-acc5-6fdfbf7db54e": {
+    "src": "4370d3befa9b",
+    "pl": "Wygnanie zaklęć"
+  },
   "97ef1f19-df04-4dc7-a5ed-cf572afaa0c7": {
     "src": "fe66cd999c32",
     "pl": "Na 6. poziomie przyzywacz gromów potrafi wzbudzić wściekły szał we wszystkich wrogach w promieniu 30 stóp. Efekt działa jak czar {g|SpellsRage}szał{/g} i trwa, dopóki cel słyszy występ przyzywacza. Działa także na niechętne stworzenia, jeśli nie powiedzie im się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu przyzywacza + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}).\nUdany rzut sprawia, że cel jest niewrażliwy na tę moc przez 24 godziny. Przyzywacz gromów nie może obrać za cel samego siebie.\nKażde objęte efektem stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do rzutów na Wolę i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}, a także nie może rzucać czarów."
@@ -14486,6 +14962,10 @@
   "989b5179-ddb2-4f13-b98c-87c4b2902a4f": {
     "src": "108eeef15457",
     "pl": "Jako sekret mistrz wiedzy może zyskać dowolny {g|Encyclopedia:Feat}atut{/g} bojowy. Nie musi spełniać wymagań tego atutu."
+  },
+  "989e5db5-77d1-4957-8cd4-7fa4530288b0": {
+    "src": "c0b46903919a",
+    "pl": "Aura dominacji"
   },
   "98a7699a-25f8-4a3c-8e9e-3dbe15b1f696": {
     "src": "c5b908c8af17",
@@ -14779,6 +15259,10 @@
     "src": "b02bdcef1fac",
     "pl": "Śmiertelny atak: paraliż"
   },
+  "9b53cc68-6704-46f0-a005-00f7f3708d9f": {
+    "src": "86f2c2a3b8c7",
+    "pl": "Błogosławieństwo przeciw złu"
+  },
   "9b591a8b-f84a-4210-95e7-f2e2c47507ba": {
     "src": "24fee36319ed",
     "pl": "Infuzja odpychająca"
@@ -14850,6 +15334,10 @@
   "9c291453-cd50-47b2-9a7e-ee0aaa7a54af": {
     "src": "3fa92b49a756",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię +4 z rozmiaru do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "9c2e91a1-df35-4f4d-93e5-b1531ecc431c": {
+    "src": "f9f21ac3baa1",
+    "pl": "Od 4. poziomu tarczownik wiary może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić swoją tarczę boską mocą. Ta zdolność działa jak Święty pancerz, z następującymi różnicami. Moc ta daje tarczy {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +1 (nie działa ona jako premia do {g|Encyclopedia:Attack}ataku{/g} ani {g|Encyclopedia:Damage}obrażeń{/g} przy uderzeniu tarczą). Na każde 4 poziomy kapłana wojennego powyżej 4. premia ta rośnie o 1 (maksymalnie do +5 na 20. poziomie).\nTarczownik wiary może wzmocnić tarczę dowolną z poniższych zdolności specjalnych pancerza (zamiast tych wymienionych dla Świętego pancerza):\nNa 4. poziomie: Oślepiająca, lekka fortyfikacja\nNa 8. poziomie: Odbijanie strzał i {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} 13\nNa 12. poziomie: Umiarkowana fortyfikacja i odporność na czary 15\nNa 16. poziomie: Odporność na czary 17\nNa 20. poziomie: Ciężka fortyfikacja, odporność na czary 19 i odbijająca"
   },
   "9c3dee9d-5577-43fa-8e96-ef1657d0d338": {
     "src": "0be142668a3e",
@@ -15083,6 +15571,10 @@
     "src": "0ebcc83493e4",
     "pl": "Mistyczny łotr"
   },
+  "9ed4d2b4-b512-4472-a24f-c043b55eb62f": {
+    "src": "bbd85153cca0",
+    "pl": "Urzekająca obecność"
+  },
   "9ed5ede2-1059-4bf6-bb00-9cc415b88d05": {
     "src": "30885d5514e5",
     "pl": "{g|SpellsAspectOfTheBear}Aspekt niedźwiedzia{/g} przywołuje niepowstrzymaną, niestrudzoną wytrzymałość i wściekłą moc. Kto go przyjmie, słynie z tego, że przeżywa ciężkie rany i odpłaca druzgocącymi ciosami.\nMniejsza forma: Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 wrodzoną do {g|Encyclopedia:Constitution}Kondycji{/g}. Na 8. poziomie premia rośnie do +4, a na 15. do +6."
@@ -15094,6 +15586,10 @@
   "9f187cac-b209-4a9a-bc15-d22450acf5d4": {
     "src": "37b4a142c796",
     "pl": "Postać białego smoka"
+  },
+  "9f201d74-1868-4f43-a519-842779af1ba4": {
+    "src": "d6b7a0b3f4d2",
+    "pl": "Ta istota w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} na początku tury zeloty modliszki otrzymuje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}. Kolejne zastosowania tego efektu kumulują się, ale istota może w każdej rundzie wykonać {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, aby zatrzymać krwawienie. Krwawienie zatrzymuje też każdy efekt, który {g|Encyclopedia:Healing}leczy{/g} obrażenia {g|Encyclopedia:HP}punktów wytrzymałości{/g}."
   },
   "9f395791-f9c9-4d45-92d0-33aeb80dac31": {
     "src": "34f0df442c3d",
@@ -15275,6 +15771,10 @@
     "src": "9962a2c96812",
     "pl": "Ochrona witalnych punktów"
   },
+  "a0c3462a-ca38-4ecc-9ff2-3ada43b3d91b": {
+    "src": "a510ad9d6866",
+    "pl": "Głosiciel rusza na wypaczone przez Otchłań pustkowia tylko z bronią w dłoni i wiarą w sercu, wykrzykując w niebo imię swojego bóstwa. Większość głosicieli nie przeżywa pierwszego dnia we wrogim otoczeniu, ale ci, którym się uda, przechodzą do legendy i podnoszą na duchu krzyżowców z bliska i z daleka."
+  },
   "a0c8197a-58d6-401d-8f14-7e077f2c1dd5": {
     "src": "0d4356d40ab4",
     "pl": "Wielki kognatogen: charyzma i roztropność"
@@ -15371,6 +15871,10 @@
     "src": "406af044dd7b",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} alchemiczną +6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię alchemiczną +2 do {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "a24a117b-5dd3-4e51-ad51-5563ac9b1158": {
+    "src": "409f99074f85",
+    "pl": "Święte pazury"
+  },
   "a25390fa-ec8b-478f-9906-303f29c3760f": {
     "src": "26b1acac2c0c",
     "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nPalący promień (kwas): Ten czar zawsze zadaje {g|Encyclopedia:Damage}obrażenia{/g} zależne od twojego żywiołu (ziemia). Podtyp czaru także zmienia się na rodzaj energii twojego żywiołu.\nRazisz wrogów promieniem kwasu. Możesz wystrzelić jeden promień oraz jeden dodatkowy za każde cztery poziomy powyżej 3. (maksymalnie trzy promienie na 11. poziomie). Każdy promień wymaga udanego dystansowego {g|Encyclopedia:TouchAttack}ataku dotykowego{/g} i zadaje {g|Encyclopedia:Dice}4k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}."
@@ -15459,6 +15963,10 @@
     "src": "051501087d95",
     "pl": "Mniejsza cecha: {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię równa poziomowi pożeracza ciał. Rodzaj energii zależy od rodzaju smoka.\nWiększa cecha: {g|FlesheaterWings}smocze skrzydła{/g}.\nZdolność specjalna: {g|FlesheaterDragonsBreath}zionięcie{/g}."
   },
+  "a2df44ba-279c-4b5e-8a61-d4fbf0ba55d5": {
+    "src": "99859af127f4",
+    "pl": "Pancerz płomieni"
+  },
   "a2e6715b-d7a9-44bc-81e8-4094bd306ee4": {
     "src": "233249fa0275",
     "pl": "Wielki kognatogen: charyzma i inteligencja"
@@ -15498,6 +16006,10 @@
   "a32a282e-2565-4b85-bff1-f1e3d2418dac": {
     "src": "77a9bf36a8d8",
     "pl": "Rycerz Piekła"
+  },
+  "a3321e22-2b9b-4535-b9f6-0f7d73c36a0d": {
+    "src": "4fb0383b1c4d",
+    "pl": "Mistyczna ingerencja"
   },
   "a3326005-9f4f-48c5-9727-e810aa1f9cd1": {
     "src": "ec836ece3d33",
@@ -15637,7 +16149,7 @@
   },
   "a42370cf-294f-414a-b9d9-92a834965929": {
     "src": "b5c49ef1b82b",
-    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nBluźniercza aura: Cele otacza złowroga ciemność. Chroni je przed {g|Encyclopedia:Attack}atakami{/g}, zapewnia {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} rzucane przez {g|Encyclopedia:Alignment}dobre{/g} stworzenia i osłabia dobre stworzenia, które trafiają cele. Ten czar odpychania ma cztery efekty.\nPo pierwsze, każde chronione stworzenie zyskuje {g|Encyclopedia:Bonus}premię{/g} z odbicia +4 do {g|Encyclopedia:Armor_Class}KP{/g} i premię z odporności +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Inaczej niż w przypadku {g|SpellsProtectionFromGood}ochrony przed dobrem{/g}, działa to przeciw wszystkim atakom, a nie tylko atakom dobrych stworzeń.\nPo drugie, chronione stworzenia zyskują odporność na czary 25 przeciw czarom dobra i czarom rzucanym przez dobre stworzenia.\nPo trzecie, czar chroni przed próbami zdominowania lub zauroczenia celu.\nPo czwarte, jeśli dobre stworzenie trafi chronione stworzenie {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, atakujący otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g} (udany rzut na Wytrwałość neguje)."
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nBluźniercza aura: Cele otacza złowroga ciemność. Chroni je przed {g|Encyclopedia:Attack}atakami{/g}, zapewnia {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} rzucane przez {g|Encyclopedia:Alignment}dobre{/g} stworzenia i osłabia dobre stworzenia, które trafiają cele. Ten czar odrzucania ma cztery efekty.\nPo pierwsze, każde chronione stworzenie zyskuje {g|Encyclopedia:Bonus}premię{/g} z odbicia +4 do {g|Encyclopedia:Armor_Class}KP{/g} i premię z odporności +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Inaczej niż w przypadku {g|SpellsProtectionFromGood}ochrony przed dobrem{/g}, działa to przeciw wszystkim atakom, a nie tylko atakom dobrych stworzeń.\nPo drugie, chronione stworzenia zyskują odporność na czary 25 przeciw czarom dobra i czarom rzucanym przez dobre stworzenia.\nPo trzecie, czar chroni przed próbami zdominowania lub zauroczenia celu.\nPo czwarte, jeśli dobre stworzenie trafi chronione stworzenie {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, atakujący otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g} (udany rzut na Wytrwałość neguje)."
   },
   "a423b509-d684-4ae3-a152-60448494816c": {
     "src": "05ac55918ef2",
@@ -15731,6 +16243,10 @@
     "src": "7fcb4086fc40",
     "pl": "Moc ki: Okrzyk"
   },
+  "a4e3762f-d4a4-4818-a266-63156c95f86c": {
+    "src": "ee0104bf7690",
+    "pl": "Przekazanie energii pozytywnej wywołuje falę, która zadaje {g|Encyclopedia:Damage}obrażenia{/g} wszystkim nieumarłym w stożku o długości 30 stóp wychodzącym od kapłana wojennego. Liczba zadanych obrażeń wynosi {g|Encyclopedia:Dice}1k6{/g} punktów plus 1k6 punktów na każde 3 poziomy kapłana wojennego powyżej 2. (maksymalnie 7k6 na 20. poziomie). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + połowa poziomu kapłana wojennego + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
   "a4eb1266-75bf-4436-a3d5-ebd5a8163f52": {
     "src": "ff82ce3d1073",
     "pl": "Na 1. poziomie, wybierając domeny kapłana, eklezjurg wyznacza jedną jako główną, a drugą jako poboczną. Miejsc na {g|Encyclopedia:Spell}czary{/g} spoza domen może używać do przygotowywania czarów z listy głównej domeny. Każdego dnia podczas przygotowywania czarów eklezjurg może wybrać inną domenę swojego bóstwa i zyskać dostęp do jej listy czarów zamiast do listy domeny pobocznej. Nie traci mocy zapewnianych przez właściwą domenę poboczną i nie zyskuje mocy tej innej domeny."
@@ -15810,6 +16326,10 @@
   "a5bc9182-27f6-46c2-8a1f-4457b765a593": {
     "src": "4e25728a8065",
     "pl": "Na 11. poziomie {g|Encyclopedia:Bonus}premia{/g} barbarzyńcy podczas szału do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz i bronią miotaną oraz {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} rośnie do +3. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 3 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
+  },
+  "a5c40a3c-7001-43d2-8145-a99ee45b2410": {
+    "src": "b4cb1328be7f",
+    "pl": "Oczarowanie"
   },
   "a5e5f9ac-0663-4e6e-b259-b09abdef9e6e": {
     "src": "d63746f84ea2",
@@ -16037,7 +16557,7 @@
   },
   "a81614e6-7754-423f-9a87-32589564009d": {
     "src": "ace45740f395",
-    "pl": "{g|Encyclopedia:Alignment}Zły{/g} kapłan (lub neutralny kapłan złego bóstwa) przekazuje energię negatywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} żywym stworzeniom lub {g|Encyclopedia:Healing}leczyć{/g} nieumarłych.\nPrzekazanie energii wywołuje falę, która leczy wszystkich nieumarłych lub rani wszystkie żywe stworzenia w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nZły kapłan (lub neutralny kapłan złego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary zadające rany, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitewką{/g} ani czarem domeny, aby rzucić dowolny czar zadający rany tego samego poziomu (czyli czar ze słowem „zadanie” w nazwie)."
+    "pl": "{g|Encyclopedia:Alignment}Zły{/g} kapłan (lub neutralny kapłan złego bóstwa) przekazuje energię negatywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} żywym stworzeniom lub {g|Encyclopedia:Healing}leczyć{/g} nieumarłych.\nPrzekazanie energii wywołuje falę, która leczy wszystkich nieumarłych lub rani wszystkie żywe stworzenia w promieniu 30 stóp od kapłana. Liczba zadanych lub wyleczonych obrażeń to {g|Encyclopedia:Dice}1k6{/g} i 1k6 więcej co dwa poziomy kapłana powyżej 1. (2k6 na 3., 3k6 na 5. i tak dalej). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} rzutu to 10 + 1/2 poziomu kapłana + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada. Kapłan może przekazywać energię dziennie tyle razy, ile wynosi 3 + jego modyfikator Charyzmy.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Kapłan może zdecydować, czy efekt obejmie także jego.\nZły kapłan (lub neutralny kapłan złego bóstwa) może też przemieniać zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary zadające rany, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g} ani czarem domeny, aby rzucić dowolny czar zadający rany tego samego poziomu (czyli czar ze słowem „zadanie” w nazwie)."
   },
   "a81750d7-3159-493c-96ab-279c52e39d38": {
     "src": "b7e26529be9f",
@@ -16327,6 +16847,10 @@
     "src": "2964c4cc2db4",
     "pl": "Pająk"
   },
+  "abd1ad22-5fc5-4cc7-91e8-8d806e47f355": {
+    "src": "3683949aa472",
+    "pl": "Gdy tarczownik wiary nosi tarczę, dodaje jej {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy defensywnym rzucaniu czarów."
+  },
   "abdc6c07-c10f-49a0-9360-a68555c5dac2": {
     "src": "8d3a64c5a896",
     "pl": "Pięść żywiołów: zimno"
@@ -16503,6 +17027,10 @@
     "src": "3e0a05db7f56",
     "pl": "Przy określaniu, czy wojownik otrzymuje premię ze swoich {g|Encyclopedia:Feat}atutów{/g} współpracy, wszyscy jego sojusznicy liczą się tak, jakby mieli te same atuty. Sojusznicy nie otrzymują premii z tych atutów, chyba że sami je mają. Aby wojownik otrzymał premię, pozycja i działania sojuszników muszą spełniać warunki opisane w atucie współpracy.\nAtuty współpracy to: Sprzymierzony czarujący, Plecami do siebie, Skoordynowana obrona, Skoordynowane manewry, Zajście z flanki, Precyzyjny cios, Wykorzystanie chwili, Otrząśnięcie się, Mur tarcz, Osłonięty czarujący i Wspólne podcięcie."
   },
+  "add1ee92-45c1-43b0-a9ed-3bd9fd852ec0": {
+    "src": "d639ce20fbf1",
+    "pl": "Przekazanie energii negatywnej wywołuje falę, która zadaje {g|Encyclopedia:Damage}obrażenia{/g} wszystkim żywym istotom w stożku o długości 30 stóp wychodzącym od kapłana wojennego. Liczba zadanych obrażeń wynosi {g|Encyclopedia:Dice}1k6{/g} punktów plus 1k6 punktów na każde 3 poziomy kapłana wojennego powyżej 2. (maksymalnie 7k6 na 20. poziomie). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + połowa poziomu kapłana wojennego + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
   "add34412-3d93-499b-9d81-dd47ce6c5dd8": {
     "src": "d54a7d990030",
     "pl": "Na 10. poziomie mistyczny teurg może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} osiągnąć stan doskonałej syntezy {g|Encyclopedia:Spell}czarów{/g}. Przez minutę po użyciu tej zdolności następny czar z każdej z wybranych klas rzucających czary jest {g|Encyclopedia:Free_Action}akcją darmową{/g}. Mistyczny teurg może użyć tej zdolności raz dziennie."
@@ -16602,6 +17130,10 @@
   "aeaa8d6b-cf2c-4c6b-a37b-0e86c102023a": {
     "src": "e02a57d9736f",
     "pl": "Każdy nieumarły i każdy {g|Encyclopedia:Alignment}zły{/g} przybysz, który wejdzie w kadzidlaną mgłę, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zostanie alchemicznie {g|ConditionSickened}zamroczony{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}. {g|Encyclopedia:DC}ST{/g} tego rzutu to 10 + połowa poziomu alchemika + jego modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}."
+  },
+  "aeabc1a2-b1c1-4e41-a2b1-a2debe8d1846": {
+    "src": "7149c332e344",
+    "pl": "Towarzysz bitwy"
   },
   "aeabc8d0-c7d5-4241-a77d-817e5db92b1f": {
     "src": "24844017969e",
@@ -16799,6 +17331,10 @@
     "src": "44b996edf979",
     "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Mobilność w walce, Refleks bojowy, Unik, Ulepszona inicjatywa, Błyskawiczny refleks, Ulepszony błyskawiczny refleks, Zastraszająca siła."
   },
+  "b0b7f93c-3765-43d0-859f-b342ff7f5883": {
+    "src": "e59fcd75b0f4",
+    "pl": "Od 4. poziomu orędownik wiary może skupić swoje moce na wybranych wrogach. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wybiera jeden widoczny cel, który chce ugodzić. Jeśli cel ma {g|Encyclopedia:Alignment}charakter{/g} przeciwny, orędownik wiary dodaje do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciw niemu swoją premię z {g|Encyclopedia:Charisma}Charyzmy{/g} (jeśli ją ma), a do wszystkich {g|Encyclopedia:Damage}rzutów na obrażenia{/g} swój poziom kapłana wojennego. Ataki te automatycznie omijają każdą {g|Encyclopedia:Damage_Reduction}RO{/g} celu.\nPonadto podczas działania ugodzenia orędownik wiary zyskuje do {g|Encyclopedia:Armor_Class}KP{/g} przeciw atakom celu {g|Encyclopedia:Bonus}premię{/g} z odbicia równą swojemu modyfikatorowi z Charyzmy (jeśli jest dodatni). Jeśli wybrana istota nie ma charakteru przeciwnego, ugodzenie marnuje się bez efektu.\nEfekt trwa, dopóki cel nie zginie albo orędownik wiary nie odzyska {g|Encyclopedia:Spell}czarów{/g}. Orędownik wiary może używać tej zdolności raz dziennie plus jeden raz za każde 4 poziomy powyżej 4. (maksymalnie pięć razy dziennie na 20. poziomie). Każde użycie zużywa dwa użycia Żarliwości."
+  },
   "b0bba726-5ed5-4305-a165-d6b42af39e60": {
     "src": "d301c609a7c2",
     "pl": "Potężniejszy kognatogen: roztropność i inteligencja"
@@ -16906,6 +17442,10 @@
   "b1cf2053-afc5-4614-88cc-52bc3ad711b9": {
     "src": "8c62039c3a29",
     "pl": "Magiczny pancerz: odporność na kwas 10"
+  },
+  "b1d349ee-7de2-45ca-91be-ba10542f0cac": {
+    "src": "03405c84d96c",
+    "pl": "Przekazanie energii pozytywnej wywołuje falę, która {g|Encyclopedia:Healing}leczy{/g} wszystkie żywe istoty w stożku o długości 30 stóp wychodzącym od kapłana wojennego. Liczba wyleczonych {g|Encyclopedia:Damage}obrażeń{/g} wynosi {g|Encyclopedia:Dice}1k6{/g} punktów plus 1k6 punktów na każde 3 poziomy kapłana wojennego powyżej 2. (maksymalnie 7k6 na 20. poziomie)."
   },
   "b1daeed2-57cf-4868-b370-bfb23a256e87": {
     "src": "28eaa0d9a2c5",
@@ -17291,6 +17831,10 @@
     "src": "f19e522acaf5",
     "pl": "Specjalista od szpiegostwa otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g} {g|Encyclopedia:Bonus}premię{/g} równą 1/2 swojego poziomu."
   },
+  "b62e8e24-98bb-4244-b0b8-fd60ac98fadf": {
+    "src": "7149c332e344",
+    "pl": "Towarzysz bitwy"
+  },
   "b6318853-0d3e-4d73-b3ae-0810f7c2c321": {
     "src": "b85d7f42b07a",
     "pl": "Determinacja rycerza"
@@ -17659,6 +18203,14 @@
     "src": "e1c0dbb2e8e2",
     "pl": "Ciało z kamienia"
   },
+  "b9ee47ae-b516-4673-b37c-a093250fb78b": {
+    "src": "6967caf86fb8",
+    "pl": "Kwasowe uderzenie"
+  },
+  "ba042572-5f78-41bb-8b88-22cab0adbc76": {
+    "src": "ba8ed3c926ec",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go błogosławieństwem {g|Encyclopedia:Alignment}chaosu{/g}. Przez 1 minutę sojusznik zadaje praworządnym istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako chaotyczne na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}.\nOd 10. poziomu możesz przywołać towarzysza bitwy. Zdolność ta działa jak {g|SpellsSummonMonsterIV}przywołanie potwora IV{/g} o czasie działania 1 minuty, ale może przywołać tylko demony. Może przywołać tylko jedną istotę, bez względu na użytą listę. Na każde 2 poziomy powyżej 10. poziom {g|Encyclopedia:Spell}czaru{/g} przywołanie potwora rośnie o 1 (maksymalnie do {g|SpellsSummonMonsterIX}przywołania potwora IX{/g} na 20. poziomie)."
+  },
   "ba2a581e-a8f8-4793-b5a5-5d5590b47aaa": {
     "src": "db98d2fa6e5a",
     "pl": "Dodatkowy czar: płonące dłonie (kwas)"
@@ -17806,6 +18358,10 @@
   "bba5b798-d4db-4ff5-868b-6c1a77d3641f": {
     "src": "7eeaf94af2c5",
     "pl": "Potężna postawa"
+  },
+  "bba7e16a-4e6c-4f58-a236-d64a4f7aeb36": {
+    "src": "0c44440d2db7",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go błogosławieństwem chwały. Przez 1 minutę sojusznik hipnotyzuje wrogów. Działa to jak {g|SpellsArchonsAura}aura archonta{/g}, ale kończy się, jeśli objęty tym przeciwnik trafi sojusznika {g|Encyclopedia:Attack}atakiem{/g}. To efekt wpływający na umysł."
   },
   "bbb00af5-14a0-44df-b52f-056def6779d8": {
     "src": "4166b21c9e06",
@@ -17991,6 +18547,10 @@
     "src": "a08c5843b06c",
     "pl": "Na 12. poziomie twój {g|Encyclopedia:Reach}zasięg{/g} podczas krwawego szału rośnie o 5 stóp."
   },
+  "bd835f98-5d94-40ed-bd81-7a59646d6c16": {
+    "src": "28488d98eecc",
+    "pl": "Dotyk śmierci (szybko)"
+  },
   "bd94ed79-8766-4d78-bf08-0127f80ab700": {
     "src": "d4f689b50537",
     "pl": "Pula krwi: Wampiryczna tarcza cieni"
@@ -18006,6 +18566,10 @@
   "bdab399c-0a45-4602-afec-3b1d58699089": {
     "src": "f69cd6860700",
     "pl": "Infuzja rzadkiego metalu"
+  },
+  "bdb3b71c-594f-4a34-88e3-bf1efbd1c382": {
+    "src": "50db3d7c15ca",
+    "pl": "Od 10. poziomu możesz na 1 minutę otoczyć się namacalną aurą majestatu. Dopóki aura działa, wszyscy wrogowie w promieniu 30 stóp muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, inaczej na 1 {g|Encyclopedia:Combat_Round}rundę{/g} padną ci do stóp z podziwu. Udany rzut obronny daje niewrażliwość na ten efekt."
   },
   "bdb6ecd0-1c78-4a88-9a4b-49b444051345": {
     "src": "a5ebaf4b6a39",
@@ -18343,6 +18907,10 @@
     "src": "e7ffb41a8458",
     "pl": "Gdy stworzenie otrzyma {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g} od jednego z twoich {g|Encyclopedia:Spell}czarów{/g}, staje w płomieniach. Ogień zadaje 1 punkt obrażeń od ognia na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} na początku tury płonącego stworzenia. Ogień trwa {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rund{/g}, ale gaśnie, jeśli stworzenie wykona udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + połowa poziomu wyroczni + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g})."
   },
+  "c11e949d-b7cd-4628-b2e5-0c2e61de7f97": {
+    "src": "f8af92f91120",
+    "pl": "Wiedza o potworach"
+  },
   "c13ac510-ebf2-4d64-923e-afdd6098b270": {
     "src": "efbf1cfdb58b",
     "pl": "Cierniowy pancerz"
@@ -18398,6 +18966,10 @@
   "c1cfc3ec-4949-4637-b423-4a4cf8bf6f2e": {
     "src": "3dced7802800",
     "pl": "Na 10. poziomie mistyczny figlarz może dodać {g|Encyclopedia:Damage}obrażenia{/g} od ataku z zaskoczenia do każdego {g|Encyclopedia:Spell}czaru{/g} zadającego obrażenia, jeśli cele są {g|Encyclopedia:Flat_Footed}nieprzygotowane{/g}. Dotyczy to tylko czarów, które zadają obrażenia punktom wytrzymałości, a dodatkowe obrażenia są tego samego rodzaju co obrażenia czaru. Jeśli czar pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, który neguje obrażenia lub zmniejsza je o połowę, dotyczy to też obrażeń od ataku z zaskoczenia."
+  },
+  "c1db51fc-1a5c-4224-8cab-1227c4b232cf": {
+    "src": "324f1e6e7d87",
+    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan wojenny (lub neutralny kapłan wojenny dobrego bóstwa) może zamienić zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary {g|Encyclopedia:Healing}leczące{/g}, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g}, aby rzucić dowolny czar leczący tego samego lub niższego poziomu. Czar leczący to każdy czar ze słowem „leczenie” w nazwie.\nZły kapłan wojenny (lub neutralny kapłan wojenny złego bóstwa) nie może zamieniać czarów w leczące, ale może zamieniać je w raniące. Czar raniący to każdy czar, który ma w nazwie zadawanie ran.\nKapłan wojenny, który nie jest ani dobry, ani zły i którego bóstwo też nie jest ani dobre, ani złe, wybiera, czy może zamieniać czary w leczące, czy w raniące. Wyboru nie można później zmienić. Wybór ten określa też, czy przekazuje on energię pozytywną, czy negatywną (zobacz opis Przekazywania energii)."
   },
   "c1e1fac3-8ac2-4a07-a9ab-d022f0d37744": {
     "src": "4a13c0277fbf",
@@ -18587,6 +19159,10 @@
     "src": "3b02dbd5fb68",
     "pl": "Na 2. poziomie łowca może wybierać spośród atutów Olśniewający pokaz, Potężny atak i Zastraszająca siła.\nNa 6. poziomie do listy dochodzą Cios cornugona i Strzaskanie obrony.\nNa 10. poziomie do listy dochodzą Straszliwa rzeź i Ulepszone trafienie krytyczne."
   },
+  "c4974f73-6f45-45c1-8339-7609595ffdef": {
+    "src": "83ef97291039",
+    "pl": "Zelota modliszki"
+  },
   "c49b859a-fc0c-40b7-af78-831438bc0467": {
     "src": "3dc714fc8ab4",
     "pl": "Na 7. poziomie nawrócony czart zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 3/{g|Encyclopedia:Alignment}zło{/g}. Na 10. poziomie i co 3 następne redukcja rośnie o 3 punkty. Może zmniejszyć {g|Encyclopedia:Damage}obrażenia{/g} do 0, ale nie poniżej."
@@ -18622,6 +19198,10 @@
   "c50ad4b6-7ee5-498e-a5c4-b85780e659b0": {
     "src": "9fe3041ab11a",
     "pl": "Mnisi mogą wykonywać dodatkowe {g|Encyclopedia:Attack}ataki{/g}, gdy walczą gołymi rękami lub bronią mnicha. Im wyższy mają poziom, tym więcej zadają {g|Encyclopedia:Damage}obrażeń{/g}. Mnich może też wybrać styl, który zapewni mu dodatkowe ataki i moce, na przykład wyższą {g|Encyclopedia:Armor_Class}klasę pancerza{/g} lub osłabianie wrogów."
+  },
+  "c514ead9-0341-4fb5-971f-b35d4db97506": {
+    "src": "00fa38965e59",
+    "pl": "Broń tarczy"
   },
   "c525c147-d6ba-4682-a22f-de9691f86e1e": {
     "src": "11e60125905e",
@@ -18734,6 +19314,10 @@
   "c61be831-d96b-49b6-ab32-57a3b34ade87": {
     "src": "4736c489215f",
     "pl": "Na 1. poziomie pożeracz ciał zyskuje atak ugryzieniem. To atak dodatkowy, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (jeśli pożeracz ciał jest średni; 1k3, jeśli jest {g|Encyclopedia:Size}mały{/g}) + połowa jego modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Na 5. poziomie obrażenia rosną do 1k6, a przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} ugryzienie liczy się jako zimne żelazo i srebro. Na 11. poziomie obrażenia rosną do 1k8, a ugryzienie wywołuje też krwawienie za 1k6 punktów obrażeń. Na 17. poziomie obrażenia rosną do 1k10.\nJeśli pożeracz ciał ma moc szału Zwierzęca furia, obrażenia od ugryzienia rosną podczas szału o jeden stopień (do 2k6 na 17. poziomie)."
+  },
+  "c628f52c-9eb1-4e83-980b-4582afbeaeb5": {
+    "src": "354790eebb91",
+    "pl": "Od 4. poziomu głosiciel może w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} wydać dwa użycia Żarliwości, aby użyć Oczyszczającego ze zła i stworzyć na tym samym obszarze strefę uświęcenia. Wszyscy {g|Encyclopedia:Alignment}źli{/g} przybysze, którzy są w strefie w chwili jej powstania, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu głosiciela + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}), inaczej zostaną wypchnięci poza jej obszar."
   },
   "c633da16-af1c-47bb-bd34-c2e277848449": {
     "src": "efbf1cfdb58b",
@@ -18854,6 +19438,10 @@
   "c792224c-5ec4-42e8-81a9-56e2d5c191de": {
     "src": "0579fc92ddf3",
     "pl": "Miejski myśliwy"
+  },
+  "c7968161-c8f7-476d-8479-925364e59559": {
+    "src": "4059e2f85ba7",
+    "pl": "Głosiciel nie może być {g|Encyclopedia:Alignment}zły{/g} ani czcić złego bóstwa, a do spontanicznego rzucania musi wybrać {g|Encyclopedia:Spell}czary{/g} {g|Encyclopedia:Healing}leczące{/g}."
   },
   "c7b03edf-c1b0-4921-8b5c-3cc6f44b2188": {
     "src": "3d985dcd98f9",
@@ -19043,6 +19631,10 @@
     "src": "232431625cf1",
     "pl": "Wiedza o demonach"
   },
+  "c9c5ac3c-432d-490b-b00e-5f44c80ab5e4": {
+    "src": "1ac20a0217c0",
+    "pl": "Anarchiczne uderzenie"
+  },
   "c9d399c9-9c80-4751-a37e-928a99cc3e12": {
     "src": "0c39a49431d7",
     "pl": "Moc ki: Przywrócenie"
@@ -19063,6 +19655,10 @@
     "src": "ecb965d8dd45",
     "pl": "Ulubiony teren: wyżyny"
   },
+  "ca2288c8-69ef-4f75-86b4-dcbcb895f0ed": {
+    "src": "ddcba555db3b",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go świętym błogosławieństwem. Przez 1 minutę sojusznik zadaje {g|Encyclopedia:Alignment}złym{/g} istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako dobre na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
+  },
   "ca247e8d-45e2-426e-b107-2f7f10491e85": {
     "src": "031d10e16a65",
     "pl": "Kinetyk krwi"
@@ -19078,6 +19674,10 @@
   "ca4360b7-7278-4dab-b73e-b7cf543262ba": {
     "src": "1fbb1b505ea8",
     "pl": "Miazmat"
+  },
+  "ca4e142b-71e1-4493-ac72-64e5059c5599": {
+    "src": "1420322a69c6",
+    "pl": "Dla tarczownika wiary świętą bronią są tarcze (zamiast ulubionej broni bóstwa), ale może uczynić nią także inne bronie, wybierając dla nich {g|Encyclopedia:Feat}atut{/g} Skupienie na broni. {g|Encyclopedia:Damage}Obrażenia{/g} świętej broni tarczownika wiary dotyczą tylko {g|Encyclopedia:Attack}ataków{/g} tarczą.\nTarczownik wiary zyskuje możliwość wzmacniania świętej broni dopiero na 7. poziomie.\nNa każde 3 poziomy kapłana wojennego powyżej 7. ta {g|Encyclopedia:Bonus}premia{/g} rośnie o 1 (maksymalnie do +5 na 19. poziomie)."
   },
   "ca62e02b-73e3-48c5-966b-e55a9921ea44": {
     "src": "0a84e0e9fd45",
@@ -19150,6 +19750,10 @@
   "cb089f75-6954-4679-b88f-018d1c05da0a": {
     "src": "9c938783b6f9",
     "pl": "Pomniejszy duch: trzeci"
+  },
+  "cb0ae6ce-d3e2-440b-aa1c-7585ddd41df0": {
+    "src": "dcb3e1c00e79",
+    "pl": "Wiedza"
   },
   "cb0aff62-898c-4c01-9c4b-1f2dbb156fc4": {
     "src": "4b1df29fbe35",
@@ -19515,6 +20119,10 @@
     "src": "c5df2b3d43de",
     "pl": "Na 7. poziomie leśnik może {g|Encyclopedia:Skills}umiejętnością{/g} {g|Encyclopedia:Stealth}Skradanie się{/g} ukryć się na każdym ulubionym terenie, nawet jeśli nie daje on osłony ani {g|Encyclopedia:Concealment}ukrycia{/g}.\nZastępuje to dodatkowe sztuczki."
   },
+  "ce8835aa-8d5f-4c8b-a2d2-aea7affdfd01": {
+    "src": "bad576847db7",
+    "pl": "Od 4. poziomu odczarowujący może wyzwolić falę czystej magii odrzucania, która chroni jego i wszystkich sojuszników w promieniu 30 stóp. Objęte nią istoty otrzymują {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego poziomowi kapłana wojennego. Premia jest sakralna, jeśli kapłan wojenny ma {g|Encyclopedia:Alignment}dobry charakter{/g} lub może spontanicznie rzucać czary {g|Encyclopedia:Healing}leczące{/g}, a profanacyjna, jeśli ma zły charakter lub może spontanicznie rzucać czary raniące. Każde użycie zużywa dwa użycia Żarliwości. Na 8. poziomie i co 4 kolejne poziomy premia z mistycznej ingerencji rośnie o 1 (maksymalnie do +5 na 20. poziomie)."
+  },
   "ce94a5f8-0b8c-4252-863e-b739d2ae4088": {
     "src": "aeaa8f59436c",
     "pl": "Specjalizacja w infuzjach"
@@ -19615,6 +20223,10 @@
     "src": "f9a308a203af",
     "pl": "Umiejętność klasowa: Używanie magicznych urządzeń"
   },
+  "cf8b94e4-994e-486d-96c4-58aacfeb9101": {
+    "src": "9e1f4b97aa1f",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i utwardzić jego pancerz lub ubranie. Na 1 minutę zyskuje on {g|Encyclopedia:Damage_Reduction}RO{/g} 1/—. Na każde 2 poziomy powyżej 10. ta RO rośnie o 1 (maksymalnie do RO 5/— na 18. poziomie). Nie kumuluje się to z żadną inną odpornością na {g|Encyclopedia:Damage}obrażenia{/g} ani ich redukcją."
+  },
   "cf963c9e-17d9-4f05-a1cb-2fd56c7248d6": {
     "src": "393766878a15",
     "pl": "Połączone czary (2. poziom)"
@@ -19699,6 +20311,10 @@
     "src": "9a35d8c541fb",
     "pl": "Zwierzęca postać (duży żywiołak wody)"
   },
+  "d03b00c8-0e03-4f4d-ae7a-7511e14da071": {
+    "src": "217785028980",
+    "pl": "Od 10. poziomu możesz dotknąć sojusznika i sprawić, że jego śmiertelne ciosy będą siać trwogę w szeregach wroga. Gdy przez następną minutę sojusznik sprowadzi cel do 0 {g|Encyclopedia:HP}punktów wytrzymałości{/g}, natychmiast wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp, którzy to widzą."
+  },
   "d0414365-27a9-4e34-9c59-fbb9581ee9dd": {
     "src": "b4994a0f4268",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz stworzyć w wybranym miejscu runę wybuchu. Każde stworzenie, które wejdzie na obszar 5 stóp wokół runy, otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każde dwa twoje poziomy w klasie zapewniającej tę domenę. Runa zadaje obrażenia od kwasu, zimna, elektryczności lub {g|Encyclopedia:Energy_Damage}ognia{/g}, zależnie od twojego wyboru podczas jej tworzenia. Runa działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
@@ -19770,6 +20386,10 @@
   "d0df8d88-8e07-4471-be30-7c3ec018cc11": {
     "src": "4158345dbb77",
     "pl": "Na 8. poziomie możesz nadać dotkniętej broni specjalną właściwość {g|EnhancementUnholy}bluźniercza{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8."
+  },
+  "d0df91f4-4e57-4b11-a643-6030e52ecd9f": {
+    "src": "77d14f0df2c8",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go świętym błogosławieństwem. Przez 1 minutę sojusznik zadaje {g|Encyclopedia:Alignment}złym{/g} istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako dobre na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}.\nOd 10. poziomu możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić obronę sojuszników przed złem. Na jedną {g|Encyclopedia:Combat_Round}rundę{/g} wszyscy sojusznicy w promieniu 30 stóp zyskują {g|Encyclopedia:Bonus}premię{/g} sakralną +4 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw złym przeciwnikom."
   },
   "d0e26ec1-843b-483a-b58d-8df19996abc5": {
     "src": "36314a939f2c",
@@ -19878,6 +20498,10 @@
   "d252a03f-93bb-4e63-9127-825df8b34b0c": {
     "src": "1fbc798889ad",
     "pl": "Krzyżowcy są zbrojnym ramieniem kościoła. Strzegą świętych miejsc swojej religii i szybko mszczą się na tych, którzy opierają się jej prawdzie."
+  },
+  "d2582300-c227-42db-8efd-c2786c445f53": {
+    "src": "849a14f36bdc",
+    "pl": "Od 3. poziomu śmiercionośne ruchy zeloty modliszki stają się fascynujące. Gdy zabije wroga piłozębną szablą, inni wrogowie w promieniu 30 stóp są zafascynowani, chyba że wykonają udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa {g|Encyclopedia:Class_Level}poziomu klasowego{/g} zeloty modliszki + jego modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g}; dwie piłozębne szable zwiększają ST o 2, a działający Czerwony całun o dodatkowe 2). Fascynacja to efekt wpływający na umysł. Zafascynowani wrogowie mogą próbować się uwolnić nowym rzutem obronnym za każdym razem, gdy otrzymają {g|Encyclopedia:Damage}obrażenia{/g}."
   },
   "d25aa46c-44d9-4c4d-8472-53c40406c7dc": {
     "src": "05729cfc35bf",
@@ -20183,6 +20807,10 @@
     "src": "ed1477eafcea",
     "pl": "Mutujący szczep"
   },
+  "d59346b2-ef5c-41c4-8ccf-c0de51e2a4e2": {
+    "src": "4e55bb4d4f54",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go błogosławieństwem chwały. Przez 1 minutę sojusznik hipnotyzuje wrogów. Działa to jak {g|SpellsArchonsAura}aura archonta{/g}, ale kończy się, jeśli objęty tym przeciwnik trafi sojusznika {g|Encyclopedia:Attack}atakiem{/g}. To efekt wpływający na umysł.\nOd 10. poziomu możesz dotknąć sojusznika i sprawić, że jego śmiertelne ciosy będą siać trwogę w szeregach wroga. Gdy przez następną minutę sojusznik sprowadzi cel do 0 {g|Encyclopedia:HP}punktów wytrzymałości{/g}, natychmiast wykonuje {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie), aby zdemoralizować wszystkich wrogów w promieniu 30 stóp, którzy to widzą."
+  },
   "d5a5a99a-28bd-4635-96ee-82f0a384f6c8": {
     "src": "e0c8ca23989b",
     "pl": "Gdy ty i twój zwierzęcy towarzysz jesteście w promieniu 10 stóp od siebie i atakujecie to samo stworzenie bronią do walki wręcz, otrzymujecie {g|Encyclopedia:Bonus}premię{/g} +4 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g}, które mają potwierdzić {g|Encyclopedia:Critical}trafienie krytyczne{/g}.\nJeśli trafienie krytyczne zostanie potwierdzone, wróg otrzymuje {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} od krwawienia.\nAby wybrać tę technikę, musisz mieć co najmniej 16. poziom."
@@ -20230,6 +20858,10 @@
   "d62bc30a-b30e-40f5-9b14-f93dfc8ceef2": {
     "src": "4315bacafe4a",
     "pl": "Możesz napełnić cel chaosem, wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Przez następną {g|Encyclopedia:Combat_Round}rundę{/g}, ilekroć cel {g|Encyclopedia:Dice}rzuca{/g} k20, musi rzucić dwa razy i przyjąć mniej korzystny wynik. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "d63f5364-8e28-45fc-95ce-ca18e775e92f": {
+    "src": "460b93a08587",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni do walki wręcz, aby lepiej niszczyła wytworzone przedmioty. Gdy przez następną minutę broń zadaje {g|Encyclopedia:Damage}obrażenia{/g} konstruktom lub przedmiotom, są to obrażenia bezpośrednie, które omijają twardość i {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}."
   },
   "d641f375-25d8-4a95-8aaa-eb71829cd931": {
     "src": "74aee3c15e2e",
@@ -20419,6 +21051,10 @@
     "src": "4b65cd06e154",
     "pl": "Od 2. poziomu trudno zranić gniewnokształtnego w niszczycielskiej postaci. Gdy przyjmuje niszczycielską postać, nie jest obciążony i nie nosi pancerza albo nosi lekki lub średni pancerz niemetalowy, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} 2/—. Na 10. poziomie RO gniewnokształtnego rośnie do 5/—. Na 15. poziomie RO gniewnokształtnego rośnie do 7/—. Na 20. poziomie RO gniewnokształtnego rośnie do 10/—, a jego premia z naturalnego pancerza do KP do +4.\nZastępuje to instynkt obronny, aspekt chimery i potężniejszy aspekt chimery."
   },
+  "d855b5d8-5dad-4a36-9189-13ba4e5fde9c": {
+    "src": "2c177dec85fc",
+    "pl": "Prawa przysięga"
+  },
   "d86bfed2-0b69-47d9-9e20-faa36a3165e2": {
     "src": "df5ff0aaccfe",
     "pl": "Dezorientujący krytyk"
@@ -20534,6 +21170,10 @@
   "d9ccf45f-543d-4bdf-a3e7-90d99ca7b403": {
     "src": "962c40fcd6ab",
     "pl": "Przyjęcie ciosu"
+  },
+  "d9e32a05-632a-4f21-b591-46614955cbac": {
+    "src": "cd00401defcf",
+    "pl": "Orędownik wiary"
   },
   "d9fea9d9-a09c-4673-b2cd-49ab7764b30a": {
     "src": "b238eba4a63d",
@@ -20675,6 +21315,10 @@
     "src": "f7c33ce8b825",
     "pl": "Szaman, który wybierze ducha fal, w każdym ruchu ma płynną grację. Gdy korzysta ze zdolności tego ducha, wokół niego tańczą unoszące się kule, które zmieniają się z lodowych kryształów w mgliste opary i krople wody."
   },
+  "db21e829-d3d9-496c-abf8-58c41ab2ee10": {
+    "src": "1d4d1f739cae",
+    "pl": "Zamiast wzmacniać zwykłą broń, dziki czempion wysuwa z obu dłoni pazury, które są główną {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}. Pazury te zadają takie {g|Encyclopedia:Damage}obrażenia{/g} jak święta broń kapłana wojennego."
+  },
   "db36f9b4-a430-4c69-bd11-83e3b1ce6e7d": {
     "src": "43edce137ec2",
     "pl": "Welociraptor może przechodzić przez {g|Encyclopedia:Threatened_Area}zagrożone obszary{/g}, nie prowokując {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
@@ -20694,6 +21338,10 @@
   "db608112-fbc8-481d-aae9-6c45e4f45be4": {
     "src": "693bc30a3bc3",
     "pl": "Śmierć z góry"
+  },
+  "db68bdc7-e654-4544-aa7c-75cf09d5cfa9": {
+    "src": "0df113e89124",
+    "pl": "Pancerz ziemi"
   },
   "db7596b9-770d-4f7d-bbfa-4f75e5199ce6": {
     "src": "f7136edbecbe",
@@ -20847,9 +21495,17 @@
     "src": "cd8a835aa2ab",
     "pl": "Kadzidlana mgła: święte kadzidło"
   },
+  "dcd925cb-eb99-4975-815a-c010efa488d3": {
+    "src": "e831510db48f",
+    "pl": "Spowijająca ciemność"
+  },
   "dcee8c55-eb87-4c82-8c19-e4ead17d379c": {
     "src": "088e143a04f4",
     "pl": "Przybierasz postać dużego tygrysa. W tej postaci zyskujesz premię +10 stóp do {g|Encyclopedia:Speed}szybkości{/g}, {g|Encyclopedia:Scent}węch{/g} (30 stóp), atak ugryzieniem ({g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}), dwa ataki pazurami (2k4 obrażeń), zdolność {g|FeatureGrab}chwyt{/g} dla ugryzienia i pazurów oraz zdolność {g|FeaturePounce}skok{/g}. Na 8. poziomie zyskujesz {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g}. Na 15. poziomie zyskujesz {g|Encyclopedia:Rake}rozszarpywanie{/g}, a dodatkowe ataki pazurami zadają takie obrażenia jak twoje zwykłe ataki pazurami.\nGłówne {g|Encyclopedia:NaturalAttack}ataki naturalne{/g}: ugryzienie, pazury"
+  },
+  "dcfa0ef7-12d4-44f0-83d3-76e5aa06cdc4": {
+    "src": "715a376b496d",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i obdarzyć go błogosławieństwem {g|Encyclopedia:Alignment}zła{/g}. Przez 1 minutę sojusznik zadaje dobrym istotom dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. W tym czasie jego {g|Encyclopedia:Attack}ataki{/g} liczą się jako złe na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
   },
   "dd0114e7-68be-4a0a-83d8-39ad2a6449a4": {
     "src": "379a25057c97",
@@ -20970,6 +21626,10 @@
   "ddfb71c0-ba3d-411d-9501-7d6dd1960106": {
     "src": "bb63496b311e",
     "pl": "Talent barda"
+  },
+  "de0514f4-d7eb-4c32-ab7e-5d3e1476fbeb": {
+    "src": "defea3709e60",
+    "pl": "Od 12. poziomu raz dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} orędownik wiary może wzmocnić dowolną świętą broń zdolnością specjalną zależną od wybranego {g|Encyclopedia:Alignment}charakteru{/g} ({g|EnhancementAnarchic}anarchiczna{/g} dla chaosu, {g|EnhancementUnholy}bluźniercza{/g} dla zła, {g|EnhancementHoly}święta{/g} dla dobra i {g|EnhancementAxiomatic}aksjomatyczna{/g} dla prawa). Efekt trwa 1 minutę. Na 16. i 20. poziomie może używać tej zdolności o jeden raz dziennie więcej."
   },
   "de0dc757-7dd9-40c0-b39a-6f94b76aabdf": {
     "src": "429a849d0081",
@@ -21119,6 +21779,10 @@
     "src": "0693776b9f1a",
     "pl": "Ta postać ma teraz kły węża."
   },
+  "df34a8cf-c587-4a45-ab82-ebd55d15173b": {
+    "src": "d90d9e28308c",
+    "pl": "Od 12. poziomu przywódca kultu może używać {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Stealth}Skradanie się{/g}, nawet gdy ktoś go obserwuje."
+  },
   "df35455b-e805-4112-88ab-7ef23c9a6aea": {
     "src": "361ccc174e7e",
     "pl": "Przymierze równowagi"
@@ -21202,6 +21866,10 @@
   "e0435f9f-22dc-4436-a5fa-7fc2d0492eef": {
     "src": "e5f2246174b7",
     "pl": "Oplątująca bomba"
+  },
+  "e081fd3e-267c-4a41-bd91-0be050315874": {
+    "src": "c4b335fbaf62",
+    "pl": "Przybycie zeloty modliszki nie wróży nic dobrego ani winnym, ani niewinnym, bo jego prawdziwe cele zna tylko jego bóstwo."
   },
   "e0904b17-baeb-4825-ac5f-e47e4364b7ab": {
     "src": "e26f3cb6768d",
@@ -21455,6 +22123,10 @@
     "src": "5dab2009a71d",
     "pl": "Tajemny egzekutor"
   },
+  "e38c60f7-ef5f-4e58-90e5-e5b65e413e55": {
+    "src": "1b9d843d8ab3",
+    "pl": "Podziw"
+  },
   "e39ef6ad-981e-4fc5-acce-0c016c7c37d8": {
     "src": "e7c2f226058e",
     "pl": "Gdy kapłan równowagi przekazuje energię pozytywną lub rzuca {g|Encyclopedia:Spell}czar{/g} leczący rany, wzmacnia następne przekazanie energii negatywnej lub czar zadający rany. Podobnie gdy przekazuje energię negatywną lub rzuca czar zadający rany, wzmacnia następne przekazanie energii pozytywnej lub czar leczący rany.\n{g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} wzmocnionych tak czarów leczących i zadających rany rośnie o 2.\nWzmocnione tak przekazywanie energii zadaje lub {g|Encyclopedia:Healing}leczy{/g} o {g|Encyclopedia:Dice}1k6{/g} więcej {g|Encyclopedia:Damage}obrażeń{/g}."
@@ -21635,6 +22307,10 @@
     "src": "4cebe2b5946a",
     "pl": "Od 9. poziomu możesz przywołać słup piekielnego ognia. Wybuch o promieniu 10 stóp zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} na poziom zaklinacza. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. {g|Encyclopedia:Alignment}Dobre{/g} istoty, którym nie uda się rzut obronny, są {g|ConditionShaken}wstrząśnięte{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi zaklinacza. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + 1/2 twojego poziomu zaklinacza + twój modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g}. Na 9. poziomie możesz używać tej zdolności raz dziennie. Na 17. poziomie możesz używać tej zdolności dwa razy dziennie. Na 20. poziomie możesz jej używać trzy razy dziennie. Ta moc ma zasięg 60 stóp."
   },
+  "e56324dc-ee55-447a-b3b6-e9ae4e7ef6f7": {
+    "src": "b96a31dfc751",
+    "pl": "Święte uderzenie"
+  },
   "e5642c85-9982-4f43-8eee-869694c6bbf4": {
     "src": "0deddc168c3d",
     "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} z podszkoły przywołania, przywołane istoty zyskują {g|Encyclopedia:Damage_Reduction}RO{/g}/{g|Encyclopedia:Alignment}dobro{/g} równą połowie twojego poziomu zaklinacza (minimum 1). Nie kumuluje się ona z inną RO istoty."
@@ -21755,6 +22431,10 @@
     "src": "9e03756e8906",
     "pl": "Żywioł: ziemia"
   },
+  "e6b8ba25-aa24-4ae1-a5cf-d3bdb04fdb47": {
+    "src": "4a751a5cad02",
+    "pl": "Od 4. poziomu przywódca kultu może spróbować zafascynować wszystkich wrogów w promieniu 30 stóp. Jeśli nie powiedzie im się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu kapłana wojennego + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}), są zafascynowani przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego modyfikatorowi z Roztropności. Każde użycie zużywa dwa użycia Żarliwości."
+  },
   "e6df7926-fd05-4135-8fe3-81302718d603": {
     "src": "56d39a61bc78",
     "pl": "Władcy mieczy Aldori z Brevoy należą do najbardziej zabójczych i budzących największą trwogę wojowników Morza Wewnętrznego. Przez długie lata doskonalą się we władaniu mieczem pojedynkowym Aldori i mierzą się z innymi mieczami pojedynkowymi i wszelkim innym orężem. Dzięki szybkości i refleksowi tkają wokół siebie nieprzeniknioną sieć stali, zza której nękają i uderzają nieszczęsnych przeciwników. Najpopularniejsza (i chyba najłatwiejsza do opanowania) szkoła Aldori skupia się na unikaniu obrażeń i rozbrajaniu wrogów. Jej mistrzowie wolą lekki pancerz lub żaden i za ochronę mają własne umiejętności."
@@ -21842,6 +22522,10 @@
   "e7deb8dd-11cf-453b-819d-aace6cd33ea9": {
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
+  },
+  "e7e0353d-58c1-4265-b199-3115a125221f": {
+    "src": "980d4a4cdaa6",
+    "pl": "Żelazne ciało"
   },
   "e7f4bb4d-8d47-48c1-9abe-bbc857f56d0f": {
     "src": "a261c5bb3b8e",
@@ -22127,6 +22811,10 @@
     "src": "d1efa0f02cc5",
     "pl": "Urok ten już dziś zadziałał na ten cel"
   },
+  "ea901d5c-a3b7-45d3-ab06-acaf3d0fa399": {
+    "src": "1ab081cff1a6",
+    "pl": "Dziki czempion"
+  },
   "eabeeb21-1d91-4006-b72b-86f5232fa3e8": {
     "src": "74394ce9d8f1",
     "pl": "Przytłaczający czar"
@@ -22234,6 +22922,10 @@
   "eb83ec14-8cde-4169-9f8a-057060a88157": {
     "src": "7551dcbe3cdf",
     "pl": "W pełni korzystasz ze swojej zdolności naginania praw magii."
+  },
+  "eb93a5cf-3f7c-4371-a5ce-d246c4c8f912": {
+    "src": "00fa38965e59",
+    "pl": "Broń tarczy"
   },
   "eba40cac-f459-4c66-9a2c-fc764baf9700": {
     "src": "4ecadf357515",
@@ -22515,6 +23207,10 @@
     "src": "f84fe08c5d90",
     "pl": "Poznanie czaru"
   },
+  "ee8655c1-b47b-4298-a3e5-f33e66b73caa": {
+    "src": "4de4ca23f1c1",
+    "pl": "Tarczownik wiary może przekazywać energię tylko wtedy, gdy nosi tarczę, a zdolność działa w stożku o długości 30 stóp zamiast w promieniu."
+  },
   "ee90e7dc-9187-4e99-8ee4-da70a2690d41": {
     "src": "07053b241fee",
     "pl": "Sługa zamieci może zmienić się w wir i z powrotem. Stworzenie w postaci wiru nie może wykonywać zwykłych {g|Encyclopedia:Attack}ataków{/g} i nie {g|Encyclopedia:Threatened_Area}zagraża{/g} obszarowi wokół siebie. Stworzenia porwane przez wir otrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i karę –2 do rzutów na atak, a żeby rzucić czar, muszą wykonać udany {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} ({g|Encyclopedia:DC}ST{/g} 15 + poziom {g|Encyclopedia:Spell}czaru{/g}). Stworzenie objęte wirem musi w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} (ST 10 + połowa poziomu sługi zamieci + jego modyfikator {g|Encyclopedia:Strength}Siły{/g}), bo inaczej otrzyma {g|Encyclopedia:Damage}obrażenia{/g}, jakby trafił je atak kolcem sługi zamieci."
@@ -22779,6 +23475,10 @@
     "src": "a22401fc5dc0",
     "pl": "Signiferzy piekielnych rycerzy to ci członkowie zakonów, którzy rzucają czary. Są bezimiennymi stróżami ładu. Magiczną mocą nieustępliwie tropią przestępców i karzą ich co do litery prawa. Noszą maski, często pozbawione rysów. To znak, że są bezosobowymi narzędziami ładu, których nie wzrusza współczucie ani emocje, oddanymi bezstronnemu sądzeniu wszystkich, którzy łamią prawo. Charakterystyczna maska signifera symbolizuje oddanie zasadom prawa i surowej sprawiedliwości, a zarazem skupia w sobie kilka jego mocy. Tradycyjnie signiferzy rzucają czary wtajemniczeń lub objawień."
   },
+  "f169dea4-2eba-4196-b769-562d4a88128b": {
+    "src": "36064f19053e",
+    "pl": "Od 1. poziomu możesz na 1 minutę przybrać trupi wygląd, który lepiej zastrasza i chroni przed krzywdą tak jak nieumarłych. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu oraz premię profanacyjną +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw chorobom, efektom wpływającym na umysł, {g|ConditionParalyzed}paraliżowi{/g}, truciźnie i {g|ConditionStunned}ogłuszeniu{/g}.\nOd 10. poziomu możesz wykonać przeciw przeciwnikowi {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, aby zadać mu ponure cierpienie. Trafienie nakłada na cel 1 tymczasowy negatywny poziom na 1 minutę. Zdolności można też użyć w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}: efekt nałoży wtedy twój następny {g|Encyclopedia:MeleeAttack}atak wręcz{/g} w ciągu minuty. Te tymczasowe negatywne poziomy się sumują. Nałożenie ich nie daje ci żadnych korzyści (takich jak {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}, które nieumarli zyskują dzięki {g|SpellsEnervation}osłabieniu energii{/g})."
+  },
   "f16e064f-96a7-46a6-9afa-089964d1f877": {
     "src": "2c1e42ba3c14",
     "pl": "Na 2. poziomie paladyn otrzymuje do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} {g|Encyclopedia:Bonus}premię{/g} równą swojej premii z {g|Encyclopedia:Charisma}Charyzmy{/g} (jeśli ją ma)."
@@ -22810,6 +23510,10 @@
   "f1af656d-5431-4738-8da5-18bd4ef8651a": {
     "src": "a64d034ceb69",
     "pl": "Nie ma następującej właściwości: Rodowód\nlub\nMa rodowód tego samego typu zapewniony przez inną klasę"
+  },
+  "f1afb771-5326-4069-89dc-3385974a7bbe": {
+    "src": "f2d84e3ae0de",
+    "pl": "Od 4. poziomu, gdy zelota modliszki używa Czerwonego całunu, może siłą umysłu kierować otaczającym go rojem modliszek. Każdy wróg na obszarze 5 stóp musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}. Po nieudanym rzucie {g|Encyclopedia:Attack}ataki{/g} latających modliszek wywołują krwawienie: {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} na początku tury zeloty modliszki. Kolejne zastosowania tego efektu kumulują się, ale cel może w każdej rundzie wykonać rzut obronny, aby zatrzymać krwawienie. Krwawienie zatrzymuje też każdy efekt, który {g|Encyclopedia:Healing}leczy{/g} obrażenia {g|Encyclopedia:HP}punktów wytrzymałości{/g}. {g|Encyclopedia:DC}ST{/g} rzutu obronnego wynosi 10 + połowa {g|Encyclopedia:Class_Level}poziomu klasowego{/g} zeloty modliszki + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}.\nPiłozębne szable zeloty modliszki zadają krwawiącym wrogom dodatkowo 1k6 obrażeń. Na 11. i 18. poziomie obrażenia te rosną o 1k6."
   },
   "f1bb2fb2-7189-40cc-a6d5-10288e39efad": {
     "src": "55ee7d356c56",
@@ -22858,6 +23562,10 @@
   "f21dcfa9-224b-4d07-9824-ebd6ccac6f8a": {
     "src": "860153952331",
     "pl": "Moce krwawego szału płyną z samej istoty furiata krwi i często są sztywne i niezmienne, ale niektórzy sięgają do pradawnych tradycji i pierwotnej mądrości, aby wzbogacić szał o coś bardziej pierwotnego. Prymalista łączy rodowód z bardziej tradycyjnymi mocami szału."
+  },
+  "f223f3b8-1603-4bef-ba9b-2040b3f37015": {
+    "src": "1bcdfba7fc2f",
+    "pl": "Orędownicy wiary to krzyżowcy, którzy mocą boskiego patrona unicestwiają wrogów wiary."
   },
   "f2244df4-f274-4771-b6bf-8e56aa3a9acf": {
     "src": "226d3211e31d",
@@ -23087,6 +23795,10 @@
     "src": "996a63186714",
     "pl": "Dotyk śmierci"
   },
+  "f4c774ca-9064-4c02-9187-21b840179e58": {
+    "src": "9806458f3e3b",
+    "pl": "Aksjomatyczne uderzenie"
+  },
   "f4ddd97f-69bc-4a70-8eb9-73c2199d705e": {
     "src": "46d8d0586189",
     "pl": "Przystosowanie do zimna"
@@ -23311,6 +24023,10 @@
     "src": "944d9e23e66d",
     "pl": "Masz teraz postać smilodona. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Masz też cztery ataki pazurami {g|Encyclopedia:Dice}1k8{/g}, jedno ugryzienie 2k6 i zdolność skok.\nSkok na ofiarę: podczas szarży smilodon może wykonać pełny atak."
   },
+  "f704ab9c-7151-4e4d-b2f6-0cd90fc53fb6": {
+    "src": "aca70680d589",
+    "pl": "Błogosławieństwo przeciw chaosowi"
+  },
   "f71248fc-3aca-4a3d-84af-de171cdbdcb6": {
     "src": "399b68264a43",
     "pl": "Rodowód węża"
@@ -23515,6 +24231,10 @@
     "src": "503e7920af2e",
     "pl": "Na 20. poziomie baśniowy zmiennokształtny zyskuje czwarty aspekt. Gdy używa aspektu zmiennokształtnego, może oprócz baśniowego aspektu przyjąć mniejsze formy wszystkich swoich aspektów. Może też bez ograniczeń używać większych i mniejszych form."
   },
+  "f8997d3f-4843-4d5a-bc86-2849b3c5b6e8": {
+    "src": "8ff39ceabe44",
+    "pl": "Od 1. poziomu zelota modliszki może w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} stworzyć czerwony całun pełen setek latających modliszek. Daje mu on {g|Encyclopedia:Bonus}premię{/g} z uniku +1 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} równe jego {g|Encyclopedia:BAB}bazowej premii do ataku{/g} (minimum 1). Premia do KP rośnie o 1 co cztery poziomy, maksymalnie do +6 na 20. poziomie.\nMoże używać tej zdolności przez liczbę minut dziennie równą jego modyfikatorowi ze {g|Encyclopedia:Dexterity}Zręczności{/g} (minimum raz dziennie). Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie.\nOd 7. poziomu zelota modliszki może stworzyć czerwony całun w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Od 13. poziomu może go stworzyć w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}."
+  },
   "f89dd4d4-4701-4701-91d9-3cd8a461399d": {
     "src": "d30a38a5738b",
     "pl": "Ilekroć magus zaklina broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby wydłużyć czas działania zaklęcia do 1 minuty na poziom magusa."
@@ -23606,6 +24326,10 @@
   "f9896a47-8173-40db-957d-32de92a1fd8b": {
     "src": "98a92040b4c4",
     "pl": "Zwierzęcy towarzysz: niebieski triceratops"
+  },
+  "f9a3569e-6824-44e6-937b-b8771d807f08": {
+    "src": "c1648e464c47",
+    "pl": "Od 1. poziomu możesz dotknąć jednego sojusznika i nadać mu zwierzęce cechy. Sojusznik zyskuje 2 ataki pazurami, z których każdy zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}, jeśli jest on {g|Encyclopedia:Size}średni{/g}, lub 1k4, jeśli jest mały. Są to główne {g|Encyclopedia:NaturalAttack}ataki naturalne{/g}, które zastępują wszystkie podobne główne ataki naturalne sojusznika. Efekt trwa 1 minutę."
   },
   "f9acafe2-9384-408f-83b1-c7ae1bae5817": {
     "src": "3ffc99146a71",
@@ -23718,6 +24442,10 @@
   "fada6157-1653-493e-af76-df2584768fd0": {
     "src": "2963a3d8fbcc",
     "pl": "Domena łusek"
+  },
+  "fae2d81a-854e-4521-97a5-5ab7372c1569": {
+    "src": "00fa38965e59",
+    "pl": "Broń tarczy"
   },
   "fae9f666-9b44-4a36-af48-851c106dbf9a": {
     "src": "d719dbb5399a",
@@ -23907,13 +24635,25 @@
     "src": "ae0498a69fe4",
     "pl": "Natrętny refren"
   },
+  "fc8ad163-bb71-427d-aa80-35e25d60a4c5": {
+    "src": "324f1e6e7d87",
+    "pl": "{g|Encyclopedia:Alignment}Dobry{/g} kapłan wojenny (lub neutralny kapłan wojenny dobrego bóstwa) może zamienić zgromadzoną energię {g|Encyclopedia:Spell}czarów{/g} w czary {g|Encyclopedia:Healing}leczące{/g}, których wcześniej nie przygotował. Może poświęcić dowolny przygotowany czar, który nie jest {g|Encyclopedia:Cantrips_Orisons}modlitwą{/g}, aby rzucić dowolny czar leczący tego samego lub niższego poziomu. Czar leczący to każdy czar ze słowem „leczenie” w nazwie.\nZły kapłan wojenny (lub neutralny kapłan wojenny złego bóstwa) nie może zamieniać czarów w leczące, ale może zamieniać je w raniące. Czar raniący to każdy czar, który ma w nazwie zadawanie ran.\nKapłan wojenny, który nie jest ani dobry, ani zły i którego bóstwo też nie jest ani dobre, ani złe, wybiera, czy może zamieniać czary w leczące, czy w raniące. Wyboru nie można później zmienić. Wybór ten określa też, czy przekazuje on energię pozytywną, czy negatywną (zobacz opis Przekazywania energii)."
+  },
   "fc8f3ace-da88-4f5b-9f37-c76f59b038b9": {
     "src": "da06185b8b3a",
     "pl": "Ta sztuczka działa jak Łuk płomieni, ale arkanista zużywa z rezerwuaru magii 2 punkty zamiast jednego. Połowa zadawanych {g|Encyclopedia:Damage}obrażeń{/g} to wtedy obrażenia od ognia, a druga połowa pochodzi wprost z bluźnierczej mocy, na którą nie działa {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień. {g|Encyclopedia:Alignment}Dobre{/g} stworzenia, które otrzymają obrażenia od promienia piekielnego ognia, muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, bo inaczej zostaną {g|ConditionSickened}zamroczone{/g} na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rundy{/g}."
   },
+  "fc905911-576e-4624-8b06-7a9a99c08f8c": {
+    "src": "6ada882c995d",
+    "pl": "Od 1. poziomu możesz dotknąć sojusznika i obdarzyć go błogosławieństwem społeczności. Na 1 minutę zyskuje on {g|Encyclopedia:Bonus}premię{/g} z morale +2 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
   "fc976e7e-8389-4d5a-9317-8ad40d31656f": {
     "src": "ce0509ecfe90",
     "pl": "Gdy szaman potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g} przeciwnika {g|Encyclopedia:Spell}czarem{/g}, cel jest {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Na 11. poziomie czas trwania rośnie do {g|Encyclopedia:Dice}1k4{/g} rund."
+  },
+  "fc98534f-0856-4002-9a54-e6ecf9737e9b": {
+    "src": "b6071dc4a9f6",
+    "pl": "Na 7. poziomie dziki czempion zyskuje zwierzęcą postać, tak jak zdolność druida o tej nazwie, a jego poziom kapłana wojennego minus 3 liczy się wtedy jako efektywny poziom druida. Nie zyskuje jednak możliwości przyjmowania postaci żywiołaków i roślin. Może używać zwierzęcej postaci raz dziennie na 7. poziomie i jeden raz więcej co 4 kolejne poziomy, łącznie cztery razy dziennie na 19. poziomie."
   },
   "fca09643-b597-468f-860c-4c31fc1ae9c0": {
     "src": "3ddeb42889e8",
@@ -24055,6 +24795,10 @@
     "src": "1c6ecbfad92b",
     "pl": "Na 20. poziomie szaman staje się istotą lodu i śniegu. Zyskuje {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno. Do każdego rzucanego {g|Encyclopedia:Spell}czaru{/g} zimna może też zastosować dowolny z następujących {g|Encyclopedia:Feat}atutów{/g}, nie zwiększając poziomu czaru ani {g|Encyclopedia:Casting_Time}czasu rzucania{/g}: {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}, {g|FeatureExtendSpell}Przedłużenie czaru{/g} lub {g|FeatureBolsteredSpell}Umocnienie czaru{/g}. Nie musi mieć tych atutów, aby używać tej zdolności."
   },
+  "fe3b23c9-bf99-47dd-a978-fdc1bc9d0bcd": {
+    "src": "1730cecf3499",
+    "pl": "Gdy kapłan wojenny poświęca się bóstwu świata natury, otrzymuje czasem nadprzyrodzone moce, które pozwalają mu przywoływać zwierzęcą siłę i furię."
+  },
   "fe491e53-7924-48fa-b05e-31865ebd908d": {
     "src": "af4f42f58161",
     "pl": "Podczas szału barbarzyńca otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Rośnie ona o 1 co cztery poziomy barbarzyńcy. Uwaga: totemiczne moce szału zapewniają moce związane z jednym motywem. Barbarzyńca nie może wybierać z więcej niż jednej grupy takich mocy. Jeśli na przykład wybierze moc szału z totemem bestii, nie może później wybrać żadnej mocy z totemem smoka (czyli mocy szału ze słowami „totem smoka” w nazwie)."
@@ -24135,6 +24879,10 @@
     "src": "9c8ace428d33",
     "pl": "Pogromca demonów dodaje do swojej listy {g|Encyclopedia:Spell}czarów{/g}: 1. poziom: {g|SpellsProtectionFromEvil}ochrona przed złem{/g}; 2. poziom: {g|SpellsCommunalProtectionFromEvil}ochrona przed złem — wspólnie{/g}."
   },
+  "ff2d0295-a83c-4b98-9b08-fc51ab99994e": {
+    "src": "f56f0f3f201b",
+    "pl": "Od 1. poziomu możesz dotknąć jednej broni i nasycić ją mocą kwasu. Przez 1 minutę broń wydziela gryzące opary i każdym trafieniem zadaje dodatkowo {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}.\nOd 10. poziomu możesz dotknąć sojusznika i utwardzić jego pancerz lub ubranie. Na 1 minutę zyskuje on {g|Encyclopedia:Damage_Reduction}RO{/g} 1/—. Na każde 2 poziomy powyżej 10. ta RO rośnie o 1 (maksymalnie do RO 5/— na 18. poziomie). Nie kumuluje się to z żadną inną odpornością na {g|Encyclopedia:Damage}obrażenia{/g} ani ich redukcją."
+  },
   "ff3614c6-5a8f-4be9-9573-9801dc4ec59b": {
     "src": "3918278dcb14",
     "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} i {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} używanych przez stworzenia zarażone zarazą Abaddonu maleje o 2."
@@ -24182,6 +24930,10 @@
   "ffcd48a9-dcfa-4080-937c-a2886eac9b0a": {
     "src": "13d99e17c92d",
     "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Mobilność w walce, Niezłomność, Unik, Wytrzymałość, Zastraszająca siła, Żelazna wola, Twardość."
+  },
+  "ffd751d4-e727-4d44-b445-c3bd33844b3a": {
+    "src": "9ab31dcb2ffd",
+    "pl": "Ciemność"
   },
   "ffd968df-92a9-4d86-98d1-c7b6d68d54d8": {
     "src": "a829427af0d1",
