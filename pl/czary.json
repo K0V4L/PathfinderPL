@@ -109,7 +109,7 @@
   },
   "09e9b19a-f7e1-4aa9-9be7-6b7e798d1f65": {
     "src": "3ac4dc505b4a",
-    "pl": "Twoje natchnione słowa napełniają innych nieziemską błogością. Wszyscy sojusznicy na obszarze działania zostają uwolnieni od efektów emocji. {g|Encyclopedia:Spell}Czar{/g} {g|Encyclopedia:Healing}leczy{/g} też u wszystkich sojuszników na obszarze {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}."
+    "pl": "Twoje natchnione słowa napełniają innych nieziemską błogością. Wszyscy sojusznicy na obszarze działania zostają uwolnieni od efektów emocji. {g|Encyclopedia:Spell}Czar{/g} {g|Encyclopedia:Healing}leczy{/g} też u wszystkich sojuszników na obszarze {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
   "0a6b0fb8-c882-4b15-8043-19faa5330223": {
     "src": "16495a2d4e8f",
@@ -157,7 +157,7 @@
   },
   "0e7c0803-ed79-4f7c-a834-84c2d72764fb": {
     "src": "cfd0f89e3830",
-    "pl": "Rzucane przez ciebie bomby trafiają tylko w bezpośredni cel i nie powodują rozprysku. Za to bomba zadaje bazowe {g|Encyclopedia:Damage}obrażenia{/g} powiększone o podwojony modyfikator z {g|Encyclopedia:Intelligence}Inteligencji{/g}, a nie o zwykły."
+    "pl": "Rzucane przez ciebie bomby trafiają tylko w bezpośredni cel i nie powodują rozprysku. Za to bomba zadaje bazowe {g|Encyclopedia:Damage}obrażenia{/g} powiększone o podwojony modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g}, a nie o zwykły."
   },
   "0f774219-b0db-4073-adf9-f77e968f8a58": {
     "src": "9d8b55fd6cd4",
@@ -341,7 +341,7 @@
   },
   "1c206231-eb7b-4682-93ed-30fbd6008c87": {
     "src": "55a10c667d2d",
-    "pl": "{g|Encyclopedia:Intelligence}Inteligencja{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} celu spadają do 1. Stworzenie nie może używać {g|Encyclopedia:Skills}umiejętności{/g} opartych na Inteligencji i Charyzmie ani rzucać {g|Encyclopedia:Spell}czarów{/g}. Nadal jednak wie, kto jest jego przyjacielem, i może za nim podążać, a nawet go chronić. Stan ten trwa, dopóki nie usunie go czar {g|SpellsHeal}uzdrowienie{/g} lub {g|SpellsBreakEnchantment}złamanie zaklęcia{/g}. Stworzenie, które potrafi rzucać czary wtajemniczeń, na przykład zaklinacz lub czarodziej, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
+    "pl": "{g|Encyclopedia:Intelligence}Intelekt{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} celu spadają do 1. Stworzenie nie może używać {g|Encyclopedia:Skills}umiejętności{/g} opartych na Intelekcie i Charyzmie ani rzucać {g|Encyclopedia:Spell}czarów{/g}. Nadal jednak wie, kto jest jego przyjacielem, i może za nim podążać, a nawet go chronić. Stan ten trwa, dopóki nie usunie go czar {g|SpellsHeal}uzdrowienie{/g} lub {g|SpellsBreakEnchantment}złamanie zaklęcia{/g}. Stworzenie, które potrafi rzucać czary wtajemniczeń, na przykład zaklinacz lub czarodziej, otrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}."
   },
   "1c224fb0-7f5e-4634-b6c4-8ad336e2ee0a": {
     "src": "c45d7d056420",
@@ -401,7 +401,7 @@
   },
   "2068da3d-b478-4316-8749-b712622c4b44": {
     "src": "0e1aecd2d750",
-    "pl": "Cel staje się mądrzejszy. {g|Encyclopedia:Spell}Czar{/g} zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Intelligence}Inteligencji{/g}, co daje zwykłe korzyści do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} opartych na Inteligencji i innych zastosowań modyfikatora z Inteligencji. Czarodzieje (i inni rzucający polegający na Inteligencji) nie zyskują dzięki temu czarowi dodatkowych czarów, ale {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom rzucanym pod jego wpływem rośnie. Czar nie zapewnia dodatkowych rang umiejętności."
+    "pl": "Cel staje się mądrzejszy. {g|Encyclopedia:Spell}Czar{/g} zapewnia {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Intelligence}Intelektu{/g}, co daje zwykłe korzyści do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} opartych na Intelekcie i innych zastosowań modyfikatora z Intelektu. Czarodzieje (i inni rzucający polegający na Intelekcie) nie zyskują dzięki temu czarowi dodatkowych czarów, ale {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom rzucanym pod jego wpływem rośnie. Czar nie zapewnia dodatkowych rang umiejętności."
   },
   "208e7987-c5fb-40fe-bdb8-0fd4e458de61": {
     "src": "f38a33f3cc89",
@@ -501,7 +501,7 @@
   },
   "26a46a95-6dce-4c45-9b01-4c56ea2f9c5f": {
     "src": "84a6ed270fd8",
-    "pl": "Zmieniasz cel w psa. Nie może on {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Inteligencja{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} staje się niemożliwe. Za to jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp.\nJeśli cel nie oprze się efektom {g|SpellsBalefulPolymorph}zgubnej polimorfii{/g}, wszystkie działające na niego efekty polimorfii zostają automatycznie rozproszone. Dopóki trwa zgubna polimorfia, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubna polimorfia jest efektem klątwy. Stworzenia bezcielesne są na nią niewrażliwe."
+    "pl": "Zmieniasz cel w psa. Nie może on {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Intelekt{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} staje się niemożliwe. Za to jego {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp.\nJeśli cel nie oprze się efektom {g|SpellsBalefulPolymorph}zgubnej polimorfii{/g}, wszystkie działające na niego efekty polimorfii zostają automatycznie rozproszone. Dopóki trwa zgubna polimorfia, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubna polimorfia jest efektem klątwy. Stworzenia bezcielesne są na nią niewrażliwe."
   },
   "26aa562c-cbd7-4bc9-9e4d-27d383d6195e": {
     "src": "3eae1bda066d",
@@ -541,7 +541,7 @@
   },
   "284e0f0f-d32f-40f6-9bfd-767554c8c7f5": {
     "src": "0eea0c18f5f7",
-    "pl": "To stworzenie jest teraz psem. Nie może {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Inteligencja{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} wynoszą 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} jest niemożliwe. Jego {g|Encyclopedia:Speed}szybkość{/g} jest większa o 10 stóp.\nDopóki działa {g|SpellsBalefulPolymorph}zgubna polimorfia{/g}, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubną polimorfię można usunąć czarem {g|SpellsRemoveCurse}usunięcie klątwy{/g}."
+    "pl": "To stworzenie jest teraz psem. Nie może {g|Encyclopedia:Attack}atakować{/g}, jego {g|Encyclopedia:Intelligence}Intelekt{/g}, {g|Encyclopedia:Wisdom}Roztropność{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} wynoszą 1, a rzucanie {g|Encyclopedia:Spell}czarów{/g} i używanie {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} jest niemożliwe. Jego {g|Encyclopedia:Speed}szybkość{/g} jest większa o 10 stóp.\nDopóki działa {g|SpellsBalefulPolymorph}zgubna polimorfia{/g}, cel nie może przybrać innej postaci za pomocą czarów i efektów polimorfii. Zgubną polimorfię można usunąć czarem {g|SpellsRemoveCurse}usunięcie klątwy{/g}."
   },
   "288fe54a-0e12-4c5f-aa3a-932e78eb567d": {
     "src": "aa5659fb2d02",
@@ -993,7 +993,7 @@
   },
   "44f87e0e-89ab-4672-b5a0-5bdd400ede75": {
     "src": "a301d0fbefa9",
-    "pl": "To stworzenie jest wygłodniałym potworem, dzikim, krwiożerczym i bezmyślnym. Do końca działania {g|Encyclopedia:Spell}czaru{/g} ma następujące korzyści i wady:\nJego {g|Encyclopedia:Intelligence}Inteligencja{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1 i nie może ono rzucać czarów.\nOtrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nOtrzymuje {g|Encyclopedia:Bonus}premię{/g} +6 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Dice}2k8{/g} {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które znikają po zakończeniu czaru.\nW następnej {g|Encyclopedia:Combat_Round}rundzie{/g} po zakończeniu czaru stworzenie musi wykonać udany rzut obronny na Wolę, bo inaczej straci 1k4 punktów Inteligencji (wyssanie) i otrzyma 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} Charyzmy."
+    "pl": "To stworzenie jest wygłodniałym potworem, dzikim, krwiożerczym i bezmyślnym. Do końca działania {g|Encyclopedia:Spell}czaru{/g} ma następujące korzyści i wady:\nJego {g|Encyclopedia:Intelligence}Intelekt{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1 i nie może ono rzucać czarów.\nOtrzymuje {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nOtrzymuje {g|Encyclopedia:Bonus}premię{/g} +6 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Dice}2k8{/g} {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które znikają po zakończeniu czaru.\nW następnej {g|Encyclopedia:Combat_Round}rundzie{/g} po zakończeniu czaru stworzenie musi wykonać udany rzut obronny na Wolę, bo inaczej straci 1k4 punktów Intelektu (wyssanie) i otrzyma 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} Charyzmy."
   },
   "4532f63a-9a86-4116-9069-2776339db0dc": {
     "src": "d1abae3edfcb",
@@ -1041,7 +1041,7 @@
   },
   "47b3bf1f-185c-4f88-9964-2dea1b846810": {
     "src": "fc8ff77e25fe",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} wywołuje u celu niepohamowany śmiech. Cel zanosi się maniakalnym chichotem i pada {g|ConditionProne}powalony{/g} na ziemię. Gdy się śmieje, nie może wykonywać {g|Encyclopedia:CA_Types}akcji{/g}, ale nie liczy się jako {g|Encyclopedia:Helpless}bezbronny{/g}. Po zakończeniu czaru może działać normalnie. W swojej następnej turze stworzenie może wykonać nowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby zakończyć efekt. Czar nie działa na stworzenia o {g|Encyclopedia:Intelligence}Inteligencji{/g} 2 lub niższej."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} wywołuje u celu niepohamowany śmiech. Cel zanosi się maniakalnym chichotem i pada {g|ConditionProne}powalony{/g} na ziemię. Gdy się śmieje, nie może wykonywać {g|Encyclopedia:CA_Types}akcji{/g}, ale nie liczy się jako {g|Encyclopedia:Helpless}bezbronny{/g}. Po zakończeniu czaru może działać normalnie. W swojej następnej turze stworzenie może wykonać nowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby zakończyć efekt. Czar nie działa na stworzenia o {g|Encyclopedia:Intelligence}Intelekcie{/g} 2 lub niższej."
   },
   "482fff6e-067f-47d6-b251-fcd1c9fed9a7": {
     "src": "e9e12730df53",
@@ -1245,7 +1245,7 @@
   },
   "54a21324-7d63-4b32-837d-3a9f149e59ee": {
     "src": "9de42f1203cd",
-    "pl": "Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+    "pl": "Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
   "54a3f3f4-0141-4756-9bde-376129e79b9b": {
     "src": "0e267f9eef5b",
@@ -1437,7 +1437,7 @@
   },
   "6209ca2f-0513-4baa-8fc9-8642c6d0665d": {
     "src": "e50de5743aea",
-    "pl": "Ciskasz we wskazane stworzenie kulą mocy wielkości pięści, najeżoną kolcami. Aby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} za każde dwa poziomy rzucającego (maksymalnie 5k6). Za każde 5 poziomów rzucającego powyżej 5. zyskujesz dodatkową kulę mocy.\nTrafione stworzenie jest też celem próby szarży byka. Modyfikator z {g|Encyclopedia:Strength}Siły{/g} tej mocy jest równy twojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g} (najwyższemu z nich). Do obliczenia {g|Encyclopedia:CMB}PMB{/g} szarży byka twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} służy jako {g|Encyclopedia:BAB}bazowa premia do ataku{/g}, do której dodaje się modyfikator z Siły tej mocy i {g|Encyclopedia:Bonus}premię{/g} +10 za każdy dodatkowy trafiony podmuch. Jeśli szarża byka się powiedzie, moc odpycha stworzenie od ciebie w linii prostej, a stworzenie musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zostanie {g|ConditionProne}powalone{/g}."
+    "pl": "Ciskasz we wskazane stworzenie kulą mocy wielkości pięści, najeżoną kolcami. Aby trafić, musisz wykonać udany dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafienie zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g} za każde dwa poziomy rzucającego (maksymalnie 5k6). Za każde 5 poziomów rzucającego powyżej 5. zyskujesz dodatkową kulę mocy.\nTrafione stworzenie jest też celem próby szarży byka. Modyfikator z {g|Encyclopedia:Strength}Siły{/g} tej mocy jest równy twojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g} (najwyższemu z nich). Do obliczenia {g|Encyclopedia:CMB}PMB{/g} szarży byka twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} służy jako {g|Encyclopedia:BAB}bazowa premia do ataku{/g}, do której dodaje się modyfikator z Siły tej mocy i {g|Encyclopedia:Bonus}premię{/g} +10 za każdy dodatkowy trafiony podmuch. Jeśli szarża byka się powiedzie, moc odpycha stworzenie od ciebie w linii prostej, a stworzenie musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zostanie {g|ConditionProne}powalone{/g}."
   },
   "627763da-da5a-4235-bec4-7914f386e0e2": {
     "src": "9ec63528b0d0",
@@ -1501,7 +1501,7 @@
   },
   "691952c2-0ec0-40a0-b0da-dcff6f86a3ce": {
     "src": "173d0682d344",
-    "pl": "Cel zapada na płomień umysłu. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nCzęstość: 1/dzień\nEfekt: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Inteligencji{/g}\nWyleczenie: 2 udane {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} z rzędu"
+    "pl": "Cel zapada na płomień umysłu. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nCzęstość: 1/dzień\nEfekt: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Intelligence}Intelektu{/g}\nWyleczenie: 2 udane {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} z rzędu"
   },
   "69a6e779-8fb0-4cd3-a411-c647c20192f8": {
     "src": "6fa1d0fdadee",
@@ -1969,7 +1969,7 @@
   },
   "8cb73393-d513-4c45-9cc4-3781a495c763": {
     "src": "bcc0f86a6b1f",
-    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nKlątwa słabości: cel otrzymuje karę –6 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nKlątwa idiotyzmu: cel otrzymuje karę –6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nKlątwa wyniszczenia: cel otrzymuje karę –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g}."
+    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nKlątwa wątłego ciała: cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nKlątwa słabości: cel otrzymuje karę –6 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nKlątwa idiotyzmu: cel otrzymuje karę –6 do {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nKlątwa wyniszczenia: cel otrzymuje karę –4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i testów {g|Encyclopedia:Skills}umiejętności{/g}."
   },
   "8cd1ec05-1bd6-4b7e-98c4-ee080455cca2": {
     "src": "3f47c39527f6",
@@ -2297,7 +2297,7 @@
   },
   "a44cf386-b729-4958-849e-2588de451d90": {
     "src": "2a481c092e03",
-    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} tłumi zdolność celów do rozumowania i pozwala, by ich mroczne popędy wzięły górę. Cel staje się wygłodniałym potworem, dzikim, krwiożerczym i bezmyślnym. Do końca działania czaru cele mają następujące korzyści i wady:\nIch {g|Encyclopedia:Intelligence}Inteligencja{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1 i nie mogą one rzucać czarów.\nOtrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nOtrzymują {g|Encyclopedia:Bonus}premię{/g} +6 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Dice}2k8{/g} {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które znikają po zakończeniu czaru.\nW następnej {g|Encyclopedia:Combat_Round}rundzie{/g} po zakończeniu czaru każde stworzenie musi wykonać udany rzut obronny na Wolę, bo inaczej straci 1k4 punktów Inteligencji (wyssanie) i otrzyma 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} Charyzmy."
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} tłumi zdolność celów do rozumowania i pozwala, by ich mroczne popędy wzięły górę. Cel staje się wygłodniałym potworem, dzikim, krwiożerczym i bezmyślnym. Do końca działania czaru cele mają następujące korzyści i wady:\nIch {g|Encyclopedia:Intelligence}Intelekt{/g} i {g|Encyclopedia:Charisma}Charyzma{/g} spadają do 1 i nie mogą one rzucać czarów.\nOtrzymują {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g}.\nOtrzymują {g|Encyclopedia:Bonus}premię{/g} +6 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Dice}2k8{/g} {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g}, które znikają po zakończeniu czaru.\nW następnej {g|Encyclopedia:Combat_Round}rundzie{/g} po zakończeniu czaru każde stworzenie musi wykonać udany rzut obronny na Wolę, bo inaczej straci 1k4 punktów Intelektu (wyssanie) i otrzyma 1k4 punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} Charyzmy."
   },
   "a456e5b5-68db-4803-a0a7-3ff3fb4d4bdb": {
     "src": "ed56548cd26a",
@@ -2469,7 +2469,7 @@
   },
   "b1733048-4d3b-4033-9a6f-3ce9a68e2367": {
     "src": "8f4c1e061ebb",
-    "pl": "Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+    "pl": "Cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –6 do {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
   "b1f3b3b8-3d15-410d-aa3d-eb13235fda44": {
     "src": "97825bb6941a",
@@ -2761,7 +2761,7 @@
   },
   "c5216c11-54be-4327-920e-06fc0bdc0b7d": {
     "src": "8664525ff17b",
-    "pl": "Otwierasz w sobie portal do nicości i pozwalasz, by głodna pustka pochłonęła wszystko. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i zyskują 1k4 negatywnych poziomów. Połowa tych obrażeń to obrażenia {g|Encyclopedia:Damage_Type}obuchowe{/g}, a połowa to obrażenia od energii negatywnej. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę, a liczbę negatywnych poziomów do 1. Niezależnie od wyniku rzutu obronnego wszystkie stworzenia są też celem próby przyciągnięcia. Modyfikator z {g|Encyclopedia:Strength}Siły{/g} tej mocy jest równy twojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g} (najwyższemu z nich). Do obliczenia {g|Encyclopedia:CMB}PMB{/g} przyciągnięcia twój poziom rzucającego służy jako {g|Encyclopedia:BAB}bazowa premia do ataku{/g}, do której dodaje się modyfikator z Siły tej mocy. Jeśli {g|Encyclopedia:Combat_Maneuvers}manewr{/g} przyciągnięcia się powiedzie, stworzenie staje się celem próby podcięcia na tych samych zasadach."
+    "pl": "Otwierasz w sobie portal do nicości i pozwalasz, by głodna pustka pochłonęła wszystko. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i zyskują 1k4 negatywnych poziomów. Połowa tych obrażeń to obrażenia {g|Encyclopedia:Damage_Type}obuchowe{/g}, a połowa to obrażenia od energii negatywnej. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} zmniejsza obrażenia o połowę, a liczbę negatywnych poziomów do 1. Niezależnie od wyniku rzutu obronnego wszystkie stworzenia są też celem próby przyciągnięcia. Modyfikator z {g|Encyclopedia:Strength}Siły{/g} tej mocy jest równy twojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Charisma}Charyzmy{/g} (najwyższemu z nich). Do obliczenia {g|Encyclopedia:CMB}PMB{/g} przyciągnięcia twój poziom rzucającego służy jako {g|Encyclopedia:BAB}bazowa premia do ataku{/g}, do której dodaje się modyfikator z Siły tej mocy. Jeśli {g|Encyclopedia:Combat_Maneuvers}manewr{/g} przyciągnięcia się powiedzie, stworzenie staje się celem próby podcięcia na tych samych zasadach."
   },
   "c565bd89-a79c-41ca-94c0-e396713b8d7f": {
     "src": "10eeb257123e",
@@ -2793,7 +2793,7 @@
   },
   "c6550e2c-3cfe-4931-a10e-eeab7bf2d69c": {
     "src": "2554e7d6f034",
-    "pl": "Tworzysz ohydną szarą chmurę, podobną do kłębu mgły, w której co jakiś czas trzaskają cuchnące, chorobliwie zielone błyskawice. Stworzenia na obszarze muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zapadną na jedną z tych chorób: oślepiającą chorobę, dżumę, gorączkę rechotu, płomień umysłu lub drgawki (wybierasz ją, rzucając {g|Encyclopedia:Spell}czar{/g}, i dotyczy ona wszystkich stworzeń, którym rzut się nie powiódł). Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje) i jest efektem natychmiastowym. Ofiara otrzymuje też {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów obronnych przeciwko chorobom.\nW odróżnieniu od kłębu mgły burza zarazy oddala się od ciebie z szybkością 10 stóp na {g|Encyclopedia:Combat_Round}rundę{/g}, tocząc się po ziemi.\nEfekt oślepiającej choroby: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}; cel musi wykonać dodatkowy rzut obronny na Wytrwałość, bo inaczej na stałe {g|ConditionBlind}oślepnie{/g}\nEfekt dżumy: 1k4 obrażeń {g|Encyclopedia:Constitution}Kondycji{/g}, a cel jest {g|ConditionFatigued}zmęczony{/g}\nEfekt gorączki rechotu: 1k6 obrażeń {g|Encyclopedia:Wisdom}Roztropności{/g}\nEfekt płomienia umysłu: 1k4 obrażeń {g|Encyclopedia:Intelligence}Inteligencji{/g}\nEfekt drgawek: 1k8 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}"
+    "pl": "Tworzysz ohydną szarą chmurę, podobną do kłębu mgły, w której co jakiś czas trzaskają cuchnące, chorobliwie zielone błyskawice. Stworzenia na obszarze muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zapadną na jedną z tych chorób: oślepiającą chorobę, dżumę, gorączkę rechotu, płomień umysłu lub drgawki (wybierasz ją, rzucając {g|Encyclopedia:Spell}czar{/g}, i dotyczy ona wszystkich stworzeń, którym rzut się nie powiódł). Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje) i jest efektem natychmiastowym. Ofiara otrzymuje też {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów obronnych przeciwko chorobom.\nW odróżnieniu od kłębu mgły burza zarazy oddala się od ciebie z szybkością 10 stóp na {g|Encyclopedia:Combat_Round}rundę{/g}, tocząc się po ziemi.\nEfekt oślepiającej choroby: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}; cel musi wykonać dodatkowy rzut obronny na Wytrwałość, bo inaczej na stałe {g|ConditionBlind}oślepnie{/g}\nEfekt dżumy: 1k4 obrażeń {g|Encyclopedia:Constitution}Kondycji{/g}, a cel jest {g|ConditionFatigued}zmęczony{/g}\nEfekt gorączki rechotu: 1k6 obrażeń {g|Encyclopedia:Wisdom}Roztropności{/g}\nEfekt płomienia umysłu: 1k4 obrażeń {g|Encyclopedia:Intelligence}Intelektu{/g}\nEfekt drgawek: 1k8 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}"
   },
   "c688030f-ccba-47b2-a8b5-d204790590fb": {
     "src": "576a5ec08f92",
@@ -2817,7 +2817,7 @@
   },
   "c95a742a-1aac-44a3-a415-a59874b268f9": {
     "src": "d87c35a186c7",
-    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nWiększa klątwa wątłego ciała — cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nWiększa klątwa słabości — cel otrzymuje karę –12 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nWiększa klątwa idiotyzmu — cel otrzymuje karę –12 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nWiększa klątwa wyniszczenia — cel otrzymuje karę –8 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
+    "pl": "Rzucasz na cel klątwę. Wybierz jedną z poniższych:\nWiększa klątwa wątłego ciała — cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –12 do {g|Encyclopedia:Constitution}Kondycji{/g}.\nWiększa klątwa słabości — cel otrzymuje karę –12 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Dexterity}Zręczności{/g}.\nWiększa klątwa idiotyzmu — cel otrzymuje karę –12 do {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}.\nWiększa klątwa wyniszczenia — cel otrzymuje karę –8 do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} oraz {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Ability_Scores}atrybutów{/g} i {g|Encyclopedia:Skills}umiejętności{/g}."
   },
   "c97c589d-cd96-4704-9fc2-2f9b77150888": {
     "src": "c53c4dd764a4",
@@ -3109,7 +3109,7 @@
   },
   "dc2a1f1a-350a-49ad-a5b8-655e96b07d48": {
     "src": "5ff318631a57",
-    "pl": "Demon przybiera aspekt koloksusa i otrzymuje {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Intelligence}Inteligencji{/g} równą połowie swojej rangi mitycznej plus 1.\nAspekt koloksusa pozwala Demonowi podczas demonicznego szału używać zdolności i rzucać {g|Encyclopedia:Spell}czary{/g} w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g}."
+    "pl": "Demon przybiera aspekt koloksusa i otrzymuje {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Intelligence}Intelektu{/g} równą połowie swojej rangi mitycznej plus 1.\nAspekt koloksusa pozwala Demonowi podczas demonicznego szału używać zdolności i rzucać {g|Encyclopedia:Spell}czary{/g} w ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g}."
   },
   "dc3253ec-eaa4-4f9b-97a6-d10ae32b72c9": {
     "src": "be301c347fe5",
@@ -3569,7 +3569,7 @@
   },
   "f9bb377b-0e66-4924-9576-16af20fc2ba2": {
     "src": "42ccdbc99201",
-    "pl": "Cel zapada na jedną z tych chorób: oślepiającą chorobę, dżumę, gorączkę rechotu, płomień umysłu lub drgawki. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nEfekt oślepiającej choroby: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}; cel musi wykonać dodatkowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej na stałe {g|ConditionBlind}oślepnie{/g}\nEfekt dżumy: 1k4 obrażeń {g|Encyclopedia:Constitution}Kondycji{/g}, a cel jest {g|ConditionFatigued}zmęczony{/g}\nEfekt gorączki rechotu: 1k6 obrażeń {g|Encyclopedia:Wisdom}Roztropności{/g}\nEfekt płomienia umysłu: 1k4 obrażeń {g|Encyclopedia:Intelligence}Inteligencji{/g}\nEfekt drgawek: 1k8 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}."
+    "pl": "Cel zapada na jedną z tych chorób: oślepiającą chorobę, dżumę, gorączkę rechotu, płomień umysłu lub drgawki. Choroba zaczyna działać natychmiast (okres wylęgania nie obowiązuje).\nEfekt oślepiającej choroby: {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g}; cel musi wykonać dodatkowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej na stałe {g|ConditionBlind}oślepnie{/g}\nEfekt dżumy: 1k4 obrażeń {g|Encyclopedia:Constitution}Kondycji{/g}, a cel jest {g|ConditionFatigued}zmęczony{/g}\nEfekt gorączki rechotu: 1k6 obrażeń {g|Encyclopedia:Wisdom}Roztropności{/g}\nEfekt płomienia umysłu: 1k4 obrażeń {g|Encyclopedia:Intelligence}Intelektu{/g}\nEfekt drgawek: 1k8 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}."
   },
   "f9c9a1e2-ee87-4668-8234-470f7229dab3": {
     "src": "ce69d1f9f4ce",

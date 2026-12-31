@@ -1,7 +1,7 @@
 {
   "013eb6d2-7ee9-47bc-b0eb-669789a6e56e": {
     "src": "20986bc55a61",
-    "pl": "Bystre kitsune słyną ze sprytu i przebiegłości, a często kryje się w nich dużo więcej, niż się wydaje. Otrzymują +2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i –2 do {g|Encyclopedia:Strength}Siły{/g}. Ta {g|Encyclopedia:Trait}cecha{/g} rasowa zmienia modyfikatory {g|Encyclopedia:Ability_Scores}atrybutów{/g} kitsune."
+    "pl": "Bystre kitsune słyną ze sprytu i przebiegłości, a często kryje się w nich dużo więcej, niż się wydaje. Otrzymują +2 do {g|Encyclopedia:Dexterity}Zręczności{/g}, +2 do {g|Encyclopedia:Intelligence}Intelektu{/g} i –2 do {g|Encyclopedia:Strength}Siły{/g}. Ta {g|Encyclopedia:Trait}cecha{/g} rasowa zmienia modyfikatory {g|Encyclopedia:Ability_Scores}atrybutów{/g} kitsune."
   },
   "01d87e44-2289-4d03-89b6-045bd1d6088d": {
     "src": "032319396c25",
@@ -21,7 +21,7 @@
   },
   "0ce447f5-e50e-4aab-836a-e0073055fedc": {
     "src": "ffcd3d01cb33",
-    "pl": "Wrodzona zazdrość i czysta złośliwość każą pomiotowi zawiści szerzyć nieszczęście i rozpacz. Sam nie potrafi odczuwać radości, więc poświęca życie rozsiewaniu smutku i cały czas ukrywa nienawiść, która czai się w głębi jego duszy.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsSoundBurst}wybuch dźwięku{/g}. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko rzucanym przez nie czarom zauroczenia rośnie o 1."
+    "pl": "Wrodzona zazdrość i czysta złośliwość każą pomiotowi zawiści szerzyć nieszczęście i rozpacz. Sam nie potrafi odczuwać radości, więc poświęca życie rozsiewaniu smutku i cały czas ukrywa nienawiść, która czai się w głębi jego duszy.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Intelektu{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsSoundBurst}wybuch dźwięku{/g}. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko rzucanym przez nie czarom zauroczenia rośnie o 1."
   },
   "117010ea-0343-4a02-b77a-7295ded0a062": {
     "src": "15eadbedbf23",
@@ -177,7 +177,7 @@
   },
   "4c32b2ad-562b-429a-85e4-f55763e3e557": {
     "src": "b2333ba42277",
-    "pl": "Emberkini, mistrzowie magii ognia, czują w sobie zarówno wpływ przodka peri, jak i upadłego anioła z dalszych pokoleń. Zmagają się z pokusami czynienia dobra i zła.\nAasimarowie krwi peri mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g}. Mogą raz dziennie użyć czaru {g|SpellsBurningArc}płonący łuk{/g}."
+    "pl": "Emberkini, mistrzowie magii ognia, czują w sobie zarówno wpływ przodka peri, jak i upadłego anioła z dalszych pokoleń. Zmagają się z pokusami czynienia dobra i zła.\nAasimarowie krwi peri mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Intelligence}Intelektu{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, a także premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g}. Mogą raz dziennie użyć czaru {g|SpellsBurningArc}płonący łuk{/g}."
   },
   "4d3d0ced-5b6b-475f-a9ab-479bcb41f5e6": {
     "src": "36fa9742164b",
@@ -201,7 +201,7 @@
   },
   "51d63dfd-088c-4d4e-849c-9073f38b2422": {
     "src": "3b196a8ef7ee",
-    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} zauroczenia rzucanym przez kitsune rośnie o 1. Kitsune o {g|Encyclopedia:Charisma}Charyzmie{/g} co najmniej 11 (dla bystrych kitsune liczy się {g|Encyclopedia:Intelligence}Inteligencja{/g} zamiast Charyzmy) zyskują {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g} światło, której mogą używać 3 razy dziennie ({g|Encyclopedia:Caster_Level}poziom rzucającego{/g} jest równy poziomowi kitsune)."
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} zauroczenia rzucanym przez kitsune rośnie o 1. Kitsune o {g|Encyclopedia:Charisma}Charyzmie{/g} co najmniej 11 (dla bystrych kitsune liczy się {g|Encyclopedia:Intelligence}Intelekt{/g} zamiast Charyzmy) zyskują {g|Encyclopedia:Special_Abilities}zdolność czaropodobną{/g} światło, której mogą używać 3 razy dziennie ({g|Encyclopedia:Caster_Level}poziom rzucającego{/g} jest równy poziomowi kitsune)."
   },
   "52c80c54-ff4f-49ff-80be-7d35df0a816c": {
     "src": "3b2750e9bc6f",
@@ -229,11 +229,11 @@
   },
   "5aa432a2-fbd9-48c4-a0c1-c8bd29619bc9": {
     "src": "27d3c41174f2",
-    "pl": "Prostacki i grubiański pomiot plugastwa znajduje szczególną przyjemność w obrażaniu i gorszeniu dobrego towarzystwa. Łamanie tabu cieszy go nawet bardziej niż łamanie prawa, zwłaszcza jeśli może przy tym poniżyć lub wzbudzić odrazę w kimś niewinnym.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie). Mogą raz dziennie użyć czaru {g|SpellsCacophonousCall}kakofoniczne wezwanie{/g}. Otrzymują premię rasową +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko kapłanom, inkwizytorom i paladynom."
+    "pl": "Prostacki i grubiański pomiot plugastwa znajduje szczególną przyjemność w obrażaniu i gorszeniu dobrego towarzystwa. Łamanie tabu cieszy go nawet bardziej niż łamanie prawa, zwłaszcza jeśli może przy tym poniżyć lub wzbudzić odrazę w kimś niewinnym.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Constitution}Kondycji{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Intelektu{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (zastraszanie). Mogą raz dziennie użyć czaru {g|SpellsCacophonousCall}kakofoniczne wezwanie{/g}. Otrzymują premię rasową +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko kapłanom, inkwizytorom i paladynom."
   },
   "5cd54841-1e87-411a-b975-e139f1756151": {
     "src": "8caa890a5885",
-    "pl": "Dziecko jiang-shi, zwane też ru-shi, jest zwykle owocem ohydnego rytuału lub magicznego opętania ojca, a nie bezpośredniego związku człowieka z jiang-shi. Istoty te nie odczuwają naturalnej potrzeby fizycznego kontaktu ani rozmnażania, a z powodu gnijących narządów wewnętrznych większość nie może począć potomstwa.\nRu-shi mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+    "pl": "Dziecko jiang-shi, zwane też ru-shi, jest zwykle owocem ohydnego rytuału lub magicznego opętania ojca, a nie bezpośredniego związku człowieka z jiang-shi. Istoty te nie odczuwają naturalnej potrzeby fizycznego kontaktu ani rozmnażania, a z powodu gnijących narządów wewnętrznych większość nie może począć potomstwa.\nRu-shi mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
   },
   "5d494b58-3e26-4e3f-aae2-73115cf10728": {
     "src": "5a4e1a8ae721",
@@ -277,7 +277,7 @@
   },
   "6bf569ce-a8d2-498a-8e05-fb2c8f462e52": {
     "src": "0016f85e49b0",
-    "pl": "Dhampiry wywodzące się od Króla Wampirów to największa rzadkość. Te niewiarygodnie piękne, lecz uderzająco ponure cienie balansują na granicy między ludźmi i wampirami. Dhampiry świętego rodowodu są często samotnikami, których bez reszty pochłania jeden cel.\nDhampiry świętego rodowodu mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
+    "pl": "Dhampiry wywodzące się od Króla Wampirów to największa rzadkość. Te niewiarygodnie piękne, lecz uderzająco ponure cienie balansują na granicy między ludźmi i wampirami. Dhampiry świętego rodowodu są często samotnikami, których bez reszty pochłania jeden cel.\nDhampiry świętego rodowodu mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (dyplomacja) i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}."
   },
   "6d2db67c-192d-4021-ba1c-5157be93ad3d": {
     "src": "3971c37e35d5",
@@ -309,7 +309,7 @@
   },
   "739f8105-4d49-4611-943e-10b226e4691a": {
     "src": "1f42ea9579d7",
-    "pl": "Ponury i pesymistyczny pomiot mroku jest tak zafascynowany śmiercią, chorobami i rozkładem, że często poświęca się odbieraniu życia zza kulis jako makabryczny sabotażysta.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (blef). Mogą raz dziennie użyć czaru {g|SpellsFrigidTouch}lodowaty dotyk{/g}. Mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5."
+    "pl": "Ponury i pesymistyczny pomiot mroku jest tak zafascynowany śmiercią, chorobami i rozkładem, że często poświęca się odbieraniu życia zza kulis jako makabryczny sabotażysta.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Persuasion}Perswazji{/g} (blef). Mogą raz dziennie użyć czaru {g|SpellsFrigidTouch}lodowaty dotyk{/g}. Mają {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5."
   },
   "73c35918-2ac0-45be-ad7d-9a25ae7438ee": {
     "src": "82c8396c944e",
@@ -329,7 +329,7 @@
   },
   "7a57a285-62ed-4d67-ae62-af0b871ed74f": {
     "src": "676eecebb3b8",
-    "pl": "Choć wiele diabelstw odpowiada typowemu wizerunkowi, wiele innych zupełnie od niego odbiega. Te z innych linii mogą zupełnie inaczej przejawiać swoje dziedzictwo, zarówno w wyglądzie, jak i w zdolnościach.\nDiabelstwa o niepewnym dziedzictwie mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) i {g|Encyclopedia:Stealth}Skradania się{/g}. Mogą raz dziennie użyć czaru {g|SpellsResistEnergy}odporność na energię{/g}. Nie otrzymują kary do Charyzmy, jeśli mają poziomy zaklinacza lub mistycznego potomka z rodowodem Otchłani lub piekielnym."
+    "pl": "Choć wiele diabelstw odpowiada typowemu wizerunkowi, wiele innych zupełnie od niego odbiega. Te z innych linii mogą zupełnie inaczej przejawiać swoje dziedzictwo, zarówno w wyglądzie, jak i w zdolnościach.\nDiabelstwa o niepewnym dziedzictwie mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Charisma}Charyzmy{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g} (blef) i {g|Encyclopedia:Stealth}Skradania się{/g}. Mogą raz dziennie użyć czaru {g|SpellsResistEnergy}odporność na energię{/g}. Nie otrzymują kary do Charyzmy, jeśli mają poziomy zaklinacza lub mistycznego potomka z rodowodem Otchłani lub piekielnym."
   },
   "7b4264fb-33f0-428d-b3e4-fc047967cde1": {
     "src": "0714fbc98303",
@@ -349,7 +349,7 @@
   },
   "7e4ca819-0b7e-48d2-a99e-994c0ed95b9d": {
     "src": "7f1f5e47c370",
-    "pl": "Pomiot skazy nie ma w sobie empatii ani litości i często brzydzi się każdym stylem życia poza własnym. Zadaje innym dotkliwy ból duchowy i fizyczny, a potem bez końca rozdrapuje powstałe rany psychiczne.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsHideousLaughter}upiorny śmiech{/g}. Otrzymują premię rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom zauroczenia."
+    "pl": "Pomiot skazy nie ma w sobie empatii ani litości i często brzydzi się każdym stylem życia poza własnym. Zadaje innym dotkliwy ból duchowy i fizyczny, a potem bez końca rozdrapuje powstałe rany psychiczne.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Intelektu{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}. Mogą raz dziennie użyć czaru {g|SpellsHideousLaughter}upiorny śmiech{/g}. Otrzymują premię rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom zauroczenia."
   },
   "7eb62084-2bb7-41c7-8c91-7ecbc4d26001": {
     "src": "9c7777c3187f",
@@ -501,7 +501,7 @@
   },
   "b0a80ba7-eed8-4ef2-8a5d-d766d9f25612": {
     "src": "82fb363ab3d4",
-    "pl": "Zrodzeni z czeluści uwielbiają niszczyć, a zwłaszcza siać spustoszenie wśród tego, co inni uważają za cenne lub drogie. Być może przez tę wybuchowość inni zwykle im ustępują, co często zapewnia im upragnioną dominację.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsStoneCall}kamienny deszcz{/g}. Otrzymują premię rasową +2 do wszystkich {g|Encyclopedia:Dice}rzutów{/g} na potwierdzenie {g|Encyclopedia:Critical}trafień krytycznych{/g}."
+    "pl": "Zrodzeni z czeluści uwielbiają niszczyć, a zwłaszcza siać spustoszenie wśród tego, co inni uważają za cenne lub drogie. Być może przez tę wybuchowość inni zwykle im ustępują, co często zapewnia im upragnioną dominację.\nTakie diabelstwa mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Intelektu{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Perception}Percepcji{/g}. Mogą raz dziennie użyć czaru {g|SpellsStoneCall}kamienny deszcz{/g}. Otrzymują premię rasową +2 do wszystkich {g|Encyclopedia:Dice}rzutów{/g} na potwierdzenie {g|Encyclopedia:Critical}trafień krytycznych{/g}."
   },
   "b3251c85-3309-49ed-b56c-eda4b710bfab": {
     "src": "2e8eabff05ec",
@@ -537,7 +537,7 @@
   },
   "c3116ffc-bea9-475a-b5c1-b0954527f558": {
     "src": "2d117d9fe8fd",
-    "pl": "Dhampirze potomstwo vetali jest częściej owocem ciekawości lub eksperymentów niż miłości. Rodzi się z bystrym umysłem i skłonnością do zadawania pytań. Zwane ajibachana, jest władcze i rozwinięte ponad wiek, ale odraza przodków do pobożnych przejawia się w nim słabością w pobliżu miejsc świętych i bluźnierczych. Podobnie jak wampirzy rodzice, ajibachana łakną wiedzy i często oddają się nauce, ale śmiertelność każe im pracować ciężej i uczyć się szybciej. W ciągu kilku krótkich dekad mogą lepiej zrozumieć siebie i zgromadzoną wiedzę, niż udałoby się to kiedykolwiek ich wiecznie dziecinnym rodzicom.\nAjibachana mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Inteligencji{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g} i {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}."
+    "pl": "Dhampirze potomstwo vetali jest częściej owocem ciekawości lub eksperymentów niż miłości. Rodzi się z bystrym umysłem i skłonnością do zadawania pytań. Zwane ajibachana, jest władcze i rozwinięte ponad wiek, ale odraza przodków do pobożnych przejawia się w nim słabością w pobliżu miejsc świętych i bluźnierczych. Podobnie jak wampirzy rodzice, ajibachana łakną wiedzy i często oddają się nauce, ale śmiertelność każe im pracować ciężej i uczyć się szybciej. W ciągu kilku krótkich dekad mogą lepiej zrozumieć siebie i zgromadzoną wiedzę, niż udałoby się to kiedykolwiek ich wiecznie dziecinnym rodzicom.\nAjibachana mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Stealth}Skradania się{/g} i {g|Encyclopedia:Use_Magic_Device}Używania magicznych urządzeń{/g}."
   },
   "c3afe2d4-25d3-4718-b1f2-21e8f43becf0": {
     "src": "323e04f954d5",
@@ -621,7 +621,7 @@
   },
   "d8faf9b9-f9a9-4e21-990a-ba3a517a46ca": {
     "src": "1d847ac584cb",
-    "pl": "Żadna kobieta nie przeżywa narodzin dziecka, w którym ujawnił się rodowód qlippothów. W najlepszym razie pomiot qlippotha rozrywa matkę podczas porodu. W najgorszym wydziera się na świat jeszcze wcześniej.\nPozbawieni matki mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}. Mogą raz dziennie użyć czaru {g|SpellsBlur}rozmycie{/g}. Zyskują dodatkowy atak ugryzieniem, który zadaje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}."
+    "pl": "Żadna kobieta nie przeżywa narodzin dziecka, w którym ujawnił się rodowód qlippothów. W najlepszym razie pomiot qlippotha rozrywa matkę podczas porodu. W najgorszym wydziera się na świat jeszcze wcześniej.\nPozbawieni matki mają {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Intelligence}Intelektu{/g} oraz premię rasową +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g} i {g|Encyclopedia:Lore_Nature}Znawstwa (natura){/g}. Mogą raz dziennie użyć czaru {g|SpellsBlur}rozmycie{/g}. Zyskują dodatkowy atak ugryzieniem, który zadaje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}."
   },
   "da8feb8d-ff6a-4a5e-acea-21ebc2c6a512": {
     "src": "7348ef98e521",

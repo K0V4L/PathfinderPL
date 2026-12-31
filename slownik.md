@@ -27,6 +27,7 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Knowledge (Arcana / World) | Wiedza (tajemna / o świecie) |
 | Lore (Religion / Nature) | Znawstwo (religia / natura) |
 | Mobility / Athletics | Mobilność / Atletyka |
+| Witch / hag / night hag | wiedźma / jędza / nocna jędza |
 | Negative level | negatywny poziom |
 | Huge / Gargantuan / Colossal | olbrzymi / gigantyczny / kolosalny |
 | Mythic Path | ścieżka mityczna |
