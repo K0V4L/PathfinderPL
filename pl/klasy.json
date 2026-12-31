@@ -43,6 +43,10 @@
     "src": "3f4cf0b7e376",
     "pl": "W Lekkomyślnej postawie barbarzyńca przekazuje jej {g|Encyclopedia:Bonus}premię{/g} i {g|Encyclopedia:Penalty}karę{/g} wszystkim chętnym sojusznikom w promieniu 30 stóp. Aby wybrać tę moc szału, musi mieć moc szału Lekkomyślna postawa."
   },
+  "004f6302-1da3-4659-94de-fbb42f3bf4ee": {
+    "src": "86ab3c489ff4",
+    "pl": "Na 3. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 5 i {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw truciźnie. Na 9. poziomie odporność na elektryczność rośnie do 10, a premia do rzutów obronnych przeciw truciźnie do +4."
+  },
   "0057cd5a-e6b0-48b9-9add-a31a9dc1ba52": {
     "src": "fb8c821625d2",
     "pl": "Podstawowa {g|Encyclopedia:Speed}szybkość{/g} leśnika rośnie o 10 stóp."
@@ -123,6 +127,10 @@
     "src": "1a0efc8d65f9",
     "pl": "Na 10. poziomie władca mieczy może w ramach natychmiastowej {g|Encyclopedia:CA_Types}akcji{/g} wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciwko przeciwnikowi, który trafił go {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, o ile stworzenie to jest w jego {g|Encyclopedia:Reach}zasięgu{/g}."
   },
+  "01765484-0ff6-4240-853c-7925d6a350da": {
+    "src": "b4e06ee4b319",
+    "pl": "Taktyk: otrząśnięcie się"
+  },
   "018960ab-d36e-40dc-aae5-3f40c5cfde90": {
     "src": "f30aeaab1af7",
     "pl": "Wzmocnienie świętej księgi: świetlista energia"
@@ -162,6 +170,10 @@
   "01e757c9-04c1-44b8-b869-282a42c1e6e1": {
     "src": "cf497970745e",
     "pl": "Domena run"
+  },
+  "01e8dc85-41f2-408c-aa8c-fdd9159bf83a": {
+    "src": "746592ad2a83",
+    "pl": "Rodowód Otchłani"
   },
   "01ed822d-a0aa-4d18-acc9-54b36156a59e": {
     "src": "8f66836214a9",
@@ -343,6 +355,10 @@
     "src": "e5006a8cfe21",
     "pl": "Poszarpane ciało"
   },
+  "04099a10-7689-4e1c-ba45-507bbfa97364": {
+    "src": "ce1edfea6d6b",
+    "pl": "Awangardzista"
+  },
   "040db05a-b3f7-4451-8c6b-dcb9c7951a3c": {
     "src": "33a482fddac5",
     "pl": "Mistrzostwo aur"
@@ -515,6 +531,10 @@
     "src": "bbf560609524",
     "pl": "Skald biegle włada wszystkimi broniami prostymi i {g|Encyclopedia:Weapon_Proficiency}żołnierskimi{/g} oraz używa lekkich i średnich pancerzy oraz tarcz (z wyjątkiem tarcz wieżowych). Skald może rzucać {g|Encyclopedia:Spell}czary{/g} skalda w lekkim lub średnim pancerzu, a nawet z tarczą, bez zwykłej {g|Encyclopedia:Spell_Fail_Chance}szansy niepowodzenia czarów wtajemniczeń{/g}. Nie dotyczy to czarów wtajemniczeń zdobytych dzięki innym klasom. Tak jak inni rzucający czary wtajemniczeń, skald w ciężkim pancerzu ryzykuje niepowodzenie czaru, jeśli ma on komponenty somatyczne."
   },
+  "06608028-c16e-41ef-8c20-2bb37d01f94b": {
+    "src": "39cd01a27b8b",
+    "pl": "Baśniowy rodowód"
+  },
   "0660a2ed-d8b1-4a6c-9752-8373e0b87df5": {
     "src": "ea80e604ad70",
     "pl": "Pula krwi: Potęga drapieżnika"
@@ -611,6 +631,10 @@
     "src": "9d6f5178610e",
     "pl": "Od 1. poziomu poskramiacz bestii może swoim występem budzić zaciekłość w przywołanych i zwierzęcych sojusznikach (oraz w sobie), co chroni ich przed strachem i zwiększa ich zdolności bojowe. Aby występ zadziałał, sojusznik musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom zauroczenia i strachu oraz premię +1 z kompetencji do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią. Na 5. poziomie i co sześć następnych poziomów barda premia rośnie o 1, maksymalnie do +4 na 17. poziomie."
   },
+  "07124582-1e04-4d51-bed8-1b66992a06c1": {
+    "src": "5744dffccb90",
+    "pl": "Taktyk awangardy: dodatkowe użycie"
+  },
   "0712d022-0b00-4f7a-9f6d-cc9c5deaee82": {
     "src": "185e4cc9a882",
     "pl": "Na 9. poziomie święty miecza dodaje do {g|Encyclopedia:Dice}rzutów{/g} potwierdzających {g|Encyclopedia:Critical}trafienie krytyczne{/g} wybraną bronią swoją {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Intelligence}Inteligencji{/g} (minimum 0).\nPonadto przy spełnianiu wymagań {g|Encyclopedia:Feat}atutów{/g} może używać poziomu magusa zamiast {g|Encyclopedia:BAB}podstawowej premii do ataku{/g}."
@@ -687,6 +711,10 @@
     "src": "3f9827d2cef1",
     "pl": "Pożarte ciało: przybysz (zły)"
   },
+  "0818576d-afe3-4012-a632-980beaaf5ffe": {
+    "src": "2d01618f127b",
+    "pl": "Na 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów.\nDodatkowe atuty niebiańskiego rodowodu: Unik, {g|FeatureExtendSpell}Przedłużenie czaru{/g}, Żelazna wola, Zwinne manewry, Wzmocnione przywoływanie, Doskonałe przywoływanie, Skupienie na umiejętności ({g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}), Finezja w broni."
+  },
   "08192978-038f-4d24-a4b8-e4860aa3c88a": {
     "src": "86b0df25c2b8",
     "pl": "Czarujący uśmiech"
@@ -722,6 +750,10 @@
   "0877a824-d938-4b47-85ff-df77395508b6": {
     "src": "4e237c018bdd",
     "pl": "Broń z potężniejszą zgubą"
+  },
+  "08793fd0-00e9-4f94-b52b-ce7a9645f642": {
+    "src": "1d7b2635da70",
+    "pl": "Żywiołowy rodowód: woda"
   },
   "087b4c66-3555-45d9-ae04-80283f927d30": {
     "src": "1882d4e22f3b",
@@ -947,6 +979,10 @@
     "src": "c39d78a01e8f",
     "pl": "Na 20. poziomie alchemik dokonuje wielkiego odkrycia. Dla wielu alchemików obietnica takiego odkrycia jest głównym celem eksperymentów i ciężkiej pracy."
   },
+  "0ae4ef40-fbcc-471f-b08d-70d341f5d430": {
+    "src": "1d7b2635da70",
+    "pl": "Żywiołowy rodowód: woda"
+  },
   "0af0a2ca-d6e1-409e-8b44-1ca0515daf08": {
     "src": "b290fdf73e25",
     "pl": "Wyrocznia z tajemnicą natury dodaje do {g|Encyclopedia:Skills}umiejętności{/g} klasowych {g|Encyclopedia:Athletics}Atletykę{/g} i {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g}."
@@ -1054,6 +1090,10 @@
   "0c110dcd-74de-4785-bfde-e6fbe6965190": {
     "src": "34e45babcb21",
     "pl": "Gdy liczba {g|Encyclopedia:HP}punktów wytrzymałości{/g} szamana spadnie poniżej 0, jego stan automatycznie się stabilizuje, a on zyskuje na {g|Encyclopedia:Dice}1k4{/g} {g|Encyclopedia:Combat_Round}rund{/g} {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 1. Na 15. poziomie rośnie ono do szybkiego leczenia 3."
+  },
+  "0c1560db-12d8-4a59-8b30-195bcfda9b3d": {
+    "src": "c48da41603e8",
+    "pl": "Piekielny rodowód"
   },
   "0c1fd9a9-9301-4d9b-b996-69ce099c0466": {
     "src": "3eab5f498fff",
@@ -1222,6 +1262,10 @@
   "0ed6a52d-b2bb-4eb6-a79d-89058fea7ae7": {
     "src": "195b79e53f21",
     "pl": "Fałszywa gwiazda"
+  },
+  "0ed93c38-19ed-49cd-a8f5-c98bd0ace73b": {
+    "src": "4382a3cfdce0",
+    "pl": "Dodatkowa {g|Encyclopedia:Skills}umiejętność{/g} klasowa z tajemnego rodowodu."
   },
   "0eef4679-babd-4633-b8d3-76db0679c607": {
     "src": "c3e0dfe4b418",
@@ -1543,6 +1587,14 @@
     "src": "69fadfbd37cf",
     "pl": "Przy określaniu {g|Encyclopedia:Penalty}kar{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} za walkę dwiema broniami każda {g|Encyclopedia:Light_Weapon}jednoręczna{/g} broń z wyćwiczonej grupy liczy się dla wojownika jak broń lekka."
   },
+  "12a8cb3b-adb8-4152-adc0-09c4b793d1b1": {
+    "src": "d630e5be2bcb",
+    "pl": "Opowieści często mówią o kitsune z wieloma ogonami, ale mało kto wie, że potencjał ten ma mniej niż jeden kitsune na tysiąc. Tacy zwykle mają we krwi magiczną osobliwość albo błogosławieństwo boskiej opiekunki swojej rasy. Dlatego większość tych, którzy władają mistyczną mocą nowych ogonów, zyskuje moce zaklinacza i staje się dziedzicami dziewięciu ogonów."
+  },
+  "12af424d-450e-42a9-a777-3f37bb2d3783": {
+    "src": "0bdb23aa8fa8",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nOchrona przed energią: Ten czar zapewnia tymczasową niewrażliwość na rodzaj energii wybrany przy rzucaniu (kwas, zimno, elektryczność, ogień lub dźwięk). Gdy czar pochłonie 12 punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 120 punktów na 10. poziomie), wyczerpuje się."
+  },
   "12b1bc26-073d-48e9-a647-d85bc16ce553": {
     "src": "c09a89729750",
     "pl": "Na 14. poziomie, gdy przyzywacz gromów używa zdolności Zew burzy, {g|Encyclopedia:Damage}obrażenia{/g} od błyskawic rosną do {g|Encyclopedia:Dice}5k6{/g} (lub 5k10 na otwartej przestrzeni podczas burzy)."
@@ -1743,6 +1795,10 @@
     "src": "378f672fed94",
     "pl": "Od 4. poziomu, gdy dworski poeta rzuca {g|Encyclopedia:Spell}czar{/g} zadający {g|Encyclopedia:Damage}obrażenia{/g} {g|Encyclopedia:HP}punktom wytrzymałości{/g}, dodaje do nich +1. Na każde cztery poziomy powyżej 4. dodaje kolejne +1 do obrażeń od czarów, maksymalnie +5 na 20. poziomie. Ponadto dworski poeta zapewnia tę {g|Encyclopedia:Bonus}premię{/g} do obrażeń od czarów wszystkim sojusznikom objętym jego Wnikliwą kontemplacją."
   },
+  "14e89253-b3a1-4ce0-bea3-d57df81fe881": {
+    "src": "cc1bcfd3d1d6",
+    "pl": "Przekazanie energii pozytywnej wywołuje falę, która zadaje {g|Encyclopedia:Damage}obrażenia{/g} wszystkim nieumarłym w promieniu 30 stóp od zaklinacza. Liczba zadanych obrażeń wynosi {g|Encyclopedia:Dice}3k6{/g} punktów na 9. poziomie plus 1k6 punktów na każde dwa poziomy zaklinacza powyżej 9. (4k6 na 11., 5k6 na 13. itd.). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + 1/2 poziomu zaklinacza + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
   "15018fcd-e1b2-48ff-a6cc-4a158695f6a8": {
     "src": "384776aab7bc",
     "pl": "Osąd: ochrona"
@@ -1758,6 +1814,10 @@
   "151cebf9-7c63-491f-b871-3d0c4cc7560e": {
     "src": "567eb50352a5",
     "pl": "Na 12. poziomie manipulator czasu potrafi na chwilę spowolnić otaczający go świat, aby uniknąć niebezpieczeństwa. Może wykonywać {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja (blef){/g} zamiast {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g}."
+  },
+  "15239ff8-2e9f-472c-912a-e46ca3efa2c0": {
+    "src": "2cd044fd2238",
+    "pl": "Twoich wrogów smaga brutalna burza piaskowa. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g} na poziom {g|Encyclopedia:Spell}czaru{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej będą {g|ConditionBlind}oślepieni{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rund{/g}."
   },
   "1533529a-b972-4216-86d7-f86f48971161": {
     "src": "ff7b753aee52",
@@ -1790,6 +1850,10 @@
   "15624af5-cb42-4d49-8186-3881e2c0bf58": {
     "src": "02f8fdefc31a",
     "pl": "Taktyka wojownika"
+  },
+  "1573c944-bc14-4885-84b6-2271e07bdaba": {
+    "src": "a44df2a4a1d2",
+    "pl": "Odporności demona"
   },
   "157bc7ff-1013-4175-858c-529516082672": {
     "src": "ade3e4adcc51",
@@ -1910,6 +1974,10 @@
   "16ec2bdc-8e3a-4d6c-ba3f-c9a8cb6de076": {
     "src": "7252e47d892a",
     "pl": "Na 2. poziomie kawalerzysta może w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} odmówić krótką modlitwę, która napełnia go wiarą we własne siły. W ciągu następnej minuty może otrzymać {g|Encyclopedia:Bonus}premię{/g} z kompetencji równą modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} do następnego {g|Encyclopedia:Attack}rzutu na atak{/g}, {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} lub {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Zdolności może użyć do czterech razy dziennie.\nPonadto przy określaniu efektów przekazywania energii lub nakładania rąk kawalerzysta dodaje połowę swojego poziomu do posiadanych poziomów paladyna lub kapłana."
+  },
+  "16ee5f9b-bd46-460a-92da-1a0ef5e64222": {
+    "src": "3e9c0c005714",
+    "pl": "Sylwański zaklinacz"
   },
   "16f1cf38-9c24-44c3-8099-cb9c5a703236": {
     "src": "fb7be1b0cdce",
@@ -2431,6 +2499,10 @@
     "src": "84b1771db344",
     "pl": "Od 3. poziomu przy określaniu, czy inkwizytor otrzymuje {g|Encyclopedia:Bonus}premię{/g} ze swoich {g|Encyclopedia:Feat}atutów{/g} współpracy, wszyscy jego sojusznicy liczą się tak, jakby mieli te same atuty. Sojusznicy nie otrzymują premii z tych atutów, chyba że sami je mają. Aby inkwizytor otrzymał premię, pozycja i {g|Encyclopedia:CA_Types}działania{/g} sojuszników muszą spełniać warunki opisane w atucie współpracy."
   },
+  "1c8f13af-6ca3-4ee7-ad9a-f6221cc242cd": {
+    "src": "2fc855e675a9",
+    "pl": "Na 20. poziomie twoje ciało wzbiera tajemną mocą. Wszystkie {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu {g|Encyclopedia:Spell}czaru{/g} lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} automatycznie kończą się sukcesem."
+  },
   "1c918a3f-adcf-490d-b1ba-89352091bab8": {
     "src": "08cf5bdc4aca",
     "pl": "Zaprzysięgły wróg: ugodzenie"
@@ -2575,6 +2647,10 @@
     "src": "5431fe2e48ba",
     "pl": "Szaman zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 10. Ponadto w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może przywołać lodowy podmuch jako wybuch o promieniu 20 stóp w widocznym punkcie w odległości do 30 stóp. Podmuch zadaje każdemu objętemu nim stworzeniu {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} na poziom szamana. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} celu zmniejsza te obrażenia o połowę. Szaman może używać tej zdolności trzy razy dziennie."
   },
+  "1ddea88b-7009-4a6c-b9c7-4185a0484be6": {
+    "src": "7633f3931e16",
+    "pl": "Dziedzic dziewięciu ogonów"
+  },
   "1dec7e0a-b2db-4f5d-8009-71c100871e3c": {
     "src": "4b4980550735",
     "pl": "Obrona przed manewrami bojowymi"
@@ -2603,6 +2679,10 @@
     "src": "8915a5c8479a",
     "pl": "Kwasowa strzałka"
   },
+  "1e2ebe87-5c5b-4d9d-8907-816f59b7db55": {
+    "src": "fa92368b1f9e",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nSzał: Każde stworzenie pod wpływem efektu otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wolę{/g} i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}. Poza tym efekt jest taki sam jak szał barbarzyńcy, ale po jego zakończeniu cele nie są {g|ConditionFatigued}zmęczone{/g}. Podczas szału cel nie może używać czarów."
+  },
   "1e574c7a-2a7f-42cc-b019-6958199b603f": {
     "src": "347115299f4e",
     "pl": "Od 5. poziomu ilekroć kinetyk używa z podmuchem jednej lub kilku infuzji, zmniejsza łączny koszt przepalenia infuzji o 1.\nŁączny koszt użytych infuzji nie może przez to spaść poniżej 0.\nNa 8., 11., 14., 17. i 20. poziomie zmniejsza koszt przepalenia o kolejny 1 punkt."
@@ -2610,6 +2690,10 @@
   "1e66858f-b9bf-4118-af26-12326ec1026a": {
     "src": "0aeee3b24feb",
     "pl": "Silna pozycja czarodziejów w kulturze elfów wpływa na to, jak widzą siebie nawet elfy, które nimi nie są. Wielu elfich magusów nie uważa się za mistrzów łączenia walki i magii, lecz za odmianę czarodziejów, którzy badają wpływ ruchu i technik fizycznych na rzucanie czarów. Wierzą, że ich zdolność rzucania czarów w walce wyrasta z idei „tańca czarów”, który sam jest po prostu kolejnym rodzajem czarodziejstwa."
+  },
+  "1e745122-667c-47de-a202-2f26189dd64d": {
+    "src": "061f37302ba4",
+    "pl": "Od 10. poziomu stygijski pogromca może zmienić się w atramentowoczarną chmurę mgły. W tej postaci nie otrzymuje {g|Encyclopedia:Damage}obrażeń{/g} od broni niemagicznych. Otrzymuje też tylko połowę obrażeń ze wszystkich źródeł z wyjątkiem widmowego dotyku oraz obrażeń świętych, boskich i od mocy. Pogromca może używać tej zdolności przez liczbę minut dziennie równą swojemu poziomowi. Minuty te nie muszą następować po sobie, ale trzeba je zużywać w odcinkach 1-minutowych."
   },
   "1e7dfde2-aa75-48af-b2e8-478b24126f38": {
     "src": "67d243c77eb6",
@@ -2719,6 +2803,10 @@
     "src": "5cefb9529e9d",
     "pl": "Upiorny wierzchowiec"
   },
+  "1fb8b931-d82c-4605-ae8d-c23551528e01": {
+    "src": "5ee5f1dac62c",
+    "pl": "Ta istota nie może się poruszać."
+  },
   "1fbcd65e-4f80-4b5a-b737-a8e600f3f21b": {
     "src": "34871da1d786",
     "pl": "Dzika przemiana II"
@@ -2742,6 +2830,10 @@
   "20125c3d-21d8-4f62-ab55-01b91f035473": {
     "src": "c7cf7be2c9c9",
     "pl": "Zwierzęca postać"
+  },
+  "20172559-dc39-4337-958c-91ac95a4506a": {
+    "src": "99e227abfd8e",
+    "pl": "Poszukiwacze często badają starożytne urządzenia, stare księgi i dziwne magiczne przedmioty, aby dowiedzieć się więcej o swoim rodowodzie. Dzięki tej ciekawości i wrodzonej smykałce do rozgryzania rzeczy dziwnych i niezwykłych {g|Encyclopedia:Trickery}Złodziejstwo{/g} staje się {g|Encyclopedia:Skills}umiejętnością{/g} klasową poszukiwacza. Ponadto od 1. poziomu poszukiwacz dodaje połowę poziomu zaklinacza do {g|Encyclopedia:Check}testów{/g} umiejętności Złodziejstwo (minimum +1)."
   },
   "20237894-5205-4bc0-b9ba-0df0329b1872": {
     "src": "1ad94bca89fc",
@@ -2778,6 +2870,10 @@
   "20b623d7-1685-4612-b280-5e38cd59614f": {
     "src": "e23621e57725",
     "pl": "Odporność na ogień"
+  },
+  "20bc1b81-e55d-4966-9eab-c11a91567fb5": {
+    "src": "aa4855994b19",
+    "pl": "Niebiański rodowód"
   },
   "20c998c2-059b-4b40-ae3c-648d2f4b64eb": {
     "src": "848f4b0557df",
@@ -2999,6 +3095,10 @@
     "src": "d6ed51eaf8a2",
     "pl": "Smoczy rodowód: czerwony"
   },
+  "231d346b-2463-4a76-b380-5d0ef3eb76b3": {
+    "src": "857c905b7911",
+    "pl": "Od 15. poziomu, gdy rzucasz {g|Encyclopedia:Spell}czar{/g} przywołania, który sprowadza więcej niż jedną istotę, łączna liczba przywołanych istot rośnie o jeden."
+  },
   "2322b9fe-b301-4532-80c7-7707997f92b2": {
     "src": "99e89d1fffe8",
     "pl": "Podmuch lodu: kinetyczne ostrze"
@@ -3154,6 +3254,10 @@
   "2559cb8a-100e-4d67-8314-9fadec580647": {
     "src": "e2e2da45f02a",
     "pl": "Większa forma (pająk)"
+  },
+  "255d4ce4-6a07-47ae-ba98-6f3f9404e357": {
+    "src": "46d6a8bd4b8f",
+    "pl": "Od 1. poziomu możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} wysunąć pazury. Liczą się one jako {g|Encyclopedia:NaturalAttack}broń naturalna{/g} i pozwalają wykonać w ramach pełnego ataku dwa ataki pazurami z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g}. Każdy z tych ataków zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k3, jeśli twój rozmiar jest mały) plus twój modyfikator z {g|Encyclopedia:Strength}Siły{/g}. Od 5. poziomu pazury te liczą się jako broń magiczna na potrzeby pokonywania {g|Encyclopedia:Damage_Reduction}RO{/g}. Na 7. poziomie obrażenia rosną o jeden stopień, do 1k6 punktów (1k4, jeśli twój rozmiar jest mały). Na 11. poziomie pazury stają się bronią {g|EnhancementFlaming}płonącą{/g} i przy trafieniu zadają dodatkowo 1k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Możesz używać pazurów przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} dziennie równą 3 + twój modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g}. Rundy nie muszą następować po sobie."
   },
   "2562e1be-2438-44d3-a60f-efb758f4459c": {
     "src": "feb046740afe",
@@ -3571,6 +3675,10 @@
     "src": "9643cda52f64",
     "pl": "Mistrz wiedzy"
   },
+  "291eb6c6-22e3-44c9-92fe-95c2bbeee063": {
+    "src": "0019d0754f9e",
+    "pl": "Demoniczna potęga"
+  },
   "29267b9e-d07e-499e-b86d-7edad44cb184": {
     "src": "6b14acb05085",
     "pl": "Mutacja zarazy: Zanik mięśni"
@@ -3642,6 +3750,10 @@
   "29aa4ddb-e3fd-4aa0-88e5-f273786351b9": {
     "src": "f47f787d06ac",
     "pl": "Magiczna broń: porażająca"
+  },
+  "29f51c98-f7a2-4b86-af27-af272a243446": {
+    "src": "e9e578b4b7ba",
+    "pl": "Umiejętność klasowa: Znawstwo (religia)"
   },
   "29f7fcb8-ab3b-4a2c-8510-30015d157e8f": {
     "src": "795f115fd2d2",
@@ -3846,6 +3958,10 @@
   "2c507526-08b5-472f-a05c-d2627af491f5": {
     "src": "a706f4a4f5dd",
     "pl": "Zaklęcie ducha: płonąca"
+  },
+  "2c61471c-15ab-4386-a9e3-ebffb25f65af": {
+    "src": "8590d229d791",
+    "pl": "Bujne korony drzew i pulsująca żywotność lasu napełniają cię wigorem. Ty i wszyscy sojusznicy w promieniu 30 stóp odzyskujecie {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:HP}punktów wytrzymałości{/g} na poziom {g|Encyclopedia:Spell}czaru{/g}."
   },
   "2c78d8f8-385c-4417-8378-18644c9bc845": {
     "src": "c1ed3de1058a",
@@ -4151,6 +4267,14 @@
     "src": "645d45710766",
     "pl": "Możesz przywołać ducha wielkiego wojownika spośród swoich przodków i pozwolić mu się opętać, aby samemu walczyć jak potężny wojownik. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z usprawnienia do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g} oraz premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Podczas opętania twoja {g|Encyclopedia:BAB}podstawowa premia do ataku{/g} jest równa twojemu poziomowi wyroczni (co może dać ci dodatkowe {g|Encyclopedia:Attack}ataki{/g}), a każda broń, którą władasz, zyskuje zaklęcie {g|EnhancementKeen}ostra{/g}. Możesz używać tej zdolności przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} za każde 2 posiadane poziomy wyroczni. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 rundzie. Objawienie to można wybrać od 11. poziomu."
   },
+  "30569881-04d6-4e2f-a40f-f0f839477e88": {
+    "src": "3f15628bd908",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nOdporność na energię: Ten czar zapewnia stworzeniu ograniczoną ochronę przed {g|Encyclopedia:Damage}obrażeniami{/g} od jednego wybranego rodzaju energii: kwasu, zimna, elektryczności, ognia lub dźwięku. Cel zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na wybraną energię: za każdym razem, gdy otrzymuje takie obrażenia (ze źródła naturalnego lub magicznego), są one zmniejszane o 10 punktów, zanim uszczuplą jego {g|Encyclopedia:HP}punkty wytrzymałości{/g}. Odporność rośnie do 20 punktów na 7. poziomie i do maksymalnie 30 punktów na 11. poziomie. Czar chroni też ekwipunek celu."
+  },
+  "30589f64-1789-4959-bb12-cb707d81882d": {
+    "src": "61cea5e0ff9a",
+    "pl": "Geomancja: Podziemia"
+  },
   "3066fe98-162d-44f2-b1f8-c4284316af18": {
     "src": "4b0ac534dce2",
     "pl": "Podmuch burzy piaskowej"
@@ -4206,6 +4330,10 @@
   "30e8bc16-c50c-427d-86f5-970c2c5adbb3": {
     "src": "038c6c9a6af9",
     "pl": "Boscy myśliwi mają biegłość we wszystkich prostych i {g|Encyclopedia:Weapon_Proficiency}bojowych broniach{/g}, lekkich i średnich pancerzach oraz tarczach (oprócz tarcz wieżowych)."
+  },
+  "30ef4c3b-6791-4c07-85e2-924c763d3374": {
+    "src": "c0e73cf30f37",
+    "pl": "Moc szkoły"
   },
   "30f17223-8d9f-4a1c-8dae-0f22a5b9686c": {
     "src": "4f7fdd7ac5ed",
@@ -4275,6 +4403,10 @@
     "src": "8ffa0a8423b0",
     "pl": "Gierki umysłowe"
   },
+  "31e4b6cb-a4f9-4ce4-a997-f103eefcdd80": {
+    "src": "7b82a1c6d02a",
+    "pl": "Magiczna więź"
+  },
   "31f0492b-3346-4833-a878-85facc9195c3": {
     "src": "a38ba541e2c7",
     "pl": "Jazda przez wymiary"
@@ -4319,6 +4451,10 @@
     "src": "7dbf595a1237",
     "pl": "Mistyczni rycerze łączą zdolności klas walczących i rzucających czary: w jednej chwili ciskają w przeciwników magią, a w następnej powalają ich stalą. Równie dobrze czują się w wirze walki, jak i na tyłach, skąd rzucają czary bezpiecznie ukryci za towarzyszami. Ta wszechstronność czyni z nich cennych sojuszników, gdy nie wiadomo, jak potoczy się nadchodząca bitwa."
   },
+  "327793bc-8b8f-4828-a1fa-063324b3cc4d": {
+    "src": "40741fa10b3d",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nWygnanie: Ten czar to potężniejsza wersja czaru {g|SpellsDismissal}odprawienie{/g}. Pozwala wygnać z twojego macierzystego planu istoty spoza niego. Możesz wygnać stworzenia o łącznej liczbie 2 {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} w promieniu 30 stóp, zaczynając od tych najbliżej środka czaru."
+  },
   "327d2517-869d-4691-9840-2692fdbe05ce": {
     "src": "a8a25414adfa",
     "pl": "Łuskowate pięści wyrosły z tradycji wojowniczych mnichów, których uczyli smoczy mistrzowie. Odrzucają bierną zadumę nad sobą na rzecz niezachwianej pewności siebie. Uczą się łączyć brutalne zastraszanie z bezczelną dzikością pradawnego smoka, aby niszczyć wrogów."
@@ -4358,6 +4494,10 @@
   "32c9f07f-175a-4616-a1b4-3391cd4c6916": {
     "src": "ac042ebce8c8",
     "pl": "Za każdym razem, gdy druid {g|Encyclopedia:Rest}odpoczywa{/g}, przygotowuje ograniczoną liczbę {g|Encyclopedia:Spell}czarów{/g}. Może poświęcić przygotowany czar, aby zamiast niego rzucić czar przywołania."
+  },
+  "32d57af3-7696-4888-a32f-4cfa62e3786c": {
+    "src": "82cff546b9ad",
+    "pl": "Postać cienistej mgły"
   },
   "32e5ada2-6259-40c5-b658-f0a626c2e613": {
     "src": "3f8a4d10bd39",
@@ -4598,6 +4738,10 @@
   "358e2ca5-e706-4497-bbc7-2da8efdabc70": {
     "src": "3689acb6e16a",
     "pl": "Podmuch krwi"
+  },
+  "359a0740-6868-4704-a141-67afdfd6e978": {
+    "src": "c62ff7b1bfb1",
+    "pl": "Awangardziści to dowódcy polowi, którzy stawiają na brutalność walki i prowadzą sojuszników do krwawego zwycięstwa. Awangardzista szybko reaguje na niebezpieczeństwo. To cenny zwiadowca, zdolny oficer i wprawny taktyk."
   },
   "359cc502-8610-4637-b7ca-f6d637b8cd25": {
     "src": "8cbafa90885e",
@@ -4918,6 +5062,10 @@
   "386678b1-4a49-4bc2-9396-be0bb7ace511": {
     "src": "c903ba55ad0a",
     "pl": "Wielki mutagen: kondycja i siła"
+  },
+  "3866f426-664d-43ef-a652-bedb68db287a": {
+    "src": "5b8fb25120a9",
+    "pl": "Na 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów."
   },
   "388a5d19-1663-408e-9903-70610ce1f01e": {
     "src": "a954cd751632",
@@ -5363,6 +5511,10 @@
     "src": "a3f2655b7b46",
     "pl": "Od 20. poziomu każdy kij w rękach mistrza kija zadaje {g|Encyclopedia:Damage}obrażenia{/g}, jakby był o trzy kategorie {g|Encyclopedia:Size}rozmiaru{/g} większy."
   },
+  "3e20bdef-a600-46cd-8fca-badef2e1b777": {
+    "src": "9960081fe6a9",
+    "pl": "Zaklinacz mędrzec"
+  },
   "3e233786-1f30-455c-b662-14bf2d56a1cf": {
     "src": "84909fcad3c7",
     "pl": "Boska więź z bronią (+3)"
@@ -5679,6 +5831,10 @@
     "src": "9f2685efd851",
     "pl": "Magia w ciężkim pancerzu"
   },
+  "419ef9a1-9b5d-42b9-b5fb-7169fdd55abc": {
+    "src": "1ce93d43c599",
+    "pl": "Umiejętność klasowa: Znawstwo (natura)"
+  },
   "419f9af9-a6e6-4ff6-93a5-4bd4cee5b56c": {
     "src": "39d90793f2d8",
     "pl": "Na 3. poziomie metamorf zyskuje 25% szans na zanegowanie {g|Encyclopedia:Critical}trafień krytycznych{/g} i {g|Encyclopedia:Damage}obrażeń{/g} z precyzji, podobnie jak dzięki odkryciu Ochrona organów. Szansa ta rośnie do 50% na 6. poziomie i do 75% na 18. poziomie."
@@ -5690,6 +5846,10 @@
   "41a1e3cf-f305-4a2b-9413-3193c4c166f1": {
     "src": "ae57c44409b9",
     "pl": "Dumny i nieustraszony gryf bez reszty oddaje się ochronie swojego terytorium. W wielu kulturach te królewskie bestie są czczone jako symbole wolności i siły."
+  },
+  "41c125de-910c-42a3-b74c-9b000ba6c044": {
+    "src": "4955889d1644",
+    "pl": "Gdy stosujesz do {g|Encyclopedia:Spell}czaru{/g} {g|Encyclopedia:Feat}atut{/g} metamagii, który podnosi poziom zużywanej komórki o co najmniej jeden, {g|Encyclopedia:DC}ST{/g} czaru rośnie o +1. Ta premia nie kumuluje się sama ze sobą i nie dotyczy czarów zmodyfikowanych atutem {g|FeatureHeightenSpell}Podwyższenie czaru{/g}."
   },
   "41c57354-8e51-472c-8f20-08c09778fe50": {
     "src": "f2100412d0de",
@@ -5843,6 +6003,10 @@
     "src": "bf2d4ef165eb",
     "pl": "Uczeń piki otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko stworzeniom większym od siebie. Premia rośnie o 1, jeśli stworzenie jest większe o dwie kategorie {g|Encyclopedia:Size}rozmiaru{/g}. Na 6. poziomie premia rośnie do +3 przeciwko stworzeniom większym o trzy kategorie, a na 12. poziomie do +4 przeciwko stworzeniom większym o cztery kategorie."
   },
+  "434bbdc2-0445-4e30-8929-71618a927012": {
+    "src": "534b6b1bb349",
+    "pl": "Twoja więź z naturą dotyczy bardziej zwierząt niż kaprysów."
+  },
   "4357d5dd-de0a-4c2c-8833-4a3a3b38c133": {
     "src": "3455771b2534",
     "pl": "Na 1. poziomie sohei zyskuje konia jako wierzchowca. Może wydać 1 punkt z puli ki, aby zapewnić wierzchowcowi na 1 godzinę na poziom liczbę {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} równą swojemu podwojonemu poziomowi."
@@ -5871,6 +6035,10 @@
     "src": "d3d3a90e9ccc",
     "pl": "Gniewnokształtny potrafi zadawać ciosy, które miażdżą wrogów. Działa to jak zdolność klasowa pazury zmiennokształtnego, ale jego {g|Encyclopedia:NaturalAttack}broń naturalna{/g} liczy się jako grzmotnięcia. Ponadto straszliwe grzmotnięcie zadaje więcej {g|Encyclopedia:Damage}obrażeń{/g} niż zwykłe. Na 1. poziomie zadaje 2 dodatkowe punkty obrażeń. Liczba ta rośnie do 5 na 5. poziomie, 7 na 10. i 10 na 15. Konstruktom straszliwe grzmotnięcie szkodzi jeszcze bardziej: oprócz premii przeciwko wszystkim stworzeniom zadaje im 5 punktów obrażeń na 1. poziomie, 10 na 5., 15 na 10. i 20 na 15.\nGniewnokształtny w naturalnej postaci może bez ograniczeń w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zyskać dwa grzmotnięcia i używać ich jako broni. Grzmotnięcie jest głównym atakiem naturalnym, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} (1k3, jeśli gniewnokształtny jest {g|Encyclopedia:Size}mały{/g}). Wraz z poziomami moc grzmotnięć rośnie. Na 3. poziomie grzmotnięcia omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro. Na 7. poziomie obrażenia grzmotnięć rosną do 1k6 (1k4, jeśli jest mały). Na 11. poziomie obrażenia grzmotnięć rosną do 1k8 (1k6, jeśli jest mały). Na 13. poziomie obrażenia grzmotnięć rosną do 1k10 (1k8, jeśli jest mały). Na 17. poziomie kość obrażeń nie rośnie, ale mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wynosi ×3. Na 19. poziomie grzmotnięcia omijają RO N/adamantyt i N/—."
   },
+  "43e7af69-4257-448e-bcc9-614a46f3a6e2": {
+    "src": "7cc7320c57ba",
+    "pl": "Uszczuplona księga czarów"
+  },
   "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
     "src": "a8c0f062feb6",
     "pl": "Wielki kognatogen, który zapewnia alchemikowi {g|Encyclopedia:Bonus}premię{/g} alchemiczną +8 do {g|Encyclopedia:Intelligence}Inteligencji{/g}, premię alchemiczną +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, premię alchemiczną +4 do {g|Encyclopedia:Wisdom}Roztropności{/g} i premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Dopóki działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, a po jego zakończeniu 2 punkty {g|Encyclopedia:AbilityDamage}obrażeń{/g} każdego z tych atrybutów."
@@ -5878,6 +6046,10 @@
   "43f1cb33-4aaa-4458-9433-b99431abf68a": {
     "src": "d2164cb770ce",
     "pl": "Potężniejszy szał"
+  },
+  "44016966-5201-46aa-afc5-c79f221b8e8d": {
+    "src": "019953570ca4",
+    "pl": "Stalagmity i stalaktyty atakują twoich wrogów i przygważdżają ich do ziemi. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g} na poziom {g|Encyclopedia:Spell}czaru{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} nie będą mogli się poruszać."
   },
   "440dca9b-7f83-412d-a2da-666f1e8a7edb": {
     "src": "9079f77d9a96",
@@ -6163,6 +6335,10 @@
     "src": "6e7fec1ca311",
     "pl": "Na 10. poziomie wściekły pies zyskuje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}. {g|Encyclopedia:Damage}Obrażenia{/g} od każdego trafienia bronią lub {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g} są mniejsze o 1. Na 13. poziomie i co 3 następne poziomy redukcja rośnie o 1, maksymalnie do RO 4/— na 19. poziomie. Może zmniejszyć obrażenia do 0, ale nie poniżej. Bestia bojowa zyskuje taką samą redukcję obrażeń jak wściekły pies."
   },
+  "46dee21f-a12a-4876-8c24-b31c61766744": {
+    "src": "ad27a58c53f8",
+    "pl": "Zaklinacz mieszanej krwi zyskuje dodatkowy, drugorzędny rodowód. Otrzymuje z niego tylko dodatkową {g|Encyclopedia:Skills}umiejętność{/g} klasową i dodatkowe {g|Encyclopedia:Spell}czary{/g}."
+  },
   "46ef1fdd-b95e-43d2-80b4-4838ffb79926": {
     "src": "0904d758cf93",
     "pl": "Cios stylu"
@@ -6262,6 +6438,10 @@
   "4832a4f8-712e-4085-9ecf-cc80959a04e4": {
     "src": "6995561db4c3",
     "pl": "Biegłości zabójcy"
+  },
+  "4832f22e-3833-469e-a2f9-1f9689585902": {
+    "src": "d3524bdf6f93",
+    "pl": "Na 1. poziomie nawiązujesz bliską więź ze zwierzęcym towarzyszem. W odróżnieniu od zwykłych zwierząt tego gatunku {g|Encyclopedia:Hit_Dice}Kostki Wytrzymałości{/g}, zdolności, {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Feat}atuty{/g} zwierzęcego towarzysza rozwijają się wraz z poziomami zaklinacza. Jeśli postać otrzymuje zwierzęcego towarzysza z więcej niż jednego źródła, jej efektywne poziomy sumują się przy określaniu statystyk i zdolności towarzysza. Większość zwierzęcych towarzyszy zwiększa {g|Encyclopedia:Size}rozmiar{/g}, gdy ich pan osiągnie 4. lub 7. poziom, zależnie od towarzysza."
   },
   "4845a8a1-b974-419a-90cd-ff4976403bc5": {
     "src": "c97cc579f6c6",
@@ -6619,6 +6799,14 @@
     "src": "aed7ed22fc39",
     "pl": "Podczas szału barbarzyńcę otacza aura grozy. {g|Encyclopedia:Alignment}Dobre{/g} stworzenia obok niego są {g|ConditionShaken}wstrząśnięte{/g}, a na początku jego tury otrzymują {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń siecznych{/g}, bo na ich ciałach otwierają się dziesiątki małych ran. Neutralne stworzenia obok barbarzyńcy są wstrząśnięte, ale nie otrzymują {g|Encyclopedia:Damage}obrażeń{/g}. Aura nie działa na złe stworzenia."
   },
+  "4bf3ff19-03c2-45b3-91ba-9bedc4608232": {
+    "src": "ae18f09325bb",
+    "pl": "Geomancja: Otchłań"
+  },
+  "4c21332f-3b8d-4b9b-99da-ad736c0b5b34": {
+    "src": "aef6f840612a",
+    "pl": "Arkana rodowodu"
+  },
   "4c2ad38b-1b57-4a3d-985d-803d70c01108": {
     "src": "e95343ea7401",
     "pl": "Rycerz Piekła: bluźniercza"
@@ -6699,6 +6887,10 @@
     "src": "391fe4a6ffc6",
     "pl": "Ilekroć magus wzmacnia broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby nadać broni specjalną zdolność {g|EnhancementBane}zguba{/g}."
   },
+  "4d4279ce-efe2-4c31-9e2b-360171962573": {
+    "src": "f13565eba157",
+    "pl": "Empirejski rodowód"
+  },
   "4d4861f1-31d6-40bb-b2f4-ae7e21a4a851": {
     "src": "d87471f4819e",
     "pl": "Wykrywa magiczne aury działających {g|Encyclopedia:Spell}czarów{/g} i artefaktów (także tych, które działały niedawno). Może określić {g|Encyclopedia:Magic_School}szkołę magii{/g}, do której należy czar. Używane w dialogach."
@@ -6726,6 +6918,10 @@
   "4d98d296-039c-449b-9c28-b9b211e10d10": {
     "src": "e1ac52ec7d0e",
     "pl": "Inni z twojego rodu mogą być potężnymi czarodziejami i zaklinaczami, ale mistyczna natura płynącej w tobie krwi czyni z ciebie postrach łamiący {g|Encyclopedia:Spell}czary{/g}.\nPodczas krwawego szału moc wtajemniczeń zmienia cię w niepowstrzymaną siłę, która powali nawet najostrożniejszego czarodzieja.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Refleks bojowy, Zakłócanie, Ulepszona inicjatywa, Żelazna wola, Potężny atak, Rzucanie czarów w walce, Magiczny cios.\nDodatkowe czary: {g|SpellsMagicMissile}magiczny pocisk{/g} (7. poziom), {g|SpellsInvisibility}niewidzialność{/g} (10. poziom), {g|SpellsLightningBolt}błyskawica{/g} (13. poziom), {g|SpellsDimensionDoor}drzwi przez wymiary{/g} (16. poziom)."
+  },
+  "4da833f2-aa87-481d-9bbe-15da54850053": {
+    "src": "d47cb739dbe7",
+    "pl": "Tajemny rodowód"
   },
   "4db078a5-f3fb-48df-b47a-3f4150eee398": {
     "src": "82e7c4e97b9f",
@@ -6798,6 +6994,10 @@
   "4e679063-c821-4c04-a888-929bc11340e4": {
     "src": "e3a4ce1bd041",
     "pl": "Gdy duelista nosi lekki pancerz lub żaden, nie używa tarczy i włada bronią do walki wręcz, za każdy {g|Encyclopedia:Class_Level}poziom{/g} duelisty dodaje do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} 1 punkt premii z {g|Encyclopedia:Intelligence}Inteligencji{/g} (jeśli ją ma) jako {g|Encyclopedia:Bonus}premię{/g} z uniku. Jeśli duelista zostanie {g|Encyclopedia:Flat_Footed}zaskoczony{/g} lub z innego powodu straci premię ze {g|Encyclopedia:Dexterity}Zręczności{/g}, traci też tę premię."
+  },
+  "4e6806b8-0ba5-4d84-914f-c2a16e97573a": {
+    "src": "53e20cab9af1",
+    "pl": "Na 15. poziomie wybierz jedną {g|Encyclopedia:Magic_School}szkołę magii{/g}. {g|Encyclopedia:DC}ST{/g} wszystkich twoich {g|Encyclopedia:Spell}czarów{/g} z tej szkoły rośnie o +2. Ta {g|Encyclopedia:Bonus}premia{/g} kumuluje się z premią z atutu Skupienie na szkole magii."
   },
   "4e693d65-100b-4932-b15b-8ffee3c33f44": {
     "src": "d08e31eada45",
@@ -7159,6 +7359,10 @@
     "src": "33faae47ffde",
     "pl": "Żywe tornado"
   },
+  "52837b5d-3edb-443e-9505-90a4dcdec951": {
+    "src": "f186ed2f4438",
+    "pl": "Dodatkowa {g|Encyclopedia:Skills}umiejętność{/g} klasowa z niebiańskiego rodowodu."
+  },
   "52859ece-0afa-4082-ac3b-e0a5b2980226": {
     "src": "b7bb44550db3",
     "pl": "Twoja bazowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Na 10. poziomie ignorujesz trudny teren. Objawienia tego nie mogą wybrać wyrocznie z klątwą kulawości."
@@ -7403,6 +7607,10 @@
     "src": "a7022fe0d631",
     "pl": "Na 4. poziomie prorok pomoru zyskuje niewrażliwość na {g|ConditionSickened}zamroczenie{/g} i otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom powodującym mdłości lub choroby. Na 12. poziomie zyskuje niewrażliwość na {g|ConditionNauseated}mdłości{/g} oraz wszystkie trucizny i choroby, także naturalne i nadprzyrodzone. Ponadto {g|Encyclopedia:DC}ST{/g} wszystkich jego efektów chorób rośnie o 2. Zastępuje to wędrującego ducha i jego większą wersję."
   },
+  "558f0003-0653-4be3-9c01-fd1a48523782": {
+    "src": "1c387770afc7",
+    "pl": "Adept czarowania w walce"
+  },
   "55ce25f2-204b-4e57-afaf-f737d0557e0c": {
     "src": "b018490cf489",
     "pl": "Zwierzęcy towarzysz: welociraptor"
@@ -7491,6 +7699,10 @@
     "src": "ecaea4f31c98",
     "pl": "Mdlące ciało"
   },
+  "56a39c54-ad75-4e87-b985-b67d3f7e2e32": {
+    "src": "b4a45390e916",
+    "pl": "Od 1. poziomu możesz w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wystrzelić promień niebiańskiego ognia w dowolny cel w promieniu 30 stóp. To dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Promień zadaje {g|Encyclopedia:Alignment}złym{/g} istotom ({g|Encyclopedia:Dice}1k4{/g} + 1 na każde dwa poziomy zaklinacza) punktów {g|Encyclopedia:Damage}obrażeń{/g}. To obrażenia boskie, więc nie działa na nie {g|Encyclopedia:Energy_Resistance}odporność{/g} ani {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na energię. Dobrym istotom promień {g|Encyclopedia:Healing}leczy{/g} (1k4 + 1 na każde dwa poziomy zaklinacza) punktów obrażeń. Dobra istota może skorzystać z twojego niebiańskiego ognia najwyżej raz dziennie. Neutralnych istot efekt ten ani nie rani, ani nie leczy. Możesz używać tej zdolności liczbę razy dziennie równą 3 + twój modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g} (z {g|Encyclopedia:Wisdom}Roztropności{/g} w przypadku empirejskiego zaklinacza)."
+  },
   "56a4b232-38c0-4bb4-82c4-36cbab38dd9f": {
     "src": "9b0c9f7fc82a",
     "pl": "Aura odwagi, aura determinacji i aura prawości męczennika mają promień 20 stóp zamiast 10, ale nie dają mu niewrażliwości na strach, zauroczenia ani przymus."
@@ -7555,6 +7767,10 @@
     "src": "07b46d8f6cbc",
     "pl": "Zdolność działa jak Ogłuszająca pięść, ale po nieudanym {g|Encyclopedia:Saving_Throw}rzucie obronnym{/g} cel zamiast ogłuszenia na 1 {g|Encyclopedia:Combat_Round}rundę{/g} jest {g|ConditionFatigued}zmęczony{/g} przez 1 minutę."
   },
+  "575ede28-6044-4ba4-a271-40a26a67b1dd": {
+    "src": "e7eaf46b9c09",
+    "pl": "Pokolenia temu demon skaził twój ród swoim plugastwem. Nie objawia się ono u wszystkich twoich krewnych, ale u ciebie jest wyjątkowo silne. Czasem mogą nachodzić cię pragnienia {g|Encyclopedia:Alignment}chaosu lub zła{/g}, ale twój los (i charakter) zależy od ciebie. Niektórzy powiedzieliby, że to opętanie, ale ty wiesz swoje. Demoniczny wpływ w twojej krwi rośnie wraz z twoją mocą.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g} rodowodu Otchłani: Wzmocnione przywoływanie, Szarża byka, Rozpłatanie, {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}, Wielka wytrwałość, Potężny atak, Skupienie na umiejętności ({g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}), Rozbicie pancerza."
+  },
   "5774c10f-acdf-40ac-a202-5d5ef4416a19": {
     "src": "257a9806a2d3",
     "pl": "Wiara jest twoją największą ochroną i możesz nią bronić innych. Ponadto otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Premia rośnie o 1 co 5 twoich poziomów w klasie zapewniającej tę domenę.\nOdporny dotyk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć sojusznika, aby na 1 minutę przekazać mu swoją premię z odporności. Tracisz wtedy na 1 minutę premię z odporności zapewnianą przez domenę ochrony. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nAura ochrony: Na 8. poziomie możesz roztaczać aurę ochrony o promieniu 30 stóp dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Ty i twoi sojusznicy w aurze otrzymujecie premię +1 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i odporność 5 na wszystkie żywioły (kwas, zimno, elektryczność, ogień i dźwięk). Premia z odbicia rośnie o +1 co cztery twoje poziomy powyżej 8. w klasie zapewniającej tę domenę. Na 14. poziomie odporność na wszystkie żywioły rośnie do 10. Rundy nie muszą następować po sobie.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsProtectionFromAlignment}ochrona przed charakterem{/g}, {g|SpellsBarkskin}korowa skóra{/g}, {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}, {g|SpellsCommunalProtectionFromEnergy}ochrona przed energią — wspólnie{/g}, {g|SpellsSpellResistance}odporność na czary{/g}, {g|SpellsCommunalStoneskin}kamienna skóra — wspólnie{/g}, {g|SpellsRestorationGreater}potężniejsze przywrócenie{/g}, {g|SpellsProtectionFromSpells}ochrona przed czarami{/g}, {g|SpellsSeamantle}morski płaszcz{/g}."
@@ -7587,6 +7803,10 @@
     "src": "4233afcdeb9c",
     "pl": "Doskonale władasz iluzją i podstępem. {g|Encyclopedia:Trickery}Złodziejstwo{/g} i {g|Encyclopedia:Stealth}Skradanie się{/g} są twoimi {g|Encyclopedia:Skills}umiejętnościami{/g} klasowymi.\nSobowtór: W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} możesz stworzyć swojego iluzorycznego sobowtóra. Działa on jak pojedyncze {g|SpellsMirrorImage}lustrzane odbicie{/g} i istnieje przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę albo do chwili, gdy zostanie rozproszony lub zniszczony. Możesz mieć naraz tylko jednego sobowtóra. Zdolność nie kumuluje się z czarem lustrzane odbicie. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nIluzja mistrza: Na 8. poziomie możesz ukryć pod osłoną niewidzialności siebie i dowolną liczbę sojuszników w promieniu 30 stóp na 1 rundę za każdy poziom w klasie zapewniającej tę domenę. Rundy nie muszą następować po sobie."
   },
+  "57e4fed8-d085-46e2-a2b8-77452e1632fd": {
+    "src": "24c459289a58",
+    "pl": "Na 20. poziomie przepływa przez ciebie moc Otchłani. Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na elektryczność i truciznę. Zyskujesz też {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 10, zimno 10 i ogień 10."
+  },
   "5806ff2b-a63f-44cb-bcd3-a68ee82354ab": {
     "src": "9b16568a97e6",
     "pl": "Aura odwagi"
@@ -7598,6 +7818,10 @@
   "5820b510-108e-4f52-8f6c-ce3cbe94ca26": {
     "src": "0048314a7619",
     "pl": "Masz teraz postać wilka. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g} i premię +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 20 stóp. Masz też atak ugryzieniem ({g|Encyclopedia:Dice}1k6{/g}) i zdolność Podcinające ugryzienie."
+  },
+  "582d3f74-c8bc-4336-88d3-ed7c95039f01": {
+    "src": "03f49e45df18",
+    "pl": "Na 1. poziomie możesz nawiązać potężną więź z przedmiotem lub istotą. Więź ta może mieć jedną z dwóch form: chowańca lub związanego przedmiotu. Chowaniec to magiczne zwierzątko, które wzmacnia twoje {g|Encyclopedia:Skills}umiejętności{/g} i zmysły, a związany przedmiot pozwala rzucać dodatkowe {g|Encyclopedia:Spell}czary{/g}."
   },
   "583bfed7-ab6a-49f4-baa0-d46df1c18467": {
     "src": "6baf0b485e0f",
@@ -7674,6 +7898,10 @@
   "5919a300-46c2-41f1-9ccd-4edd299804b5": {
     "src": "fbae5d1418b5",
     "pl": "Ulepszona szybkość w pancerzu"
+  },
+  "591fef3d-bb41-4977-844b-080563cb5f72": {
+    "src": "a8773efc4bf4",
+    "pl": "Arkana niebiańskiego rodowodu"
   },
   "592f58a1-107f-4703-8733-5fb9922f17cd": {
     "src": "ed8f28b22e7e",
@@ -7935,9 +8163,17 @@
     "src": "92e6911c97ce",
     "pl": "Smoczy kształt (mosiężny)"
   },
+  "5c38a0ff-e6a9-4930-a537-5123c0ff90f7": {
+    "src": "c11629a8a747",
+    "pl": "Na 3. poziomie i co 2 kolejne poziomy dziedzic dziewięciu ogonów zyskuje Magiczny ogon jako dodatkowy {g|Encyclopedia:Feat}atut{/g}. Jeśli ma już dziewięć ogonów, każde kolejne wybranie tego atutu daje mu jedno dodatkowe użycie dziennie zdolności Magicznego ogona najniższego poziomu, na którą ten efekt jeszcze nie zadziałał."
+  },
   "5c3e1140-3822-44df-9bb6-047b7f9c2d10": {
     "src": "2139644475c7",
     "pl": "Na 5. poziomie krwawemu jeźdźcowi zaczyna służyć dziki wierzchowiec. Działa to jak zwierzęcy towarzysz druida, a efektywny poziom druida jest równy poziomowi furiata krwi – 4. Towarzysz musi się nadawać na wierzchowca, którego jeździec może dosiadać. Podczas krwawego szału jeźdźca wierzchowiec otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
+  },
+  "5c4189a5-542c-452f-8bd9-c001e1e7777d": {
+    "src": "1d4224454eab",
+    "pl": "Aura niebios"
   },
   "5c43b16f-f405-4f89-b081-569c711b15a6": {
     "src": "957e784baf5c",
@@ -8067,6 +8303,10 @@
     "src": "37bd281526cd",
     "pl": "Na 1. poziomie biały mag może zużyć 1 punkt z rezerwuaru magii, aby wykorzystać jedno z miejsc na {g|Encyclopedia:Spell}czary{/g} do rzucenia czaru {g|Encyclopedia:Healing}leczącego{/g} (dowolnego czaru ze słowem „leczenie” w nazwie) z listy kapłana, jakby był na jego liście i został przygotowany. Czar musi mieć poziom, który arkanista potrafi rzucać. Na 10. poziomie biały mag może zużyć 5 punktów z rezerwuaru i miejsce na czar co najmniej 5. poziomu, aby rzucić {g|SpellsBreathOfLife}tchnienie życia{/g}."
   },
+  "5d75206d-86d8-4bf1-bc05-bb252786009f": {
+    "src": "41bf8618260a",
+    "pl": "Rodowód nieumarłych"
+  },
   "5d7d770e-d0fb-4565-8bdc-d42ed4e9098d": {
     "src": "21ec9ffef0fe",
     "pl": "Kinetyczny rycerz przywdziewa pancerz i włada ostrzem z energii żywiołu. Kinetyczni rycerze są w rejonie Morza Wewnętrznego rzadcy, ale nie nieznani. Wielu odkrywa swoje moce żywiołów podczas ćwiczeń bojowych."
@@ -8151,6 +8391,14 @@
     "src": "6e15bd457da9",
     "pl": "Używanie trucizn (szybkie)"
   },
+  "5eae9d7a-8339-4a8f-921a-5f05a2444812": {
+    "src": "746592ad2a83",
+    "pl": "Rodowód Otchłani"
+  },
+  "5eb2c553-8f99-41b6-9438-51bb8338dfa9": {
+    "src": "c977a82d21e5",
+    "pl": "Na 15. poziomie zyskujesz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + twój poziom zaklinacza przeciw {g|Encyclopedia:Spell}czarom{/g} zła i czarom rzucanym przez {g|Encyclopedia:Alignment}złe{/g} istoty."
+  },
   "5ebe885c-85c2-41af-a0ad-b327a8af5038": {
     "src": "e0e4429b18ae",
     "pl": "Opętany szaman"
@@ -8174,6 +8422,10 @@
   "5eedc535-a408-472b-8712-b16d09227793": {
     "src": "046ba3633c5e",
     "pl": "Osąd: wytrzymałość (magia)"
+  },
+  "5eef079a-2413-4508-916e-813380217c01": {
+    "src": "f020e0a7485a",
+    "pl": "Wypaczenie"
   },
   "5ef2f5aa-39fb-441e-9022-6a540cac23a4": {
     "src": "e605f97c8624",
@@ -8447,6 +8699,10 @@
     "src": "08c2b032f4f3",
     "pl": "Hipogryf leci prosto na przeciwnika. Zdolność działa i liczy się jak szarża, ale nie wymaga wolnej drogi do celu i można jej używać tylko w walce. Cel liczy się jako {g|Encyclopedia:Flat_Footed}zaskoczony{/g} wobec pierwszego {g|Encyclopedia:Attack}ataku{/g} hipogryfa wykonanego w ramach ataku w locie."
   },
+  "6244f801-2b17-4d5b-94d9-b724e4f17d6b": {
+    "src": "0b122170e6fd",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nWywołanie strachu: Stworzenie pod wpływem czaru staje się {g|ConditionFrightened}przerażone{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} sprawia, że jest tylko {g|ConditionShaken}wstrząśnięte{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Stworzenia mające co najmniej 6 {g|Encyclopedia:Hit_Dice}KW{/g} są niewrażliwe na ten efekt. Wywołanie strachu rozprasza {g|SpellsRemoveFear}usunięcie strachu{/g}."
+  },
   "6247f318-3e51-453e-bc34-434cd8bb22a9": {
     "src": "fa7ce4f27c67",
     "pl": "Na 19. poziomie kolce omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/adamantyt i N/—."
@@ -8627,6 +8883,10 @@
     "src": "30de20131273",
     "pl": "Trwałe ostrze"
   },
+  "64dc2e99-343f-4d0b-94a2-43591baad2ac": {
+    "src": "7c817651cc5a",
+    "pl": "Wysunięcie pazurów"
+  },
   "64e006ff-d598-40e9-8019-38e506554f54": {
     "src": "4271a9af976e",
     "pl": "Połączone czary (4. poziom)"
@@ -8718,6 +8978,10 @@
   "65b8d50c-24e9-45d9-98c2-d027086a0d9d": {
     "src": "2e7d768d4486",
     "pl": "Rozgrzanie"
+  },
+  "65bcdfcd-ba4a-4625-95ce-376e8f4389b0": {
+    "src": "c51143a70498",
+    "pl": "Tajemny pocisk"
   },
   "65ca5e3b-26f5-4e15-8d84-043169b8c8a6": {
     "src": "21654fa33f57",
@@ -8914,6 +9178,10 @@
   "67eb89fa-e376-4586-9367-9aab8e83ffe3": {
     "src": "3974790b6fa0",
     "pl": "Krew życia"
+  },
+  "67f476f5-a17d-430d-9c91-c76ec7a80389": {
+    "src": "9704178a4179",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nZłamanie zaklęcia: Ten czar uwalnia ofiary od zauroczeń, przemian i klątw. Złamanie zaklęcia może odwrócić nawet efekt natychmiastowy. Dla każdego takiego efektu wykonujesz {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego, maksymalnie +15) o {g|Encyclopedia:DC}ST{/g} 11 + poziom rzucającego efektu. Sukces uwalnia stworzenie od czaru, klątwy lub efektu. Złamanie zaklęcia działa tylko na czary co najwyżej 5. poziomu."
   },
   "67f5a910-46cb-49af-b378-6cd515789177": {
     "src": "c59915e8e7d0",
@@ -9259,6 +9527,10 @@
     "src": "d75033326d46",
     "pl": "Pierwotni druidzi pielęgnują duchową i magiczną więź z największymi stworzeniami natury, zwłaszcza dinozaurami i megafauną. Czczą te olbrzymy jako żywe relikty pradawnych czasów, gdy wszystkie stworzenia żyły w większej harmonii z naturą."
   },
+  "6b5c8920-600c-486c-a6f1-aff9fe819cfb": {
+    "src": "89905aeeb210",
+    "pl": "Żywiołowy rodowód: ziemia"
+  },
   "6b6333eb-6524-405f-b625-93039be08272": {
     "src": "09aef5e771f5",
     "pl": "Kosa zła"
@@ -9423,6 +9695,10 @@
     "src": "dfb41aed250d",
     "pl": "Od 14. poziomu skald może tymczasowo ożywić martwych sojuszników, aby walczyli dalej, z takimi samymi ograniczeniami jak przy {g|SpellsRaiseDead}wskrzeszeniu zmarłych{/g}. Skald przywraca życie wszystkim sojusznikom w promieniu 50 stóp. Ożywieni sojusznicy żyją, ale są {g|ConditionStaggered}zachwiani{/g}. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} skald może wydać kolejną rundę pieśni szału, aby utrzymać ich przy życiu przez następną rundę. Sojusznicy automatycznie giną, jeśli skald zakończy występ lub ktoś mu przerwie."
   },
+  "6d0a0128-f8a7-4168-9aaa-12ba6038d7d1": {
+    "src": "ca253875a2cf",
+    "pl": "Taktyk awangardy"
+  },
   "6d0b868b-5288-4e38-ac98-543efdaa7be7": {
     "src": "92cdc2957e1a",
     "pl": "Podstępny szubrawiec to przebiegły intrygant i harcownik, który manipuluje wrogami i dla własnej korzyści wykorzystuje sojuszników."
@@ -9458,6 +9734,10 @@
   "6d5cd8ed-fe1a-4cfb-9da9-96949eff3080": {
     "src": "87dfa5f3303d",
     "pl": "Moc ki"
+  },
+  "6d6ffbc9-6d57-4376-85b5-7d14a5ee4b1e": {
+    "src": "01b1b9b9bb51",
+    "pl": "Umiejętność klasowa: Atletyka"
   },
   "6d74bfee-32ef-4e9d-990c-29eadf3194b7": {
     "src": "81349161e54d",
@@ -9502,6 +9782,10 @@
   "6dd2dfc1-eca7-4ab3-9cb1-f15389c78dfe": {
     "src": "e7d44675262d",
     "pl": "Kwasowa bomba"
+  },
+  "6dd77889-7a01-4643-badf-7c7a60a83b6b": {
+    "src": "56bbd4b1b7ac",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nBłogosławieństwo: Ten czar napełnia sojuszników odwagą. Każdy sojusznik otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu.\nBłogosławieństwo kontruje i rozprasza {g|SpellsBane}zgubę{/g}."
   },
   "6dd81832-86d9-469c-9b29-8406f32f2ef9": {
     "src": "734093ca5085",
@@ -9558,6 +9842,10 @@
   "6eaee0dc-0e5b-401c-bbab-9f9bcd85c190": {
     "src": "f7ce1baa5e9c",
     "pl": "Magiczny pancerz: odporność na zimno 20"
+  },
+  "6eba5c2f-0f47-4f01-b38c-e8183c49968d": {
+    "src": "61a6f7967c94",
+    "pl": "Nowe arkana"
   },
   "6ebf8531-40c0-4040-9b0e-4acb94f7062c": {
     "src": "ad5b8321811a",
@@ -9651,6 +9939,10 @@
     "src": "86b0df25c2b8",
     "pl": "Czarujący uśmiech"
   },
+  "6faa3219-3172-4249-b3bd-58bf99456587": {
+    "src": "aa4855994b19",
+    "pl": "Niebiański rodowód"
+  },
   "6fac3fd5-3220-4bbf-848f-60087933088a": {
     "src": "ca2de4786cc8",
     "pl": "Udręczony krzyżowiec może wezwać moce dobra, aby wsparły go w walce ze złem. W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wybiera jeden widoczny cel, w który ugodzi. Przeciwko temu celowi dodaje do {g|Encyclopedia:Attack}rzutów na atak{/g} połowę swojej {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Wisdom}Roztropności{/g} (minimum 1), a do wszystkich {g|Encyclopedia:Damage}rzutów na obrażenia{/g} swój poziom paladyna. Ataki z ugodzeniem zła automatycznie omijają każdą {g|Encyclopedia:Damage_Reduction}RO{/g} stworzenia.\nPonadto dopóki ugodzenie zła działa, udręczony krzyżowiec otrzymuje premię +4 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko atakom celu ugodzenia. Ugodzenie zła trwa do śmierci celu lub do wybrania nowego celu. Na 1. poziomie udręczony krzyżowiec może używać tej zdolności raz dziennie i jeden raz więcej za każde 5 posiadanych poziomów, łącznie do 5 razy dziennie na 20. poziomie (nie licząc 3 dodatkowych użyć z właściwości nieugięty wzór na 20. poziomie)."
@@ -9698,6 +9990,10 @@
   "70475a63-04a5-4641-9b0d-32a9afd03b00": {
     "src": "ac7857174e25",
     "pl": "Zwierzęca postać (olbrzymi żywiołak ognia)"
+  },
+  "704d9d6c-1af9-4c8c-b027-37c1c7e57e41": {
+    "src": "4262ed8bf6e1",
+    "pl": "Od 9. poziomu możesz otoczyć się na minutę aurą niebios. Zapewnia ona wszystkim sojusznikom w promieniu 20 stóp {g|Encyclopedia:Bonus}premię{/g} z odbicia +4 do {g|Encyclopedia:Armor_Class}KP{/g} i premię z odporności +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Attack}atakom{/g} i efektom {g|Encyclopedia:Alignment}złych{/g} istot. Możesz używać tej zdolności liczbę razy dziennie równą twojemu poziomowi zaklinacza."
   },
   "70528827-8ac0-4470-b717-7266bcfea18a": {
     "src": "2509f1177e58",
@@ -9775,6 +10071,10 @@
     "src": "995875d8906f",
     "pl": "Zew bestii"
   },
+  "7156c781-706c-4f55-bbe5-937f1c3759cb": {
+    "src": "09276c2df2c2",
+    "pl": "Żywiołowy rodowód: powietrze"
+  },
   "71707c2e-273a-434b-9346-7d6af98f683a": {
     "src": "57151e7bd8a1",
     "pl": "Szukający krwi może wydać 2 punkty puli krwi, aby rzucić czar {g|SpellsSlow}Spowolnienie{/g}."
@@ -9811,6 +10111,10 @@
     "src": "e5ab5f3bd8af",
     "pl": "Trening finezji (grzmotnięcie)"
   },
+  "71dee4c3-3fa2-41bd-9a9d-16c276233b89": {
+    "src": "c63a794db84a",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nPrzywołanie potwora IX: Ten czar przywołuje {g|Encyclopedia:Dice}1k3{/g} dewy movanic z innego planu, jeśli masz {g|Encyclopedia:Alignment}dobry lub neutralny charakter{/g}, lub 1k3 lodowych gigantów z innego planu, jeśli masz zły; albo 1k4+1 straszydeł; albo jedną azatę ghaele, jeśli masz dobry lub neutralny charakter, lub jednego thanadaemona, jeśli masz zły. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "71ede839-29d8-48b6-acc7-abfd53743179": {
     "src": "e30f8fad3b52",
     "pl": "Osłabiająca ochronę rana"
@@ -9818,6 +10122,10 @@
   "71f46bf6-fbb4-43c9-8944-df1450e0a5eb": {
     "src": "b690833eab4e",
     "pl": "Bariera powietrzna"
+  },
+  "71ffe019-238d-4d33-8fc1-14bad9d88146": {
+    "src": "8cf179c9b649",
+    "pl": "Na 1. poziomie przytłaczający mag zyskuje {g|Encyclopedia:Bonus}premię{/g} +1 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} przy pokonywaniu {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu. Premia ta rośnie o +1 co 6 kolejnych poziomów."
   },
   "720b975f-a041-4931-bd2d-c1da9af713a7": {
     "src": "11aeca829c0e",
@@ -10271,6 +10579,10 @@
     "src": "e27a40552d3d",
     "pl": "Bitewny szał"
   },
+  "775e15e7-2720-43e8-a87b-daf1068dfb5a": {
+    "src": "5396724c08a8",
+    "pl": "Arkana rodowodu Otchłani"
+  },
   "7765f26a-a41e-40a6-be74-d156eb466570": {
     "src": "e23b4ad2f529",
     "pl": "Mutagen alchemika zapewnia teraz {g|Encyclopedia:Bonus}premię{/g} +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, premię alchemiczną +6 do jednego {g|Encyclopedia:Ability_Scores}atrybutu{/g} fizycznego ({g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} lub {g|Encyclopedia:Constitution}Kondycji{/g}) i premię alchemiczną +4 do drugiego. Dopóki mutagen działa, alchemik otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do obu powiązanych atrybutów umysłowych."
@@ -10282,6 +10594,10 @@
   "777b84d2-daf4-4ace-8e98-b072e5419aca": {
     "src": "93602fea11bf",
     "pl": "Pijane ki"
+  },
+  "77828cef-2c82-48e6-9216-7a771175e690": {
+    "src": "e9e578b4b7ba",
+    "pl": "Umiejętność klasowa: Znawstwo (religia)"
   },
   "778cccde-d214-490d-82df-870c3da1947d": {
     "src": "bf53a2471169",
@@ -10326,6 +10642,10 @@
   "77f78ae3-0ad0-4693-ac9a-1e3cc737516c": {
     "src": "db6c258c03be",
     "pl": "Każdy furiat krwi pochodzi od kogoś z wrodzoną magią: smoków, istot baśniowych, diabłów i tym podobnych. Rodowód zapewnia mu {g|Encyclopedia:Spell}czary{/g}, {g|Encyclopedia:Feat}atuty{/g} i wyjątkowe zdolności do wyboru oraz pozwala wyspecjalizować się w określonym stylu walki."
+  },
+  "77fd98af-ec28-4083-a226-bc5d0e2aa757": {
+    "src": "537c4077e13a",
+    "pl": "Żywiołowy rodowód: ogień"
   },
   "77fd9904-e90a-4f85-9523-fd4338adefb7": {
     "src": "a2714e0f44a7",
@@ -10403,6 +10723,10 @@
     "src": "3a388fe3cfdb",
     "pl": "Najbardziej zaufany wyznawca"
   },
+  "78d8d364-07ba-4686-a2d0-bd1121fb4298": {
+    "src": "5649c38924f2",
+    "pl": "Przekazanie energii pozytywnej wywołuje falę, która {g|Encyclopedia:Healing}leczy{/g} wszystkie żywe istoty w promieniu 30 stóp od zaklinacza. Liczba wyleczonych {g|Encyclopedia:Damage}obrażeń{/g} wynosi {g|Encyclopedia:Dice}3k6{/g} punktów na 9. poziomie plus 1k6 punktów na każde dwa poziomy zaklinacza powyżej 9. (4k6 na 11., 5k6 na 13. itd.)."
+  },
   "78e825f7-c0ad-4339-9387-74eb69e8e2bb": {
     "src": "f480a5124e43",
     "pl": "Aspekt zmiennokształtnego"
@@ -10414,6 +10738,10 @@
   "78fa4bdd-1016-493f-a590-df2028d7c8bf": {
     "src": "8e01dc1e7510",
     "pl": "Parecznik syczący"
+  },
+  "7908215f-1a2c-430f-b9c2-e4df1732cbba": {
+    "src": "40741fa10b3d",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nWygnanie: Ten czar to potężniejsza wersja czaru {g|SpellsDismissal}odprawienie{/g}. Pozwala wygnać z twojego macierzystego planu istoty spoza niego. Możesz wygnać stworzenia o łącznej liczbie 2 {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g} za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} w promieniu 30 stóp, zaczynając od tych najbliżej środka czaru."
   },
   "79108b72-a8b9-40cd-922d-344aaa9308b4": {
     "src": "9dc5bb9831ed",
@@ -10482,6 +10810,10 @@
   "79dd7305-cdf7-4d8a-8225-05f8254a5e80": {
     "src": "20c56bfb6b54",
     "pl": "Mistrz bitwy"
+  },
+  "79eef6e8-1802-4365-91e8-aedf64dd158b": {
+    "src": "f20c87946555",
+    "pl": "Przygwożdżenie"
   },
   "79f2dcab-cfa4-4d14-82b8-703482df18eb": {
     "src": "3cc7cf65ef04",
@@ -10583,6 +10915,14 @@
     "src": "8fa48d329670",
     "pl": "Na 16. poziomie {g|Encyclopedia:UnarmedAttack}ataki bez broni{/g} mnicha liczą się jako broń adamantytowa przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} i omijaniu twardości."
   },
+  "7b60b35f-3af4-4df9-9f52-d03c7baf0048": {
+    "src": "ffdb588a42ec",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nMagiczny pocisk: Z czubka twojego palca wystrzela pocisk magicznej energii, który trafia w cel i zadaje {g|Encyclopedia:Dice}1k4{/g}+1 punktów {g|Encyclopedia:Energy_Damage}obrażeń od mocy{/g}.\nPocisk trafia bezbłędnie, nawet gdy cel walczy wręcz, o ile nie ma całkowitej osłony ani całkowitego {g|Encyclopedia:Concealment}ukrycia{/g}. Nie można celować w konkretne części ciała. Czar nie zadaje {g|Encyclopedia:Damage}obrażeń{/g} przedmiotom.\nZa każde dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} powyżej 1. zyskujesz dodatkowy pocisk: dwa na 3. poziomie, trzy na 5., cztery na 7. i maksymalnie pięć pocisków od 9. poziomu."
+  },
+  "7b731414-e247-497b-bbdb-a01b5db0dbd0": {
+    "src": "07e18ef6c320",
+    "pl": "Geomancja: Miasto"
+  },
   "7b736cff-4beb-4813-a16d-6f1c168e600c": {
     "src": "0635cfdaeb8b",
     "pl": "Ta zdolność tymczasowo zwiększa siłę {g|Encyclopedia:Attack}ataku{/g}, {g|Encyclopedia:HP}zdrowie{/g} i odporność na wrogą kontrolę, ale też osłabia obronę. Po zakończeniu szału postać jest {g|ConditionFatigued}zmęczona{/g} i przez krótki czas słabsza."
@@ -10614,6 +10954,10 @@
   "7bbd0239-1220-49b0-9666-ddf76e5cef88": {
     "src": "a2a4463ec251",
     "pl": "Ilekroć żywiołak zamieci zada stworzeniu {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g}, musi ono wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g}, bo inaczej będzie {g|ConditionStaggered}zachwiane{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}.\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "7bbd36f6-acbc-4063-b458-74eaaad2a876": {
+    "src": "01b1b9b9bb51",
+    "pl": "Umiejętność klasowa: Atletyka"
   },
   "7bcf47ce-36a9-4038-b688-4017be5de42c": {
     "src": "a10d63307cf5",
@@ -10683,6 +11027,10 @@
     "src": "6019d04fbe1b",
     "pl": "Wiele dworów to miejsca pełne wyrafinowanej sztuki, które przyciągają artystów pragnących obracać się w arystokratycznych kręgach. Tacy artyści często chcą zostać ulubieńcami dworu, dlatego skupiają się na wymogach estetycznych danej tradycji i poznają szczegóły historii oraz kultury tego dworu. Dworscy poeci wynoszą umiłowanie historii i poezji, typowe dla skaldów, do arystokratycznego ideału. Urzekają dwory złożonymi formami poetyckimi i inspirują innych swoim kunsztem. Niektórzy tworzą też własne dzieła, wplatając magię i siłę osobowości w niepowtarzalne występy."
   },
+  "7c70549d-3be7-472c-9e8c-c025f143e005": {
+    "src": "89905aeeb210",
+    "pl": "Żywiołowy rodowód: ziemia"
+  },
   "7c74a14a-2ede-4836-a37e-ffb735edf0b7": {
     "src": "728c7b665754",
     "pl": "Zwierzęcy towarzysz otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i efektom uroków."
@@ -10726,6 +11074,10 @@
   "7ca578bb-0489-445b-a97e-8b8424c7a1a7": {
     "src": "381667009835",
     "pl": "Potrafisz przywoływać ogień i rozkazywać stworzeniom z ognia, a twoje ciało nie płonie.\nOgnisty pocisk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wystrzelić z wyciągniętej dłoni palący pocisk boskiego ognia. Możesz nim zaatakować dowolnego jednego wroga w promieniu 30 stóp, wykonując dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Trafiony wróg otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} + 1 punkt za każde dwa twoje poziomy w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nOdporność na ogień: Na 6. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 10. Na 12. poziomie odporność ta rośnie do 20. Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsBurningHands}płonące dłonie{/g}, {g|SpellsScorchingRay}palący promień{/g}, {g|SpellsFireball}kula ognia{/g}, {g|SpellsControlledFireball}kontrolowana kula ognia{/g}, {g|SpellsFlameStrike}kolumna ognia{/g}, {g|SpellsSummonHugeFireElemental}przywołanie ogromnego żywiołaka ognia{/g}, {g|SpellsElementalBodyIVFire}ciało żywiołu IV (ogień){/g}, {g|SpellsSummonElderFireElemental}przywołanie pradawnego żywiołaka ognia{/g}, {g|SpellsFieryBody}ogniste ciało{/g}."
+  },
+  "7cb49607-13f8-455f-a1c0-6a3de2b681df": {
+    "src": "b6987f78a78a",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nSłowo mocy: ogłuszenie: Wypowiadasz jedno słowo mocy, które natychmiast {g|ConditionStunned}ogłusza{/g} wybrane stworzenie bez względu na to, czy je słyszy. Czas działania czaru zależy od obecnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} celu. Słowo mocy: ogłuszenie nie działa na istoty, które mają obecnie co najmniej 151 punktów wytrzymałości."
   },
   "7ccc5e6c-6fe3-4144-a65b-f291cbc50692": {
     "src": "1885aaa3c6ed",
@@ -10967,6 +11319,10 @@
     "src": "946044de2126",
     "pl": "Nieustraszony szał"
   },
+  "7f3fc96c-56cd-4881-9330-77533c2e4513": {
+    "src": "b9e7f91ec7ff",
+    "pl": "Nie ma następującej właściwości: Rodowód\nlub\nMa niebiański rodowód"
+  },
   "7f53d6c3-96d1-4e64-a6ec-5708ba9372bc": {
     "src": "7387da682d6a",
     "pl": "Dodatkowy czar: palący promień"
@@ -10986,6 +11342,10 @@
   "7f8b47a1-95af-43d7-b078-c91e2aea6af4": {
     "src": "485161aef892",
     "pl": "Talenty pogromcy"
+  },
+  "7f8b4ef8-f04a-4eaa-bf7c-6e09278af008": {
+    "src": "54eed40c2a37",
+    "pl": "Na 9. poziomie zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu {g|Encyclopedia:Spell}czaru{/g} lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}. Na 15. poziomie premia do testów koncentracji rośnie do +3. Na 20. poziomie tę zdolność zastępuje Tajemna apoteoza."
   },
   "7f907a1e-5030-4348-93cb-8f09f6e88ce5": {
     "src": "c5a185c07828",
@@ -11079,9 +11439,21 @@
     "src": "a32303b2a502",
     "pl": "Kognatogen: roztropność"
   },
+  "80bcb65e-1119-4e21-afaa-ac7066a03685": {
+    "src": "252491c0bf31",
+    "pl": "Więź awangardzisty"
+  },
   "80dcaa21-3170-4530-b148-b184bc2268df": {
     "src": "5818d7634e2d",
     "pl": "Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} alchemiczną +2 do {g|Encyclopedia:Intelligence}Inteligencji{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "80df4f29-dca6-400e-ac7c-900a4233bcf7": {
+    "src": "5396724c08a8",
+    "pl": "Arkana rodowodu Otchłani"
+  },
+  "80e06a38-1d28-407c-9c69-26ce540aa60b": {
+    "src": "c465c70b79b2",
+    "pl": "Poszukiwacz"
   },
   "80e220d9-503d-42bd-a49e-c824e53d2e85": {
     "src": "85c5dd23025a",
@@ -11203,6 +11575,10 @@
     "src": "be51c38445e2",
     "pl": "Na 3. poziomie i co 3 kolejne poziomy skald uczy się mocy szału, która działa na niego i na wszystkich sojuszników pod wpływem jego natchnionego szału.\nJeśli moc szału wymaga innej mocy szału (np. Zakłócanie wymaga Przesądności), skald może zapewnić ją sojusznikom tylko wtedy, gdy może zapewnić im też moc wymaganą. Dzięki tej zdolności może dodać do natchnionego szału kilka mocy szału jednocześnie (np. Przesądność i Zakłócanie).\nJeśli mocy szału można użyć tylko określoną liczbę razy dziennie lub na szał (np. Odnowiony wigor), każdego sojusznika objętego natchnionym szałem dotyczy ten limit (zdolności działające raz na szał działają raz na natchniony szał).\nJeśli skald ma moce szału z innego źródła, może ich używać podczas natchnionego szału.\nJeśli skald może wpadać w szał dzięki innemu źródłu, także wtedy może używać mocy szału skalda."
   },
+  "823fb11a-67ac-42a0-9e15-9fee9205b90f": {
+    "src": "ff0db3012e53",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nTransformacja: Stajesz się machiną do walki: masz więcej siły, wytrzymałości, szybkości i wprawy w boju. Zmienia się twój sposób myślenia: rozkoszujesz się walką i nie możesz rzucać czarów, nawet z magicznych przedmiotów.\nZyskujesz {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię z naturalnego pancerza +4 do {g|Encyclopedia:Armor_Class}KP{/g}, premię z kompetencji +5 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g} oraz biegłość we wszystkich broniach prostych i {g|Encyclopedia:Weapon_Proficiency}żołnierskich{/g}. Twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} jest równa twojemu {g|Encyclopedia:Character_Level}poziomowi postaci{/g} (ale nie wyższa niż 20), co może dać ci kilka {g|Encyclopedia:Attack}ataków{/g}."
+  },
   "8243870b-c011-42f5-839c-45fa074c0029": {
     "src": "cc42d2f46939",
     "pl": "Alchemiczne zamroczenie"
@@ -11274,6 +11650,10 @@
   "8309630e-057f-4e1d-a6df-90bf3c2cb85a": {
     "src": "e2e75d5b6203",
     "pl": "Na 6. poziomie w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz poprosić swoje bóstwo o niezwykłe szczęście. Przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę, ilekroć {g|Encyclopedia:Dice}rzucasz{/g} k20, możesz rzucić dwa razy i wybrać korzystniejszy wynik. Zdolności możesz użyć raz dziennie na 6. poziomie i raz więcej co 6 poziomów powyżej 6. w klasie zapewniającej tę domenę."
+  },
+  "831d045f-cce2-4a8f-9f12-79905322db57": {
+    "src": "84713b6fa26e",
+    "pl": "Istoty wypaczone przez geomantę otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów na {g|Encyclopedia:Attack}atak{/g}, rzutów na {g|Encyclopedia:Damage}obrażenia{/g} i {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw ich {g|Encyclopedia:Spell}czarom{/g} i zdolnościom. Jest to efekt klątwy."
   },
   "8323bd64-b2a4-4b0c-8709-570de2bf4b36": {
     "src": "ebb6226683aa",
@@ -11379,6 +11759,10 @@
     "src": "22b730277dc4",
     "pl": "Mistyczne źródło otrzymuje jedno dodatkowe miejsce na {g|Encyclopedia:Spell}czar{/g} na każdym poziomie czarów arkanisty, które potrafi rzucać. Liczba czarów, które może przygotować na każdym poziomie, maleje jednak o 1. Jeśli spadnie do 0, nadal otrzymuje miejsca na czary tego poziomu, których może używać do rzucania czarów z {g|Encyclopedia:Feat}atutami{/g} metamagicznymi."
   },
+  "84f9c2c9-fc6b-48c6-bfbc-de109bdc1267": {
+    "src": "a78e5a7c95db",
+    "pl": "Niebiański ogień"
+  },
   "84ff1f65-e9f4-4475-81ce-9db34ae826bc": {
     "src": "3e810efc00c3",
     "pl": "Dodatkowe {g|Encyclopedia:Feat}atuty{/g}: Ruchliwość w walce, Unik, Ulepszona inicjatywa, Żelazna wola, Twardość, Skupienie na broni."
@@ -11434,6 +11818,10 @@
   "8551d13f-3e23-4055-9bdb-310c84980f57": {
     "src": "06d85f301566",
     "pl": "Na 4. poziomie zyskujesz odporność 5 na swój rodzaj energii i {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Na 8. poziomie {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię rośnie do 10, a premia z naturalnego pancerza do KP do +2. Na 16. poziomie premia z naturalnego pancerza rośnie do +4."
+  },
+  "856584b0-274f-4590-9c70-4c20b9cdcdad": {
+    "src": "7f932c504cbd",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nPrzywołanie potwora VII: Ten czar przywołuje {g|Encyclopedia:Dice}1k3{/g} aksjomitów z innego planu, jeśli masz {g|Encyclopedia:Alignment}dobry lub neutralny charakter{/g}, lub 1k3 pożeraczy dusz z innego planu, jeśli masz zły; albo 1k4+1 azat bralani z innego planu, jeśli masz dobry lub neutralny charakter, lub 1k4+1 czerwonych kapturków z innego planu, jeśli masz zły; albo jedno straszydło. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
   "856ddeb2-cc23-4170-8dd5-574880de961d": {
     "src": "96dbf661ac27",
@@ -11510,6 +11898,10 @@
   "8601c10b-8db3-4e5e-87a6-be694e6a421b": {
     "src": "44a911c5430b",
     "pl": "Na 3. poziomie boski strażnik może przechwytywać {g|Encyclopedia:Attack}ataki{/g} wymierzone w cel jego boskiej przysięgi, jakby miał {g|Encyclopedia:Feat}atuty{/g} Ochroniarz i Przyjęcie ciosu. Aura odwagi boskiego strażnika nie daje {g|Encyclopedia:Bonus}premii{/g} sojusznikom w promieniu 10 stóp, ale nadal zapewnia jemu niewrażliwość na efekty strachu."
+  },
+  "86215e0f-2014-4bfa-a71c-2a4958ae3c3f": {
+    "src": "df6f699226db",
+    "pl": "Związanego przedmiotu można użyć raz dziennie, aby odzyskać jeden dowolny {g|Encyclopedia:Spell}czar{/g} zaklinacza. Pozwala on zaklinaczowi rzucić jeden ze znanych mu czarów (inaczej niż związany przedmiot czarodzieja, który pozwala rzucić tylko czar przygotowany na ten dzień)."
   },
   "8628bf67-ee98-455f-94c4-ed3b7b246e01": {
     "src": "033d7c488369",
@@ -11803,6 +12195,10 @@
     "src": "4d901881c17e",
     "pl": "Niektórzy myśliwi specjalizują się w polowaniu na innych ludzi u boku wiernego przyjaciela."
   },
+  "89944938-d933-42a3-b512-c9004afbd4f7": {
+    "src": "d98fc130709e",
+    "pl": "Przytłaczające przebicie"
+  },
   "89aa6812-52e2-43df-9146-534c9e2d0290": {
     "src": "6204cbb4ee8d",
     "pl": "Mnich z tą mocą ki może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wydać 1 punkt z puli ki, aby podczas następnego {g|Encyclopedia:Attack}ataku{/g} zyskać chwilowy intuicyjny wgląd w najbliższą przyszłość. Następny pojedynczy rzut mnicha na atak (jeśli wykona go przed końcem następnej {g|Encyclopedia:Combat_Round}rundy{/g}) otrzymuje {g|Encyclopedia:Bonus}premię{/g} +20 z intuicji. Ponadto nie działa na niego szansa chybienia, która dotyczy atakujących {g|Encyclopedia:Concealment}ukryty{/g} cel."
@@ -11894,6 +12290,10 @@
   "8acd7c52-ce13-43c1-ad2e-220d8d39f2ac": {
     "src": "71ed6b96b482",
     "pl": "Zmysł taktyczny: czystość"
+  },
+  "8ad34c90-a7d0-46e0-b5cb-55ff64bb497a": {
+    "src": "5899aa2e139a",
+    "pl": "Twój ród jest pobłogosławiony niebiańską mocą, która pochodzi od niebiańskiego przodka lub z boskiej interwencji. Choć moc ta prowadzi cię ścieżką dobra, twój los (i charakter) zależy od ciebie. Niebiańskie dziedzictwo daje ci wiele wspaniałych mocy, ale mają one swoją cenę. Władcy wyższych planów uważnie obserwują ciebie i twoje czyny.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g} niebiańskiego rodowodu: Unik, {g|FeatureExtendSpell}Przedłużenie czaru{/g}, Żelazna wola, Zwinne manewry, Wzmocnione przywoływanie, Doskonałe przywoływanie, Skupienie na umiejętności ({g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g}), Finezja w broni."
   },
   "8ad543d7-4be1-4b9a-b1be-4a02054ba56b": {
     "src": "f425e21ab138",
@@ -12075,6 +12475,10 @@
     "src": "f78eee8d2238",
     "pl": "Drętwiące zimno"
   },
+  "8c5233cc-0d9a-44e5-8c04-7899f91665b9": {
+    "src": "f3ded5b36369",
+    "pl": "Wybór umiejętności klasowej rodowodu"
+  },
   "8c57485b-f3d9-483f-985c-1146790a9665": {
     "src": "2084a896d89b",
     "pl": "Prawdziwa więź"
@@ -12199,6 +12603,10 @@
     "src": "597ca2501a5d",
     "pl": "Na 14. poziomie broń udręczonego krzyżowca liczy się jako {g|Encyclopedia:Alignment}dobra{/g} przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
   },
+  "8d6d0c90-b0eb-4408-b612-f1d5fc4a29f5": {
+    "src": "94304676ebde",
+    "pl": "Na twoich wrogów spada grad miejskiego gruzu: cegieł, dachówek i innych odłamków. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom {g|Encyclopedia:Spell}czaru{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, inaczej będą {g|ConditionStunned}ogłuszeni{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
   "8d80118c-bcb9-46b6-bd15-c1699296e549": {
     "src": "10a597c219cd",
     "pl": "Barbarzyńca jest niewrażliwy na stany {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionFrightened}przerażenie{/g}. Aby wybrać tę moc szału, musi mieć co najmniej 12. poziom."
@@ -12271,6 +12679,10 @@
     "src": "810853ec1122",
     "pl": "Aura wydajności"
   },
+  "8e09ae1c-3453-4bee-b4ad-20acb4c97034": {
+    "src": "18df93b7f8e6",
+    "pl": "Dodatkowa {g|Encyclopedia:Skills}umiejętność{/g} klasowa z rodowodu Otchłani."
+  },
   "8e0e4c17-b537-49e3-ac4d-fd1c2e0f4fe2": {
     "src": "7aa1ae423766",
     "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
@@ -12294,6 +12706,10 @@
   "8e6f2250-508c-4c1e-8a77-f8607c03c98f": {
     "src": "01bd43f0ef36",
     "pl": "To atuty i zdolności, które wyrocznia może wybierać na określonych etapach rozwoju. Należą do nich efekty bierne i aktywne. Na przykład objawienia Życia pozwalają wyroczni przekazywać energię, aby {g|Encyclopedia:Healing}leczyć{/g} lub {g|Encyclopedia:Damage}ranić{/g} grupę celów."
+  },
+  "8e7b80fa-f1bb-4026-ba80-ffc6ca9453bf": {
+    "src": "d34e2b6a20af",
+    "pl": "Twoja niebiańska moc płynie z wnikliwości, a nie z siły osobowości."
   },
   "8ea57fef-fdbd-4bd8-a29f-31e32cb6670e": {
     "src": "cd9fad004a23",
@@ -12407,6 +12823,14 @@
     "src": "3aeab6eb500f",
     "pl": "Gdy specjalista od tarczy wieżowej 16. poziomu jej używa, zyskuje zdolność klasową łotrzyka Uchylanie się. Jeśli powiedzie mu się {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} przeciwko {g|Encyclopedia:Attack}atakowi{/g}, który po udanym rzucie zwykle zadaje połowę {g|Encyclopedia:Damage}obrażeń{/g}, nie otrzymuje żadnych obrażeń."
   },
+  "8f99d8f9-7fb1-4e1b-8654-6ca42c2ed0fa": {
+    "src": "c3beebbd6fa7",
+    "pl": "Na 7. poziomie geomanta może wybrać rodzaj terenu. Na tym terenie geomanta zyskuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g} oraz testów {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g}, {g|Encyclopedia:Perception}Percepcja{/g} i {g|Encyclopedia:Stealth}Skradanie się{/g}.\nNa 13. i 19. poziomie geomanta może wybrać dodatkowy ulubiony teren. Ponadto na każdym z tych poziomów premie do umiejętności i inicjatywy na jednym dowolnym ulubionym terenie (także na właśnie wybranym) rosną o +2.\nZastępuje to dodatkowe {g|Encyclopedia:Feat}atuty{/g} rodowodu."
+  },
+  "8fa53b9e-4998-4257-86a3-b6ac06769b22": {
+    "src": "676150a5bf13",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nRozproszenie magii: Rozproszeniem magii możesz zakończyć jeden trwający czar rzucony na stworzenie.\nWykonujesz jeden {g|Encyclopedia:Check}test{/g} rozproszenia ({g|Encyclopedia:Dice}1k20{/g} + twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}) i porównujesz wynik z czarem o najwyższym poziomie rzucającego ({g|Encyclopedia:DC}ST{/g} = 11 + poziom rzucającego tego czaru). Jeśli test się powiedzie, czar się kończy. Jeśli nie, porównujesz ten sam wynik z czarem o następnym najwyższym poziomie rzucającego. Powtarzasz to, dopóki nie rozproszysz jednego czaru działającego na cel lub nie uda się rozproszyć żadnego."
+  },
   "8faadffb-e971-490c-ad69-77a6bae7ebe2": {
     "src": "ea80408a9404",
     "pl": "Powołanie: test umiejętności"
@@ -12454,6 +12878,10 @@
   "901eb921-1c72-405a-ace1-4fef945d75fc": {
     "src": "e32bfccce02c",
     "pl": "Na 3. poziomie paladyn zyskuje niewrażliwość na wszystkie choroby, także nadprzyrodzone i magiczne, w tym na zgniliznę mumii."
+  },
+  "902a931c-b086-4ed6-b1e4-39f292f52468": {
+    "src": "3855ca0d2772",
+    "pl": "Wrodzona magia większości zaklinaczy czerpie z siły osobowości, ale ty panujesz nad swoją magią i zasilasz ją samą siłą woli. Wszystkie właściwości i efekty klasy zaklinacza, takie jak dodatkowe {g|Encyclopedia:Spell}czary{/g} dziennie, najwyższy poziom czarów, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw twoim czarom i liczba dziennych użyć mocy rodowodu, zależą u ciebie od {g|Encyclopedia:Wisdom}Roztropności{/g} zamiast {g|Encyclopedia:Charisma}Charyzmy{/g}. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Lore_Religion}Znawstwa (religia){/g}."
   },
   "902ae24d-26a1-4171-9f56-ec9645ed1902": {
     "src": "7e1fb11e3e54",
@@ -12695,6 +13123,10 @@
     "src": "aa41bc38675a",
     "pl": "Na 8. poziomie możesz stworzyć w wybranym miejscu runę ochronną. Każde stworzenie, które wejdzie na obszar 5 stóp wokół runy, musi wykonać {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, bo inaczej nie będzie mogło {g|Encyclopedia:Attack}atakować{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Runa działa przez liczbę rund równą twojemu poziomowi w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8. w klasie zapewniającej tę domenę."
   },
+  "92dd7e6c-ad65-49eb-a0dc-476d607373c0": {
+    "src": "b4f9a8b48465",
+    "pl": "Liczniejsze przywołania"
+  },
   "92ee895d-3929-4009-a99c-4139d6c54015": {
     "src": "959bf580787f",
     "pl": "Infuzja wyostrzona"
@@ -12702,6 +13134,10 @@
   "92ef2707-3f20-46ec-a290-a04c81f729a5": {
     "src": "aa9aa641d80f",
     "pl": "Na 14. poziomie poganiacz może zamiast {g|SpellsAnimalAspect}zwierzęcego aspektu{/g} zapewnić sojusznikom korzyści {g|Encyclopedia:Spell}czaru{/g} {g|SpellsAspectOfTheWolf}aspekt wilka{/g}."
+  },
+  "92fa3815-321d-4f13-a764-bc254f0deff4": {
+    "src": "64f648b376bf",
+    "pl": "Na 3. poziomie zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g} przy rzucaniu {g|Encyclopedia:Spell}czaru{/g} lub używaniu {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}. Na 9. poziomie premia do testów koncentracji rośnie do +3, a na 15. poziomie do +4. Na 20. poziomie tę zdolność zastępuje tajemna apoteoza."
   },
   "92fe5ee1-137f-442c-80ce-f389016a0d64": {
     "src": "0aeb142a5518",
@@ -12726,6 +13162,10 @@
   "9340c61f-fd2d-4b35-9562-bd90f15c4b77": {
     "src": "24d75f1669ee",
     "pl": "Smoczy aspekt: uniwersalny"
+  },
+  "9345908c-677a-4b05-b378-2ef1ef462f59": {
+    "src": "42a9bd81714a",
+    "pl": "Umiejętność klasowa: Wiedza (świat)"
   },
   "934c0be9-c3c2-4e45-84e6-abaa38809e10": {
     "src": "80b6e946a04c",
@@ -12867,6 +13307,10 @@
     "src": "5a9f42fbc373",
     "pl": "Żywioł: woda"
   },
+  "9549b71b-ad03-430e-837b-1cda11ff1174": {
+    "src": "ce0b7d395ff1",
+    "pl": "Twoja rodzina od zawsze była biegła w tajemnej sztuce magii. Wielu twoich krewnych było znakomitymi czarodziejami, ale twoje moce rozwinęły się bez nauki i ćwiczeń. Magia przychodzi ci naturalnie, ale wraz z kolejnymi poziomami musisz uważać, by jej potęga cię nie przytłoczyła.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g} tajemnego rodowodu: Rzucanie czarów w walce, Ulepszona inicjatywa, Żelazna wola, {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}, Skupienie na umiejętności ({g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}), Skupienie na szkole magii, Większe skupienie na szkole magii, Przebicie odporności na czary."
+  },
   "954cd509-ff83-4e30-bd10-470a4402c5bd": {
     "src": "a56f2b0179a9",
     "pl": "Czarcia chimera"
@@ -12894,6 +13338,10 @@
   "9597c7bf-9739-41d8-b56d-66855356c95a": {
     "src": "556e1af5e961",
     "pl": "Większość myśliwych słucha zewu natury i walczy w obronie jej darów, ale niektórych natchnęła służba wyższej sile. Boskim myśliwym w zmaganiach pomaga wiara. Napełnia ona także ich zwierzęcych towarzyszy i czyni z nich obrońców sprawy bóstwa."
+  },
+  "959fe76e-895a-4cf5-a779-1fbfd6b470db": {
+    "src": "d3251404b39a",
+    "pl": "Demoniczne pazury"
   },
   "95a5fa3e-2fc8-447a-906d-07fac2a291a3": {
     "src": "8c11e8fba0d9",
@@ -12971,6 +13419,10 @@
     "src": "71f5c3805cdb",
     "pl": "W postawie obronnej kamienny lord otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz, rzutów na obrażenia bronią miotaną i {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g}. Ponadto otrzymuje premię +2 z uniku do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} i 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}."
   },
+  "96548d45-c0ac-421f-b592-dcc5e1c340b0": {
+    "src": "ff26464d0444",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nNiewidzialność: Dotknięte stworzenie staje się {g|ConditionInvisible}niewidzialne{/g}."
+  },
   "965d6131-dba5-4992-8f50-61caa619553e": {
     "src": "27ee0dc1e07f",
     "pl": "Pikując na cel, hipogryf ciężko ląduje i przed uderzeniem zbija pobliskich wrogów z nóg. Gdy hipogryf wykonuje atak w locie, wykonuje też darmowy {g|Encyclopedia:Combat_Maneuvers}manewr bojowy{/g} podcięcia przeciwko wszystkim wrogom w promieniu 5 stóp z {g|Encyclopedia:Bonus}premią{/g} do {g|Encyclopedia:CMB}PMB{/g} równą połowie swojego poziomu."
@@ -12978,6 +13430,10 @@
   "96796304-347a-47f6-a659-dde60e178899": {
     "src": "aed6fc7b38a3",
     "pl": "Sędzia"
+  },
+  "96861ce1-0d16-492d-a194-2789a6b4bd72": {
+    "src": "c211f84ff215",
+    "pl": "Drugorzędny rodowód"
   },
   "96a25826-d02a-4c88-83a2-2532695c617b": {
     "src": "2b3bf5d79f65",
@@ -13011,6 +13467,10 @@
     "src": "2d1e7bb7d557",
     "pl": "Urok ten daje szamanowi {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Skóra szamana staje się gruba i sztywna w dotyku."
   },
+  "96f83998-2f86-459f-9ccb-67168f6dd94d": {
+    "src": "72226cf4bc51",
+    "pl": "Na 2. poziomie awangardzista otrzymuje dodatkowy {g|Encyclopedia:Feat}atut{/g} drużynowy. Musi spełniać jego wymagania. Raz dziennie w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może zapewnić jeden ze swoich atutów drużynowych wszystkim sojusznikom w promieniu 30 stóp, którzy go widzą i słyszą. Sojusznicy zachowują ten atut na 3 {g|Encyclopedia:Combat_Round}rundy{/g} plus 1 rundę na każde 2 poziomy awangardzisty. Nie muszą spełniać jego wymagań. Gdy awangardzista może wybrać nowy talent pogromcy, może zamiast niego zyskać jedno dodatkowe użycie dziennie tej zdolności.\nTa zdolność zastępuje talent pogromcy z 2. poziomu."
+  },
   "96fecf62-9653-46f6-bed7-abb46d8903b3": {
     "src": "857768eba1cd",
     "pl": "Od 10. poziomu dzięki ciosowi ki {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} sohei i {g|Encyclopedia:Attack}ataki{/g} bronią, dla której ma on trening broni, liczą się jako {g|Encyclopedia:Alignment}praworządne{/g} przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
@@ -13043,6 +13503,10 @@
     "src": "08bd1a6ce656",
     "pl": "Twardy jak kamień"
   },
+  "9753cc9a-31af-4b5a-a6b7-75aecc86eb12": {
+    "src": "15cfcca62cb4",
+    "pl": "Wybór atutu rodowodu"
+  },
   "975f725b-1c03-4433-a9c2-a42d5729a20c": {
     "src": "8bd37ed107a0",
     "pl": "Na 20. poziomie wszystkie {g|Encyclopedia:Spell}czary{/g} wyroczni z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} kwasu są zawsze wzmocnione, jak {g|Encyclopedia:Feat}atutem{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}."
@@ -13070,6 +13534,10 @@
   "97a0fda6-ff86-46f1-a884-476338fc1397": {
     "src": "4a3872dbb329",
     "pl": "Gdy paladyn nakładaniem rąk {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Damage}obrażenia{/g} jednego celu, cel przestaje być {g|ConditionDaze}oszołomiony{/g}."
+  },
+  "97a2b29b-d39e-4881-825e-cac827063c2b": {
+    "src": "d74daf590fe7",
+    "pl": "Wrodzona moc magiczna zawsze kusi. Wielu zadowala się tym, co ma, ale przytłaczający magowie dążą do zwiększenia samej skali swojej mocy."
   },
   "97a36f16-1402-48cc-b5ed-a48e9849c167": {
     "src": "3648d9c027a8",
@@ -13211,6 +13679,10 @@
     "src": "959ebaa3325d",
     "pl": "Wiedźmy często krzyżują się z innymi rasami, a dzieci, które wymkną się z ich szponów, mogą przekazać dziedzictwo późniejszym pokoleniom, zanim znów się ujawni. Silne humory wiedźmiej krwi lepiej pasują do zaciekłości furiata krwi niż do zwykłego rzucania czarów. Podczas krwawego szału ujawnia się w tobie fizyczna moc i magiczne spaczenie wiedźmy, od której pochodzisz.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Ulepszona walka na ślepo, Większa walka na ślepo, Oszukańczość, Wielka wytrwałość, Zastraszająca siła, Ulepszona wielka wytrwałość.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsCorrosiveTouch}żrący dotyk{/g} (7. poziom), {g|SpellsBlindness}ślepota{/g} (10. poziom), {g|SpellsBestowCurse}rzucenie klątwy{/g} (13. poziom), {g|SpellsDominateMonster}dominacja nad potworem{/g} (16. poziom)."
   },
+  "99262c59-9e06-48b6-afb5-e6d96881ed00": {
+    "src": "f8cf67e44985",
+    "pl": "Awangardzista zyskuje jedno dodatkowe użycie dziennie zdolności Taktyk awangardy."
+  },
   "9937c7e2-c0f9-4165-a583-eb6b353a0788": {
     "src": "73276ed3ebb7",
     "pl": "Podmuch dźwięku"
@@ -13218,6 +13690,10 @@
   "9938924f-4abe-4b1e-bc3c-91fb1aeddd14": {
     "src": "7ccc4cab743f",
     "pl": "Błyskawiczne dobycie"
+  },
+  "995c224b-6515-4b2f-afc2-16e2d08f5a7f": {
+    "src": "38d1fcff79da",
+    "pl": "Na 4. poziomie awangardzista nawiązuje więź z towarzyszami broni. W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} może wybrać jeden ze swoich obecnych namierzonych celów i zapewnić wszystkim sojusznikom połowę swojej premii z namierzonego celu przeciw niemu. Ta {g|Encyclopedia:Bonus}premia{/g} trwa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą modyfikatorowi pogromcy z {g|Encyclopedia:Intelligence}Intelektu{/g} (minimum 1).\nTa zdolność zastępuje talent pogromcy z 4. poziomu."
   },
   "996e3d77-fc54-4d43-a314-6165707fe80f": {
     "src": "3f61e153eb86",
@@ -13270,6 +13746,10 @@
   "99e86f4d-f8e5-4f06-8e3f-ffc4028b9f69": {
     "src": "f06329e892bd",
     "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g} rany, możesz zużyć dwa miejsca na czary, aby rzucić go w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}, jak {g|Encyclopedia:Feat}atutem{/g} {g|FeatureQuickenSpell}Przyspieszenie czaru{/g}. Nie zwiększa to poziomu czaru. Na 7. poziomie możesz używać tej zdolności raz dziennie i jeden raz więcej za każde cztery poziomy powyżej 7. Objawienie to można wybrać od 7. poziomu (jako objawienie tajemnicy bitwy)."
+  },
+  "9a0f8ed4-6c20-4bc0-a2bf-2094c717be1a": {
+    "src": "ec706c24925a",
+    "pl": "Tajemna apoteoza"
   },
   "9a186e08-9d9e-4dfb-98b9-d35127bad905": {
     "src": "0f35b20b367f",
@@ -13491,6 +13971,10 @@
     "src": "3d76cab36016",
     "pl": "Poganiacze widzą w sojusznikach i towarzyszach stado lub watahę, którą trzeba chronić i prowadzić. W różnych kulturach motyw ten przybiera różne odmiany."
   },
+  "9c5fc75c-3e4a-43d4-9b13-e6e1b7a1a66a": {
+    "src": "89af2aeb1eed",
+    "pl": "Tę istotę chroni Aura niebios."
+  },
   "9c6c43c3-46e0-4e6f-9931-dcc914eed6a1": {
     "src": "ac51fc730912",
     "pl": "Trening finezji (sai)"
@@ -13671,6 +14155,10 @@
     "src": "779718b28671",
     "pl": "Leśnik"
   },
+  "9ebe27a9-509c-40ec-9adf-adcee31b4034": {
+    "src": "483fd268f902",
+    "pl": "Geomancja: Pustynia"
+  },
   "9ebfaa16-eab5-42e3-9369-c58ad3f759e9": {
     "src": "0ebcc83493e4",
     "pl": "Mistyczny łotr"
@@ -13803,6 +14291,10 @@
     "src": "ab0c4c5b9a05",
     "pl": "Występ barda (akcja szybka)"
   },
+  "a04a5b6b-1a80-4c6c-8b3e-fdf5ab1d3063": {
+    "src": "2cd044fd2238",
+    "pl": "Twoich wrogów smaga brutalna burza piaskowa. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g} na poziom {g|Encyclopedia:Spell}czaru{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej będą {g|ConditionBlind}oślepieni{/g} przez 1k4 {g|Encyclopedia:Combat_Round}rund{/g}."
+  },
   "a0520f05-c558-4e07-9207-7a5f8e5e189d": {
     "src": "d3a47bb9e4dc",
     "pl": "Nakładanie rąk"
@@ -13814,6 +14306,10 @@
   "a0568011-15e0-4887-b469-0eb24107b823": {
     "src": "3fced76f5295",
     "pl": "Magiczna broń: aksjomatyczna"
+  },
+  "a0682476-3fac-4a51-b583-c6648699a080": {
+    "src": "9fd9a0573ba2",
+    "pl": "Są zaklinacze, którzy czerpią moc z otaczającej ich ziemi, dostrajając magię do jej mistycznych właściwości. Geomanci potrafią przelać na ziemię własną krew, aby zyskać szczególne korzyści."
   },
   "a079aad7-a95e-417c-8376-9906cb282e53": {
     "src": "eaf27d047b97",
@@ -14083,6 +14579,10 @@
     "src": "ae492b9bd5d3",
     "pl": "Na 12. poziomie potrafisz zakłócać rzucanie czarów w swoim otoczeniu. Każdy wróg w promieniu 10 stóp od ciebie, aby rzucić {g|Encyclopedia:Spell}czar{/g}, musi wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Concentration}koncentracji{/g} o {g|Encyclopedia:DC}ST{/g} 15 + podwojony poziom czaru. Zdolność działa stale, nawet poza krwawym szałem."
   },
+  "a353fdb5-c8e7-41af-a0a2-ccb5d5ef912d": {
+    "src": "7e720c975d3b",
+    "pl": "Na 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów.\nDodatkowe atuty tajemnego rodowodu: Rzucanie czarów w walce, Ulepszona inicjatywa, Żelazna wola, {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}, Skupienie na umiejętności ({g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g}), Skupienie na szkole magii, Większe skupienie na szkole magii, Przebicie odporności na czary."
+  },
   "a355b247-8e00-4984-a496-6ea0c42aaf4f": {
     "src": "54ee63d86ee6",
     "pl": "Eklezjurg"
@@ -14135,6 +14635,10 @@
     "src": "c38ba3cd39a0",
     "pl": "Smoczy rodowód: zielony"
   },
+  "a3bd750a-7783-4e87-92e8-f717fa18d04c": {
+    "src": "0ea452ddca9b",
+    "pl": "Na 9. poziomie możesz dodać do znanych czarów jeden dowolny {g|Encyclopedia:Spell}czar{/g} z listy czarów zaklinacza/czarodzieja. Musi to być czar poziomu, który możesz rzucać. Na 13. i 17. poziomie możesz dodać po jednym kolejnym czarze."
+  },
   "a3c9ffb1-741f-47a3-ab7a-01dd6778ac42": {
     "src": "0077e39df731",
     "pl": "Zmieniasz się w małego żywiołaka ziemi. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g} i premię +1 do {g|Encyclopedia:Attack}ataków{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} i {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. Zyskujesz też jeden atak uderzeniem ({g|Encyclopedia:Dice}1k6{/g}), {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 20 i {g|Encyclopedia:Energy_Vulnerability}wrażliwość{/g} na elektryczność. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp."
@@ -14170,6 +14674,10 @@
   "a418f3bd-4dff-411a-b480-d9f73b92e695": {
     "src": "29bb1a9c81d2",
     "pl": "Pula krwi: Bluźnierstwo"
+  },
+  "a42370cf-294f-414a-b9d9-92a834965929": {
+    "src": "b5c49ef1b82b",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nBluźniercza aura: Cele otacza złowroga ciemność. Chroni je przed {g|Encyclopedia:Attack}atakami{/g}, zapewnia {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} rzucane przez {g|Encyclopedia:Alignment}dobre{/g} stworzenia i osłabia dobre stworzenia, które trafiają cele. Ten czar odpychania ma cztery efekty.\nPo pierwsze, każde chronione stworzenie zyskuje {g|Encyclopedia:Bonus}premię{/g} z odbicia +4 do {g|Encyclopedia:Armor_Class}KP{/g} i premię z odporności +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Inaczej niż w przypadku {g|SpellsProtectionFromGood}ochrony przed dobrem{/g}, działa to przeciw wszystkim atakom, a nie tylko atakom dobrych stworzeń.\nPo drugie, chronione stworzenia zyskują odporność na czary 25 przeciw czarom dobra i czarom rzucanym przez dobre stworzenia.\nPo trzecie, czar chroni przed próbami zdominowania lub zauroczenia celu.\nPo czwarte, jeśli dobre stworzenie trafi chronione stworzenie {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, atakujący otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Strength}Siły{/g} (udany rzut na Wytrwałość neguje)."
   },
   "a423b509-d684-4ae3-a152-60448494816c": {
     "src": "05ac55918ef2",
@@ -14299,6 +14807,10 @@
     "src": "8c4507f6b5b6",
     "pl": "Szukający krwi odkrył bluźniercze dziedzictwo płynące w jego żyłach i włada nadnaturalnymi darami plugawego przodka. Przepełniony nieśmiertelnym wigorem, bezwzględny łowca dokonuje czynów, o których zwykli śmiertelnicy mogą tylko marzyć. Jego zmysły są ostre jak brzytwa, a siła i szybkość znacznie przekraczają ludzkie granice."
   },
+  "a5815f0b-29ae-4785-8a4f-7c206e2e6a69": {
+    "src": "6643c85e88d8",
+    "pl": "Na 9. poziomie twój rodowód czyni cię naturalnym naczyniem boskiej energii. Możesz raz dziennie przekazać energię. Może ona ranić lub {g|Encyclopedia:Healing}leczyć{/g}, zależnie od wybranych celów.\nZaklinacz przekazuje energię pozytywną i może zadać nią {g|Encyclopedia:Damage}obrażenia{/g} nieumarłym albo leczyć żywe istoty.\nPrzekazanie energii pozytywnej wywołuje falę, która działa na wszystkie istoty jednego rodzaju (nieumarłe lub żywe) w promieniu 30 stóp od zaklinacza. Liczba zadanych lub wyleczonych obrażeń wynosi {g|Encyclopedia:Dice}3k6{/g} punktów na 9. poziomie plus 1k6 punktów na każde dwa poziomy zaklinacza powyżej 9. (4k6 na 11., 5k6 na 13. itd.). Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + 1/2 poziomu zaklinacza + jego modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}. Leczenie nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} stworzenia, a nadwyżka przepada.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
+  },
   "a59c7823-aa4b-4695-b70b-47d567f9604b": {
     "src": "9b61bb5079ca",
     "pl": "Kościany strzelec"
@@ -14326,6 +14838,10 @@
   "a5e9c8fb-d930-4f61-9ad6-9af051356f59": {
     "src": "06274da56241",
     "pl": "Arkanista nasyca się wytrzymałością roślin, które bada. Może zużyć 1 punkt z rezerwuaru magii, aby na 1 minutę na poziom arkanisty otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} N/{g|Encyclopedia:Damage_Type}sieczne{/g}, gdzie N jest równe jego modyfikatorowi {g|Encyclopedia:Charisma}Charyzmy{/g} (minimum 1). Dopóki zdolność działa, na potrzeby zdolności i {g|Encyclopedia:Spell}czarów{/g} liczy się zarówno jako stworzenie swojego pierwotnego typu, jak i roślina."
+  },
+  "a5e9dc9e-9fe7-486d-b863-7f088e40462e": {
+    "src": "1ce93d43c599",
+    "pl": "Umiejętność klasowa: Znawstwo (natura)"
   },
   "a5efc88a-2f5e-419f-91fd-3b646f1b3615": {
     "src": "1ee3bedc9cf6",
@@ -14455,6 +14971,10 @@
     "src": "7830e8248072",
     "pl": "Przestrzegasz surowego i uporządkowanego kodeksu praw i w ten sposób osiągasz oświecenie.\nDotyk prawa: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć chętnego stworzenia i napełnić je mocą boskiego porządku. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} może ono traktować wszystkie {g|Encyclopedia:Attack}rzuty na atak{/g}, {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Ability_Scores}atrybutów{/g} oraz {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} tak, jakby naturalnym wynikiem rzutu {g|Encyclopedia:Dice}k20{/g} było 11. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nKostur porządku: Na 8. poziomie możesz dotknięciem nadać broni specjalną właściwość „aksjomatyczna” na liczbę rund równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsProtectionFromChaos}ochrona przed chaosem{/g}, {g|SpellsCommunalProtectionFromChaos}ochrona przed chaosem — wspólnie{/g}, {g|SpellsPrayer}modlitwa{/g}, {g|SpellsCommunalProtectionFromEnergy}ochrona przed energią — wspólnie{/g}, {g|SpellsDominatePerson}dominacja nad osobą{/g}, {g|SpellsBladeBarrier}bariera ostrzy{/g}, {g|SpellsDictum}dyktat{/g}, {g|SpellsShieldOfLaw}tarcza prawa{/g}, {g|SpellsDominateMonster}dominacja nad potworem{/g}."
   },
+  "a77b0faa-c403-4192-8e6f-9395e85b4125": {
+    "src": "f691b2e17b9e",
+    "pl": "Na 9. poziomie zyskujesz wrodzoną {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Strength}Siły{/g}. Ta premia rośnie do +4 na 13. poziomie i do +6 na 17. poziomie."
+  },
   "a78056a6-b63f-48b5-82fc-f7d532dcec5a": {
     "src": "c71f49b3f54a",
     "pl": "Na 4. poziomie manipulator czasu może przywrócić wszystkie {g|Encyclopedia:Spell}czary{/g} i zdolności sobie lub sojusznikowi, jak po pełnym {g|Encyclopedia:Rest}odpoczynku{/g} (bez innych jego korzyści). Dopóki cel naprawdę nie odpocznie, {g|Encyclopedia:DC}ST{/g} wszystkich jego czarów i zdolności jest niższe o 1 i ta zdolność nie może na niego ponownie zadziałać. Nie można jej używać w walce. Na 4. poziomie manipulator czasu może jej użyć raz dziennie i raz więcej co cztery następne poziomy (maksymalnie pięć razy dziennie na 20. poziomie)."
@@ -14487,6 +15007,10 @@
     "src": "04da9837d46b",
     "pl": "Żywioły: powietrze lub woda\nRodzaj: infuzja formy\nPoziom: 7\nPrzepalenie: 4\nWymagania: zwiększony zasięg\nPowiązane podmuchy: zamieć, burza piaskowa, para, burza\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nUwalniasz swoją moc w postaci rozproszonej chmury. Jej środek o promieniu 20 stóp może się znaleźć gdziekolwiek w odległości do 50 stóp od ciebie.\nIlekroć stworzenie wejdzie do chmury lub zakończy w niej turę, otrzymuje połowę zwykłych {g|Encyclopedia:Damage}obrażeń{/g} podmuchu. Chmura trwa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu modyfikatorowi {g|Encyclopedia:Constitution}Kondycji{/g} albo do ponownego użycia tej infuzji."
   },
+  "a7e9d90a-e6e4-4187-a1c3-c798f5220f56": {
+    "src": "1457751f58a8",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nSiła byka: Cel staje się silniejszy. Czar zapewnia {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Strength}Siły{/g}, która normalnie zwiększa rzuty na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzuty na obrażenia{/g} wręcz i inne zastosowania modyfikatora z Siły. Premie z usprawnienia nie sumują się z innymi premiami z usprawnienia, na przykład z premiami od pasów."
+  },
   "a7ebaa2a-3c37-4844-bb93-4561c27eefc0": {
     "src": "69459d6b42dc",
     "pl": "Śmiałek"
@@ -14498,6 +15022,10 @@
   "a7fdc690-0e09-4286-8608-b12d446223f4": {
     "src": "588765cba129",
     "pl": "Na 11. poziomie uczeń piki nie otrzymuje podczas szarży {g|Encyclopedia:Penalty}kar{/g} za trudny teren. Ruch nadal utrudniają mu przeszkody, słaba widoczność i inne warunki. Zdolność nie pozwala przechodzić przez teren nie do przebycia."
+  },
+  "a8012f32-6807-41cd-a40c-06bffa60515e": {
+    "src": "5f88188f6097",
+    "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} z podszkoły przywołania, przywołane istoty zyskują {g|Encyclopedia:Damage_Reduction}RO{/g}/{g|Encyclopedia:Alignment}zło{/g} równą połowie twojego poziomu zaklinacza (minimum 1). Nie kumuluje się ona z inną RO istoty."
   },
   "a81614e6-7754-423f-9a87-32589564009d": {
     "src": "ace45740f395",
@@ -14615,6 +15143,10 @@
     "src": "f6b2f1af379b",
     "pl": "Na 13. poziomie mistrz kija może sprawić, że pierwszy {g|Encyclopedia:Attack}atak{/g} kijem podczas gradu ciosów będzie zarazem darmową próbą rozbrojenia, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}."
   },
+  "a97d31cc-0f0d-4a38-92b4-49fdbd2491e7": {
+    "src": "bdcb27d1eeb9",
+    "pl": "Następny {g|Encyclopedia:Spell}czar{/g} rzucony przez geomantę zadaje mu {g|Encyclopedia:Dice}1k8{/g} bezpośrednich {g|Encyclopedia:Damage}obrażeń{/g}. W zamian za to poświęcenie geomanta i sojusznicy w promieniu 30 stóp zyskują szczególne korzyści albo jego wrogowie w promieniu 30 stóp ponoszą szczególne szkody. Dokładny efekt zależy od terenu wokół geomanty: {g|FeatureGeomancyAbyss}Otchłań{/g}, {g|FeatureGeomancyDesert}pustynia{/g}, {g|FeatureGeomancyForest}las{/g}, {g|FeatureGeomancyHighlands}wyżyny{/g}, {g|FeatureGeomancyUnderground}podziemia{/g} lub {g|FeatureGeomancyUrban}miasto{/g}. Jeśli ta zdolność wymaga od wroga {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}, {g|Encyclopedia:DC}ST{/g} tego rzutu jest równe ST czaru rzuconego przez geomantę. Włączenie lub wyłączenie tego efektu to {g|Encyclopedia:Free_Action}akcja darmowa{/g}. Geomancja działa tylko wtedy, gdy {g|Encyclopedia:Spell_Target}celem czaru{/g} jest co najmniej jedna istota.\nZastępuje to wszystkie dodatkowe czary z rodowodu."
+  },
   "a9854822-4f7a-4840-9c18-0081a2639a0b": {
     "src": "1eabf31c69c7",
     "pl": "Na 16. poziomie, wpadając w krwawy szał, możesz przybrać postać wybranego smoka (jak {g|SpellsDragonkindII}smocza postać II{/g})."
@@ -14630,6 +15162,10 @@
   "a9a72874-1a13-4e04-8741-920f6708e505": {
     "src": "5090403935fb",
     "pl": "Ocalający spokój"
+  },
+  "a9ae7ef7-9443-4f2a-bd52-41818c01e824": {
+    "src": "61fb97851c26",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nUsunięcie klątwy: Ten czar może zdjąć wszystkie klątwy z przedmiotu lub istoty. Jeśli celem jest stworzenie, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego) przeciwko {g|Encyclopedia:DC}ST{/g} każdej klątwy, która na nie działa. Sukces oznacza usunięcie klątwy."
   },
   "a9ae857c-5795-483b-b57f-f60de3ccf443": {
     "src": "e1d2cd1d0847",
@@ -14675,6 +15211,10 @@
     "src": "2e0e4f00ff6d",
     "pl": "Trening finezji (katar)"
   },
+  "aa51c8bf-a49c-4a67-ae56-05985d98cc04": {
+    "src": "f601ecb971d8",
+    "pl": "W dziedzictwie każdego zaklinacza kryje się źródło magii, które daje mu {g|Encyclopedia:Spell}czary{/g}, dodatkowe {g|Encyclopedia:Feat}atuty{/g}, dodatkową {g|Encyclopedia:Skills}umiejętność{/g} klasową i inne {g|Encyclopedia:Special_Abilities}zdolności specjalne{/g}. Źródłem tym może być pokrewieństwo krwi albo niezwykłe wydarzenie z udziałem jakiegoś stworzenia w przeszłości rodziny. Dalekim krewnym zaklinacza mógł być na przykład smok, a jego dziadek mógł podpisać straszliwy pakt z diabłem. Bez względu na źródło wpływ ten ujawnia się na wiele sposobów, gdy zaklinacz zdobywa poziomy. Zaklinacz musi wybrać jeden rodowód, gdy zdobywa pierwszy poziom tej klasy. Wyboru nie można później zmienić.\nDla kogoś, kogo przepełnia magiczna moc krzycząca o uwolnienie, czarowanie jest nie tyle powołaniem, ile błogosławieństwem. Albo klątwą. U niektórych zaklinaczy to magiczne dziedzictwo objawia się subtelnie i pod ścisłą kontrolą, pomagając manipulować innymi lub dążyć do wzniosłych celów. U innych jest dzikie i nieprzewidywalne. To pierwotny, gwałtowny wybuch mocy większej niż oni sami.\nNa 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego czaru, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami. Na wyższych poziomach nie można ich wymienić na inne.\nNa 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy atut z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów."
+  },
   "aa53a78e-1686-4094-a899-3de84267ad3d": {
     "src": "25e1c544eb82",
     "pl": "Na 2. poziomie strażnik duchów zyskuje zdolność przekazywania pozytywnej energii jak kapłan jego poziomu. Bez względu na {g|Encyclopedia:Alignment}charakter{/g} może nią tylko ranić nieumarłych. Dziennie może używać tej zdolności tyle razy, ile wynosi 3 + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}."
@@ -14719,6 +15259,10 @@
     "src": "eedce09d7b0d",
     "pl": "Domena pogody"
   },
+  "ab3e7009-a913-467e-b3d4-e2f877dcdf89": {
+    "src": "a132fd1b227b",
+    "pl": "Na 20. poziomie przenika cię moc niebios. Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na kwas, zimno i petryfikację, {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 10 i ogień 10 oraz {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw truciźnie."
+  },
   "ab563131-ebf1-4394-a6ac-7069dfa71bb9": {
     "src": "8defee956c8d",
     "pl": "Pula krwi"
@@ -14751,6 +15295,10 @@
     "src": "4303f6cd51e6",
     "pl": "Kinetyczny strzelec"
   },
+  "abb2c7ff-1934-4826-8919-cdfa4e20661a": {
+    "src": "5394f17b7142",
+    "pl": "Sylwański rodowód"
+  },
   "abc6907d-91e8-4c2c-bc85-545c29066cbc": {
     "src": "c18775d02e2c",
     "pl": "Demon rzezi"
@@ -14766,6 +15314,10 @@
   "abed7975-0cfa-4ad8-8ff9-cda7a83d5c9d": {
     "src": "487155e452f3",
     "pl": "Smoczy aspekt: chromatyczny"
+  },
+  "abf8863c-32dc-4ba6-a8db-bcee8224a353": {
+    "src": "0b122170e6fd",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nWywołanie strachu: Stworzenie pod wpływem czaru staje się {g|ConditionFrightened}przerażone{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} sprawia, że jest tylko {g|ConditionShaken}wstrząśnięte{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Stworzenia mające co najmniej 6 {g|Encyclopedia:Hit_Dice}KW{/g} są niewrażliwe na ten efekt. Wywołanie strachu rozprasza {g|SpellsRemoveFear}usunięcie strachu{/g}."
   },
   "abfb000f-9992-4d8d-a95f-589ed29c183f": {
     "src": "4d50fdaf2f46",
@@ -14851,6 +15403,10 @@
     "src": "d995e3fbb080",
     "pl": "Wysysacz dusz"
   },
+  "accedf18-843a-4be7-966f-cfc39c5af61b": {
+    "src": "b660b3832530",
+    "pl": "Rodowód (dziedzic dziewięciu ogonów)"
+  },
   "acd44680-acc7-4709-85b6-8f1fc1f61cfc": {
     "src": "2284ce92e86e",
     "pl": "Niektórzy kinetycy mają tak potężną osobowość, że potrafią zapanować nad żywiołem samym umysłem i nie narażają ciała."
@@ -14927,6 +15483,10 @@
     "src": "d54a7d990030",
     "pl": "Na 10. poziomie mistyczny teurg może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} osiągnąć stan doskonałej syntezy {g|Encyclopedia:Spell}czarów{/g}. Przez minutę po użyciu tej zdolności następny czar z każdej z wybranych klas rzucających czary jest {g|Encyclopedia:Free_Action}akcją darmową{/g}. Mistyczny teurg może użyć tej zdolności raz dziennie."
   },
+  "ae1adcc3-5fb6-4383-a3af-475ea332ddb5": {
+    "src": "d63798a25280",
+    "pl": "Od 10. poziomu stygijski pogromca może zmienić się w atramentowoczarną chmurę mgły. Działa jak postać gazowa, ale dodatkowo ogranicza widoczność jak chmura mgły. Pogromca może używać tej zdolności przez liczbę minut dziennie równą swojemu poziomowi. Minuty te nie muszą następować po sobie, ale trzeba je zużywać w odcinkach 1-minutowych."
+  },
   "ae2c8252-1d74-42ac-a782-0389551f3786": {
     "src": "7387da682d6a",
     "pl": "Dodatkowy czar: palący promień"
@@ -14946,6 +15506,10 @@
   "ae493284-1ae4-42d5-ab10-f7258d5f26ed": {
     "src": "ca9df03fbffe",
     "pl": "Podstępna sztuczka"
+  },
+  "ae4b3918-c422-4bc1-a272-0249b6249bef": {
+    "src": "9d48ac17ba02",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nOdprawienie: Ten czar odsyła istotę spoza tego planu do jej właściwego planu, jeśli nie powiedzie jej się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Wtedy stworzenie znika natychmiast."
   },
   "ae512ef2-6b57-48f4-844b-e97728565041": {
     "src": "c7920e2f0360",
@@ -15531,6 +16095,10 @@
     "src": "45d38ba00056",
     "pl": "Księżycowy ogień"
   },
+  "b4d9282b-f16e-43b5-ab61-6c335a44f79f": {
+    "src": "e8b8c156d375",
+    "pl": "Twoja magia pochodzi z wiedzy i tradycji, które twój ród gromadził przez pokolenia, a nie tylko z siły osobowości. Wszystkie właściwości i efekty klasy zaklinacza, takie jak dodatkowe czary dziennie, najwyższy poziom czarów, ST rzutów obronnych przeciw twoim czarom i liczba dziennych użyć mocy rodowodu, zależą u ciebie od Intelektu zamiast Charyzmy."
+  },
   "b4e2cf8c-39a3-4ee4-b895-cb25183b3ec7": {
     "src": "ddd272456c3a",
     "pl": "Demoniczny tancerz"
@@ -15639,6 +16207,10 @@
     "src": "b28f91a0b5b5",
     "pl": "Druga klątwa"
   },
+  "b61bc959-9dff-4728-b95f-6f94276b4033": {
+    "src": "3c5c2386565f",
+    "pl": "Nie ma następującej właściwości: Rodowód\nlub\nMa baśniowy rodowód"
+  },
   "b626fd28-b92e-4766-a1c8-f5a18a3fb891": {
     "src": "f19e522acaf5",
     "pl": "Specjalista od szpiegostwa otrzymuje do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g} {g|Encyclopedia:Bonus}premię{/g} równą 1/2 swojego poziomu."
@@ -15686,6 +16258,10 @@
   "b6c5a5f9-d5dc-477b-9321-69becc19cc46": {
     "src": "50445936fb65",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć stworzenia i na 1 {g|Encyclopedia:Combat_Round}rundę{/g} zapewnić mu do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz {g|Encyclopedia:Bonus}premię{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum +1). Możesz to zrobić dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "b6c9c2dd-df5a-4968-a324-55845d24ae57": {
+    "src": "9960081fe6a9",
+    "pl": "Zaklinacz mędrzec"
   },
   "b6e715db-bc7e-4130-9b70-132558f44ed3": {
     "src": "ecd004548ef7",
@@ -15899,6 +16475,10 @@
     "src": "27ea1ed8ba1b",
     "pl": "{g|Encyclopedia:AbilityDamage}Obrażenia atrybutów{/g} zadawane przez zarazę Abaddonu rosną o jeden stopień ({g|Encyclopedia:Dice}1k4{/g} zmienia się w 1k6, 1k6 w 1k8). Mutację tę można wybrać wiele razy."
   },
+  "b8d6f4c9-081b-4d64-8fa6-9d184eba2f3c": {
+    "src": "85336764cbcf",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nDrzwi przez wymiary: Natychmiast przenosisz się w dowolne inne miejsce w zasięgu. Możesz zabrać ze sobą wszystkie przyjazne stworzenia w promieniu 10 stóp."
+  },
   "b8dd5d0f-4574-4991-8518-67f5bc06f615": {
     "src": "bf39243fd576",
     "pl": "Od 3. poziomu, gdy demoniczny tancerz wzbudza natchniony szał, wszyscy, którzy mu się poddają, zyskują atak ugryzieniem zadający {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}. Obrażenia te rosną do 1k8 na 7. poziomie, do 2k6 na 12. poziomie i do 3k6 na 17. poziomie."
@@ -16079,6 +16659,10 @@
     "src": "a0baca656c2d",
     "pl": "Na 2. poziomie kawalerzysta może wzywać na pomoc duchy poległych. Gdy {g|Encyclopedia:Attack}atakuje{/g} go nieumarły będący celem wyzwania, otrzymuje sakralną {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g}. Premia rośnie o 1 co 4 poziomy kawalerzysty."
   },
+  "bb223738-d560-48e0-badf-d1223940a75a": {
+    "src": "52c524ebdde8",
+    "pl": "Przekonanie"
+  },
   "bb28cd2f-824f-4bae-8662-a128692ee31e": {
     "src": "d6ed51eaf8a2",
     "pl": "Smoczy rodowód: czerwony"
@@ -16115,6 +16699,10 @@
     "src": "2831765527af",
     "pl": "Przytłaczająca dusza"
   },
+  "bb7d9d5c-4eb8-4321-a297-a054d462163e": {
+    "src": "fa6858df654a",
+    "pl": "Przytłaczający mag"
+  },
   "bb7f24cc-6de3-4195-95ad-26d1ca9ae958": {
     "src": "163694ba2713",
     "pl": "Na 8. poziomie preparator dodaje {g|SpellsSummonNaturesAllyIV}przywołanie sojusznika natury IV{/g} do księgi formuł jako ekstrakt 3. poziomu."
@@ -16138,6 +16726,10 @@
   "bbb95ef9-c164-423c-9b1c-2af6d488db28": {
     "src": "9243e1cacf39",
     "pl": "Kości"
+  },
+  "bbc582bd-d3bb-4930-a464-f1d473b5ae35": {
+    "src": "393570928ad0",
+    "pl": "Mroczne energie Otchłani wypaczają twoich wrogów. Wszyscy wrogowie w promieniu 30 stóp otrzymują {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} na poziom {g|Encyclopedia:Spell}czaru{/g} i muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, inaczej zostaną wypaczeni.\nWypaczone istoty otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów na {g|Encyclopedia:Attack}atak{/g}, rzutów na obrażenia i {g|Encyclopedia:DC}ST{/g} rzutów obronnych przeciw ich czarom i zdolnościom. Jest to efekt klątwy."
   },
   "bbc619a8-8438-46ec-8e80-cc847b5a7923": {
     "src": "b9114d2b3858",
@@ -16210,6 +16802,10 @@
   "bcb1af58-9714-4cd4-9976-b5d71a7c1b1b": {
     "src": "32d850e64b28",
     "pl": "Gdy to stworzenie następnym razem {g|Encyclopedia:Dice}wyrzuci{/g} naturalne 1 w {g|Encyclopedia:Attack}rzucie na atak{/g}, {g|Encyclopedia:Saving_Throw}rzucie obronnym{/g}, {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Combat_Maneuvers}manewru bojowego{/g} lub teście {g|Encyclopedia:Skills}umiejętności{/g}, powtarza rzut."
+  },
+  "bcb96486-12ea-4215-baa0-1ab34d07ee6d": {
+    "src": "42a9bd81714a",
+    "pl": "Umiejętność klasowa: Wiedza (świat)"
   },
   "bcba8eec-df8f-4403-94f8-4839de9f899b": {
     "src": "51a05a487b0e",
@@ -16286,6 +16882,10 @@
   "bd775ceb-99ce-405e-b8dd-dcae08f29d1c": {
     "src": "49fedf15484e",
     "pl": "Mistyczni łotrzy uczą się magii wtajemniczeń, sztuczek zręcznościowych i skradania się. To rzadki rodzaj poszukiwaczy przygód: najczęściej szukają zaginionych i cennych pism magicznych w ruinach upadłych imperiów."
+  },
+  "bd7c653b-f8c3-4baa-b44f-a00b2609ab4e": {
+    "src": "b2954ae31cb2",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nPrawdziwe widzenie: Zapewniasz celowi zdolność widzenia wszystkiego takim, jakie jest naprawdę. Cel widzi w zwykłej i magicznej ciemności, dostrzega tajne drzwi ukryte magią, zna dokładne położenie stworzeń i przedmiotów pod wpływem {g|SpellsBlur}rozmycia{/g} lub {g|SpellsDisplacement}przemieszczenia{/g}, normalnie widzi {g|ConditionInvisible}niewidzialne{/g} stworzenia i przedmioty, przenika wzrokiem iluzje i widzi prawdziwą postać tego, co zostało przemienione."
   },
   "bd8024f2-ad60-4e37-b074-0dafa6cbaa60": {
     "src": "a08c5843b06c",
@@ -16551,6 +17151,10 @@
     "src": "cce987e0cf20",
     "pl": "Kognatogen: charyzma"
   },
+  "c027407d-3ef1-49f8-bdc1-e79725d9d3bf": {
+    "src": "90a5fbab84d0",
+    "pl": "Geomancja: Las"
+  },
   "c03ef3f2-796b-43ef-8a51-d03892805812": {
     "src": "d7d36d15627d",
     "pl": "Ilekroć kawalerzysta Zakonu Całunu rzuca wyzwanie nieumarłemu, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko celowi wyzwania. Premia rośnie o 1 co 4 poziomy kawalerzysty."
@@ -16630,6 +17234,10 @@
   "c1584151-6426-4aaa-bb8e-cce59dfb485b": {
     "src": "ad4f3b50a138",
     "pl": "Na 20. poziomie arkanista uczy się zamieniać rezerwuar magii w {g|Encyclopedia:Spell}czary{/g} i odwrotnie. Może rzucić każdy przygotowany czar, zużywając z rezerwuaru tyle punktów, ile wynosi poziom czaru, zamiast miejsca na czar. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} takiego czaru jest o 2 wyższy niż zwykle, a {g|Encyclopedia:DC}ST{/g} wszystkich związanych z nim {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} rośnie o 2."
+  },
+  "c16137bf-b5a2-4852-b160-2324dded0a8d": {
+    "src": "fb90948da9af",
+    "pl": "Nie ma następującej właściwości: Rodowód\nlub\nMa tajemny rodowód"
   },
   "c16db816-c1b2-4e53-a27d-722739d1c30d": {
     "src": "1f41ccab9829",
@@ -16750,6 +17358,10 @@
   "c2d6a81c-7541-49f1-8323-287c52f71f90": {
     "src": "ed3ba6ea9a84",
     "pl": "Odczuwasz skutki uboczne chronomancji. {g|Encyclopedia:DC}ST{/g} wszystkich twoich {g|Encyclopedia:Spell}czarów{/g} i zdolności maleje o 1. Efekt trwa, dopóki nie {g|Encyclopedia:Rest}odpoczniesz{/g}."
+  },
+  "c2ee342a-5658-401c-8a00-4d9f25fdfb68": {
+    "src": "689648428e1c",
+    "pl": "Zaklinacz mieszanej krwi zna na każdym poziomie o jeden {g|Encyclopedia:Spell}czar{/g} mniej niż zwykły zaklinacz."
   },
   "c310b189-9b33-4610-98a3-748b93c3aaed": {
     "src": "0a263480a9cc",
@@ -16895,6 +17507,10 @@
     "src": "4c9069eb7c78",
     "pl": "Rozkoszujesz się ruiną i spustoszeniem, a twoje {g|Encyclopedia:Attack}ataki{/g} bywają wyjątkowo niszczycielskie.\nNiszczycielskie ugodzenie: Zyskujesz {g|Encyclopedia:Special_Abilities}zdolność nadprzyrodzoną{/g}, która pozwala ci wykonać {g|Encyclopedia:MeleeAttack}atak wręcz{/g} z {g|Encyclopedia:Bonus}premią{/g} z morale do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1).\nNiszczycielska aura: Na 8. poziomie możesz roztaczać aurę zniszczenia o promieniu 30 stóp dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Wszystkie ataki przeciwko celom w tej aurze (także przeciwko tobie) otrzymują premię z morale do obrażeń równą 1/2 twojego poziomu w klasie zapewniającej tę domenę, a wszystkie zagrożenia {g|Encyclopedia:Critical}krytyczne{/g} są automatycznie potwierdzane. Rundy nie muszą następować po sobie.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsTrueStrike}celny cios{/g}, {g|SpellsBoneshaker}wstrząs kości{/g}, {g|SpellsRage}szał{/g}, {g|SpellsFear}strach{/g}, {g|SpellsBoneshatter}strzaskanie kości{/g}, {g|SpellsHarm}krzywda{/g}, {g|SpellsDisintegrate}dezintegracja{/g}, {g|SpellsHorridWilting}straszliwe więdnięcie{/g}, {g|SpellsTsunami}tsunami{/g}."
   },
+  "c54884f7-54ae-415b-9ada-c0ba48913012": {
+    "src": "ff9c6706d38a",
+    "pl": "Od 1. poziomu możesz w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wystrzelić pocisk magicznej mocy w dowolnego wroga w promieniu 30 stóp. To dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Pocisk zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 na każde dwa poziomy zaklinacza. Możesz używać tej zdolności liczbę razy dziennie równą 3 + twój modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g}."
+  },
   "c566038e-97bd-4865-a646-85b2a7fda46a": {
     "src": "4344b2d6f75d",
     "pl": "Przebiegła inicjatywa"
@@ -17002,6 +17618,10 @@
   "c64a38b9-9962-4f95-99f7-9dda5b99f24f": {
     "src": "4a837122ead2",
     "pl": "Trening finezji (ogon)"
+  },
+  "c6508d62-9bb5-4d62-9010-bcd290476b5d": {
+    "src": "c46b12ab7801",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nZderzenie skał: Tworzysz dwie kolosalne bryły skał, ziemi i kamieni, które zderzają się na stworzeniu znajdującym się między nimi. Pojawiają się do 30 stóp od celu po jego przeciwnych stronach i pędzą ku niemu z potężnym, zgrzytliwym hukiem. Aby trafić cel, musisz wykonać dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}. Zderzające się skały ignorują {g|Encyclopedia:Concealment}ukrycie{/g}. Trafione stworzenie otrzymuje {g|Encyclopedia:Dice}20k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} i jest {g|ConditionProne}powalone{/g}.\nJeśli skały chybią, cel i tak otrzymuje 10k6 punktów obrażeń obuchowych od spadających kamieni i zostaje powalony. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza te obrażenia o połowę, a cel utrzymuje się na nogach. Inne stworzenia, które znajdują się w miejscach pojawienia się skał lub na ich drodze, także muszą wykonać rzut obronny na Refleks. Po nieudanym rzucie otrzymują 10k6 punktów obrażeń obuchowych i zostają powalone (udany rzut zmniejsza obrażenia o połowę i pozwala ustać)."
   },
   "c65346ff-d5d3-4923-87bc-a80998db3e69": {
     "src": "3034c0da00e2",
@@ -17463,6 +18083,10 @@
     "src": "e3adb8eb333c",
     "pl": "Aksjomatyczna"
   },
+  "cc021037-404b-41fc-b38c-45ca6ac3e5d6": {
+    "src": "6a9e4375f793",
+    "pl": "Ta postać ma teraz demoniczne pazury."
+  },
   "cc04b2e8-6169-4f75-bdf4-cc3c3199a50c": {
     "src": "cb19fc8bc1c7",
     "pl": "Zmieniasz się w duży powłóczący kopiec. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i odporność na elektryczność 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g} oraz zdolności: krępujące pnącza i trucizna.\nDuszące pnącza: pnącza powłóczącego kopca oplatają każde trafione stworzenie. Przy grzmotnięciach powłóczący kopiec zyskuje zdolność {g|FeatureGrab}chwyt{/g}.\nTrucizna:\nUderzenie; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość\nCzęstotliwość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 2 rundy\nEfekt: 1k2 {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły i 1k2 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}\nWyleczenie: 1 udany rzut\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od Kondycji."
@@ -17771,6 +18395,10 @@
     "src": "122e23f31c78",
     "pl": "Płonące powietrze"
   },
+  "cf61c2f7-e4d5-4b88-81bb-57ecc2772e30": {
+    "src": "24515fb1a859",
+    "pl": "Arkana tajemnego rodowodu"
+  },
   "cf7077f3-6248-4115-a262-261a70be85fd": {
     "src": "82a6f39cf662",
     "pl": "Znajomość terenu: równiny"
@@ -17954,6 +18582,10 @@
   "d16ba925-6c71-482a-87f8-a7aad924e1a7": {
     "src": "84e1acd2dcb4",
     "pl": "Postać mosiężnego smoka"
+  },
+  "d16c7b16-9cdc-464c-9369-6d449d4cda6e": {
+    "src": "22fd8f39a1e5",
+    "pl": "Ta istota ma Aurę niebios."
   },
   "d18babf5-6ae5-4fbd-805d-d27b0d99ae6f": {
     "src": "5f2afea0d111",
@@ -18207,6 +18839,10 @@
     "src": "66914cc9ec12",
     "pl": "Potężniejszy aspekt demona"
   },
+  "d4c0de42-4bf2-45dd-819c-0e7ac89e39f0": {
+    "src": "a966014bf973",
+    "pl": "Wrodzona magia większości zaklinaczy czerpie z siły osobowości, ale ty rozumiesz swoje mistyczne moce i panujesz nad nimi dzięki intelektowi. Wszystkie właściwości i efekty klasy zaklinacza, takie jak dodatkowe {g|Encyclopedia:Spell}czary{/g} dziennie, najwyższy poziom czarów, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw twoim czarom i liczba dziennych użyć mocy rodowodu, zależą u ciebie od {g|Encyclopedia:Intelligence}Intelektu{/g} zamiast {g|Encyclopedia:Charisma}Charyzmy{/g}. Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemna){/g}."
+  },
   "d4dd5994-f50c-4615-bb41-7d598b89019b": {
     "src": "235cc4d3c8e0",
     "pl": "Postać płomienia"
@@ -18266,6 +18902,10 @@
   "d56e66cf-25b1-4d9f-834e-f6593444d900": {
     "src": "a05b5a736d93",
     "pl": "Wybrana broń"
+  },
+  "d576bb59-8339-4719-888f-b70c9c37a7bf": {
+    "src": "aef6f840612a",
+    "pl": "Arkana rodowodu"
   },
   "d57f395d-bec9-413b-ae82-c6f9d0ab991a": {
     "src": "c3852a30c98c",
@@ -18931,6 +19571,10 @@
     "src": "1395342673ef",
     "pl": "Wiara jest twoją największą ochroną i możesz nią bronić innych. Ponadto otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +1 z odporności do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Premia rośnie o 1 co 5 poziomów.\nOdporny dotyk: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć sojusznika, aby na 1 minutę przekazać mu swoją premię z odporności. Tracisz wtedy na 1 minutę premię z odporności zapewnianą przez domenę ochrony. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nAura ochrony: Na 8. poziomie możesz roztaczać aurę ochrony o promieniu 30 stóp dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu poziomowi w klasie zapewniającej tę domenę. Ty i twoi sojusznicy w aurze otrzymujecie premię +1 z odbicia do {g|Encyclopedia:Armor_Class}KP{/g} i odporność 5 na wszystkie żywioły (kwas, zimno, elektryczność, ogień i dźwięk). Premia z odbicia rośnie o +1 co cztery twoje poziomy powyżej 8. w klasie zapewniającej tę domenę. Na 14. poziomie odporność na wszystkie żywioły rośnie do 10. Rundy nie muszą następować po sobie."
   },
+  "dd5b81f2-0884-428d-a627-cc3827e940fb": {
+    "src": "799a77c1d883",
+    "pl": "Od 10. poziomu stygijski pogromca może zmienić się w atramentowoczarną chmurę mgły. Działa jak postać bezcielesna, w której pogromca nie może {g|Encyclopedia:Attack}atakować{/g}. Pogromca może używać tej zdolności przez liczbę minut dziennie równą swojemu poziomowi. Minuty te nie muszą następować po sobie, ale trzeba je zużywać w odcinkach 1-minutowych."
+  },
   "dd7808c2-bb6d-4138-a568-1a3a92f254c4": {
     "src": "cd4159984f42",
     "pl": "Znak sprawiedliwości"
@@ -19006,6 +19650,14 @@
   "de10a204-9cd5-43bf-91b4-e5ed4f3a12b9": {
     "src": "5311b6ae9883",
     "pl": "Ulubiony wróg: demony rzezi"
+  },
+  "de1b9526-dd81-4ddd-8670-172ed265d324": {
+    "src": "317134d4090c",
+    "pl": "Na 7. poziomie i co sześć kolejnych poziomów zaklinacz otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów.\nDodatkowe atuty rodowodu Otchłani: Wzmocnione przywoływanie, Rozpłatanie, {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}, Wielka wytrwałość, Potężny atak, Skupienie na umiejętności ({g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g})."
+  },
+  "de2e069c-cc5d-4c4d-91e2-103d11e35681": {
+    "src": "9e6396acfad0",
+    "pl": "Mieszana krew łączy moce dwóch odrębnych dziedzictw. Zwykle tacy zaklinacze to dzieci dwojga zaklinaczy różnego pochodzenia, ale czasem powstają ze splotu innych mocy. Zaklinacz o smoczym rodowodzie, który jest też zwieńczeniem wielkiego przeznaczenia, zaklinacz z rodowodem Otchłani z rodziny paktującej z diabłami albo zaklinacz o tajemnym rodowodzie wychowany od urodzenia przez istoty baśniowe: każdy z nich może mieć mieszaną krew."
   },
   "de335d62-dda3-4e23-b340-c57f029844e9": {
     "src": "a9c57c98ddb4",
@@ -19199,6 +19851,10 @@
     "src": "d5fac5941927",
     "pl": "Stworzenia zarażone zarazą Abaddonu otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Saving_Throw}rzutów na Wytrwałość{/g}."
   },
+  "e0acf46f-f80c-4797-bc6e-9b5be6b24f4a": {
+    "src": "f02d8a3a880e",
+    "pl": "Możesz dodać do umiejętności klasowych dowolną {g|Encyclopedia:Skills}umiejętność{/g} Wiedza."
+  },
   "e0bedddf-ecfb-4880-b9db-e5462c79edd8": {
     "src": "2def6e9c37f5",
     "pl": "Dusza z kamienia"
@@ -19263,6 +19919,10 @@
     "src": "1d2ab8e0ad3f",
     "pl": "Prawdziwy magus: ST czarów"
   },
+  "e1be297e-d76f-4b8a-a679-36ee18587c41": {
+    "src": "c7f23a508cc0",
+    "pl": "Dziedzic dziewięciu ogonów wybiera rodowód zaklinacza jak zwykle, ale nie uczy się dodatkowych {g|Encyclopedia:Spell}czarów{/g} z rodowodu.\nNa 7. poziomie i co sześć kolejnych poziomów dziedzic dziewięciu ogonów otrzymuje jeden dodatkowy {g|Encyclopedia:Feat}atut{/g} z listy właściwej dla rodowodu. Musi spełniać wymagania tych dodatkowych atutów."
+  },
   "e1cb713a-1387-4859-9eab-fa4888931807": {
     "src": "f980afc574e4",
     "pl": "Możesz zmienić się w wir i z powrotem. Wir ma 40 stóp szerokości, a każde stworzenie, które spędzi w nim {g|Encyclopedia:Combat_Round}rundę{/g}, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, bo inaczej otrzyma {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g}. W postaci wiru nie możesz {g|Encyclopedia:Attack}atakować{/g}, ale możesz używać swoich zdolności."
@@ -19294,6 +19954,10 @@
   "e1f6ecd7-b302-47f3-a0ee-480b3d5e3189": {
     "src": "2dd1b9b5a32f",
     "pl": "Wodny całun: premia do KP za przepalenie"
+  },
+  "e21af358-05b5-4056-babc-b1bf4cfac839": {
+    "src": "bd4e67ee0998",
+    "pl": "Siła Otchłani"
   },
   "e225e372-195c-4d3c-aa68-d726c9bd3e77": {
     "src": "c461c4fc4299",
@@ -19375,6 +20039,10 @@
     "src": "87a668d08a6f",
     "pl": "Rada sensei: Masowa korowa skóra"
   },
+  "e3287e02-3b7f-4bfe-8820-09708639815b": {
+    "src": "efb1d59648d7",
+    "pl": "Zaklinacze zyskują magiczne moce w dziwny i tajemniczy sposób. Większość zadowala się tymi niezwykłymi mocami, ale niektórzy wędrują po całym świecie, by lepiej poznać pochodzenie i historię swoich tajemnych talentów. Nazywa się je poszukiwaczami, bo obsesyjnie badają starożytne teksty i zapomniane ruiny, szukając wszelkich wskazówek o swoim dziedzictwie i przeszłości."
+  },
   "e32a3967-55c2-4bb5-8d1d-9af7bb7b252d": {
     "src": "f1b409c240b9",
     "pl": "Gdy władca mieczy 3. poziomu wykona pełny {g|Encyclopedia:Attack}atak{/g} mieczem pojedynkowym, do początku swojej następnej tury otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:MeleeAttack}atakom wręcz{/g}. Premia rośnie o 1 co cztery poziomy powyżej 3."
@@ -19398,6 +20066,10 @@
   "e3499924-04df-427e-aba6-f3cbad1e3e19": {
     "src": "9905a81f37ae",
     "pl": "Niepiśmienny arkanista nie prowadzi {g|Encyclopedia:Spell}księgi czarów{/g}. Zyskuje za to chowańca, w którym przechowuje czary tak jak wiedźma, choć nie otrzymuje patrona wiedźmy. Przy określaniu zdolności i korzyści zapewnianych przez chowańca poziom arkanisty liczy się jako poziom wiedźmy. Wszystko, co pozwoliłoby mu dodać czary do księgi, pozwala mu zamiast tego przekazać je chowańcowi."
+  },
+  "e34f048a-802a-4566-8815-ad97cf9d7f88": {
+    "src": "46c1b39099fc",
+    "pl": "Na 3. poziomie i co dwa kolejne poziomy zaklinacz uczy się dodatkowego {g|Encyclopedia:Spell}czaru{/g}, który pochodzi z jego rodowodu. Czary te dochodzą do tych, które zyskuje z nowymi poziomami.\nKamienna skóra: Chronione stworzenie zyskuje odporność na ciosy, cięcia i pchnięcia. Cel zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 10/adamantyt. Ignoruje pierwsze 10 punktów {g|Encyclopedia:Damage}obrażeń{/g} za każdym razem, gdy otrzymuje je od broni, choć adamantytowa broń pokonuje tę redukcję. Gdy czar powstrzyma łącznie 10 punktów obrażeń na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie 150), wyczerpuje się."
   },
   "e366fd37-c3b6-41d0-ad9e-956953f3fd21": {
     "src": "5a55165f8ba3",
@@ -19503,6 +20175,10 @@
     "src": "9d9dc9efa9d8",
     "pl": "Żołnierze Sobolowej Kompanii szkolą się w elitarnej Akademii Wojskowej Endrin w Korvosie. Znaczną część nauki stanowią opieka nad hipogryfami, słynnymi wierzchowcami kompanii, i jazda na nich."
   },
+  "e4b8d56f-0259-4249-8a80-e4d0790526dd": {
+    "src": "d7362fd770fb",
+    "pl": "Niebiańskie odporności"
+  },
   "e4c143ea-9e77-430c-b809-69ca8b82ab0e": {
     "src": "8646aeede4f2",
     "pl": "Szaman obdarza dotknięte stworzenie częścią magicznej odporności smoków. Przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi szamana ma ono niewrażliwość na efekty magicznego snu. Na 7. poziomie przez ten czas ma też niewrażliwość na {g|ConditionParalyzed}paraliż{/g}. Stworzenie, które skorzystało z uroku smocza odporność, nie może z niego ponownie korzystać przez 24 godziny."
@@ -19566,6 +20242,10 @@
   "e54704b1-25b5-4197-bb26-d94e553c92a6": {
     "src": "f468817741e5",
     "pl": "Żywioł: ogień\nRodzaj: infuzja substancji\nPoziom: 7\nPrzepalenie: 4\nPowiązany podmuch: błękitny płomień\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nOtwierasz bezpośredni przepływ najczystszego żywiołu ognia i posyłasz go naprzód. Podmuch z tą infuzją ignoruje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}."
+  },
+  "e5642c85-9982-4f43-8eee-869694c6bbf4": {
+    "src": "0deddc168c3d",
+    "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} z podszkoły przywołania, przywołane istoty zyskują {g|Encyclopedia:Damage_Reduction}RO{/g}/{g|Encyclopedia:Alignment}dobro{/g} równą połowie twojego poziomu zaklinacza (minimum 1). Nie kumuluje się ona z inną RO istoty."
   },
   "e576cb90-ea36-46f2-806d-851dc533efda": {
     "src": "e88ad4f87c24",
@@ -19887,6 +20567,10 @@
     "src": "83c2f2edc0b7",
     "pl": "Atak w locie"
   },
+  "e94c8031-e184-4fb4-9fb2-15bf026b4610": {
+    "src": "258462c0b8b2",
+    "pl": "Geomancja: Wyżyny"
+  },
   "e966c83b-9fad-4899-9910-71f6e22f9527": {
     "src": "96c77c86723c",
     "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g} rany, maksymalna liczba przywracanych {g|Encyclopedia:HP}punktów wytrzymałości{/g} zależy od twojego poziomu wyroczni, a nie od limitu czaru. Na przykład wyrocznia życia 11. poziomu z tym objawieniem może rzucić {g|SpellsCureLightWounds}leczenie lekkich ran{/g} i przywrócić {g|Encyclopedia:Dice}1k8{/g}+11 punktów wytrzymałości zamiast zwykłego maksimum 1k8+5."
@@ -19894,6 +20578,10 @@
   "e96a26b4-46f0-4cc9-af2a-2c30a522e448": {
     "src": "0248f115e5f4",
     "pl": "Opętanemu szamanowi nie wystarcza samo obcowanie ze światem duchów. Zaprasza duchy, aby dzieliły z nim ciało, i daje im szansę doświadczenia cielesnego istnienia. W zamian duchy użyczają mu swoich umiejętności i chronią go przed nieziemskimi wpływami."
+  },
+  "e97358e4-4125-4004-ab6a-9ae69b254ec6": {
+    "src": "82cff546b9ad",
+    "pl": "Postać cienistej mgły"
   },
   "e97b5ec3-b8f7-43d4-b5db-0dde1cb4bda4": {
     "src": "06d0b57ce10b",
@@ -19914,6 +20602,10 @@
   "e9d08cd5-15f3-40be-abdb-65e21e7a262c": {
     "src": "d81bc5bff430",
     "pl": "Potężna przemiana"
+  },
+  "e9d5e96a-88b2-4539-baf3-e12a652fc333": {
+    "src": "09276c2df2c2",
+    "pl": "Żywiołowy rodowód: powietrze"
   },
   "e9dd1316-d97d-4b12-97d6-efd60c3cbcb2": {
     "src": "a8c855d9109e",
@@ -20014,6 +20706,10 @@
   "ea8b75d3-c854-43b5-9cbb-b63a1500608f": {
     "src": "d1efa0f02cc5",
     "pl": "Urok ten już dziś zadziałał na ten cel"
+  },
+  "eabeeb21-1d91-4006-b72b-86f5232fa3e8": {
+    "src": "74394ce9d8f1",
+    "pl": "Przytłaczający czar"
   },
   "ead0386f-56e9-4362-9cd4-60deb633575e": {
     "src": "e47d502c78a8",
@@ -20150,6 +20846,10 @@
   "ec43767f-8d02-4ac0-abe6-f35a52f5a38f": {
     "src": "cd1c94d32f83",
     "pl": "Mistyczny przypływ: poziom rzucającego i ST"
+  },
+  "ec452d6c-917d-4186-b7d5-57926bce185e": {
+    "src": "4555a94832c0",
+    "pl": "Wyniesienie"
   },
   "ec568212-790c-462e-8c9b-46cb13ea1f26": {
     "src": "997009dab2e9",
@@ -20639,6 +21339,10 @@
     "src": "bf70d5bf92d9",
     "pl": "Zwierzęcy towarzysz: czarny koń"
   },
+  "f1af656d-5431-4738-8da5-18bd4ef8651a": {
+    "src": "a64d034ceb69",
+    "pl": "Nie ma następującej właściwości: Rodowód\nlub\nMa rodowód tego samego typu zapewniony przez inną klasę"
+  },
   "f1bb2fb2-7189-40cc-a6d5-10288e39efad": {
     "src": "55ee7d356c56",
     "pl": "Dodatkowy czar: rzucenie klątwy"
@@ -21083,6 +21787,10 @@
     "src": "5a4ad040d3e9",
     "pl": "Podczas szału otaczające barbarzyńcę duchy sprawiają, że wrogom trudno go dostrzec. Zapewniają mu 20% szans na chybienie przeciwko {g|Encyclopedia:RangedAttack}atakom dystansowym{/g} oraz {g|Encyclopedia:MeleeAttack}atakom wręcz{/g} stworzeń, które nie stoją obok niego (na przykład {g|Encyclopedia:Attack}atakom{/g} bronią o dużym {g|Encyclopedia:Reach}zasięgu{/g})."
   },
+  "f6af1da4-1161-47b8-a25d-62b2c5d10efb": {
+    "src": "d47cb739dbe7",
+    "pl": "Tajemny rodowód"
+  },
   "f6c5002a-79ae-43e6-b453-7b19bf483c97": {
     "src": "7e61dd4c9aae",
     "pl": "Żywioł: uniwersalny\nRodzaj: infuzja formy\nPoziom: 3\nPrzepalenie: 2\nPowiązane podmuchy: dowolne\nTej infuzji może używać tylko kinetyczny strzelec władający bronią dystansową.\nTworzysz bombę z energii żywiołu wielkości pięści i natychmiast wystrzeliwujesz ją z broni dystansowej jako broń rozpryskową. Bezpośrednie trafienie zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}. Każde stworzenie w promieniu 5 stóp od miejsca trafienia otrzymuje od rozprysku połowę zwykłych obrażeń. Udany rzut na {g|Encyclopedia:Saving_Throw}Refleks{/g} zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu jest równe 10 + połowa poziomu kinetycznego strzelca + jego modyfikator {g|Encyclopedia:Dexterity}Zręczności{/g}."
@@ -21098,6 +21806,10 @@
   "f6ea7385-165d-4d96-ab01-0b4aad7982c2": {
     "src": "944d9e23e66d",
     "pl": "Masz teraz postać smilodona. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Masz też cztery ataki pazurami {g|Encyclopedia:Dice}1k8{/g}, jedno ugryzienie 2k6 i zdolność skok.\nSkok na ofiarę: podczas szarży smilodon może wykonać pełny atak."
+  },
+  "f71248fc-3aca-4a3d-84af-de171cdbdcb6": {
+    "src": "399b68264a43",
+    "pl": "Rodowód węża"
   },
   "f7226d92-0900-4fee-a4b3-23ede41a34e6": {
     "src": "b3d9d19fff5d",
@@ -21158,6 +21870,10 @@
   "f7e5ac18-a74b-4111-8020-536ceafa6dea": {
     "src": "089b8a959a56",
     "pl": "Niszczycielskie uderzenie w ziemię"
+  },
+  "f7e9a962-8b50-4e84-9f09-2c51d17cc79a": {
+    "src": "33d306a5d16e",
+    "pl": "Surowa wytrwałość gór chroni cię przed krzywdą. Na 1 {g|Encyclopedia:Combat_Round}rundę{/g} ty i wszyscy sojusznicy w promieniu 30 stóp zyskujecie {g|Encyclopedia:Damage_Reduction}RO{/g} N/—, gdzie N to podwojony poziom {g|Encyclopedia:Spell}czaru{/g}."
   },
   "f7ea7892-32a1-4bdc-8607-6b906bff476f": {
     "src": "2ceb0960a85e",
@@ -21275,6 +21991,10 @@
     "src": "739cba74a54e",
     "pl": "Rasa ludzka słynie z tego, że szybko się uczy i chętnie przejmuje od innych to, co najlepsze. Naśladowcy to geniusze, którzy potrafią zapamiętywać i kopiować style walki. Gdy inni przez całe życie doskonalą jedną technikę, naśladowcy z powodzeniem stosują już kilka. W boju natychmiast dostosowują się do przebiegu walki, wybierają najlepszy styl i często improwizują, wprawiając wrogów w zakłopotanie."
   },
+  "f89614aa-1427-453a-bd80-c1888d00ae1d": {
+    "src": "537c4077e13a",
+    "pl": "Żywiołowy rodowód: ogień"
+  },
   "f896c164-8cbd-4438-b206-5f6ea1801f73": {
     "src": "503e7920af2e",
     "pl": "Na 20. poziomie baśniowy zmiennokształtny zyskuje czwarty aspekt. Gdy używa aspektu zmiennokształtnego, może oprócz baśniowego aspektu przyjąć mniejsze formy wszystkich swoich aspektów. Może też bez ograniczeń używać większych i mniejszych form."
@@ -21302,6 +22022,10 @@
   "f8d06a49-c6f6-4c00-ad72-2065fbe2009f": {
     "src": "e39b7a059444",
     "pl": "Łuskowata pięść może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli ki, aby napełnić swoje {g|Encyclopedia:NaturalAttack}ataki naturalne{/g} elektrycznością. Przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 poziomu mnicha zadają one dodatkowo {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g}."
+  },
+  "f8ded64e-d2d8-42e7-8bc5-d779da0333bc": {
+    "src": "daa2791975cb",
+    "pl": "Geomanta"
   },
   "f8e9dd29-5087-44ee-a7f4-25ae45a6efd5": {
     "src": "38ba775cb358",
@@ -21463,6 +22187,10 @@
     "src": "d719dbb5399a",
     "pl": "Zwierzęcy towarzysz: parecznik syczący"
   },
+  "faf7b0d2-187a-4916-b438-bdb6538aacf9": {
+    "src": "5c818d8de82f",
+    "pl": "Mieszana krew"
+  },
   "fb06b5a1-845a-4953-8597-9a1661ba09f7": {
     "src": "01fc006ad09b",
     "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}16k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w linii o długości 100 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę. Sojusznicy w zasięgu zionięcia nie otrzymują obrażeń, lecz rozgrzewają się na 1k4+1 {g|Encyclopedia:Combat_Round}rund{/g}. Otrzymują {g|Encyclopedia:Bonus}premię{/g} +10 stóp do {g|Encyclopedia:Speed}szybkości{/g}, a jeśli władają bronią białą, mogą też wykonać główną z nich dodatkowy {g|Encyclopedia:Attack}atak{/g} z pełną {g|Encyclopedia:BAB}podstawową premią do ataku{/g} i wszystkimi odpowiednimi modyfikatorami. Ten dodatkowy atak kumuluje się z podobnymi efektami, takimi jak {g|SpellsHaste}przyspieszenie{/g} lub broń ze specjalną zdolnością {g|EnhancementSpeed}szybka{/g}."
@@ -21535,6 +22263,10 @@
     "src": "28a7016c8b55",
     "pl": "Potrafisz przywoływać ogień i rozkazywać stworzeniom z ognia, a twoje ciało nie płonie. Zapewnia ci to zdolność {g|SeparatistFireBolt}ognisty pocisk{/g} i właściwość {g|FeatureSeparatistFireResistance}odporność na ogień{/g}.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsBurningHands}płonące dłonie{/g}, {g|SpellsScorchingRay}palący promień{/g}, {g|SpellsFireball}kula ognia{/g}, {g|SpellsControlledFireball}kontrolowana kula ognia{/g}, {g|SpellsFlameStrike}kolumna ognia{/g}, {g|SpellsSummonHugeFireElemental}przywołanie ogromnego żywiołaka ognia{/g}, {g|SpellsElementalBodyIVFire}ciało żywiołu IV (ogień){/g}, {g|SpellsSummonElderFireElemental}przywołanie pradawnego żywiołaka ognia{/g}, {g|SpellsFieryBody}ogniste ciało{/g}."
   },
+  "fb92055d-2e9a-4c01-ba7b-196910e71386": {
+    "src": "5394f17b7142",
+    "pl": "Sylwański rodowód"
+  },
   "fb9a018b-f79f-411f-9fe8-428919914f3d": {
     "src": "c057921859b9",
     "pl": "Błogosławione pismo"
@@ -21574,6 +22306,10 @@
   "fbeb7cc1-c523-4823-9094-3afaf4b7f253": {
     "src": "2ccfe7e802eb",
     "pl": "Na 16. poziomie raz na krwawy szał możesz w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g} zmienić się w hydrę. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na podcięcie i pięć ataków ugryzieniem ({g|Encyclopedia:Dice}1k8{/g}). Trucizna z Wężowego kła działa także na ugryzienia w postaci hydry."
+  },
+  "fbfb743c-ef05-455c-8bb0-65af5245201e": {
+    "src": "799214f6dee6",
+    "pl": "Geomancja"
   },
   "fc107c16-cb3c-493b-a5b9-09ffca4a4b1c": {
     "src": "43582ebc3f0d",
@@ -21763,6 +22499,10 @@
     "src": "61f14ca70cc2",
     "pl": "Opanowanie terenu"
   },
+  "fe0f1900-6db4-4f7c-ad42-1dd9eb51a974": {
+    "src": "642aca2ac818",
+    "pl": "Na 3. poziomie zyskujesz {g|Encyclopedia:Energy_Resistance}odporność{/g} na kwas 5 i zimno 5. Na 9. poziomie te odporności rosną do 10."
+  },
   "fe34d832-9f7b-4bc0-87f2-3efdb0f41c22": {
     "src": "57df0d20699c",
     "pl": "Sylwańscy figlarze to łotrzykowie, którzy wzorują się na psotnych istotach baśniowych z legend. Choć nie rzucają czarów, uczą się drobnych magicznych zdolności, podobnych do tych, które lubią istoty baśniowe. Dla wielu sylwańskich figlarzy podróż zaczęła się w dzieciństwie, gdy na kolanach starszych słuchali opowieści o istotach baśniowych i poznawali sposoby opierania się ich sztuczkom. Często mieszkają tam, gdzie granica ze światem istot baśniowych jest cienka, a kilkoro nawet tam trafiło, z własnej woli lub nie."
@@ -21846,6 +22586,10 @@
   "ff160021-1cd6-47f2-b779-5370c6041c11": {
     "src": "317e2c182049",
     "pl": "Alchemiczna broń: woda święcona"
+  },
+  "ff1aee0c-ceae-4f9f-8c08-74653daa40df": {
+    "src": "0c6ec1f92d2f",
+    "pl": "Od 6. poziomu przytłaczający mag może poświęcić komórkę {g|Encyclopedia:Spell}czarów{/g} co najmniej 3. poziomu, aby zwiększyć {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} następnego czaru rzuconego w ciągu dwóch kolejnych {g|Encyclopedia:Combat_Round}rund{/g} o jedną trzecią poziomu poświęconego czaru."
   },
   "ff2668d1-498a-455d-8386-8e685acb0faa": {
     "src": "9c8ace428d33",
