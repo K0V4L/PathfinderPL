@@ -1,0 +1,3562 @@
+{
+  "004237b7-b963-42d4-b0a1-81c9eab9c512": {
+    "src": "937d7d8927f3",
+    "pl": "Niewolników rozkoszy ocalonych z Targów Ciał {mf|wysłałeś|wysłałaś} do Nexusu."
+  },
+  "0042f8b9-dfdd-47f8-ae33-64f5d8adc715": {
+    "src": "fce39c57526b",
+    "pl": "Zgodnie z twoją wolą Nexusu strzegły demony cienia."
+  },
+  "0057761a-1d08-4de4-903d-56d503f4e227": {
+    "src": "01b59918bc02",
+    "pl": "Liczba rang w {g|Encyclopedia:Skills}umiejętności{/g} nigdy nie może przekroczyć łącznego {g|Encyclopedia:Character_Level}poziomu postaci{/g}."
+  },
+  "0103da1b-f6e5-4fc0-90a3-fdd3b7f7c2c1": {
+    "src": "9bec9d605a53",
+    "pl": "{mf|Zdołałeś|Zdołałaś} zapobiec katastrofie, nie niszcząc Kamienia Strażniczego."
+  },
+  "011c4673-f9d4-4e71-8067-2675caa7a1ff": {
+    "src": "6a910e69c768",
+    "pl": "W obliczu poważnego wyzwania i bez wsparcia Dowódcy Daeran zwrócił się ku złu, by się ocalić."
+  },
+  "015c212f-4ae6-46e5-a398-1313dd78ca55": {
+    "src": "6261fa79a051",
+    "pl": "Galt"
+  },
+  "015d9404-b1ee-4695-8152-10901365bae9": {
+    "src": "5e897fcdac6f",
+    "pl": "Indarah"
+  },
+  "016bb5df-141c-45a0-ba01-24dc864ad504": {
+    "src": "01709d9b8a41",
+    "pl": "Arueshalae podoba się obrana przez ciebie ścieżka. Gdy sukkub wróci do złych nawyków, nie będzie pomagać śmiertelnikom, którzy ją nudzą."
+  },
+  "01877cbd-bbb2-45d6-a4f4-d8f9a4846424": {
+    "src": "fe3a52c0b878",
+    "pl": "Neth"
+  },
+  "01978ab4-640d-40e3-a7dd-b528a34586b1": {
+    "src": "f3e1701f8e0b",
+    "pl": "Tysiąc lat, przez które światło słońca przesłaniał popiół wyrzucony do atmosfery przez meteoryty Upadku Ziemi. Zaczęła się deszczem meteorytów, ściągniętych z nieba potężną magią w roku –5293, i trwała, aż mniej więcej tysiąc lat później wróciło światło słońca. W Epoce Ciemności upadły wszystkie wielkie cywilizacje Golarionu i nastał czas anarchii i zniszczenia."
+  },
+  "01c1353d-8296-4155-8c5f-6649262cc368": {
+    "src": "3a22dd874335",
+    "pl": "Abadius"
+  },
+  "01dc269a-094b-4a2b-8d82-5f897040f59f": {
+    "src": "2517460a6769",
+    "pl": "W oczach Nenio nigdy nie {mf|stałeś|stałaś} się osobą, której imię warto zapamiętać."
+  },
+  "01dcdd7b-36f1-4130-a823-071186555b61": {
+    "src": "714531504504",
+    "pl": "Pierwszy miesiąc roku, nazwany na cześć Abadara."
+  },
+  "01e0bafa-0e24-4b5a-8a52-d70fa65e4191": {
+    "src": "65b28ded76c6",
+    "pl": "Sull rządzi wioską Neathholm i jest wodzem plemienia mieszańców żyjącego w jaskiniach pod Kenabres."
+  },
+  "02127d26-b682-49be-af74-4b5ab9a07ca3": {
+    "src": "72f4799b9b5c",
+    "pl": "Zwój:"
+  },
+  "021bfa53-b876-4bee-be55-a8aa3fd7a5ea": {
+    "src": "a4505d761ddf",
+    "pl": "Epoka Zaginionych Wróżb to jedna z pięciu wielkich epok historycznych regionu Morza Wewnętrznego. To epoka, w której żyjemy dziś. Zastąpiła Epokę Wstąpienia na Tron w roku 4606, gdy śmierć boga Arodena pogrążyła całą planetę w dziesięcioleciach zamętu i chaosu."
+  },
+  "02253f46-6380-4d5e-8885-b459bbb1e3e7": {
+    "src": "91f606a5e1a2",
+    "pl": "Epoka Stworzenia"
+  },
+  "023b388c-93e9-4547-8b1f-a5e114c21884": {
+    "src": "bf02b275eaa3",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} pomóc tłumaczowi i {mf|poświęciłeś|poświęciłaś} kellidzkie plemię, by zdobyć odłamek duszy Sithhuda."
+  },
+  "029a8d4b-31ea-4b32-928b-2f3adb5d9788": {
+    "src": "cff6c78be487",
+    "pl": "Miecz Męstwa"
+  },
+  "02a93e90-d9b4-415f-b7c8-c9e31d4ae7a6": {
+    "src": "7972170b1a3d",
+    "pl": "Nerosyan"
+  },
+  "02ba6b90-3d8a-471c-b6e3-898a636a7ac0": {
+    "src": "d714596cb090",
+    "pl": "Gwiezdny Kamień"
+  },
+  "02c492e7-6e9f-424f-917f-40476da1a704": {
+    "src": "b25e5203b6a8",
+    "pl": "Brevoy"
+  },
+  "032285dc-9254-4e68-8123-55ef752a1bcd": {
+    "src": "1b2c08a8733d",
+    "pl": "Jakość"
+  },
+  "036f1fa2-e33d-49bf-a16c-94ee701d6265": {
+    "src": "7e744141b40e",
+    "pl": "Styl"
+  },
+  "047de540-ba3d-4aa5-9896-0c32c4a47b9d": {
+    "src": "6ced9adc78f6",
+    "pl": "{mf|Pogodziłeś|Pogodziłaś} Lanna z jego matką."
+  },
+  "047e0560-dd60-4846-860d-8f79b60bc4af": {
+    "src": "0c0655221ce3",
+    "pl": "{mf|Zdołałeś|Zdołałaś} zachować tajemniczy fioletowy nóż zdobyty podczas wydarzeń w Kenabres."
+  },
+  "04d0daf3-ba89-44d5-8b6e-84b544e6748d": {
+    "src": "b3f952e8b678",
+    "pl": "Pierścień"
+  },
+  "04fa312c-fb8c-4779-9649-f492c8870516": {
+    "src": "48a7e3b6c397",
+    "pl": "Gwiezdny Kamień to wyjątkowy klejnot z meteorytu, część ogromnego deszczu meteorów, który uderzył w Golarion w roku –5293. Wydarzenie to, zwane Upadkiem Ziemi, zniszczyło wiele pradawnych imperiów, w tym Azlant, Thassilon i Koloran, a także stworzyło Morze Wewnętrzne i zapoczątkowało Epokę Ciemności."
+  },
+  "056aa3ab-dd68-4523-9516-08ec5fcd6c6a": {
+    "src": "1a966b66a880",
+    "pl": "Osirion"
+  },
+  "05cf6248-0131-4cba-bac6-33948d052eb3": {
+    "src": "4de5fe95b6a3",
+    "pl": "Bluźniercza"
+  },
+  "065ae1ae-00d0-411b-9ea1-6bfcddac5d0e": {
+    "src": "ea2ec2c33996",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} szacunek zdrajczyni Nurah Dendiwhar."
+  },
+  "07786568-3589-442c-96ae-d0fe819f75ee": {
+    "src": "e85a24e7fe0a",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża sprawność fizyczną postaci w takich dziedzinach jak skoki, wspinaczka na mury i pływanie.\n{g|Encyclopedia:Athletics}Atletyka{/g} pozwala postaci chwytać przedmioty, wspinać się na przeszkody, skakać i tak dalej."
+  },
+  "07920d70-9ea0-487b-aeee-2ccdab028982": {
+    "src": "39ae55e8e6ab",
+    "pl": "{mf|Dowiedziałeś|Dowiedziałaś} się o ofierze Kataira i {mf|przekonałeś|przekonałaś} go, by powiedział prawdę oraz pogodził się z przyjacielem i z własną przeszłością."
+  },
+  "07b1b3f3-3d1e-4997-8e40-bb9dda94eaf4": {
+    "src": "45389bbb0bc3",
+    "pl": "{mf|Zmieniłeś|Zmieniłaś} szlachetną królową w pełną nienawiści nieumarłą."
+  },
+  "07d760f9-d741-4252-8741-04082904642f": {
+    "src": "ca8536ee1b2d",
+    "pl": "Charyzma (Cha)"
+  },
+  "07e590d8-4694-45a9-a7e2-75ef98739f29": {
+    "src": "da3cc02c764b",
+    "pl": "Proteany"
+  },
+  "07efe782-6410-4fe3-998a-b0255347c142": {
+    "src": "270e5059927a",
+    "pl": "Umiejętność zastraszania innych podczas negocjacji. Zależy od Perswazji postaci oraz od specjalnych efektów i zdolności wpływających na zastraszanie."
+  },
+  "0841d92b-142e-4d7a-831a-a928ff0ff0a9": {
+    "src": "0bbd842e7316",
+    "pl": "W zrujnowanym Kenabres {mf|pomógłeś|pomogłaś} trojgu przyjaciołom, krzyżowcom Elanowi, Jannah i Curlowi, uratować wóz piwa."
+  },
+  "08b2aaa8-10da-48d3-8fb2-82e386b2c24b": {
+    "src": "d42730facb74",
+    "pl": "W zniszczonej świątyni Desny {mf|usłyszałeś|usłyszałaś} wiadomość od tajemniczej kobiety, która ostrzegała przed atakiem na Kenabres."
+  },
+  "08e77204-6fea-47ac-a50a-91f662db4b36": {
+    "src": "107c9477e5b3",
+    "pl": "{mf|Zdołałeś|Zdołałaś} uleczyć Rękę Dziedziczki ze skażenia Bafometa."
+  },
+  "08ff34e6-b75a-4da1-bc19-40926a6859a8": {
+    "src": "424b9b14b772",
+    "pl": "Pod twoim wpływem Seelah przemyślała część swoich poglądów i stała się surowsza wobec siebie i innych."
+  },
+  "093dbdac-59c6-46db-b761-4efa0f923625": {
+    "src": "caefc79fe0ed",
+    "pl": "Podczas pierwszej krucjaty do Mendev napłynęli święci wojownicy i spotkali tam Sarkorian, praktykujących swoją wyjątkową druidyczną wiarę. Drewniane posążki i wiejskie rytuały krzyżowcy wzięli za dowód demonicznych wpływów. W chaosie pierwszej krucjaty powstały grupy łowców czarownic. Często byli to samozwańcy, a ich taktyka niewiele wykraczała poza brutalne próby i błędy. Śledztwo mógł wywołać najmniejszy „dowód”: szpotawa stopa, silny akcent, a nawet „podejrzany” brak jakichkolwiek nieprawidłowości. Łowcy czarownic zyskali opinię okrutnych i niesprawiedliwych, choć nie zawsze zasłużenie. Demony swobodnie przemierzały Ranę Świata i często wdzierały się do Mendev. Opętania naprawdę się zdarzały, choć nie tak często, jak twierdzili łowcy czarownic. Prawdziwi łowcy używali magii poznania i ostrożnego śledztwa, by wywabić i zniszczyć czarty, ale było ich niewielu w porównaniu z gorliwymi inkwizytorami, którzy palili niewinnych na stosach. Gdy zaczęła się czwarta krucjata, władze podjęły stanowcze kroki, by zakończyć krwawe polowania na czarownice w Mendev. Od tamtej pory polowania zdarzają się znacznie rzadziej."
+  },
+  "094e8df1-7b0c-4493-a394-c471332ebfcd": {
+    "src": "9f7bdabb344d",
+    "pl": "Energia negatywna"
+  },
+  "097f952b-a4fe-4368-a805-54a7bcfe81f5": {
+    "src": "db96a704448f",
+    "pl": "Nulkineth to potężny demon nabasu i sługa demonicy Minagho."
+  },
+  "09b480fd-8726-4fd8-a921-9b70922eceea": {
+    "src": "4852f476ff9c",
+    "pl": "{mf|Odparłeś|Odparłaś} atak na Serce Obrońcy i {mf|zdziesiątkowałeś|zdziesiątkowałaś} siły kultystów."
+  },
+  "09da42aa-c342-4483-ac8d-009ded99aa0e": {
+    "src": "5363593bfd08",
+    "pl": "Na Wielkie Zaświaty składa się dziewiętnaście głównych planów, przedstawianych jako dwie sfery: Wewnętrzna i Zewnętrzna. Łączy je Plan Astralny.\nSfera Wewnętrzna zawiera plany żywiołów, a Sfera Zewnętrzna dziewięć planów silnie związanych z określoną filozofią i charakterem. To siedziby bogów Golarionu."
+  },
+  "0a8168f0-7ced-4970-8724-0483fbeec2ae": {
+    "src": "0e31345aa475",
+    "pl": "{mf|Odsunąłeś|Odsunęłaś} Irabeth od szturmu na Drezen."
+  },
+  "0aa413a3-5d91-4386-b9e0-c21bc79c2279": {
+    "src": "85489f1346de",
+    "pl": "{mf|Uspokoiłeś|Uspokoiłaś} Wenduag, gdy martwiła się o los swojego plemienia."
+  },
+  "0aab6b04-fd8b-41a9-b1c1-737f02800b95": {
+    "src": "437d4c93bd51",
+    "pl": "Nefilimka Hepzamirah to córka Bafometa i jego obecna ulubienica. Dowodzi pokaźnymi siłami sług ojca, zarówno śmiertelnych, jak i demonów."
+  },
+  "0aca77de-cdb1-496e-8da2-84f62e564dca": {
+    "src": "6150082d2a3c",
+    "pl": "{mf|Zgodziłeś|Zgodziłaś} się pomóc eonowi, strażnikowi praw świata."
+  },
+  "0b2d7472-55b2-4b6d-ac72-ad7b575cf4e1": {
+    "src": "e21f81501f12",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Greybora, że lepiej walczyć w słusznej sprawie niż za złoto."
+  },
+  "0b65f2cf-0838-4b5a-b6fb-ac0d5217006a": {
+    "src": "fda38ed7a28e",
+    "pl": "Gdy postać pokonuje przeszkody i potwory i wykonuje zadania, zdobywa {g|Encyclopedia:XP}punkty doświadczenia{/g}. Punkty te z czasem się gromadzą, a gdy osiągną lub przekroczą określoną wartość, postać awansuje na kolejny poziom."
+  },
+  "0b8b2895-8d91-4733-be30-1b93dae15c6c": {
+    "src": "ac44940314b2",
+    "pl": "Twierdza Belkzena"
+  },
+  "0c944873-5460-41f3-9d96-374b6f01c433": {
+    "src": "0f3f63570e15",
+    "pl": "Piekielni rycerze to zbiór zakonów rycerskich, które za swój wyjątkowy cel obrały krzewienie prawa. W przeciwieństwie do paladynów mniej interesuje ich dobro społeczne i miłosierdzie, a bardziej ustanowienie i surowe utrzymanie porządku za wszelką cenę. Jeśli ludziom nie można zaufać, że będą przestrzegać prawa z ogłady i poczucia sprawiedliwości, piekielni rycerze zmuszają ich do posłuszeństwa strachem przed twardą ręką pana."
+  },
+  "0d5f1ab7-16ce-4c90-91fb-1eaf1c7829dc": {
+    "src": "3ccbfcd44bfc",
+    "pl": "{mf|Zaleciłeś|Zaleciłaś} surowszą karę dla młodego piekielnego rycerza Yakera Ankelle'a."
+  },
+  "0d802b8f-dfff-4961-87a9-a6aa9ad20faf": {
+    "src": "735f020074d2",
+    "pl": "{mf|Zmieniłeś|Zmieniłaś} przeszłość Drezen i Stauntona Vhane'a: dostał szansę, by zostać bohaterem, a nie zdrajcą."
+  },
+  "0d8f0785-a58b-45a2-a8aa-d50ab29fddde": {
+    "src": "2790a63b0088",
+    "pl": "W 4433 roku Aroden pokonał kult władcy demonów Deskariego i uwolnił północ Avistanu od demonicznych wpływów. Ochrona ta skończyła się jednak wraz ze śmiercią Arodena w 4606 roku. Tego samego roku Ranę Świata otworzyła wiedźma Areelu Vorlesh, działająca wspólnie ze swoim demonicznym patronem Deskarim. Demony wylały się z niej i zalały barbarzyński kraj Sarkoris. Rana Świata z początku nie była duża, ale wkrótce gwałtownie się powiększyła. Wciąż rosła, aż zaczęto w niej widzieć zagrożenie dla całego świata.\nPozostali kapłani Arodena i kapłani jego wyznawczyni Iomedae podjęli się pokonania demonów i zapieczętowania Rany Świata. Na ich wezwanie tysiące krzyżowców i pielgrzymów ruszyły Traktem Rzecznym do Mendev, najbliższego sąsiada dawnego Sarkoris. Tak narodziły się krucjaty mendeviańskie."
+  },
+  "0d94715d-bc6e-4603-b915-fe70ceb9efc3": {
+    "src": "17e307bd52dd",
+    "pl": "Skradzione Ziemie"
+  },
+  "0dc884da-38b9-4fd7-a960-f1cadc10b7b8": {
+    "src": "861f55d2a799",
+    "pl": "Na podróż na wyspę Colyphyr {mf|wybrałeś|wybrałaś} kapitan Mielarah i jej statek. Wybór kapitana i statku może mocno wpłynąć na przebieg podróży."
+  },
+  "0e4e8ae4-992f-4861-91ae-90a7ae9a542e": {
+    "src": "a2cb1abe41f7",
+    "pl": "Niebiosa to plan Sfery Zewnętrznej, kraina czystej prawości, w której siły dobra zbierają się, by wspierać mieszkańców mniej cnotliwych planów i pomagać zacnym duszom znaleźć spoczynek. Choć są niewyobrażalnie wielkie, większości patrzących wydają się górą z tajemniczo unoszącym się szczytem. Mieszkańcy Niebios uważają prawo i dobro za w dużej mierze tę samą siłę. Porządek jest największym dobrem, a dobro największym porządkiem. Dostrzegają dobre intencje azat z Elizjum, ale widzą w nich zbłąkane dzieci. Podobnie przeciwstawiają się praworządnym złym siłom Piekła, ale przyznają im inteligencję i wierzą, że można je przynajmniej przekonać do rozejmów i zawieszenia broni, a może nawet odkupić."
+  },
+  "0e8c13e2-c019-44d2-b406-1193a3fb7a29": {
+    "src": "696dfb1b608c",
+    "pl": "{mf|Zniszczyłeś|Zniszczyłaś} Kamień Strażniczy, ale {mf|uwolniłeś|uwolniłaś} uwięzione w nim upadłe dusze."
+  },
+  "0f9d26ce-f68d-4fd9-8057-f4170f6850d0": {
+    "src": "388d59f01686",
+    "pl": "Dzięki tobie Shamira, Płomienny Sen, przeżyła."
+  },
+  "0fd8962d-75ce-4c6a-95cd-6920a78756bb": {
+    "src": "6851c6ea9246",
+    "pl": "{mf|Zyskałeś|Zyskałaś} nowych sojuszników, nasyconych szczególnymi mocami, które przypominają moce Kamieni Strażniczych. Nazwano ich Świętymi Strażnikami."
+  },
+  "0ffa83b6-15cc-44a4-8f88-3b31990e2e17": {
+    "src": "aecfdaa91bdc",
+    "pl": "Velstrac odebrał ci odłamek duszy Sithhuda."
+  },
+  "101788c0-9d35-482e-99dd-90917182e87d": {
+    "src": "61c7665a5dab",
+    "pl": "{mf|Odniosłeś|Odniosłaś} umiarkowane sukcesy we wszystkich obszarach kampanii wojennej."
+  },
+  "1026b64c-d79e-41fe-a36b-ef7206e038fc": {
+    "src": "86cdaefa51bf",
+    "pl": "Horgus Gwerm to arogancki szlachcic i jeden z twoich towarzyszy w podróży przez podziemia Kenabres."
+  },
+  "10800440-6055-4bf4-bf67-705ba823ab65": {
+    "src": "d9153ed7f66e",
+    "pl": "Region Skradzionych Ziem przy granicy z Brevoy. Ma mniej potworów niż lasy czy bagna, ale nęka go wielu bandytów. Przez wiele lat jedynym bastionem cywilizacji w tej niegościnnej krainie był posterunek handlowy Olega Levetona."
+  },
+  "108df8fc-5817-4bbe-a9e0-528a45630989": {
+    "src": "ecd5f88e3c51",
+    "pl": "Archetyp"
+  },
+  "10b9254c-2e4f-4520-9db3-78cc8773e648": {
+    "src": "7482d0be04e8",
+    "pl": "Kiny Uparty: przyjaciel Bajarza z odległej przeszłości. Wspomnienia o nim wróciły dzięki tobie."
+  },
+  "10c35a64-ff27-48e4-ab8c-17c83599fd51": {
+    "src": "330be74cd958",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} esencję Shamiry, by otworzyć jeszcze jedną Ranę, tym razem do Nirwany."
+  },
+  "115ad1bc-6b74-4e74-a416-3113bb0d39a6": {
+    "src": "c2b1679ccbeb",
+    "pl": "Miasto równie brutalne i surowe jak bezlitosna numeriańska ziemia, której jest stolicą. To parodia łagodnych stolic południa, a jego dekadencja zawstydziłaby nawet Taldor. Dekadencję tę otacza plugawy smród ludzkiej niedoli. Czarny Władca Kevoth-Kul rządzi tu z łaski Ligi Techniki, a reszta miasta cierpi pod jego twardą ręką."
+  },
+  "119defd3-74dd-4af6-ac9d-2064dd241b2a": {
+    "src": "efc0ff0bac63",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Sosiela, że jego brat zdradził wszystko, w co kiedyś wierzyli."
+  },
+  "11a1e2b9-7c37-44ef-a20b-957945e933e5": {
+    "src": "e43e2a310484",
+    "pl": "Orków można spotkać na całym Golarionie, ale nigdzie nie są tak liczni i nie żyją w tak gęsto zaludnionych osadach, jak w Twierdzy Belkzena. Belkzen to bezlitosne pustkowie pełne krzewów, stromych gór i nierównych ugorów. Wody jest tam mało i zwykle daje ją tylko sezonowa Droga Powodzi."
+  },
+  "11fd16ac-fcef-4ee2-b294-bce95b8b475e": {
+    "src": "54bb867727ef",
+    "pl": "W Kenabres {mf|zabiłeś|zabiłaś} arcykapłana Desny podejrzanego o zdradę."
+  },
+  "1216780c-f0d5-4756-8909-2b85ce66308c": {
+    "src": "1eb568dcd646",
+    "pl": "Poziom postaci w określonej klasie. U postaci z tylko jedną klasą {g|Encyclopedia:Class_Level}poziom klasy{/g} i {g|Encyclopedia:Character_Level}poziom postaci{/g} to to samo."
+  },
+  "121f5bf3-a44c-4fa7-889a-173d90eb1c7f": {
+    "src": "9ee72654cbc4",
+    "pl": "Waga sztuki (malejąco)"
+  },
+  "12286898-7a43-4fda-9324-c166eeeaad8b": {
+    "src": "50603b3c012d",
+    "pl": "{mf|Pomógłeś|Pomogłaś} otoczonym piekielnym rycerzom, ale {mf|odmówiłeś|odmówiłaś} współpracy z nimi."
+  },
+  "1232b01b-8030-476e-b641-2167a704576b": {
+    "src": "36cb7c9d1d2f",
+    "pl": "{mf|Zabiłeś|Zabiłaś} szamankę Soanę, gdy wyszło na jaw, co zrobiła strażnikowi lasu."
+  },
+  "128dff0c-b79a-4a3b-a772-ed58440820d3": {
+    "src": "cc41c50fc200",
+    "pl": "Irabeth Tirabade to waleczna paladynka Iomedae i przywódczyni Orlej Straży. Poznaliście się podczas obrony Kenabres, gdy była dowódcą wojskowym."
+  },
+  "12a239e8-d697-4a89-be19-3c7d34628ee3": {
+    "src": "786c44a79d17",
+    "pl": "Rana Świata"
+  },
+  "12b79c5f-6ec1-4555-83b4-ca3e1ae3cbf7": {
+    "src": "c5d022354399",
+    "pl": "Zanedra"
+  },
+  "13c67393-3379-4c3f-bd48-944f2edad737": {
+    "src": "503fa2c64388",
+    "pl": "W obliczu poważnego wyzwania Daeran zwrócił się ku złu, by ocalić życie."
+  },
+  "1431755b-14c0-469a-bada-40432959775d": {
+    "src": "f14a6eb16dd2",
+    "pl": "Nie {mf|zostałeś|zostałaś} przyjacielem Lanna i nigdy nie {mf|poświęciłeś|poświęciłaś} dość uwagi jego osobistym celom i problemom."
+  },
+  "148d8175-1188-4b2b-8e38-b455d6ec1807": {
+    "src": "b6f70230a947",
+    "pl": "{mf|Zniszczyłeś|Zniszczyłaś} drzewca Carrocka i {mf|ocaliłeś|ocaliłaś} mieszkańców wioski."
+  },
+  "14c909d8-264e-43e5-8726-8f22bf8ec6e1": {
+    "src": "d554fc3732c5",
+    "pl": "W jaskiniach pod Kenabres {mf|znalazłeś|znalazłaś} tajemniczy złoty miecz."
+  },
+  "15035a5d-bda2-4538-b950-12fa52f4fece": {
+    "src": "aa675b7a4867",
+    "pl": "Manewry bojowe"
+  },
+  "150954e7-601f-4410-9013-b216419ea60a": {
+    "src": "3418e98a9c94",
+    "pl": "Córka Jernaugha otrzymała błogosławieństwo sabatu jędz."
+  },
+  "15335161-0bd9-4191-93f5-8f78eb0b6f5f": {
+    "src": "e175b9d26673",
+    "pl": "Szew"
+  },
+  "1537db24-d6a3-4ecc-981f-986ac9057a05": {
+    "src": "2e7f49fb15a9",
+    "pl": "Klasa postaci"
+  },
+  "157281e2-e559-44a6-b372-74cc70747600": {
+    "src": "0d79b7b9cbd5",
+    "pl": "{g|Encyclopedia:Athletics}Atletyka{/g} ({g|Encyclopedia:Strength}SIŁ{/g}; {g|Encyclopedia:Armor_Check_Penalty}kara pancerza do testów{/g})"
+  },
+  "157ce42a-90f6-48d0-9e86-52447cf00838": {
+    "src": "0ef3cd280aff",
+    "pl": "{mf|Przyjąłeś|Przyjęłaś} dar od Sarzaksysa, który rządzi Targami Ciał, i tym samym {mf|okazałeś|okazałaś} szacunek miejscowym zwyczajom."
+  },
+  "158756bd-a872-4793-b8e9-78af19939573": {
+    "src": "fa5a82ff1d72",
+    "pl": "{mf|Dostąpiłeś|Dostąpiłaś} wyniesienia i {mf|zostałeś|zostałaś} półbogiem."
+  },
+  "15ee6226-865b-4964-9188-49c192fe7c26": {
+    "src": "24bd93cc6b8f",
+    "pl": "Zdolności specjalne to dodatkowe zdolności, które postać zyskuje dzięki {g|Encyclopedia:Race}rasie{/g}, klasie, {g|Encyclopedia:Feat}atutom{/g} i w inny sposób."
+  },
+  "15f69f56-8c9b-4bd7-b024-8c6463223f25": {
+    "src": "c65be2a19ada",
+    "pl": "Ręka Dziedziczki próbował ci pomóc i zaatakował go awatar Deskariego."
+  },
+  "16059ae1-8d05-4a58-930d-de03b9a48bb3": {
+    "src": "6e43341e390f",
+    "pl": "Długo {mf|powstrzymywałeś|powstrzymywałaś} Woljifa przed przyjęciem demonicznego dziedzictwa, ale potem {mf|zmieniłeś|zmieniłaś} zdanie."
+  },
+  "160e58a0-8585-4efd-9b73-79f1e7667002": {
+    "src": "319c929884f7",
+    "pl": "Za sprawą losu i serii dziwnych zdarzeń {mf|trafiłeś|trafiłaś} z towarzyszami do samej Otchłani. Zanim portal do domu się zamknął, {mf|postanowiłeś|postanowiłaś} uciec i zostawić po drugiej stronie Sendriego, gnoma, przez którego w ogóle {mf|trafiłeś|trafiłaś} do świata demonów."
+  },
+  "168a2f72-e60a-48c4-b656-227ccf88028f": {
+    "src": "a277492de1fb",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} szacunek licza Zachariusa."
+  },
+  "16aeb50c-032b-4c04-9d81-3426eb2e1de0": {
+    "src": "7d6aa1e804e4",
+    "pl": "Bajarz to tajemniczy elfi podróżnik, który przybył do Kenabres tuż przed atakiem Deskariego. Najdziwniejsza nie jest wcale jego ślepota, lecz to, że wygląda na starca, choć starość zwykle nie odbija się na wyglądzie elfów. Ta zagadkowa postać skrywa wiele tajemnic."
+  },
+  "178a6fed-704f-4f84-8c96-491bafbbdd73": {
+    "src": "78145beb678b",
+    "pl": "Po twoich wyrzutach królowa Mendev postanowiła przyłączyć się do marszu na Drezen."
+  },
+  "17f214bc-bff5-4b15-869e-c0de2e716251": {
+    "src": "6bf942c4c699",
+    "pl": "Ręka Dziedziczki"
+  },
+  "188a3903-2ddc-4b5a-bd5a-29d29d66425b": {
+    "src": "d6d5625222bc",
+    "pl": "Anevia Tirabade"
+  },
+  "189d41d9-22ba-4ea9-8794-a0970a7e3988": {
+    "src": "a01414592897",
+    "pl": "Darrazand"
+  },
+  "18ae657e-073d-4e7b-93e5-deff6e661af0": {
+    "src": "2e7f49fb15a9",
+    "pl": "Klasa postaci"
+  },
+  "1947ed96-c7bd-45d5-83b7-aa7a3a7a5c91": {
+    "src": "f04d33c25643",
+    "pl": "{mf|Dałeś|Dałaś} Minagho i Chivarro kolejną szansę."
+  },
+  "1948c9c0-6776-499d-b418-711cf05e7bbd": {
+    "src": "c3e64ad40948",
+    "pl": "Cena (malejąco)"
+  },
+  "19f4f236-a5c8-4c0e-9d34-1a2f9e318918": {
+    "src": "32d08975fb5d",
+    "pl": "{mf|Zostawiłeś|Zostawiłaś} Ranę Świata otwartą."
+  },
+  "1a36d67f-d761-4624-a6d2-1c3a493d2b9c": {
+    "src": "555081f53ee4",
+    "pl": "Okrutne i tajemnicze istoty nie z tego świata, władcy cienia, którzy od niepamiętnych czasów rządzą Planem Cienia. Nihiloi potrafią rzeźbić samą tkankę swojego rodzinnego świata i manipulować cieniami. Tysiące lat temu, gdy do Świata Cienia napłynęły z Planu Materialnego rzesze śmiertelnych, nihiloi ukryli się w najciemniejszych zakątkach swojego świata, niedostępnych dla obcych. Te przerażające istoty rzadko opuszczają swoje krainy i prawie nigdy nie ukazują się w prawdziwej postaci."
+  },
+  "1a53e822-bb59-4e52-a4e0-55ef8ceb864e": {
+    "src": "7114f1cd9be8",
+    "pl": "Pożarte ciało: smok"
+  },
+  "1a66ed3b-7e73-43e3-b024-64c9958c9611": {
+    "src": "2a86a2ad557d",
+    "pl": "{g|Encyclopedia:Speed}Szybkość{/g} określa, jak szybko postać porusza się w walce. Mierzy się ją liczbą stóp, które postać może pokonać w 3 sekundy."
+  },
+  "1a743ec0-707b-43bc-89cd-2ebda7ed8a7e": {
+    "src": "56eee6a57925",
+    "pl": "Święta"
+  },
+  "1a8b81b6-db04-4f49-9541-d803092aaf15": {
+    "src": "9c5a7349ec74",
+    "pl": "Po krwawym rytuale {mf|zgodziłeś|zgodziłaś} się na bliskość z Camellią."
+  },
+  "1a906aa6-57a4-4d6a-b287-893fd0e8e920": {
+    "src": "75d98ce39984",
+    "pl": "{mf|Skazałeś|Skazałaś} na śmierć zdrajczynię Nurah Dendiwhar."
+  },
+  "1b78e976-fbbb-4a27-9dfb-9fc2c50feafd": {
+    "src": "88e25ebaa5b6",
+    "pl": "Niektóre istoty i postacie mają dodatkowe lub inne sposoby postrzegania świata, dzięki którym widzą w całkowitej ciemności, znajdują przedmioty ultradźwiękami i tak dalej."
+  },
+  "1c1aeb23-90df-4aed-93f9-520e30de8422": {
+    "src": "275bd6c00b46",
+    "pl": "Bajarz"
+  },
+  "1c366e89-aa9d-4356-9c54-f614196921b5": {
+    "src": "524df9cddcad",
+    "pl": "W Sanktuarium z Kości Słoniowej {mf|darowałeś|darowałaś} życie demonicy Jerribeth, która zaczarowała klan Zimowego Słońca."
+  },
+  "1ce5067d-0dbe-4e41-8ba5-88ab7f68edf3": {
+    "src": "84a16851ddb4",
+    "pl": "Potępieni to oddział złożony z drobnych przestępców, wcielonych jako mięso armatnie na pierwszą linię krucjat mendeviańskich."
+  },
+  "1ce66eda-10e7-4718-9ca6-1a7f815a0e6e": {
+    "src": "30820e6da467",
+    "pl": "{mf|Pozbyłeś|Pozbyłaś} się obojga swoich doradców."
+  },
+  "1cfba4ec-d5ea-4e13-bc3b-76a74f39ab25": {
+    "src": "11d801d483f3",
+    "pl": "Malessa"
+  },
+  "1d0240c1-67b9-475d-9853-7c9e3bf3025b": {
+    "src": "493b031343fc",
+    "pl": "Nie {mf|pozwoliłeś|pozwoliłaś} Greyborowi wstąpić do Gildii Zabójców z Alushinyrry."
+  },
+  "1e8fd0bb-77f2-4012-b9ec-bde8cf333e22": {
+    "src": "8bc82ef87f0b",
+    "pl": "Dzień Trudu"
+  },
+  "1ea53023-2fd8-4fd7-a5ca-99cbe0d91728": {
+    "src": "929433e4be1d",
+    "pl": "Buty"
+  },
+  "1ecdd558-8e8e-45b1-890b-bd8977542e37": {
+    "src": "10b5c150414f",
+    "pl": "{mf|Złamałeś|Złamałaś} się podczas tortur Hepzamirah i {mf|zdradziłeś|zdradziłaś} jej dość, by zaszkodzić swojej sprawie."
+  },
+  "1ed156a5-c61b-454e-980c-d647508dcf66": {
+    "src": "f2abd4cb5967",
+    "pl": "Nie {mf|okazałeś|okazałaś} się twardym przywódcą, nie {mf|podzielałeś|podzielałaś} poglądów Greybora i nie {mf|zdobyłeś|zdobyłaś} jego lojalności."
+  },
+  "1f84c216-f4b9-497c-aa71-f5a4d3e75a9a": {
+    "src": "a694455eb0fc",
+    "pl": "Niezidentyfikowany"
+  },
+  "20ec94d3-86ca-4c3a-8028-ad010ea37e6e": {
+    "src": "c4574a79d77d",
+    "pl": "Nie {mf|zdołałeś|zdołałaś} samodzielnie wejść do leża Echa Deskariego i {mf|poprosiłeś|poprosiłaś} o pomoc Nocticulę."
+  },
+  "216ba7de-5722-48e2-b2f1-8d633ecb4a1a": {
+    "src": "11776052a684",
+    "pl": "Nie {mf|pozwoliłeś|pozwoliłaś} Camellii dokonać dość rytualnych mordów, by zaspokoiła żądzę krwi i doceniła twoją opiekę."
+  },
+  "2187ed4b-11e1-4e65-8fce-eba399749869": {
+    "src": "a8b1f3c70646",
+    "pl": "Prałat Hulrun, władca Kenabres, zginął z twojej ręki."
+  },
+  "222a2848-9cb9-41d5-8717-682be635fbed": {
+    "src": "61b2c9f62fc6",
+    "pl": "Nie {mf|odniosłeś|odniosłaś} w dyplomacji znaczących sukcesów."
+  },
+  "236e7b2b-81da-4ab9-8d9c-86c651a170f1": {
+    "src": "c93615104519",
+    "pl": "Królowa Galfrey nie przeżyła wydarzeń piątej krucjaty."
+  },
+  "2371bc9e-5278-4be0-b32f-67364fc50e3c": {
+    "src": "d10563c526e1",
+    "pl": "Mocą eona {mf|odebrałeś|odebrałaś} królowej wieczną młodość, którą dawały jej eliksiry."
+  },
+  "23aa9b6f-5cf6-47c9-add5-ea89a5f6eb06": {
+    "src": "df47a772015d",
+    "pl": "Taktyka na wyczerpanie"
+  },
+  "23d5e908-1efe-462e-8f24-74d854be687c": {
+    "src": "2ed16f7d3d77",
+    "pl": "{mf|Odmówiłeś|Odmówiłaś} urządzenia rzezi w Drezen i {mf|zerwałeś|zerwałaś} wszelkie więzi z krucjatą."
+  },
+  "23d7a0f2-618a-47d5-9713-df60886e40e0": {
+    "src": "7a07a3c848e5",
+    "pl": "{mf|Oczyściłeś|Oczyściłaś} Kamień Strażniczy z upadłych dusz, a wraz z nimi z demonicznego plugastwa."
+  },
+  "247e5277-2049-4090-84ea-48fd532d4e59": {
+    "src": "96003d453769",
+    "pl": "{mf|Pozostałeś|Pozostałaś} tylko pracodawcą Greybora i nigdy nie {mf|zwracałeś|zwracałaś} uwagi na jego osobiste cele i problemy."
+  },
+  "248fda67-89d9-4648-8885-ee67a9e38f65": {
+    "src": "fca539a7e46f",
+    "pl": "{mf|Straciłeś|Straciłaś} łaskę Nocticuli."
+  },
+  "24a40bf5-d706-42b8-9901-5ec68ef9b44d": {
+    "src": "9bb0aacc6d51",
+    "pl": "Głowa"
+  },
+  "24c0af20-a100-4e40-8262-f9bd1f0b1aaf": {
+    "src": "082ea14fe50f",
+    "pl": "Razem z Ember {mf|wpłynąłeś|wpłynęłaś} na Nocticulę."
+  },
+  "24fa5492-578e-4836-8a1e-402721871bf1": {
+    "src": "08203f6e40cc",
+    "pl": "Nie {mf|zostałeś|zostałaś} przyjacielem Arueshalae i nie {mf|pomógłeś|pomogłaś} jej podążać ścieżką odkupienia."
+  },
+  "24fc8427-e75b-4462-bf37-c2047045042f": {
+    "src": "613ce5541d7e",
+    "pl": "{mf|Zdradziłeś|Zdradziłaś} Radę."
+  },
+  "2568c7d0-4562-4c0f-9fba-f28226b53fb2": {
+    "src": "7873727b5054",
+    "pl": "Epoka Legend"
+  },
+  "25ed673a-ab8c-4f2b-b5d0-7628836d385c": {
+    "src": "f9d7f16ca5bd",
+    "pl": "Punkty umiejętności"
+  },
+  "260b9e2a-397a-4899-a3d6-6ff3b8e722b2": {
+    "src": "7b357a68358a",
+    "pl": "Słynny czarodziej krzyżowiec Zacharius jest czczony w Mendev jako jeden z największych bohaterów wojen z demonami. Jego ostatni wyczyn, obrona kapłanów i wiernych Zaginionej Kaplicy, zamknął smutną kronikę dni po upadku Drezen."
+  },
+  "2617d3a3-2946-42a4-994b-82692cf1d9a1": {
+    "src": "3c196ac5c952",
+    "pl": "{mf|Oczarowałeś|Oczarowałaś} Sosiela, ale czy to coś więcej niż naiwność pierwszej miłości, czas pokaże."
+  },
+  "261e3d3d-55f0-4adc-9259-e2a366b18b65": {
+    "src": "b8187735a48b",
+    "pl": "W sporze o los kultystów {mf|stanąłeś|stanęłaś} po stronie Kataira."
+  },
+  "264799b7-862a-40be-adf8-aa95aee28665": {
+    "src": "050edd75f27b",
+    "pl": "Nie {mf|próbowałeś|próbowałaś} „naprawiać” losu Greybora ani sprowadzać go z obranej ścieżki samotnego zabójcy."
+  },
+  "26d9d5fe-5d12-4971-9d30-02808552fe24": {
+    "src": "f788945bbaf8",
+    "pl": "Dzień Gwiazd"
+  },
+  "278ac25c-43c5-4363-9d84-28e0a7682039": {
+    "src": "c95a0e1c815d",
+    "pl": "Chaotycznym i zmiennym planem zwanym Pierwszym Światem, domem istot baśniowych, nikt nie rządzi. Jego najpotężniejszymi mieszkańcami są jednak potężne istoty zwane Najstarszymi, a czasem władcami baśni lub kształtującymi. Każda z nich dąży do własnych tajemniczych celów i mało ją obchodzą sprawy pośledniejszych stworzeń."
+  },
+  "27add697-354f-47ef-aa14-74bf3c333b4d": {
+    "src": "5b5ab9097cec",
+    "pl": "{mf|Poprosiłeś|Poprosiłaś} Bajarza, by opowiedział ci, co się dzieje z królową."
+  },
+  "27aebeb4-a92d-409c-80fe-1203c6b91037": {
+    "src": "b2376307b057",
+    "pl": "Demony patrzyły, jak razem z Targoną {mf|walczyłeś|walczyłaś} ze sługami Mutasafena."
+  },
+  "286649e9-4009-4ab6-aa5c-a0c57d976e60": {
+    "src": "5ab77491596c",
+    "pl": "Czymkolwiek się {mf|kierowałeś|kierowałaś}, na pewno nie był to bezstronny głos kosmicznego porządku."
+  },
+  "28afc460-e474-42c0-9984-8f6e8f9d4449": {
+    "src": "997eda3294d5",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} minotaura Rvvega przed niechybną śmiercią i {mf|zaprosiłeś|zaprosiłaś} go na swój Dwór."
+  },
+  "28b87520-6df1-4ef9-965b-e636797f23dc": {
+    "src": "7822c98434df",
+    "pl": "Serce Obrońcy padło przez twoje działania, a raczej przez ich brak."
+  },
+  "28d6032e-d9ca-4e9b-a860-fe0432b73c35": {
+    "src": "c1c6b2c513fa",
+    "pl": "{mf|Odniosłeś|Odniosłaś} znaczne sukcesy we wszystkich obszarach kampanii wojennej."
+  },
+  "28efe9ff-4335-4fba-946c-61099352d42b": {
+    "src": "a0b43df06f52",
+    "pl": "Srebro"
+  },
+  "28ff8533-1ec5-40c3-9604-d50c15d992cd": {
+    "src": "59b6acfe8c90",
+    "pl": "Siódmy dzień tygodnia. Zwykle dzień odpoczynku, poświęcony praktykom religijnym."
+  },
+  "29197da2-2bd7-48a8-9c29-52fb5932afb0": {
+    "src": "fb66ce842507",
+    "pl": "Mikstura:"
+  },
+  "2934e22f-637c-4d7a-9d82-78ba51ec3c18": {
+    "src": "6e305fc26271",
+    "pl": "Kyonin, ojczyznę rasy elfów na Golarionie, elfy niemal całkowicie opuściły tuż przed upadkiem Gwiezdnego Kamienia. Dopiero niedawno (według elfich miar) wróciły na Golarion, by odzyskać pradawną ojczyznę. Stworzyły zamknięte królestwo i wpuszczają niewielu obcych do swojej spowitej mgłą stolicy, Iadary."
+  },
+  "29a38c33-7a9c-4083-8256-0a39f41345ca": {
+    "src": "c839a17504a6",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Seelah pokonać jej problemy i wesprzeć wszystkich jej przyjaciół. Umocniło to wiarę Seelah w siebie i w innych ludzi."
+  },
+  "2a180fcb-a771-4952-9c8a-a25e9901d01e": {
+    "src": "24a579d4e43f",
+    "pl": "Każda klasa ma kilka ulubionych {g|Encyclopedia:Skills}umiejętności{/g}, zwanych umiejętnościami klasowymi. Twojej postaci łatwiej się w nich doskonalić, bo należą do jej zawodowego szkolenia i ciągłej praktyki. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +3 do każdej umiejętności klasowej, w której masz rangi. Jeśli masz więcej niż jedną klasę i obie dają premię do tej samej umiejętności klasowej, premie się nie kumulują."
+  },
+  "2a402b8b-8018-4ad4-a625-d0c9eb4a6587": {
+    "src": "ad6c1855e9bc",
+    "pl": "W sporze o los kultystów {mf|stanąłeś|stanęłaś} po stronie Eliandry."
+  },
+  "2c42520a-b9bb-4b04-80e1-0df32f4d3cef": {
+    "src": "b117a1574bd9",
+    "pl": "Potężne imperium Taldoru sięgało niegdyś od Oceanu Arkadyjskiego po granicę Imperium Padyszacha Keleszu. Mówiono, że sam Aroden przechadzał się wśród ludu Taldoru, a jego religia, jasna latarnia dla świata, promieniowała ze złoconej stolicy, Oppary. Dawne Armie Odkrywcze Taldoru zakładały przyczółki imperium na całym Golarionie, a podczas Lśniącej Krucjaty jego potężne falangi przeszły tysiące mil, by odeprzeć Szepczącego Tyrana. Dziś Taldor to karłowata resztka dawnej chwały. Stracił władzę nad swoimi prowincjami, a współczesne potęgi prawie go ignorują, zakładając, że będzie powoli podupadał jeszcze co najmniej sto lat."
+  },
+  "2c767904-d0b6-4289-a11e-72b88ab86b39": {
+    "src": "1a65a1135f2e",
+    "pl": "Boskie"
+  },
+  "2ca7b136-8ecd-4f75-95e5-0a99a45f8d61": {
+    "src": "af5a05945072",
+    "pl": "{mf|Przebudziłeś|Przebudziłaś} w srebrnym smoku Sevalrosie pragnienie walki ze skażeniem."
+  },
+  "2d371d58-d10f-4508-ba7b-65469b4f1158": {
+    "src": "4c3623bad7fe",
+    "pl": "{mf|Poznałeś|Poznałaś} sekret runy, którą słudzy Xanthira oznaczali skrytki."
+  },
+  "2da76c76-f073-49b3-9b7e-99dd948a159c": {
+    "src": "31e525c13dd2",
+    "pl": "Epoka Ciemności"
+  },
+  "2e6c5329-2a09-4619-a05e-513c564d4985": {
+    "src": "ffb77aebd193",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś}, by skażenie zniekształciło twoją naturę złotego smoka."
+  },
+  "2e8b140b-a2b0-4b08-a2a5-350c74018419": {
+    "src": "b48a8d1ca8e6",
+    "pl": "Twoje działania w Kenabres doprowadziły do śmierci prałata Hulruna i kapłana Ramiena. Po ich śmierci nowym władcą miasta mianowano Chuna Daweia, kapitana straży Kenabres."
+  },
+  "2f15cd49-a437-4807-80d9-454f4c3a58ca": {
+    "src": "214492d7f8c7",
+    "pl": "{mf|Spełniłeś|Spełniłaś} prośbę Nenio i {mf|zabrałeś|zabrałaś} ją do Enigmy, czym {mf|osłabiłeś|osłabiłaś} jej więź z Areshkagal."
+  },
+  "2fbd65d4-6f4e-4158-9df2-8e049290eac4": {
+    "src": "6414542ba4b2",
+    "pl": "Długo {mf|zachęcałeś|zachęcałaś} Woljifa, by przyjął swoje demoniczne dziedzictwo, ale potem {mf|zmieniłeś|zmieniłaś} zdanie."
+  },
+  "2fcb5ad7-0d91-4208-8ced-8a62b1fe8282": {
+    "src": "38acbc7b5c59",
+    "pl": "Trzeci miesiąc roku, nazwany na cześć Pharasmy, bogini narodzin i śmierci."
+  },
+  "30459c49-11ee-48b1-9bae-b3bc5425e172": {
+    "src": "c7b6e201fdd1",
+    "pl": "Upadek Ziemi"
+  },
+  "30b1c8e0-3490-4a85-a11a-8e30899a4bb3": {
+    "src": "dc0661b7cc88",
+    "pl": "{mf|Doświadczyłeś|Doświadczyłaś} gniewu bogini Pharasmy i {mf|wyszedłeś|wyszłaś} z tego zwycięsko."
+  },
+  "31646877-922e-4293-8b5b-7604f0edf181": {
+    "src": "78bdf6e9335d",
+    "pl": "Kalistokracja Drumy to kraj opływający w bogactwa z handlu. Rządzi nim najwyższy prorok dziwnej świeckiej religii, która bogactwo i handel ceni wyżej niż jakiekolwiek bóstwo. Religia ta przenika każdą warstwę społeczeństwa Drumy, a wyznawcy Proroctw Kalistrade faworyzują się nawzajem we wszystkich interesach. Inne religie są w Drumie tolerowane, ale ich wyznawcy rzadko daleko zachodzą, bo większość Świetnej Biurokracji, która zarządza Drumą, to wyznawcy Proroctwa."
+  },
+  "316b6caa-b4ce-479a-b208-5fbe86f80d3f": {
+    "src": "1f759486e82c",
+    "pl": "Określniki czarów"
+  },
+  "317f52a4-838c-48c9-93bc-9c1ce03577e5": {
+    "src": "125fdd799cd6",
+    "pl": "Nie {mf|zdołałeś|zdołałaś} lub nie {mf|chciałeś|chciałaś} zostać prawdziwym eonem."
+  },
+  "31a5efd7-937f-4685-b719-1eef8378d370": {
+    "src": "c47fce736471",
+    "pl": "Bafomet, władca demonów, bestii, labiryntów i minotaurów, był pierwszym i największym minotaurem. Lamashtu stworzyła go, by przewodził jej najnowszym dziełom. Bafomet pragnął jeszcze większych łask Matki Potworów, więc postanowił najechać Piekło i ukraść rubinowe berło Asmodeusa. Na swoje nieszczęście został schwytany. Za karę Książę Ciemności wyrył paznokciem palca wskazującego swój symbol na czole władcy minotaurów i uwięził go w labiryncie tak przemyślnym, że ogłosił go nierozwiązywalnym. Pan Piekieł posunął się jednak za daleko. Przebiegły Bafomet nie tylko rozwiązał labirynt w zaledwie dekadę, ale też wykradł go z Piekła i zabrał ze sobą do Otchłani. Tę nową krainę ogłosił swoją. Knuje w swojej reducie i planuje powrót do Piekła. Tym razem nie po to, by okraść Asmodeusa, lecz by go zabić."
+  },
+  "31df315e-bd16-4fb1-bf70-77d875a6e0da": {
+    "src": "9573c69de34e",
+    "pl": "Ciar Cobelen"
+  },
+  "32b79236-7569-4c89-8bb8-b76c40e45a5a": {
+    "src": "ef2ac803754b",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} szacunek Regilla, zarówno jako osoba, jak i jako jego dowódca."
+  },
+  "33b18bdb-2300-4691-806d-da14a813ab28": {
+    "src": "fa3ec6f06edb",
+    "pl": "Ramien z Edme to aasimarski kapłan, przeor świątyni Desny w Kenabres i wieloletni przeciwnik prałata Hulruna."
+  },
+  "3461d14d-3934-46a5-94c6-389c17dd6344": {
+    "src": "4f0f950b6bae",
+    "pl": "{g|Encyclopedia:HP}Punkty wytrzymałości{/g} określają, jak krzepka i zdrowa jest istota. Rany odejmują punkty wytrzymałości, a {g|Encyclopedia:Healing}leczenie{/g} (naturalne i magiczne) je przywraca. Niektóre zdolności i {g|Encyclopedia:Spell}czary{/g} dają {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}, które po pewnym czasie znikają. Gdy punkty wytrzymałości istoty spadną poniżej 0, istota {g|Encyclopedia:Injury_Death}traci przytomność{/g}. Gdy ujemne punkty wytrzymałości istoty dorównają jej {g|Encyclopedia:Constitution}Kondycji{/g}, istota ginie."
+  },
+  "346aeca8-9512-4b30-b42e-bd518b505c3f": {
+    "src": "81ab8d9b37c2",
+    "pl": "{mf|Spaliłeś|Spaliłaś} królestwo Deskariego świętym ogniem."
+  },
+  "3489a5f0-0e40-453c-8094-ec00a6a87298": {
+    "src": "8d1a7e2cf0e7",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Aethylii zdobyć ciało."
+  },
+  "34ccc432-9d06-4c2d-9755-77eb0bdd4466": {
+    "src": "b0f14f42ddd7",
+    "pl": "Maksymalna ranga"
+  },
+  "354c7265-60d9-4217-83d7-46ba9f7701d8": {
+    "src": "851bca800483",
+    "pl": "Kościsko (Czyściec)"
+  },
+  "35d59fd6-ca5f-4040-adb5-ef718969aca4": {
+    "src": "c2d09eed355b",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} nie pomagać otoczonym piekielnym rycerzom."
+  },
+  "367a5930-9f26-4a93-bdfe-fd83ec8e1d23": {
+    "src": "7b91bd44123d",
+    "pl": "{mf|Rozwiązałeś|Rozwiązałaś} zagadkę Nocticuli."
+  },
+  "36a26bc3-10a3-49c6-9200-1624eecac8b6": {
+    "src": "9e2e0804b7d9",
+    "pl": "Tar-Baphon był potężnym królem czarodziejem, który pod koniec dziewiątego wieku władał środkowym Avistanem. Zabity przez samego boga Arodena, powstał jako licz zwany Szepczącym Tyranem i przez wieki rządził Ustalavem. W 3827 roku pokonała go w końcu Lśniąca Krucjata i uwięziła w jego stolicy, Gallowspire."
+  },
+  "36fd06e9-55d2-48c7-82c4-47046824ff96": {
+    "src": "7191ff2189a5",
+    "pl": "Cięte"
+  },
+  "37a1e1ab-9a19-452e-bccf-ecbac8563d23": {
+    "src": "333537ed4202",
+    "pl": "Cechy postaci to zdolności niezwiązane z {g|Encyclopedia:Race}rasą{/g} ani klasą. Mogą wzmacniać {g|Encyclopedia:Skills}umiejętności{/g}, zdolności rasowe i klasowe lub inne statystyki i pozwalają jeszcze lepiej dopasować postać."
+  },
+  "380c06d3-6c99-48a1-bc80-e21607991867": {
+    "src": "1bfb83e61a6a",
+    "pl": "Nie {mf|odniosłeś|odniosłaś} żadnych sukcesów w prowadzeniu kampanii wojennej."
+  },
+  "387adb06-6d2b-4e97-97d7-e05411c53683": {
+    "src": "f03c72f92afd",
+    "pl": "Złodziejstwo ({g|Encyclopedia:Dexterity}ZRĘ{/g}; tylko wyszkolone)"
+  },
+  "389591f8-9e68-4180-8b7f-7fe0acb12428": {
+    "src": "48a49ed5dd53",
+    "pl": "{mf|Dostałeś|Dostałaś} od Jorana Vhane'a pochwę dla Blasku."
+  },
+  "38cbcd78-e20a-434e-bd15-59f1318ec70a": {
+    "src": "7cb7e082f6ce",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Finneana, by pogodził się z życiem myślącej broni."
+  },
+  "391c5e8a-6e0a-45af-a7d7-fd7168b60d60": {
+    "src": "125ca3db4fe2",
+    "pl": "Kenabres to miasto chwały, ale nie nieskazitelnej cnoty. Aż do pierwszej krucjaty mendeviańskiej było małym miasteczkiem na urwisku nad rzeką Zachodnią Sellen. W ostatnich mrocznych dniach Sarkoris przerażeni uchodźcy przeprawiali się przez rzekę i szukali bezpieczeństwa za murami Kenabres. Z początku wpuszczano ich bez pytań. Do Kenabres weszła jednak lilitu o imieniu Minagho, magicznie przebrana za uchodźczynię. Za murami miasta ujawniła swoją prawdziwą postać i zabiła dziesiątki mieszkańców, po czym zniknęła w chmurze tłustego czarnego dymu. Po Rzezi Czerwonego Poranka, jak ją nazwano, Kenabres wpuszczało już tylko tych, którzy zdołali dowieść, że są w skrajnej potrzebie. Podejrzanych zawracano lub zabijano na miejscu. Kenabres zyskało opinię miasta bezpiecznego, ale podejrzliwego. W czasach drugiej krucjaty przywódcy Kenabres zgodzili się umieścić u siebie jeden z Kamieni Strażniczych, który chroni przed hordami demonów napływającymi z Rany Świata. Dzięki temu Kenabres stało się miastem o strategicznym znaczeniu, kluczowym dla obrony Mendev."
+  },
+  "3925b9f1-f323-4a96-8298-e56d263c7fdf": {
+    "src": "6d677630df2b",
+    "pl": "Mivon to jedno ze stabilniejszych Rzecznych Królestw. Zaczęło jako schronienie mistrzów miecza Aldori, którzy uciekli z Rostlandu za rządów Chorala Zdobywcy. Wielu mistrzów miecza osiadło w Mivon i przyniosło ze sobą doświadczenie i wiedzę o swojej pradawnej dyscyplinie. Wojownicy z miejsc tak odległych jak Garund pielgrzymują do Mivon, by poznawać ich tajemnice. Aby zasłużyć na prawo pobytu, kandydat musi zwyciężyć w serii coraz trudniejszych pojedynków."
+  },
+  "395f0c87-996a-45c1-a8b4-58639abf8910": {
+    "src": "df0c9d3ca0d4",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Sosiela, że jego brat jest ofiarą okoliczności."
+  },
+  "39611291-1036-4c22-b204-3b03ba04afd8": {
+    "src": "3d129c694c54",
+    "pl": "Bez sortowania"
+  },
+  "3995452b-e2f9-4d22-9518-08a970f89e3d": {
+    "src": "ef8eeb98dc8c",
+    "pl": "Seilkind to kapitan Kompanii Czarnego Kamienia, elitarnych najemników z Andoranu. Królowa Galfrey zapłaciła kompanii, by walczyła w krucjacie pod twoim dowództwem."
+  },
+  "3a4a1a04-b0a9-45d3-b587-7320fd6640be": {
+    "src": "d42730facb74",
+    "pl": "W zniszczonej świątyni Desny {mf|usłyszałeś|usłyszałaś} wiadomość od tajemniczej kobiety, która ostrzegała przed atakiem na Kenabres."
+  },
+  "3af92f08-a4cf-45c9-8331-4610b03acf8c": {
+    "src": "fb7978cc2c1b",
+    "pl": "Razmiran"
+  },
+  "3b06023f-cbba-4527-98b9-2b3e491abc12": {
+    "src": "4173bd6f57e9",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża zdolność postaci do uruchamiania magicznych przedmiotów, nawet jeśli nie szkoliła się w ich użyciu. {g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} pozwala postaci uruchamiać różdżki i zwoje, których zwykle nie może używać, zakładać magiczne przedmioty, które są dla niej zwykle niedostępne, i unikać złych skutków używania niebezpiecznych i przeklętych przedmiotów."
+  },
+  "3b16fc2c-34c3-4b61-b53a-063691d3dbb8": {
+    "src": "4c7e707109bb",
+    "pl": "Wyblaknięcie"
+  },
+  "3b92cb60-ab3c-4f81-a615-fb936e186d19": {
+    "src": "1f8050fdcbe2",
+    "pl": "FXAA"
+  },
+  "3c15b580-cb70-4ad6-b1cf-793306307aa5": {
+    "src": "74d20a3c5501",
+    "pl": "Nie {mf|pomógłeś|pomogłaś} Aethylii zdobyć ciała."
+  },
+  "3c47445f-9d94-45a8-a5b9-61fdb363d5ac": {
+    "src": "8122479d9f5b",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Xanthira Vanga podczas podróży do przeszłości."
+  },
+  "3c6f482f-279d-489c-81ba-ffb7aee598a8": {
+    "src": "5cb596de654b",
+    "pl": "{mf|Przyczyniłeś|Przyczyniłaś} się do awansu młodego rycerza Yakera."
+  },
+  "3cb36e72-519d-4ede-a1e3-d109015e4b8b": {
+    "src": "2f646c2d9dac",
+    "pl": "{mf|Oddałeś|Oddałaś} Galfrey połowę Leksykonu Paradoksu z cennymi informacjami o działaniach Areelu i o szczelinach."
+  },
+  "3cbe6d3b-146e-4a79-8e85-c99c849d088e": {
+    "src": "4092c7e1cd6f",
+    "pl": "W przygodzie „Władca niczego” Rekarth poświęcił się, by pomyślnie zakończyć rytuał."
+  },
+  "3cd6d2b3-dff2-453a-bbf9-78eeae714c20": {
+    "src": "167011e8b29e",
+    "pl": "Na podróż na wyspę Colyphyr {mf|wybrałeś|wybrałaś} kapitana Kerza i jego statek. Wybór kapitana i statku może mocno wpłynąć na przebieg podróży."
+  },
+  "3d038342-5042-4da0-b0ab-13bd8948fee7": {
+    "src": "09dae88fb5fc",
+    "pl": "W wizji z jaskiń pod Kenabres {mf|zobaczyłeś|zobaczyłaś}, jak anioła Lariela i jego towarzyszkę zdradzili ich kompani."
+  },
+  "3d1562dd-7a73-4165-bfd8-e7865eeca7e5": {
+    "src": "6f195b5e63c3",
+    "pl": "Wspólne przygody przekonały Ember, że czasem nie wystarczy być miłym, by nieść dobro i światło."
+  },
+  "3d5cbb57-f625-4d67-9505-01848eb8e737": {
+    "src": "ea9f0bc07b70",
+    "pl": "Modyfikator rasowy"
+  },
+  "3dcf7c8c-63ef-430d-902c-3bb72eed686c": {
+    "src": "8c9868e3698b",
+    "pl": "{mf|Zabiłeś|Zabiłaś} swojego sobowtóra, którego wysłała Hepzamirah."
+  },
+  "3ef26074-d343-4e34-ae42-7c3a9eb6524b": {
+    "src": "684a8061e49a",
+    "pl": "Curl"
+  },
+  "3eff9e6a-a4fd-4042-8a52-5492bc5123e7": {
+    "src": "a97449b08b07",
+    "pl": "Po rozmowie z tobą w przeszłości łowca czarownic Setrei Devimai utwierdził się w swoich poglądach na magów i magię."
+  },
+  "3f0ba26a-607c-4a4a-bf66-62f22363ad5f": {
+    "src": "6b7204778686",
+    "pl": "Dłonie"
+  },
+  "3f5188ff-ecd3-454b-9e7a-3e07b04d5d24": {
+    "src": "1b72e168fbc6",
+    "pl": "Nocticula, władczyni Nocnych Wysp, darzy cię łaską."
+  },
+  "3f97fc13-e073-48f5-a500-f11cfc8eb6ff": {
+    "src": "56dc178d7357",
+    "pl": "Kyonin"
+  },
+  "3faf1788-d145-4cca-b392-6ef7d6623ad3": {
+    "src": "f994324e9885",
+    "pl": "{mf|Stanąłeś|Stanęłaś} po stronie Ardina i {mf|pomógłeś|pomogłaś} Kellidom użyć mocy rytuału do walki z olbrzymami."
+  },
+  "3fb273bb-94ef-4847-8449-04537f6bfa03": {
+    "src": "d39c006edee0",
+    "pl": "Nie {mf|zdołałeś|zdołałaś} wytropić smoczycy Devarry, która zaatakowała twoją armię."
+  },
+  "402246d7-e47f-4f32-b475-c6a53797f916": {
+    "src": "6d4bd2767ce8",
+    "pl": "Wspólne przygody złamały Ember serce i przekonały ją, że jej wyobrażenia o powszechnej dobroci były błędne."
+  },
+  "404883a9-ed3c-4a2b-b86c-95a0790fbc0f": {
+    "src": "76c9d38d9f48",
+    "pl": "Ustalav"
+  },
+  "40e29883-04f6-42c1-9351-146836e04d03": {
+    "src": "f1f0b3c3202d",
+    "pl": "{mf|Zostałeś|Zostałaś} {mf|władcą|władczynią} demonów cienia."
+  },
+  "41127beb-39f2-4bc8-ac0a-5563dfd5895e": {
+    "src": "4be887be1341",
+    "pl": "Wszystkie jednostki piechoty zyskują zdolność {g|ContainTheEnemy}[Powstrzymanie wroga]{/g}."
+  },
+  "414e3c6b-a738-4900-aaa7-c0115106f7a3": {
+    "src": "ca332144fb89",
+    "pl": "{mf|Rozprawiłeś|Rozprawiłaś} się z łowcami niewolników na Targach Ciał."
+  },
+  "41a81818-abee-4e49-a622-3eac6661688a": {
+    "src": "9bc9a69b3b22",
+    "pl": "{mf|Posłuchałeś|Posłuchałaś} rady Wenduag i {mf|okłamałeś|okłamałaś} mieszańców, twierdząc, że nigdy nie {mf|widziałeś|widziałaś} Światła Niebios."
+  },
+  "4236efd1-0f9d-48ed-b7e2-de171da9f078": {
+    "src": "7e6536471748",
+    "pl": "Zręczność (Zrc)"
+  },
+  "42472056-e893-4c09-b806-2c0224b54ca6": {
+    "src": "079b8ca52323",
+    "pl": "Klasa pancerza"
+  },
+  "429cf4df-5f1a-491e-8e46-55ba2fc6a0a8": {
+    "src": "674e7be7af2d",
+    "pl": "Abaddon"
+  },
+  "429dc698-4035-4e4e-8931-77a7b0f065b2": {
+    "src": "cb8ea2b99473",
+    "pl": "Lariel"
+  },
+  "43a2ef15-3ebf-48ad-a124-b3e415b34f30": {
+    "src": "f2aed86ba5d2",
+    "pl": "Ramien z Edme"
+  },
+  "43b0cb3e-a6fd-483a-88b4-d2280578f49d": {
+    "src": "83204b4981c4",
+    "pl": "Archetypy to szybki i łatwy sposób, by wyspecjalizować postać danej klasy i dodać jej ciekawe, klimatyczne zdolności."
+  },
+  "43b75c3b-901e-4b92-ab81-a658c8c0694d": {
+    "src": "62a7ee427016",
+    "pl": "{mf|Zyskałeś|Zyskałaś} zaufanie Ręki Dziedziczki nie tylko jako domniemany wybraniec, ale też swoimi czynami. Wyczuł w tobie pokrewną duszę, prawdziwego anioła."
+  },
+  "43ec579f-ac78-4dd2-aa61-158c69b6f6e6": {
+    "src": "ec5b3e0c915d",
+    "pl": "{mf|Zabiłeś|Zabiłaś} paladynkę Yaniel."
+  },
+  "449010c5-2e8c-4708-b6a8-3430393d585c": {
+    "src": "a4372df61f1e",
+    "pl": "Fye Kito"
+  },
+  "45639614-4f0a-4c84-a11f-c60b2b2b55cd": {
+    "src": "8d8ec6c4e01a",
+    "pl": "Czwarty miesiąc roku, nazwany na cześć boga wiatru Gozreha."
+  },
+  "45655e43-1ad8-441e-a187-de274091c969": {
+    "src": "f8ce1e33faf9",
+    "pl": "Okres około 800 lat od roku –4294, kiedy niebo w końcu oczyściło się z pyłu po Upadku Ziemi. Epokę tę cechowały konflikty prymitywnych ludów, rozpaczliwie walczących o przetrwanie i panowanie w świecie zdruzgotanym przez Epokę Ciemności. Koniec Epoki Udręki i początek Epoki Przeznaczenia wyznaczyły założenie cywilizacji osiriońskiej około roku –3470 i powolne odradzanie się ludzkich cywilizacji na całym świecie."
+  },
+  "45aa1b41-2392-4bc5-8e9b-400c5926cfce": {
+    "src": "a47fdf6415fc",
+    "pl": "Hełm"
+  },
+  "45ee3085-fade-476a-9817-5ec5217d8eb7": {
+    "src": "fb6817d4908a",
+    "pl": "Velstrac odebrał Rekarthowi odłamek duszy Sithhuda."
+  },
+  "463b945d-fc98-4d61-a829-be393bd82cc9": {
+    "src": "873fef760e5d",
+    "pl": "Dzień Słońca"
+  },
+  "467614fb-3f63-478e-8955-57fa4a3fe064": {
+    "src": "93a7a24f7b00",
+    "pl": "{mf|Słuchałeś|Słuchałaś} podszeptów swojego diabelskiego doradcy i nie {mf|zachowałeś|zachowałaś} bezstronności, jaka przystoi eonowi."
+  },
+  "46a0c8c7-5d68-4d59-b805-a18ebf1385d4": {
+    "src": "22aabdc0b749",
+    "pl": "{mf|Wybrałeś|Wybrałaś} ścieżkę wierności Pani w Cieniu."
+  },
+  "46a2ebab-ac03-4b57-b083-caceb84744de": {
+    "src": "cff6c78be487",
+    "pl": "Miecz Męstwa"
+  },
+  "46b64784-4283-4812-81fa-48060d88e732": {
+    "src": "6bfdfcdad6e5",
+    "pl": "Nie {mf|poświęciłeś|poświęciłaś} dość uwagi celom i problemom Wenduag."
+  },
+  "46feeef5-5440-4f4c-b112-d254003a3d9f": {
+    "src": "6cbd42c4d396",
+    "pl": "Arueshalae nie podoba się obrana przez ciebie ścieżka. Gdy sukkub wróci do złych nawyków, nie będzie pomagać śmiertelnikom, którzy ją nudzą."
+  },
+  "47a13325-47c3-4b23-9c1f-f384cab41be7": {
+    "src": "3fd48ecc4391",
+    "pl": "Potężna lilitu Minagho to jeden z demonów, których imiona w Mendev zawsze wymawia się z przekleństwem. To ona stoi za dwiema najstraszniejszymi zbrodniami w historii krucjat: upadkiem Drezen i Rzezią Czerwonego Poranka w Kenabres."
+  },
+  "47e99dd3-9442-40d7-b8dc-e9217b42c372": {
+    "src": "77bc606492e8",
+    "pl": "{mf|Podjąłeś|Podjęłaś} ryzyko i podczas szturmu na Drezen {mf|użyłeś|użyłaś} vescavorów, poświęcając żołnierzy, którzy dostarczyli przynętę dla roju."
+  },
+  "48022917-a71e-4d08-ab67-483c9f3f1466": {
+    "src": "343c366585b0",
+    "pl": "Typ (rosnąco)"
+  },
+  "48143c02-734d-4c65-b15c-476e92cadfd2": {
+    "src": "0c5e619c14d1",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Andoranowi zająć Mendev."
+  },
+  "4828b80a-a71f-48bd-aa6b-66e059699932": {
+    "src": "4746cbcdbddc",
+    "pl": "Pierwszy Świat"
+  },
+  "4902fc3a-76c6-4b23-9859-0266ebd4c371": {
+    "src": "a78932f7fb91",
+    "pl": "Waga sztuki (rosnąco)"
+  },
+  "4922921d-09f7-4086-8138-2bdca2d4214f": {
+    "src": "ffd1d6c90d9a",
+    "pl": "Staunton Vhane to krasnoludzki krzyżowiec, którego fatalny błąd doprowadził do upadku Drezen. Zniewolony przez demonicę Minagho, która ukazała mu się jako piękna elfka, Staunton wraz z przyjaciółmi zabrał potężny artefakt strzegący fortecy: Miecz Męstwa. Bez ochrony artefaktu miasto zalała fala demonów i padło ono w straszliwej rzezi. Staunton przeżył te wydarzenia i zostałby skazany na śmierć, ale królowa Galfrey uznała go za szczerego idealistę, który pobłądził, a nie za zdrajcę. Wstawiła się za nim i darowała mu życie."
+  },
+  "4a109008-01d0-48f6-901e-1e387785192a": {
+    "src": "8313568822bd",
+    "pl": "W Kenabres {mf|ocaliłeś|ocaliłaś} arcykapłana Desny przed fanatykami."
+  },
+  "4a2d5f79-bdf0-4af6-9819-61db88e6aaed": {
+    "src": "48589e72fde8",
+    "pl": "Z każdym poziomem rosną {g|Encyclopedia:HP}punkty wytrzymałości{/g}. Liczba zdobywanych punktów wytrzymałości zależy od wybranej klasy."
+  },
+  "4a463aaa-fb2f-4d3d-a260-02840382caaf": {
+    "src": "8d3209469ffd",
+    "pl": "Redukcja obrażeń (RO)"
+  },
+  "4acbacdf-d770-4fed-9410-056f1db103b4": {
+    "src": "b3e4cc9668ca",
+    "pl": "{g|Encyclopedia:Use_Magic_Device}Używanie magicznych urządzeń{/g} ({g|Encyclopedia:Charisma}CHA{/g}; tylko wyszkolone)"
+  },
+  "4bc2240b-fc96-40ca-afcd-a464f6d7902e": {
+    "src": "048fb534ed51",
+    "pl": "Ostatni miesiąc roku, nazwany na cześć boga ciemności Zon-Kuthona."
+  },
+  "4bca940c-2c4a-4cd1-9933-2844c2aadeca": {
+    "src": "6bf942c4c699",
+    "pl": "Ręka Dziedziczki"
+  },
+  "4c0cdc81-0ad4-4538-b446-f469f4ae3309": {
+    "src": "2c6b44c72f8c",
+    "pl": "{mf|Zachowałeś|Zachowałaś} władzę nad mieszańcami i {mf|pozwoliłeś|pozwoliłaś} im pozostać w szeregach twoich żołnierzy w Drezen."
+  },
+  "4c19debe-4ac5-4d65-9c44-d4a47718518b": {
+    "src": "3d66fcba834c",
+    "pl": "Kopiuj przepis"
+  },
+  "4c94d827-a01a-4b02-a8a8-25d0436e68c9": {
+    "src": "a45cbd3f153a",
+    "pl": "{mf|Stanąłeś|Stanęłaś} po stronie kapłanki Elyanki."
+  },
+  "4ca8ceab-387d-4903-8d6f-fb3b748bbdd1": {
+    "src": "89acb1536a15",
+    "pl": "{mf|Zniszczyłeś|Zniszczyłaś} Kamień Strażniczy ze wszystkimi niebiańskimi istotami w środku."
+  },
+  "4cdf40e0-51c8-4cdb-8f8d-77deca278563": {
+    "src": "7a4974f4f921",
+    "pl": "{mf|Dostąpiłeś|Dostąpiłaś} wyniesienia razem z Areelu."
+  },
+  "4d18cf84-eaac-45b7-bd4f-d0695603dead": {
+    "src": "14e9f4e33cfe",
+    "pl": "Energia pozytywna"
+  },
+  "4d4bf014-1df2-42e4-a296-7a4806380690": {
+    "src": "ff5a1aab5091",
+    "pl": "Za radą Aivu {mf|postanowiłeś|postanowiłaś} nie powiadamiać królowej Galfrey i zaatakować Nocną Świątynię siłami, które {mf|miałeś|miałaś}."
+  },
+  "4d540044-aa05-4a6b-b87c-8b9bf974325b": {
+    "src": "061db5d19c73",
+    "pl": "{mf|Skusiłeś|Skusiłaś} Wenduag myślą, że więcej zyska na zdradzie Savamelekha niż na zdradzie ciebie."
+  },
+  "4d766250-b11b-4021-9d19-3814d048c420": {
+    "src": "86acb849628e",
+    "pl": "Dzień Pomyślności"
+  },
+  "4d8eab40-24ca-4225-9883-fb2110f79647": {
+    "src": "b946b5402c8c",
+    "pl": "Śmiała i szlachetna Acemi była paladynką Iomedae. Jej śmierć natchnęła młodą Seelah, by wstąpić w szeregi rycerzy wspaniałej bogini. Seelah czci jej pamięć i uważa ją za swoją mentorkę, choć za życia Acemi nie zamieniły ani słowa."
+  },
+  "4da1fb5b-dfbb-40a3-913f-0af22f748ceb": {
+    "src": "a3ae27c0375d",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} dać odstępczyni Wenduag kolejną szansę i znów {mf|przyjąłeś|przyjęłaś} ją do drużyny."
+  },
+  "4e1a09ae-9cb4-4942-95ee-1b411e69a5cf": {
+    "src": "df118895e1eb",
+    "pl": "Jedenasty miesiąc roku, nazwany na cześć Nethysa, dwulicowego boga magii."
+  },
+  "4e71d7fa-003b-4803-9bd1-d11e323496b5": {
+    "src": "92dfa4b97116",
+    "pl": "Yaker Ankelle"
+  },
+  "4f2e7874-f50e-48b9-844c-19f28de3b504": {
+    "src": "21caf3094886",
+    "pl": "Psiarze"
+  },
+  "4f4dced0-8c47-4522-a769-73d184a12fd2": {
+    "src": "f48dae597b67",
+    "pl": "W zniszczonym Kenabres {mf|ocaliłeś|ocaliłaś} nieszczęsnych aktorów Teatru z Sąsiedztwa."
+  },
+  "4fd09ea0-1066-4f85-9c8d-05bbc21676e9": {
+    "src": "d87af064e8fc",
+    "pl": "Azlant to zaginiony kontynent na Oceanie Arkadyjskim, pierwszy ośrodek ludzkiej kultury na Golarionie. Społeczeństwo i kultura Azlantyjczyków, zjednoczonych przez inteligencję pradawnej wodnej rasy abolethów, rozwijały się w ogromnym tempie, aż ich aroganccy przywódcy uznali się za lepszych od nieludzkich panów. W odwecie abolethy sprowadziły w roku –5293 deszcz meteorów zwany Upadkiem Ziemi, zatopiły cały kontynent i skazały Golarion na Epokę Ciemności. Dziś z potężnego niegdyś kontynentu został tylko łańcuch wysp i atoli rozrzuconych po szerokim pasie środkowego Oceanu Arkadyjskiego."
+  },
+  "50070630-1ffc-4c48-9f90-80070f924f64": {
+    "src": "8c36f801f4f5",
+    "pl": "W konflikcie z Jednookim Diabłem {mf|stanąłeś|stanęłaś} po stronie Wenduag."
+  },
+  "5026080b-af78-403a-a061-deed6168125d": {
+    "src": "04f02fc1eb2a",
+    "pl": "{mf|Przebyłeś|Przebyłaś} długą drogę, by zdobyć mądrość i dobroć prawdziwego złotego smoka."
+  },
+  "50de6557-4a23-4b3a-8a33-a95c5ed6e1d2": {
+    "src": "b6627e85067b",
+    "pl": "Każda klasa ma kilka ulubionych {g|Encyclopedia:Skills}umiejętności{/g}, zwanych umiejętnościami klasowymi. Twojej postaci łatwiej się w nich doskonalić, bo należą do jej zawodowego szkolenia i ciągłej praktyki. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +3 do każdej umiejętności klasowej, w której masz rangi. Jeśli masz więcej niż jedną klasę i obie klasy dają premię do tej samej umiejętności klasowej, premie się nie kumulują."
+  },
+  "5171f962-9e2f-4638-b50c-a4c21932ffe2": {
+    "src": "a8bc4da129ab",
+    "pl": "Zmysły"
+  },
+  "520d46ae-9cf3-42e6-a88e-e6f8956e5522": {
+    "src": "e21f935f11d7",
+    "pl": "Kopiuj"
+  },
+  "5234a05e-4bf3-467d-ac61-d22d0bd508c2": {
+    "src": "7dc2d9ff8ae1",
+    "pl": "Nihiloi"
+  },
+  "525f47f7-07c5-4608-9269-86c6a2d0962a": {
+    "src": "cbe91d638e53",
+    "pl": "{mf|Próbowałeś|Próbowałaś} zapobiec niesprawiedliwej karze dla młodego piekielnego rycerza Yakera Ankelle'a."
+  },
+  "52751dbc-6a2b-4fab-abff-275337642ba6": {
+    "src": "8155bcbddc50",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Lanna, że twoje uczucia do niego są silne."
+  },
+  "52a59b80-88fe-4b9d-84b8-c0730b52ddd1": {
+    "src": "a71c23c854b2",
+    "pl": "Nidal"
+  },
+  "52cd9e19-e66f-48e5-8e7b-fe774651776f": {
+    "src": "6aa5f93d672d",
+    "pl": "Jakiś magiczny przedmiot"
+  },
+  "536e608b-be44-4fc3-a2ef-87714e7c76e5": {
+    "src": "76455ef2765b",
+    "pl": "Uratowanych golariońskich niewolników {mf|wysłałeś|wysłałaś} do Nexusu."
+  },
+  "5422395d-efde-40f8-a936-97e33f098469": {
+    "src": "1a723b08b6fb",
+    "pl": "W splądrowanej Bibliotece Czarnego Skrzydła w Kenabres {mf|ocaliłeś|ocaliłaś} młodego Klaema z Zakonu Płonącej Lancy."
+  },
+  "54428af7-e06a-4b53-8123-588c0ae7100e": {
+    "src": "75a6b5bcd125",
+    "pl": "Twój sobowtór, którego Hepzamirah wysłała do Drezen, pozostał przy życiu."
+  },
+  "54533345-ee02-4495-89ab-e051ff8f168c": {
+    "src": "cff6c78be487",
+    "pl": "Miecz Męstwa"
+  },
+  "5460bbde-ce15-432b-80c5-002ce788ed3b": {
+    "src": "410fff5208df",
+    "pl": "Niebiosa"
+  },
+  "54defd05-82f9-448c-b5f5-21d6bc2b520b": {
+    "src": "4febb003c17b",
+    "pl": "Na szczerą lojalność Greybora może liczyć tylko równie wprawny zabójca, który podziela jego cyniczne poglądy: nisko ceni cudze życie, a wysoko złoto i wolność."
+  },
+  "54e5285c-722b-43ce-a303-32d4536f6657": {
+    "src": "1de85ffe8ffc",
+    "pl": "Sfera Zewnętrzna"
+  },
+  "55479003-2d97-4e3c-882c-7836fa420262": {
+    "src": "5bd9f4fbf363",
+    "pl": "W podzięce za ratunek kapłani Desny nauczyli cię sekretnej melodii, którą przekazali im mieszkańcy planu Elizjum."
+  },
+  "55c378f9-b12b-479f-8c95-b0c46b45fac8": {
+    "src": "e32d7db52d15",
+    "pl": "{mf|Przyjąłeś|Przyjęłaś} patronat Cheliaxu i królowej Abrogail."
+  },
+  "55d911c0-c5c3-4485-a284-6b83fdc84c5c": {
+    "src": "a65f78c3a21b",
+    "pl": "Efekty {g|Encyclopedia:Spell}czaru{/g} (takie jak zasięg, czas działania i zadawane {g|Encyclopedia:Damage}obrażenia{/g}) zwykle zależą od poziomu rzucającego, który dla większości rzucających czary jest równy ich {g|Encyclopedia:Class_Level}poziomowi klasy{/g}.\nCzasem właściwość klasowa lub inna {g|Encyclopedia:Special_Abilities}zdolność specjalna{/g} zmienia poziom rzucającego. Zmiana dotyczy wtedy nie tylko efektów czaru, ale też szansy przełamania {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu oraz poziomu używanego w {g|Encyclopedia:Check}testach{/g} rozproszenia (i ich {g|Encyclopedia:DC}ST{/g})."
+  },
+  "56148e6b-ef58-4f76-915c-06b51e1be156": {
+    "src": "5da46828bdfc",
+    "pl": "Teatr z Sąsiedztwa żegna!"
+  },
+  "563a365e-3645-44e8-a688-da13dd12e790": {
+    "src": "1a3832d24382",
+    "pl": "Xanthir, znany też jako Xanthir Zadżumiony, jest znaczącą postacią wśród kultystów, ale wciąż otacza go tajemnica. Niewiele o nim wiadomo poza tym, że budzi przerażenie we własnych sługach."
+  },
+  "564ce6d4-7eea-4d5d-84aa-88b7a9f3ef88": {
+    "src": "9d31c04e8ad3",
+    "pl": "{mf|Stanąłeś|Stanęłaś} po stronie Tokuma i {mf|pomógłeś|pomogłaś} Kellidom użyć mocy rytuału do przywołania zwierząt."
+  },
+  "565dc587-8e8f-4f3e-995c-52ea40276276": {
+    "src": "e0dd4dbd8538",
+    "pl": "Każda postać ma {g|Encyclopedia:CMB}premię do manewrów bojowych{/g} (PMB), która wyraża jej biegłość w wykonywaniu {g|Encyclopedia:Combat_Maneuvers}manewrów bojowych{/g}. PMB postaci oblicza się według wzoru:\n<b></b>\n<b>PMB = {g|Encyclopedia:BAB}bazowa premia do ataku{/g} + {g|Encyclopedia:Bonus}modyfikator{/g} z {g|Encyclopedia:Strength}Siły{/g} + {g|Encyclopedia:Size}modyfikator z rozmiaru{/g}</b>\n<b></b>\nModyfikator z rozmiaru do premii do manewrów bojowych istoty wynosi:\nFiligranowy –8\nDrobniutki –4\nDrobny –2\nMały –1\nŚredni +0\nDuży +1\nOlbrzymi +2\nGigantyczny +4\nKolosalny +8\nNiektóre {g|Encyclopedia:Feat}atuty{/g} i zdolności dają premię do PMB przy określonych manewrach."
+  },
+  "56932bfb-4b7c-4bdf-a894-936a9650a97f": {
+    "src": "f25566d369b7",
+    "pl": "Jalmeray to duże wyspiarskie państwo na Oceanie Obari, u wybrzeży Nex. Jako jedyne ogniwo łączące Morze Wewnętrzne z legendarnymi Królestwami Niemożliwego, Jalmerayczycy mają wyjątkową aurę tajemniczości.\nWyjątkowe są też religie panujące na Jalmeray. Irori ma wielu wyznawców w całym regionie, ale to na tej wyspie jego religia jest najsilniejsza, obok kultu tysiąca innych bóstw Vudry.\nWśród mieszkańców Jalmeray jest niezwykle wielu mnichów, sprawność ich mistrzów walki słynie na wszystkich kontynentach, a trzy Domy Doskonałości to najbardziej oblegane klasztory regionu Morza Wewnętrznego."
+  },
+  "5741bbbf-de8b-4e40-a285-e60e690e6e01": {
+    "src": "31779b2356df",
+    "pl": "{mf|Przekonałeś|Przekonałaś} służkę Tag'Tkhaara, która paliła więźniów, by sama weszła w płomienie."
+  },
+  "57439924-f9ad-4881-aff3-79fa63a891d2": {
+    "src": "56928b2fe6c7",
+    "pl": "Łaska bogów"
+  },
+  "5776f359-f434-402e-84db-c5bc9635a0b3": {
+    "src": "953e274d6565",
+    "pl": "Halaseliax"
+  },
+  "57fe32eb-28e7-4fb3-9da1-73138d8e2a8a": {
+    "src": "0a719b3d03fd",
+    "pl": "Nurah Dendiwhar to niziołcza historyczka, znawczyni dziejów Sarkoris i krucjat, przysłana ci na pomoc przez królową Galfrey."
+  },
+  "582c1386-ee5c-4fae-891c-e8b160332179": {
+    "src": "f54189f37967",
+    "pl": "Dretch zwany Szwem jest sługą Areelu Vorlesh, który towarzyszy jej w podróżach. Dzięki wizji okazało się, że to Szew stał obok ciebie w dniu ataku na Kenabres, udając niziołczego krzyżowca, i to on mówił do ciebie, gdy zaatakował Deskari."
+  },
+  "5869aea9-5e7d-420e-b027-ea9913a2918d": {
+    "src": "5f58c4c576c9",
+    "pl": "Markyll: brat Malessy, rybak z wioski Zimny Potok."
+  },
+  "58a7db6e-be7f-4b24-8d78-92ad2eaf9016": {
+    "src": "a32f5546d859",
+    "pl": "Andoran to kraj ludu, rządzony według zasad Powszechnych Rządów, które każdemu obywatelowi dają głos. Silne ręce ludu Andoranu same trzymają wodze przeznaczenia. Kraj uważa się za kolebkę wolności."
+  },
+  "58df099a-5aa0-4f72-a73e-f8049f579680": {
+    "src": "fcd6fea72de7",
+    "pl": "Śmierć"
+  },
+  "58ee252a-9b5b-4fc2-8e61-3bcdde7e40a8": {
+    "src": "4e84b8359bea",
+    "pl": "Koszula"
+  },
+  "59031d42-faa4-410e-954a-bda80e71bfb4": {
+    "src": "b7f94ab8952f",
+    "pl": "Poziom klasy"
+  },
+  "595734c4-3f3a-4f24-a1a1-0a89180d400d": {
+    "src": "6198c8593fd7",
+    "pl": "Aby uniknąć {g|Encyclopedia:Attack}ataków{/g} obszarowych i nieoczekiwanych sytuacji, musisz {g|Encyclopedia:Dice}rzucić{/g} kością i zdać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}.\nGdy padasz ofiarą niezwykłego lub magicznego ataku, zwykle przysługuje ci rzut obronny, który pozwala uniknąć efektu lub go zmniejszyć. Tak jak test ataku, rzut obronny to rzut k20 plus premia zależna od klasy i poziomu oraz powiązanego atrybutu. Do rzutów obronnych na Refleks dodajesz modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g}."
+  },
+  "59be1a14-2c4d-4795-a93c-ff20f2fbd1cd": {
+    "src": "1cd852f2c667",
+    "pl": "Gdy zaczyna się walka, wszystkie istoty biorące w niej udział wykonują {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}, który określa kolejność ich działania. Inicjatywa to rzut {g|Encyclopedia:Dice}k20{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + wszelkie modyfikatory z {g|Encyclopedia:Bonus}premii{/g}. Im wyższy wynik, tym wcześniej możesz działać."
+  },
+  "59eac4e9-140c-46db-88b7-4479ac306b18": {
+    "src": "d030d4863fc3",
+    "pl": "W przygodzie „Przez popioły” {mf|postanowiłeś|postanowiłaś} zostać z Sendrim w Otchłani."
+  },
+  "5a23d329-6bc5-4e4e-8f21-046855572ac5": {
+    "src": "8b5bbcd3bbdf",
+    "pl": "{g|Encyclopedia:Feat}Atuty{/g} to zdolności wykraczające poza zwykły zakres {g|Encyclopedia:Race}rasy{/g} i klasy postaci. Wiele z nich zmienia lub wzmacnia zdolności klasowe albo łagodzi ograniczenia klas. Inne dają {g|Encyclopedia:Bonus}premie{/g} do statystyk lub pozwalają na {g|Encyclopedia:CA_Types}akcje{/g}, których zasady zwykle zabraniają."
+  },
+  "5a5763bd-0003-45bd-9b2a-a27ca96fa52a": {
+    "src": "ea6c6c1a1322",
+    "pl": "Aethylia opowiedziała ci, jak naprawdę zginął właściciel wieży magów."
+  },
+  "5b4567cc-19a0-4bf4-a9e0-6174960c4f5a": {
+    "src": "2bc9fcc0e857",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii zabić niewolnika, który przybrał postać jej ojca Horgusa."
+  },
+  "5b4d6847-a299-4f98-a596-6d47c09906d1": {
+    "src": "8f67a6cb717e",
+    "pl": "Dyra to handlarka z Neathholm, osady plemienia Lanna i Wenduag."
+  },
+  "5bacf8a2-a5ae-4de3-bdaa-71683e9c462a": {
+    "src": "a64247a017ad",
+    "pl": "{mf|Zachowałeś|Zachowałaś} maskę Areshkagal do samego końca krucjaty."
+  },
+  "5bccfd0e-2c49-4220-8a3e-d132a667ed0a": {
+    "src": "d63c35470b41",
+    "pl": "Piąty miesiąc roku, nazwany na cześć bogini Desny."
+  },
+  "5bfa06d3-4e32-4911-8f1f-89b7dde8b483": {
+    "src": "0585044fc581",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii zabić homunkulusa, który przybrał postać jej ojca Horgusa."
+  },
+  "5c1d7a92-1eab-4fc4-a604-fb15ceb06f87": {
+    "src": "3c712ba71195",
+    "pl": "Po podróży w czasie nie {mf|dopuściłeś|dopuściłaś} do otwarcia Rany Świata i całkowicie {mf|napisałeś|napisałaś} od nowa ostatnie sto lat historii."
+  },
+  "5c573705-f8aa-41ae-b294-2dfd9ee070d9": {
+    "src": "cc0bb87b486a",
+    "pl": "Razem z Wenduag {mf|drwiłeś|drwiłaś} z młodego kapłana Kyada."
+  },
+  "5c821bf1-8f44-4c64-b57c-ade93b814457": {
+    "src": "a3a59f2ef2f8",
+    "pl": "{mf|Rozwiałeś|Rozwiałaś} podejrzenia Wenduag, gdy była zazdrosna o ciebie i Vellexię."
+  },
+  "5c84bb3a-a33a-4db9-bb3b-d9f9574c5ece": {
+    "src": "27a2f1ab0bb1",
+    "pl": "W przemowie do swoich ludzi {mf|ogłosiłeś|ogłosiłaś} decyzję: po zwycięstwie nie porzucisz stanowiska ani Drezen."
+  },
+  "5cf09332-5302-4a88-ba7b-3cdeabbd54cc": {
+    "src": "1781180fbaf4",
+    "pl": "Niziołek Curl to były złodziej, a teraz krzyżowiec z oddziału Potępionych. To przyjaciel Seelah, którego {mf|poznałeś|poznałaś} w zniszczonym Kenabres."
+  },
+  "5d20f2a3-3c08-4cd3-9e72-ced7eb92f790": {
+    "src": "03221d76f333",
+    "pl": "{mf|Zostałeś|Zostałaś} czempionem Bitewnej Rozkoszy."
+  },
+  "5d48a180-b42e-4a6e-8dea-58baf6f74f36": {
+    "src": "eaf49a51e49c",
+    "pl": "Nerosyan, stolicę krzyżowego państwa Mendev, zaprojektowano przede wszystkim jako twierdzę obronną, która ma powstrzymać niekończące się hordy demonów z Rany Świata. Nerosyan jest też świętym miastem Iomedae. Wielu jego znamienitych mieszkańców to pobożni wyznawcy Iomedae, w tym królowa Galfrey, władczyni Mendev. Krzyżowa Katedra Iomedae jest sercem zarówno samego Nerosyanu, jak i obrony miasta. Do tego słynnego świętego miejsca przybywają też z daleka wierni pielgrzymi."
+  },
+  "5d6a2908-b2bd-41ba-aaaa-2fc1334a849e": {
+    "src": "8e3201d56e3e",
+    "pl": "Pradawne imperium Thassilonu istniało w schyłkowych latach Epoki Legend i zajmowało części dzisiejszych krajów: Varisii, Twierdzy Belkzena i Krain Królów Linnormów. Choć było bardzo potężne, niemal bez przerwy trwały w nim walki o władzę, a ostatecznie zniszczyło je spustoszenie Upadku Ziemi. Zostały po nim tylko tajemnicze ruiny rozsiane po dawnych ziemiach."
+  },
+  "5d8270c4-7dd7-4e17-b13f-c1b176c3f106": {
+    "src": "9a5f314f2740",
+    "pl": "Nazwy Epoka Węży używają głównie w regionie Morza Wewnętrznego ci, którzy stosują rachubę absalomską. Określa ona niezmierzony czas przed powstaniem ludzkości na kontynencie Azlant. Wzniosła się wtedy jedna z pierwszych śmiertelnych ras Golarionu, która przejęła władzę nad dużą częścią świata i od której epoka wzięła nazwę: wężowy lud. Niektórzy uczeni przypuszczają, że panowanie wężowego ludu rozciągało się w tej epoce na wiele kontynentów, a nawet na pobliskie planetoidy."
+  },
+  "5dc65675-5b9e-41d6-a064-a29052bcd7f7": {
+    "src": "7232597a9c6b",
+    "pl": "Smok z wioski w ruinach Storasty zginął z twojej ręki."
+  },
+  "5e1e59cd-db04-4628-bc82-6bde49e0063c": {
+    "src": "b60c4e446087",
+    "pl": "Plan Materialny"
+  },
+  "5e2fee11-ff1e-4e61-b8cb-06825af9b21e": {
+    "src": "66f9ae689c65",
+    "pl": "Szew"
+  },
+  "5e908726-0e5c-4a61-be54-3e01c255f12b": {
+    "src": "933023f90bb4",
+    "pl": "{mf|Przyjąłeś|Przyjęłaś} pomoc Nocticuli i na wyspę Colyphyr {mf|popłynąłeś|popłynęłaś} z kapitanem, którego wskazała. Wybór kapitana i statku może mocno wpłynąć na przebieg podróży."
+  },
+  "5eab4fba-5dfe-42de-b4fe-3d67128a7c02": {
+    "src": "5ded9d11070e",
+    "pl": "Mutasafen: przebiegły demoniczny alchemik, który próbował cię zabić w Alushinyrrze."
+  },
+  "5eadde34-daf1-4f67-8d8b-b851fa7f5d47": {
+    "src": "a74fc49e93c3",
+    "pl": "{mf|Wybiłeś|Wybiłaś} kultystów, którzy śledzili Woljifa."
+  },
+  "5edcee4c-5dc8-40b4-829b-84cc03094750": {
+    "src": "828a22288f5f",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} dezerterkę Jannah Aldori, przyjaciółkę Seelah, i {mf|puściłeś|puściłaś} ją wolno."
+  },
+  "5f5af1a7-f6cb-4ef9-ae57-9a2fa55685d6": {
+    "src": "9afe45cd43c9",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Isgerowi zająć Mendev."
+  },
+  "604764f3-d363-4246-9ed7-b79833977b5e": {
+    "src": "beb93a72584e",
+    "pl": "W mrocznych lochach velstraca {mf|pomógłeś|pomogłaś} Ulabowi odnaleźć brata."
+  },
+  "6070df52-2ff4-4498-9cd7-be0af0db520a": {
+    "src": "60d30ce2d3c0",
+    "pl": "Nie {mf|zdołałeś|zdołałaś} utrzymać mieszańców pod kontrolą."
+  },
+  "61a196da-b3c5-48d2-bb8c-abe26681b188": {
+    "src": "7bf94ba1a779",
+    "pl": "Qadira, najdalej na zachód wysunięta satrapia Imperium Padyszacha Keleszu, to królestwo, za którym stoi potęga rozległego imperium. Qadira jest dla Keleszu bramą do regionu Morza Wewnętrznego i być może najcenniejszym skrawkiem ziemi na Golarionie."
+  },
+  "61aedbc0-9396-4f18-b996-92925e47de48": {
+    "src": "153c1ff29ce6",
+    "pl": "Każda istota ma {g|Encyclopedia:BAB}bazową premię do ataku{/g}, która wyraża jej ogólną sprawność w walce. Premia ta rośnie, gdy postać zdobywa poziomy lub {g|Encyclopedia:Hit_Dice}Kości Wytrzymałości{/g}. Gdy bazowa premia do ataku istoty osiągnie +6, +11 lub +16, istota otrzymuje dodatkowy {g|Encyclopedia:Attack}atak{/g} podczas pełnego ataku."
+  },
+  "61c583cd-30ff-4c08-89b7-ced0578480e0": {
+    "src": "4ec52088a913",
+    "pl": "Kraina Władców Mamutów"
+  },
+  "61f76d82-4cff-4e3a-8053-ab534b9fd3c1": {
+    "src": "99d9c0fe264e",
+    "pl": "Erebus"
+  },
+  "62175be6-0ca1-4659-b6a7-f7f37a2b9af5": {
+    "src": "f96ce122c7de",
+    "pl": "W przygodzie „Władca niczego” cały oddział zginął, próbując powstrzymać władcę demonów Sithhuda."
+  },
+  "62716ba2-a4be-4b58-8cb5-b623f8caf8dc": {
+    "src": "401a8b0e3a63",
+    "pl": "Obuchowe"
+  },
+  "628bab11-aeaf-449d-859e-3ccfeb25ebeb": {
+    "src": "5c4a86a81eca",
+    "pl": "Rękawice"
+  },
+  "62bf0695-f43a-4e0a-871a-843c572a99d6": {
+    "src": "ba6060666663",
+    "pl": "Yaker Ankelle to młody piekielny rycerz pod dowództwem Regilla Derenge'a. To on powiadomił cię o ataku gargulców na jego oddział."
+  },
+  "63211630-f8e8-4cc7-9698-4dd2a745d100": {
+    "src": "1a649b102f94",
+    "pl": "Obrażenia fizyczne"
+  },
+  "634abd69-0010-48fb-a26a-4b4ae147b7a2": {
+    "src": "8143845ec030",
+    "pl": "Nie {mf|pochwaliłeś|pochwaliłaś} tego, jak paraliktor Regill potraktował rycerzy Miecza Świtu."
+  },
+  "643d94a2-b030-46d3-8727-04bd8d3eeba3": {
+    "src": "6053dbac3eec",
+    "pl": "Podczas pierwszego pobytu w Otchłani {mf|postanowiłeś|postanowiłaś} odejść i zostawić Sendriego samego."
+  },
+  "644f9408-1e56-4d40-8b66-1b4dee3b8e24": {
+    "src": "c51ded2264ef",
+    "pl": "Dodaje 1500 punktów doświadczenia wojskowego."
+  },
+  "64c666f9-8f08-4ad1-8601-cda13e5447e1": {
+    "src": "c5d022354399",
+    "pl": "Zanedra"
+  },
+  "64d6a0ed-01dd-4f6b-8936-e9bbae9321d6": {
+    "src": "faa2d4edbcb2",
+    "pl": "Tar-Baphon (Szepczący Tyran)"
+  },
+  "652a91fe-1ff8-4e37-9d87-52b536555fc4": {
+    "src": "b12a9990a240",
+    "pl": "Wielkie Zaświaty"
+  },
+  "6534b1dd-8ed3-4e30-9715-95988f39f4e8": {
+    "src": "cd7f266e62c9",
+    "pl": "Regill uznał, że dowodzisz całkiem kompetentnie, ale nie {mf|rozwiałeś|rozwiałaś} wszystkich jego wątpliwości."
+  },
+  "65b56887-7b9c-448f-925f-2c73fdca41b2": {
+    "src": "ad942574a5d2",
+    "pl": "Dzięki twoim decyzjom ty i wolni krzyżowcy podążyliście ścieżką dobra i wolności."
+  },
+  "65bd86a4-09a6-422a-ab5f-fd678c2b0f7a": {
+    "src": "b3dc33d1090b",
+    "pl": "{mf|Zyskałeś|Zyskałaś} szczerą miłość i zaufanie Sosiela."
+  },
+  "65e15f2c-2f28-4aa2-8f7c-04d77173020b": {
+    "src": "42278985fd20",
+    "pl": "Dzikie pogranicze Varisii, niedawno zasiedlone przez kolonistów z Cheliaxu, to wiejskie osady, niezależne państwa-miasta, cyklopie ruiny i nieodkryta głusza. Przed Upadkiem Ziemi Varisia stanowiła dużą część pradawnego imperium Thassilonu."
+  },
+  "66ce59b4-6984-4e8c-b691-f1277211e733": {
+    "src": "291f8594c3a7",
+    "pl": "{mf|Wzbudziłeś|Wzbudziłaś} w Regillu głęboką nieufność wobec siebie."
+  },
+  "66e405ed-30c3-4bfc-b976-8d79743e3fe9": {
+    "src": "240ff88d85eb",
+    "pl": "{mf|Stanąłeś|Stanęłaś} po stronie wampira Septimusa."
+  },
+  "673692c5-d59c-4599-bbae-06ca968c01f4": {
+    "src": "2da29334cb0d",
+    "pl": "Do obrony Nexusu {mf|wysłałeś|wysłałaś} gladiatorów."
+  },
+  "679442a7-8864-41f1-820b-faa17be75252": {
+    "src": "6c7c1cd01e0b",
+    "pl": "{mf|Przepędziłeś|Przepędziłaś} samozwańczego króla Sarkoris."
+  },
+  "67f8cf09-22f3-4d2b-a553-7b29becc3a87": {
+    "src": "91c3bb7e7b70",
+    "pl": "{g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g} ({g|Encyclopedia:Intelligence}INT{/g}; tylko wyszkolone)"
+  },
+  "681eb46f-e69d-4e9f-8ce4-59d06b0d8744": {
+    "src": "a9003695c274",
+    "pl": "{mf|Pomógłeś|Pomogłaś} otoczonym piekielnym rycerzom i {mf|przyjąłeś|przyjęłaś} od ich przywódcy propozycję wsparcia w kampanii."
+  },
+  "683d8de6-bbb0-4960-bd8d-51dbac53800b": {
+    "src": "5fe1c37d5453",
+    "pl": "SMAA"
+  },
+  "684d8d88-ada8-471b-8b39-1db3502150ba": {
+    "src": "db1cd3ad7b2e",
+    "pl": "Szósty dzień tygodnia. Dzień pracy."
+  },
+  "688a3a49-f51a-4c10-919c-cf0355ceca8b": {
+    "src": "d6d63fbbe4e4",
+    "pl": "Na twoją prośbę Nocticula przysłała swoich strażników do obrony Nexusu."
+  },
+  "69597dc9-7f81-43d6-a29e-4aa176d0b35c": {
+    "src": "53ac9cdf99b1",
+    "pl": "{mf|Próbowałeś|Próbowałaś} flirtować z królową od chwili, gdy się poznaliście."
+  },
+  "699e4039-028e-4203-a6f2-183a0caafca1": {
+    "src": "beea678786d9",
+    "pl": "Mocą Elizjum {mf|przebudziłeś|przebudziłaś} jaja złej smoczycy Devarry."
+  },
+  "69e0bb91-aff4-49e9-89da-ee4a8f76872e": {
+    "src": "e0a1ec05a45c",
+    "pl": "Nie {mf|zbliżyłeś|zbliżyłaś} się szczególnie do Camellii."
+  },
+  "69ef25a2-f454-454e-86cb-78496cf3e21e": {
+    "src": "2680fbef589e",
+    "pl": "Kraj wolnomyślicieli i radykałów, słynący ze znakomitych poetów, artystów i filozofów, których idee ukształtowały politykę całego Avistanu. Galt był niegdyś lennem Cheliaxu. Po śmierci Arodena i wzniesieniu się rodu Thrune w Cheliaxie mieszkańcy Galtu postanowili zrzucić jarzmo obcych władców, a także własnej szlachty, która z nimi spiskowała. Egzekucje nie zakończyły rozlewu krwi: w ciągu pięciu lat po stopniach gilotyny potoczyły się ścięte głowy ministrów pierwszego rządu. W ciągu następnych czterdziestu lat Galtem rządziło kilkanaście rządów, które wznosiły się i upadały jak fale wzburzonego morza."
+  },
+  "6b58e4b5-dd53-43cd-9dd9-6f6c6feb6730": {
+    "src": "9e707afce0a4",
+    "pl": "{mf|Zawarłeś|Zawarłaś} umowę z Jerribeth: ona i jej ludzie są gotowi zdradzić Xanthira Vanga."
+  },
+  "6bc942da-7e9b-4ffd-a9f0-29bd2f4b53ef": {
+    "src": "4c29b16561c4",
+    "pl": "Złoty smok Halaseliax: mentor Terendelev."
+  },
+  "6c37b15c-e32f-4acc-abbf-5a2c309f7b2d": {
+    "src": "9dd9e64bba8e",
+    "pl": "Echo Deskariego"
+  },
+  "6c4653e6-3182-4c8f-8eeb-97ab25255e1f": {
+    "src": "3a13abb52b54",
+    "pl": "Twoje decyzje zaprowadziły ciebie i wolnych krzyżowców na ścieżkę chaosu. {mf|Stałeś|Stałaś} się niszczycielską siłą, niezwykle groźną dla wrogów, ale zdolną wymknąć się spod kontroli."
+  },
+  "6c72f7b7-06d7-459c-81ce-fbfdd070e380": {
+    "src": "ee1d6851b671",
+    "pl": "Dzięki twojej interwencji niewidoma rzeźbiarka Gesmerha została nową wodzynią klanu Zimowego Słońca."
+  },
+  "6c7fd117-6d5c-4cff-b40b-b60c69d89d66": {
+    "src": "a59a87561fa7",
+    "pl": "Mendev to kraj, który określa niespotykany nigdzie indziej na Golarionie konflikt z siłami Otchłani. Mieszkańcy tej oblężonej krainy toczą nieustanną walkę z Raną Świata, demoniczną szczeliną tuż za zachodnią granicą."
+  },
+  "6ca96cb3-b046-4703-a134-6b698660bee8": {
+    "src": "8cf29d31a47d",
+    "pl": "Elizjum"
+  },
+  "6d1610d8-de48-4040-8d1d-a191da0aa980": {
+    "src": "8494346616cd",
+    "pl": "Cielesne"
+  },
+  "6d4113c5-5b83-416c-9f59-39f07097b3a9": {
+    "src": "236a91db0ecf",
+    "pl": "Herold to ulubiony sługa bóstwa, który działa na planach jako posłaniec i wysłannik. Heroldowie nie muszą być najpotężniejszymi sługami bóstwa, ale uosabiają podstawy jego wiary i filozofii, dlatego szczególnie dobrze nadają się do kontaktów ze śmiertelnymi wyznawcami. Herold Iomedae, Ręka Dziedziczki, to anioł wojownik, zawsze gotów odpowiedzieć na wezwanie Iomedae, gdy musi ona bezpośrednio zadziałać na Golarionie. Szybki i potężny jak anioł, prowadzi szarżę, gdy niebiańskie armie Dziedziczki ruszają na wojnę. Ręka, weteran niezliczonych wypadów do Otchłani, walczy z pieśnią bitewną na ustach i niezłomną odwagą w sercu. Gdy nie jest potrzebny na Golarionie, eskortuje szlachetne dusze przez Plan Astralny na dwór Pharasmy, patroluje granice królestwa Iomedae w poszukiwaniu plugastw z Otchłani, pojedynkuje się z diabłami na neutralnym gruncie, by lepiej poznać ich taktykę, i czuwa nad młodymi, których jego patronka przeznaczyła do wielkości."
+  },
+  "6d80e22c-3b5e-4acd-a788-903a5a3cc223": {
+    "src": "05602fc457df",
+    "pl": "Planeta Golarion krąży wokół żółtego słońca w odległym zakątku Planu Materialnego. Ta błękitna planeta, trzecia z jedenastu na orbicie, ma ogromne oceany i bujne zielone lądy i jest idealnym miejscem dla niezliczonych kultur. Golarion jest zresztą najludniejszą planetą swojego układu słonecznego. Jego gościnne, sprzyjające życiu środowisko to zapewne dzieło bogów, dlatego astronomowie nazywają czasem Golarion „Dzieckiem”. Astronomowie z innych planet mówią o nim jednak często „Klatka”, bo w kosmicznym porządku jest więzieniem szalonego boga Rovaguga, który leży spętany w jądrze świata."
+  },
+  "6da298c9-2403-496e-bc53-dc9d31000bbf": {
+    "src": "86f82d340a60",
+    "pl": "Choć {mf|stałeś|stałaś} się częścią hierarchii Piekła, {mf|starałeś|starałaś} się zachować jak najwięcej niezależności."
+  },
+  "6db0fdd6-a778-47c2-8c5e-d68de519c54f": {
+    "src": "f79379d9d1a5",
+    "pl": "Główne koszary zapewniają cotygodniowy przyrost rekrutów: {g|Houndmasters}[Psiarze]{/g}, żołnierze, którzy potrafią wezwać na pomoc psy bojowe. Wszyscy {g|Footmen}[Piechurzy]{/g} awansują na jednostkę {g|Houndmasters}[Psiarze]{/g}."
+  },
+  "6e346b45-51ba-40a2-9f3e-f702a26bb97c": {
+    "src": "1e9db7301618",
+    "pl": "{mf|Oszczędziłeś|Oszczędziłaś} Orsa, okaleczonego strażnika lasu."
+  },
+  "6e66a00b-da88-481b-8d85-4c9ab2eb1164": {
+    "src": "4b2f547ceb95",
+    "pl": "{mf|Dałeś|Dałaś} Gristoffowi sporą sumę złota, by mógł wykupić i uwolnić więcej niewolników."
+  },
+  "6eb8bcd2-aa2b-4304-9f34-541b4089162a": {
+    "src": "0df198f4a8c1",
+    "pl": "Nadgarstek"
+  },
+  "6f4f111b-9e17-4673-832f-fc4d4c86ee5a": {
+    "src": "0bdc3def24cd",
+    "pl": "Szybki dostęp"
+  },
+  "6f7bfe26-1a91-41e6-94fb-7eb7461be405": {
+    "src": "b6deebd04f3c",
+    "pl": "Balor Darrazand to potwór, którego imię krzyżowcy wymawiają z dreszczem. Potężny generał armii Deskariego jest krwiożerczy i okrutny nawet jak na demona. W ferworze walki ścina własnych żołnierzy, jeśli staną między nim a celem. Takie straty niewiele go obchodzą: sam Darrazand jest wart całego legionu demonów i potrafi w pojedynkę wyrżnąć armię krzyżowców. Niestety to nie przenośnia, lecz fakt historyczny."
+  },
+  "7058fa4e-4491-4316-be12-0914b8fe2a88": {
+    "src": "780f53003aba",
+    "pl": "Źródło magii może być wtajemniczeń lub objawień. {g|Encyclopedia:Spell}Rzucający czary{/g} wtajemniczeń muszą przy każdym awansie wybierać dostępne im czary, a niektóre klasy mogą kopiować czary ze zwojów do księgi. Rzucający czary objawień po osiągnięciu określonych {g|Encyclopedia:Character_Level}poziomów postaci{/g} otrzymują cały zestaw czarów danego poziomu."
+  },
+  "70c9cc17-bd6f-4140-9017-bcf86daf1c2c": {
+    "src": "ea1e8370499f",
+    "pl": "{mf|Urządziłeś|Urządziłaś} rzeź w Gildii Zabójców z Alushinyrry w odpowiedzi na zniewagę wobec ciebie i Greybora."
+  },
+  "70d1bfa0-4156-442f-8204-a90d7bd42e5d": {
+    "src": "eead760c5d4d",
+    "pl": "{g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g} ({g|Encyclopedia:Wisdom}ROZ{/g}; tylko wyszkolone)"
+  },
+  "70f51879-0289-44a3-8ec1-970bbb35e736": {
+    "src": "259faa60a5a4",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża zdolność postaci do zadań wymagających precyzyjnych palców.\n{g|Encyclopedia:Trickery}Złodziejstwo{/g} pozwala postaci rozbrajać pułapki i urządzenia, otwierać zamki, podkradać istotom przedmioty i tak dalej."
+  },
+  "7119e9de-8e2e-46ab-987a-e7ecd0c9b469": {
+    "src": "5c0deea61a6d",
+    "pl": "Po drugiej stronie Progu {mf|sam|sama} {mf|zniszczyłeś|zniszczyłaś} zwornik, dzięki czemu Ssila'meshnik zachowało swoje moce."
+  },
+  "71950e69-c672-42ab-a7ab-844d3c02eb0a": {
+    "src": "12fd4f9200fa",
+    "pl": "Trafienie krytyczne"
+  },
+  "71aac1e9-ef57-407d-87c1-b7931447bd7f": {
+    "src": "ef6b75ae15ac",
+    "pl": "Смена языка недоступна во время диалога, иллюстрированного книжного эпизода или в катсцене."
+  },
+  "71cc03f0-aeb4-4c0b-b2da-9913b9cab8db": {
+    "src": "e721e319e5f9",
+    "pl": "Amulet"
+  },
+  "7216b8c4-1e03-480d-9a31-9bcaef6defdc": {
+    "src": "6c8cf9571a1c",
+    "pl": "Biegłość w broni"
+  },
+  "722b9e03-a76e-47ac-ae7e-8bf3c5cb63f8": {
+    "src": "4f0f950b6bae",
+    "pl": "{g|Encyclopedia:HP}Punkty wytrzymałości{/g} określają, jak krzepka i zdrowa jest istota. Rany odejmują punkty wytrzymałości, a {g|Encyclopedia:Healing}leczenie{/g} (naturalne i magiczne) je przywraca. Niektóre zdolności i {g|Encyclopedia:Spell}czary{/g} dają {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}, które po pewnym czasie znikają. Gdy punkty wytrzymałości istoty spadną poniżej 0, istota {g|Encyclopedia:Injury_Death}traci przytomność{/g}. Gdy ujemne punkty wytrzymałości istoty dorównają jej {g|Encyclopedia:Constitution}Kondycji{/g}, istota ginie."
+  },
+  "728dca32-89e6-4ca0-aabf-d5a1828032b9": {
+    "src": "aec67cdfcaa0",
+    "pl": "Intelekt (Int)"
+  },
+  "72b9df7c-9e75-4576-8f75-70376517eeb4": {
+    "src": "f36280b27474",
+    "pl": "Epoką Stworzenia nazywa się niezliczone lata mitycznych czasów, od stworzenia Golarionu po pojawienie się na nim ras śmiertelnych (Epoka Węży). Bogowie Golarionu odgrywali wtedy znacznie bardziej czynną rolę niż dziś."
+  },
+  "72c012b7-028d-44f0-a8af-4fc34d4dd9e4": {
+    "src": "8db008d8f1a4",
+    "pl": "Druma"
+  },
+  "732d1762-269f-463f-8a96-4ecf8874ab26": {
+    "src": "2dfec81fdc30",
+    "pl": "Tortury Hepzamirah {mf|zniosłeś|zniosłaś} z wielką wytrzymałością. Nie wydobyła z ciebie dość, by zaszkodzić twojej sprawie."
+  },
+  "7330eaed-e9f7-44f5-b46f-4db0dcbebc5c": {
+    "src": "26eccd64c2de",
+    "pl": "{mf|Zraniłeś|Zraniłaś} Minagho, gdy próbowała uciec."
+  },
+  "735cc471-81cb-4de8-b901-c2cebe55e780": {
+    "src": "0b41daa03883",
+    "pl": "Podczas picia w alushinyrrskiej tawernie Wenduag pozwoliła ci zajrzeć w głąb swojej duszy."
+  },
+  "739dca62-c9d0-4efc-a4e2-6dbb57aa3d23": {
+    "src": "8e900beaf390",
+    "pl": "Nie tylko {mf|darowałeś|darowałaś} Wenduag życie po zabójstwie Dyry i konflikcie z Lannem, ale też {mf|zdobyłeś|zdobyłaś} jej szacunek."
+  },
+  "73cd07a7-8772-49d9-84c4-55e0ee78a5b0": {
+    "src": "d72f482de3c3",
+    "pl": "W przygodzie „Władca niczego” {mf|odprawiłeś|odprawiłaś} rytuał i {mf|osłabiłeś|osłabiłaś} Sithhuda, a cały oddział przeżył."
+  },
+  "73d37550-85e6-49ee-bd43-ade0b67dc64b": {
+    "src": "b7d5060e0dec",
+    "pl": "Nie {mf|ocaliłeś|ocaliłaś} umierającego krzyżowca w splądrowanej Bibliotece Czarnego Skrzydła w Kenabres."
+  },
+  "7484dbbf-c844-4a40-a034-3c29f55ba9a7": {
+    "src": "5b5dd28827f5",
+    "pl": "{mf|Pokonałeś|Pokonałaś} w walce służkę Tag'Tkhaara, która paliła więźniów."
+  },
+  "7504a240-7e01-41a1-91cc-5ab27d20464c": {
+    "src": "78e7d9283639",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Regilla Derenge'a, oficera piekielnych rycerzy, i {mf|wyrżnąłeś|wyrżnęłaś} jego oddział."
+  },
+  "757114f0-48b9-4545-b718-456a9b89c598": {
+    "src": "4a84556e7fd0",
+    "pl": "Zespołowe"
+  },
+  "75cc4699-4bd7-43ba-9ef0-c9e735b3e633": {
+    "src": "a416931151c3",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} darować życie szamance Soanie."
+  },
+  "75dd00b8-233f-47ee-bb74-4288c64930fd": {
+    "src": "3c92f4bc079d",
+    "pl": "Wyblaknięciem nazywa się fizyczną utratę barw i starzenie się gnoma, wywołane brakiem nowych, ekscytujących doświadczeń. Utracie barw towarzyszy upadek psychiczny: najpierw przygnębienie i apatia, a w końcu szaleństwo i śmierć. Próby uniknięcia Wyblaknięcia tylko podsycają wrodzoną gnomom ciekawość i skłonność do kaprysów, przez co wydają się nieco szalone. Niektórzy twierdzą, że Wyblaknięcie to skutek tego, że tysiące lat temu gnomy opuściły Pierwszy Świat. Nieliczne gnomy, które przeżyją Wyblaknięcie, zyskują zagadkową mądrość i więź ze światem natury, a nazywa się je „wyblakłymi”."
+  },
+  "76c5158c-6233-4770-b553-9c077835beb7": {
+    "src": "a9237db4c3c0",
+    "pl": "Krzyżowców okaleczonych rytuałem Vorimeraak {mf|wysłałeś|wysłałaś} do mieszańców, by nauczyli żołnierzy tłumić wpływ demonicznego skażenia."
+  },
+  "77318987-41e2-4fcb-8ce9-1320c2cccb75": {
+    "src": "cbdd8087d6e2",
+    "pl": "{mf|Sprawiłeś|Sprawiłaś}, że Lann zwątpił w twoje uczucia do niego."
+  },
+  "77b8741d-8909-4c78-b7e0-081c37e56732": {
+    "src": "b5481d3f00dc",
+    "pl": "Potępieni"
+  },
+  "77f95943-2d60-4035-bbca-e626dc6c6c5e": {
+    "src": "cff6c78be487",
+    "pl": "Miecz Męstwa"
+  },
+  "78196a08-b0b0-42c6-8731-5c77e6fb893c": {
+    "src": "9e49530bff30",
+    "pl": "{mf|Pomógłeś|Pomogłaś} sukkubowi Arueshalae przejść ścieżkę odkupienia do samego końca i zacząć nowe życie."
+  },
+  "783d04d9-0a70-4e0e-b0c2-c421a4502317": {
+    "src": "f43e0136b4f4",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Minagho, by walczyła z Bafometem, a nie z tobą."
+  },
+  "7874fcf6-67cc-41b6-8626-66cab3cb800a": {
+    "src": "6da140fdd4be",
+    "pl": "Русский"
+  },
+  "787cf617-82e9-491c-ac83-c76bd3e1a8e3": {
+    "src": "2f193e81e2b2",
+    "pl": "Istoty dzieli się na kategorie {g|Encyclopedia:Size}rozmiaru{/g} zależnie od tego, jak są duże: filigranowy, drobniutki, drobny, mały, średni, duży, olbrzymi, gigantyczny i kolosalny. Na przykład ludzie są średni, a niziołki i gnomy małe."
+  },
+  "78fc8799-0481-49f4-9be5-0145f2da1624": {
+    "src": "631fbf8f90cc",
+    "pl": "Dzięki nowej bliskości i zrozumieniu {mf|zdołałeś|zdołałaś} złagodzić usposobienie Wenduag."
+  },
+  "79977987-be3b-4e6a-bc81-fc36ae5b92e6": {
+    "src": "0044c26749e1",
+    "pl": "Kościsko, zwane czasem Czyśćcem, to neutralny plan, na którym bogini Pharasma sądzi dusze zmarłych śmiertelników z Planu Materialnego."
+  },
+  "79d66ea1-4af5-49c0-8672-b74418842c38": {
+    "src": "5d31473a9193",
+    "pl": "Na ścieżce anioła {mf|podejmowałeś|podejmowałaś} decyzje i czyny, które miały sprawiedliwie karać zło."
+  },
+  "7a7f554c-8923-4214-930e-93ec75f4ddc5": {
+    "src": "4149b385ec99",
+    "pl": "{mf|Zyskałeś|Zyskałaś} miłość i szczere zaufanie Wenduag, gdy {mf|pozwoliłeś|pozwoliłaś} jej udzielić sobie komunii z jadu Savamelekha."
+  },
+  "7b20b636-4d23-43e0-abf9-2b11b5dcca55": {
+    "src": "7954dae81e88",
+    "pl": "{mf|Podzieliłeś|Podzieliłaś} się wyniesieniem z towarzyszami, dając im nieśmiertelność i ogromne moce."
+  },
+  "7bd08d45-4cfd-4680-9c72-df6cf0aaa4c2": {
+    "src": "0338da852c76",
+    "pl": "{mf|Zdołałeś|Zdołałaś} ocalić anioła Lariela przed ogniem Niszczyciela."
+  },
+  "7c29bf46-ea43-45f9-8ce3-f23daa733820": {
+    "src": "c71c6d7d5dfe",
+    "pl": "Ocalony przez ciebie arcykapłan Desny został władcą Kenabres."
+  },
+  "7c34dc6c-5021-41d3-9c3f-40aa6f6a6a60": {
+    "src": "fad5abba554f",
+    "pl": "{mf|Wypuściłeś|Wypuściłaś} na wolność zdrajczynię Nurah Dendiwhar."
+  },
+  "7c5bca5f-335b-4d55-8389-67c5299f195f": {
+    "src": "a4d0e9d75e32",
+    "pl": "Nieuchronne"
+  },
+  "7c74d978-eb84-495d-a1ce-9ee56ce6e87f": {
+    "src": "eb25ede23e75",
+    "pl": "Okulary"
+  },
+  "7cd8378c-98b3-43e0-b039-bf2176ea1944": {
+    "src": "3ef547d8fe39",
+    "pl": "Perswazja (CHA)"
+  },
+  "7d44acf5-25ef-457f-984d-cfd246409ad7": {
+    "src": "09cecfed91c7",
+    "pl": "Twój ruch w tajemniczej grze na najeżonym kolcami ciele więźnia okazał się całkiem dobry."
+  },
+  "7d4e8abf-654d-4473-8908-fbf90cd237c8": {
+    "src": "bdeb6ed46bbe",
+    "pl": "W podziemiach Kenabres {mf|znalazłeś|znalazłaś} pilny list, w którym kultyści omawiali planowaną placówkę w Wieży Estroda."
+  },
+  "7d7f4faf-d52d-4680-9464-9ab9132568c0": {
+    "src": "12888909f985",
+    "pl": "Elizjum to plan Sfery Zewnętrznej, najpełniejszy wyraz dzikiej wolności i współczucia. To dom duchów śmiertelników o podobnych poglądach i dzikich, miłujących wolność azat, miejsce nieskrępowanej miłości, sztuki i ekspresji. Elizjum kipi nietkniętą dziką przyrodą: od puszcz, przez morza spienione falami, po niewiarygodnie wysokie góry, między którymi leżą trudno dostępne zielone doliny. Nie ma tu zwykłych zdobyczy cywilizacji. Mieszkańcy wolą żyć w małych grupach i tylko bardzo rzadko zbierają się większym gronem. Obcym te nieujarzmione ostępy mogą się wydać surowe i niegościnne, ale wtajemniczeni znają ich prawdziwą naturę: Elizjum to kraina bezinteresownej współpracy, samowystarczalności i całkowitego braku władzy zewnętrznej."
+  },
+  "7d82529c-dbbd-4cd3-844d-d2634e7cc31c": {
+    "src": "250a1a874938",
+    "pl": "{mf|Zdołałeś|Zdołałaś} zmienić Xanthira Vanga w sojusznika."
+  },
+  "7df83ad9-0d40-4441-9d06-ceff24be8f13": {
+    "src": "6013deffe560",
+    "pl": "{mf|Zabiłeś|Zabiłaś} upadłego azatę Dimalchia, który ścigał Arueshalae."
+  },
+  "7df97643-7cf1-4d67-8b94-136013a6be4c": {
+    "src": "eb604c6ed412",
+    "pl": "Podczas spotkania z Hosillą i demonem Savamelekhem {mf|pozwoliłeś|pozwoliłaś}, by opanował cię krwawy szał."
+  },
+  "7e1b568f-8102-42da-933a-7c32da6f92f4": {
+    "src": "6833fbf011b4",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} miłość Camellii."
+  },
+  "7e252a3e-24e3-4e50-b44b-f6e00fd9634d": {
+    "src": "2530c8c95bf5",
+    "pl": "{mf|Kupiłeś|Kupiłaś} niewolników na Targach Ciał."
+  },
+  "7e45dc15-c288-4cca-8619-f5c89840b9b0": {
+    "src": "c78e562d714e",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Nocticulę, choć nie była to jej ostateczna śmierć."
+  },
+  "7e8a2006-39aa-41b1-af57-b80904d90b47": {
+    "src": "2eafabb74abf",
+    "pl": "Są dwa rodzaje {g|Encyclopedia:Spell}rzucających czary{/g}: jedni uczą się czarów na pamięć, a drudzy rzucają je spontanicznie. Pierwsi muszą przygotować czary z wyprzedzeniem i wypełnić nimi komórki w księdze czarów, ale nie mają limitu dostępnych czarów. Drudzy nie muszą przygotowywać czarów. Mogą użyć wszystkich znanych czarów określoną liczbę razy, ale w ich księdze jest ograniczona liczba czarów."
+  },
+  "7e8b0d24-dfc1-4aac-83dc-b8bddf16cd45": {
+    "src": "db0f2ccbfcda",
+    "pl": "Ręka Dziedziczki zaufał ci, bo błędnie wierzył, że wybrały cię Niebiosa, ale twoje czyny podkopały jego zaufanie."
+  },
+  "7e951a61-9a79-45bb-b8d8-3056b1d14595": {
+    "src": "f9aef99dba4c",
+    "pl": "Różdżka:"
+  },
+  "7efcf85e-ff2c-44b6-adda-4d825a2a5fb0": {
+    "src": "6ae73c45bf7e",
+    "pl": "{mf|Uwolniłeś|Uwolniłaś} demonicę Arueshalae, którą inne demony uwięziły w Drezen."
+  },
+  "7f36d2a4-b704-4734-b645-788a8a68b973": {
+    "src": "234c8dc2e744",
+    "pl": "Krainy Królów Linnormów to królestwa równie dzikie i nieokiełznane jak ich mieszkańcy. Ta kraina tajgi i mokradeł na północno-zachodnim krańcu Avistanu przez większość roku leży skuta lodem pod warstwami śniegu. Jest zupełnie niegościnna dla wszystkich oprócz najtwardszych ludzi. Regionem rządzi mała grupa Królów Linnormów, z których każdy zdobył koronę, zabijając linnorma."
+  },
+  "7f7441eb-5680-4262-92e4-6d5112254303": {
+    "src": "fda38ed7a28e",
+    "pl": "Gdy postać pokonuje przeszkody i potwory i wykonuje zadania, zdobywa {g|Encyclopedia:XP}punkty doświadczenia{/g}. Punkty te z czasem się gromadzą, a gdy osiągną lub przekroczą określoną wartość, postać awansuje na kolejny poziom."
+  },
+  "7faabf48-c52d-4cc5-9b1d-1944d44ab5f2": {
+    "src": "9ea237982677",
+    "pl": "W krucjacie {mf|osiągnąłeś|osiągnęłaś} imponujące postępy w dowodzeniu, logistyce i wojskowości."
+  },
+  "7feef7c9-9d7a-4f89-98b2-3321e355a7a9": {
+    "src": "219605570f03",
+    "pl": "Hulrun Shappok"
+  },
+  "801bd932-3e46-4418-9539-a1021fd65b4d": {
+    "src": "51b96d5f7a54",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii dokonać dość rytualnych mordów, by zaspokoiła żądzę krwi i doceniła twoją opiekę."
+  },
+  "80db5c61-b5e6-48e1-9250-73df61c2e512": {
+    "src": "d52d1560f30d",
+    "pl": "Jernaugh: młody kapłan Erastila, którego znasz z wydarzeń w Kenabres."
+  },
+  "8127bc03-0820-4863-973f-9996378c7988": {
+    "src": "d36e3cb5b5e6",
+    "pl": "Xanthir Zadżumiony"
+  },
+  "81a69df4-3547-4a23-ad1c-b09493c26d62": {
+    "src": "93683ec57f4b",
+    "pl": "Dzięki tobie prałat Hulrun pozostał władcą Kenabres."
+  },
+  "81ac97f2-df6c-4e9f-a2d1-a1809af39504": {
+    "src": "26f8268b209c",
+    "pl": "Królowa Galfrey"
+  },
+  "81ff92c2-82e8-44d5-b232-0928f3788de5": {
+    "src": "60fd76d76e4b",
+    "pl": "在对话、插绘事件、过场动画期间无法切换语言。"
+  },
+  "820fae25-56d8-4c56-bc8e-21011fa01d8f": {
+    "src": "3c8638541a8d",
+    "pl": "Epoka Udręki"
+  },
+  "823f1224-8a46-4a58-bcd6-2cce97cc1912": {
+    "src": "8d77768365dd",
+    "pl": "Płaszcz"
+  },
+  "825da95b-2aa4-4269-bac7-6d0a47123c4c": {
+    "src": "f27831e092ef",
+    "pl": "Maelstrom"
+  },
+  "826b20f6-5276-47bb-b9a5-2fadc9dd6880": {
+    "src": "53bd2d887417",
+    "pl": "Zmiennokształtni"
+  },
+  "82791617-7db8-4155-8ecc-bf954081c54b": {
+    "src": "b125780886aa",
+    "pl": "Yaniel"
+  },
+  "832b5ae0-1a3f-4e8a-a0f8-740b09e5b2ff": {
+    "src": "6aa5f93d672d",
+    "pl": "Jakiś magiczny przedmiot"
+  },
+  "834ec454-57b8-49b6-a469-da9ffd0bdcdf": {
+    "src": "467ec2ab338f",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Tag'Tkhaara, by zniszczył jeden z odłamków duszy Sithhuda."
+  },
+  "83910086-6155-40a5-95d2-eaa3a411f490": {
+    "src": "9cae77d9ae75",
+    "pl": "Rozległe, nieodkryte i niczyje połacie metafizycznie graniczą z każdym z planów Sfery Zewnętrznej i go otaczają. Te tajemnicze i niebezpiecznie chaotyczne krainy, nietknięte przez bogów, nie mają spójności i stabilności, którą znajdziesz na wszystkich innych planach. Nawet w brutalnych głębinach Otchłani jest porządek, którego brakuje Maelstromowi."
+  },
+  "83c57f90-efd8-4bef-8608-67418473e6c4": {
+    "src": "431c327ed848",
+    "pl": "Imperium Thassilońskie"
+  },
+  "84bd1a8d-67da-4d4a-9d4d-16caf3ed1181": {
+    "src": "320ad123b2aa",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} zaufanie Daerana."
+  },
+  "851decfe-2f16-4d70-8f89-5406e29e1816": {
+    "src": "e5e36b8fd587",
+    "pl": "W Wieży Estroda {mf|ocaliłeś|ocaliłaś} skrybę Xanthira Zadżumionego."
+  },
+  "856f96be-7ee4-4530-8c61-8bf078577330": {
+    "src": "4d47d6b6b5f2",
+    "pl": "Nie {mf|przyjąłeś|przyjęłaś} w duszy ścieżki azaty i {mf|wolałeś|wolałaś} podejmować zimne, surowe decyzje."
+  },
+  "85a002c4-87c6-484b-8169-01e8217b0a1b": {
+    "src": "1093866cb666",
+    "pl": "Za swoje przeznaczenie {mf|obrałeś|obrałaś} Niebiosa i {mf|porzuciłeś|porzuciłaś} Golarion, by poprowadzić armię aniołów."
+  },
+  "85d9ff5a-01a2-4329-a2e1-063e53c2f0b7": {
+    "src": "697c59d6c797",
+    "pl": "Klasa to jedna z najważniejszych cech postaci. Z niej pochodzi większość zdolności, które określają rolę postaci w każdej drużynie poszukiwaczy przygód."
+  },
+  "86317289-c895-40e9-8145-18210350150d": {
+    "src": "b3f952e8b678",
+    "pl": "Pierścień"
+  },
+  "8655b132-e426-4705-8ea8-9ec32dfb4d50": {
+    "src": "4274e79c6de4",
+    "pl": "Początki Pitaxu to rozbójnicy z północnego sąsiada, Brevoy, którzy szukali schronienia w lasach Rzecznych Królestw. Banda bezwzględnych złodziei urządziła sobie kryjówkę w nadrzecznej osadzie zwanej Pitax. Zaglądali tam rok po roku, a ich nieuczciwie zdobyte złoto powoli zmieniło Pitax w coś znacznie większego niż prosta, senna wioska rybacka. W końcu bandyci osiedli w Pitaxie na stałe, otoczyli wioskę murem, wynajęli najemników do obrony przed wrogami i ogłosili się królami nowego państwa. Tak Pitax stał się trwałą częścią Rzecznych Królestw. Od prawie czterech stuleci trwa i kwitnie, podczas gdy inne wokół niego marnieją i upadają."
+  },
+  "871054de-27dd-4f90-a667-4d5747b63f59": {
+    "src": "476828e2c6b6",
+    "pl": "Po rozmowie z tobą w przeszłości Opon, bojownik o wolność magów, stał się jeszcze bardziej zagorzały."
+  },
+  "8737a01b-eda6-48ca-83a0-aa280c514175": {
+    "src": "bc38a5fc4a74",
+    "pl": "Mireya"
+  },
+  "8821fb58-f8a9-4caf-af79-fdc533f661bf": {
+    "src": "85fbc782c34e",
+    "pl": "Krucjaty mendeviańskie"
+  },
+  "88246361-9ea8-45ee-9801-9ab89497caed": {
+    "src": "6a945d0e75eb",
+    "pl": "Nurah Dendiwhar"
+  },
+  "88266ace-4e0b-4eed-a86f-7d88827271e3": {
+    "src": "698aebf1fcf8",
+    "pl": "{mf|Zabrałeś|Zabrałaś} ze sobą do wieczności towarzyszy i Areelu."
+  },
+  "883c4a73-fab7-43b2-8abc-5bc3bfdbebba": {
+    "src": "b709699167f0",
+    "pl": "Najstarsi"
+  },
+  "896585d3-29b6-45ff-a5f4-c7d2f4d7f47f": {
+    "src": "56928b2fe6c7",
+    "pl": "Łaska bogów"
+  },
+  "89c39343-e54d-479a-9e84-c13db345ea78": {
+    "src": "e308dfe06b4e",
+    "pl": "Nie {mf|pomógłeś|pomogłaś} Irabeth poradzić sobie ze strachem i rozpaczą."
+  },
+  "8a34cba1-47b1-4b65-b377-dc5272f1a8fd": {
+    "src": "caa12512eee6",
+    "pl": "Fye Kito to młody właściciel tawerny Pół Miarki w Drezen. Fye na swoim stałym miejscu na kontuarze stał się jedną z głównych atrakcji miasta i znajomym widokiem dla krzyżowców."
+  },
+  "8a67d102-cce1-4e7f-86e5-ee48139632af": {
+    "src": "5f2246ff10d7",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża wiedzę postaci o tajemnicach bóstw, świętych naukach i innych planach. {g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g} pomaga rozpoznawać potwory (przybyszów i nieumarłych), przypominać sobie wiedzę o planach, religiach i tak dalej."
+  },
+  "8a8dc20e-6243-453a-bcfb-9f5db93fce24": {
+    "src": "6b76ada97792",
+    "pl": "{mf|Zabrałeś|Zabrałaś} półdemoniczne dziecko okrutnej matce i {mf|wziąłeś|wzięłaś} je pod swoją opiekę."
+  },
+  "8a9424b4-aee8-49b9-865b-a1a822e4ca9b": {
+    "src": "fe06201c34ba",
+    "pl": "Każda klasa posługująca się magią mocno zależy od jednego ze swoich atrybutów. Jego wartość określa, czy można używać {g|Encyclopedia:Spell}czarów{/g} danego poziomu, oraz ile czarów jest dostępnych na każdym poziomie."
+  },
+  "8aae914f-c8bd-4835-a4a2-4551665bf39c": {
+    "src": "86cac14cc60b",
+    "pl": "{mf|Poparłeś|Poparłaś} nieugiętą postawę paraliktora Regilla wobec rycerzy Miecza Świtu."
+  },
+  "8b4d053c-5a43-47c1-85c3-b313e7b2a745": {
+    "src": "21a3c64c3f77",
+    "pl": "Seelah przebyła z tobą długą drogę, ale wciąż stoi na rozdrożu. Nie rozumie w pełni swoich uczuć i nie zdołała pomóc wszystkim, którym chciała."
+  },
+  "8b6eedbd-655f-4129-a617-73efef1a3ab7": {
+    "src": "5e04fe857045",
+    "pl": "Zaginione kellidzkie królestwo Sarkoris, założone w 3672 roku, było dziką krainą groźnie pomalowanych wojowników, szamanów i druidów. Na kilka lat przed przepowiedzianym powrotem Arodena zaczęły się tam burzyć kulty demonów. Dziwni mistycy Sarkoris snuli ponure przepowiednie o upadku kraju, ale ludzie w większości wierzyli, że powrót Arodena ostatecznie położy kres tym kultom. Niestety to mistycy mieli rację.\nPo śmierci Arodena w 4606 roku w sercu Sarkoris pojawiła się Rana Świata, ziejąca brama do Otchłani. Pierwsze padło pod naporem demonów pobliskie miasto Iz. Z początku wydawało się, że najazd można jeszcze powstrzymać, ale w 4638 roku Rana Świata gwałtownie się powiększyła. Wkrótce upadły pozostałe twierdze klanów. Sama ziemia uległa spaczeniu i wypaczeniu, a demony wciąż wylewały się z Rany Świata. Kościół Iomedae ogłosił krucjaty mendeviańskie, by odeprzeć demony. Choć udało się częściowo powstrzymać zagrożenie, samo Sarkoris nadal jest w pełni we władzy demonów."
+  },
+  "8be2e5ac-7494-4bca-8732-1b59ab205f5c": {
+    "src": "72a972ec8292",
+    "pl": "Na ścieżce anioła {mf|podejmowałeś|podejmowałaś} decyzje i czyny, które miały chronić i ratować niewinnych."
+  },
+  "8c06fb9e-f4f3-45d2-88d0-8f71a394d14e": {
+    "src": "992367d62b0a",
+    "pl": "Mroczne Krainy to ogromny ciąg jaskiń, krypt i przejść pod powierzchnią Golarionu. Wejścia do Mrocznych Krain można znaleźć na całym świecie, ale podróżni rzadko zapuszczają się w te niemal wszędzie niebezpieczne głębiny."
+  },
+  "8c8c78c2-d28c-47d6-b48b-5e6e166f81c4": {
+    "src": "a27506478f09",
+    "pl": "Ghol-Gan"
+  },
+  "8ca9857c-5b92-44ba-b826-6a439d1f69c7": {
+    "src": "9a22d5daf716",
+    "pl": "Otchłań to kraina nieskończonej grozy i nieograniczonego niebezpieczeństwa. Jej ogromne rozpadliny, zwane Zewnętrznymi Szczelinami, wiją się po powierzchni Sfery Zewnętrznej. Tam, gdzie Zewnętrzne Szczeliny Otchłani otwierają się na krainy takie jak Elizjum, a nawet Niebiosa, toczą się wieczne wojny z rasami niebiańskimi. Armie dobra utrzymują tam wzdłuż krawędzi szczelin stałe obozy i ze wszystkich sił starają się zatrzymać ich rozrost. Rozrost to właściwe słowo. Zewnętrzne Szczeliny rosną, choć powoli. Uczeni wierzą, że to pewny znak końca wszystkiego, że nic nie zatrzyma postępującego rozpadu Sfery Zewnętrznej i że kiedyś Otchłań pochłonie ją całą. Co gorsza, Zewnętrzne Szczeliny nie ograniczają się do Sfery Zewnętrznej. Mogą się otworzyć gdzie indziej i już niezliczoną ilość razy to zrobiły, pochłaniając całe światy. Złowroga Rana Świata na północy Avistanu to tylko najnowsza z nich na Planie Materialnym, rozdarcie rzeczywistości, którego nawet cała potęga Mendev raczej nie zdoła długo powstrzymywać.\nOtchłań ma wiele warstw, które łączy rzeka Styks. Zamieszkują ją demony, a rządzą nią władcy demonów, którzy przed eonami wyrwali ten plan pierwotnym qlippothom."
+  },
+  "8cd8dcd2-4c70-405d-be6d-1368bb9ece00": {
+    "src": "bf6cfcf9f25f",
+    "pl": "Siła (Sił)"
+  },
+  "8ddd2b91-3d24-4c8e-80b8-dc26c7dd1ee2": {
+    "src": "b382f2b2c290",
+    "pl": "Upadek Ziemi to nazwa kataklizmu z roku –5293, gdy na Golarion spadł deszcz meteorytów. Zniszczył on ludzkie imperia Thassilon i Azlant, pochłonięte przez trzęsienia ziemi i potężne fale, i stworzył Morze Wewnętrzne. Chmura pyłu wzbita przez Upadek Ziemi osiadła w górnej atmosferze Golarionu i zasłoniła słońce na 1000 lat, tworząc Epokę Ciemności."
+  },
+  "8ddf2961-d203-45e7-b444-d6e83ea72143": {
+    "src": "a04686c63583",
+    "pl": "Seelah nie zdołała ocalić swoich przyjaciół. Mocno nadszarpnęło to morale zwykle pogodnej paladynki."
+  },
+  "8e0c813d-dc0a-4378-a428-7db42e6626c0": {
+    "src": "a7f194b0ff4e",
+    "pl": "{mf|Zasiałeś|Zasiałaś} w Radzie ziarno niezgody."
+  },
+  "8e15acf4-5b45-45dd-8455-6a3995a0bc46": {
+    "src": "84a31d518568",
+    "pl": "Dzień Przysięgi"
+  },
+  "8e41ad75-5f99-47e5-8e77-d6afe560f83e": {
+    "src": "6bf942c4c699",
+    "pl": "Ręka Dziedziczki"
+  },
+  "8e4f5fd5-6c91-42a0-98c7-88ef9d1056b8": {
+    "src": "2e7f49fb15a9",
+    "pl": "Klasa postaci"
+  },
+  "8e8fb0e5-8263-4eb1-a69c-dd3f19ba48d0": {
+    "src": "959e9740dc85",
+    "pl": "Osirion, jedna z pierwszych cywilizacji, które powstały po Upadku Ziemi, jest też jednym z największych imperiów w historii Golarionu, krajem wielkiej wiedzy, bogactwa i potęgi. Ta pradawna ziemia kryje piramidy, mumie, straszne klątwy i bezkresne piaski, a także kulturę o dumnych tradycjach: głębokiej czci dla bogów, oddaniu służbie wspólnocie i niezłomnej wierności władcom. Dzisiejszy Osirion dopiero wychodzi spod tysiącleci keleszyckich rządów i odzyskuje dziedzictwo faraonów, których wyparli obcy ciemięzcy."
+  },
+  "8f84e162-e448-491e-a8bc-ca6f7f5ab652": {
+    "src": "37c1a18d9ecc",
+    "pl": "{g|Encyclopedia:Constitution}Kondycja{/g} wyraża {g|Encyclopedia:HP}zdrowie{/g} i wytrzymałość postaci. Wyższa Kondycja zwiększa punkty wytrzymałości, więc atrybut ten jest ważny dla wszystkich klas. Niektóre istoty, takie jak nieumarli i konstrukty, nie mają wartości Kondycji. Ich modyfikator do wszystkich {g|Encyclopedia:Check}testów{/g} opartych na Kondycji wynosi +0. Jeśli Kondycja postaci spadnie do 0, postać umiera.\nModyfikator z Kondycji stosuje się do:\nKażdego {g|Encyclopedia:Dice}rzutu{/g} {g|Encyclopedia:Hit_Dice}Kością Wytrzymałości{/g}. (Uwaga: {g|Encyclopedia:Penalty}kary{/g} z Kondycji nigdy nie obniżają wyniku poniżej 1. Postać zawsze zyskuje więc co najmniej 1 punkt wytrzymałości przy każdym awansie na poziom).\n{g|Encyclopedia:Saving_Throw}Rzutów obronnych na Wytrwałość{/g} przeciw truciznom, chorobom i podobnym zagrożeniom.\nJeśli wartość Kondycji zmieni się na tyle, by zmienić modyfikator, odpowiednio wzrosną lub spadną też punkty wytrzymałości postaci."
+  },
+  "9025b106-14d7-4217-a16d-7882f169441e": {
+    "src": "f0a5b7ff631a",
+    "pl": "Adamantyt"
+  },
+  "90cad14d-33a0-41b6-ad1d-2d9115b43070": {
+    "src": "e0ba706db9f1",
+    "pl": "{mf|Przebudziłeś|Przebudziłaś} w nieumarłej Terendelev część jej dawnej jaźni."
+  },
+  "9184568e-b59d-48f6-9e0d-c26135426ce0": {
+    "src": "93d4140a8450",
+    "pl": "W Wieży Estroda {mf|poznałeś|poznałaś} Teldona, miejscowego kustosza muzeum."
+  },
+  "91f2ca8e-7e98-4da6-8985-6322798a8e36": {
+    "src": "53ee9f8e31e4",
+    "pl": "Twój oddział rzucił wyzwanie Sithhudowi, ale nie sprostał jego słudze. Zginęli wszyscy bohaterowie."
+  },
+  "9265d8e4-21e7-40ec-ad56-0bcf6c023441": {
+    "src": "8165212a7d0c",
+    "pl": "Demona Savamelekha {mf|spotkałeś|spotkałaś} w Labiryncie Tarczy, gdzie z pomocą Wenduag odprawiał na młodych mieszańcach nieznane, brutalne rytuały. Savamelekh uciekł przed tobą i kazał swojej służce Hosilli zająć się problemem."
+  },
+  "9296a03d-7713-4927-a910-908915cb552c": {
+    "src": "69493e6f1a69",
+    "pl": "Urok"
+  },
+  "933ed4cb-a136-4738-8fdd-eeb010c67fb9": {
+    "src": "300446b5e7a9",
+    "pl": "Data (od najnowszych)"
+  },
+  "9362f2ba-61c8-4d30-b1ab-77536d7eb304": {
+    "src": "0c86c27f2d59",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} Miammira Uczonego z niewoli szalonego siabrae."
+  },
+  "93f665f4-8457-4550-9c89-158f333b4f20": {
+    "src": "e86139438d0b",
+    "pl": "Nie {mf|zwracałeś|zwracałaś} uwagi na poczynania Ember i nie {mf|pomógłeś|pomogłaś} jej na obranej ścieżce."
+  },
+  "940b775d-cbfc-438e-88f2-2947fe3412e4": {
+    "src": "c0d6541b3448",
+    "pl": "W wizji bitwy anioła Lariela {mf|postanowiłeś|postanowiłaś} poświęcić ostatnie krople swojej mocy, by ocalić jego umierającą towarzyszkę."
+  },
+  "94dc752b-80e5-46ba-b88d-7b54d44efcaf": {
+    "src": "01709d9b8a41",
+    "pl": "Arueshalae podoba się obrana przez ciebie ścieżka. Gdy sukkub wróci do złych nawyków, nie będzie pomagać śmiertelnikom, którzy ją nudzą."
+  },
+  "94de3aab-2f09-4cc1-be7a-d070a4920969": {
+    "src": "9fc0a9745206",
+    "pl": "Śladem Tkaczki Koszmarów {mf|przeszukałeś|przeszukałaś} Norę Słodkiej Grozy."
+  },
+  "952d8d67-2c77-40a1-8ecf-9aace3e88426": {
+    "src": "4574b13f5265",
+    "pl": "Ciebie i Wenduag połączyły zmysłowość i wzajemny szacunek, ale nie zostaliście prawdziwymi bratnimi duszami."
+  },
+  "95942855-8e4b-4e86-ad34-24585030d4b7": {
+    "src": "d6ec7e5d6960",
+    "pl": "Ziforian"
+  },
+  "95a3abf6-2aa4-4b73-b07c-4c926e3852f3": {
+    "src": "32fb63f4d953",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} esencje członków Rady, by otworzyć wiele Ran prowadzących na różne plany."
+  },
+  "967b46e3-71d4-460e-b790-fec8f8ca31e3": {
+    "src": "a285ad828d79",
+    "pl": "Kondycja (Kon)"
+  },
+  "967ddea9-8922-4a15-b8f3-d911954e5278": {
+    "src": "2228c8f71bc9",
+    "pl": "Nie {mf|oparłeś|oparłaś} się skażeniu odłamków duszy Sithhuda i {mf|zwróciłeś|zwróciłaś} się przeciw towarzyszom, by mieć udział w potędze władcy demonów."
+  },
+  "9681c229-c60e-467e-9d23-bd481488c8cf": {
+    "src": "7fa4cb8ab6ff",
+    "pl": "{mf|Przekonałeś|Przekonałaś} prałata Hulruna, że jego metody były niepotrzebnie okrutne."
+  },
+  "96c45480-2e3a-4f8e-91dd-0422396fe507": {
+    "src": "7bb929864fcd",
+    "pl": "Nie {mf|znalazłeś|znalazłaś} utraconych wspomnień Bajarza."
+  },
+  "96e2ce6d-1bce-4f50-a1c2-cae381ae1be1": {
+    "src": "b73686b3a337",
+    "pl": "Zacharius"
+  },
+  "97204b03-a3ed-4f38-8f14-9b6a8210ba4e": {
+    "src": "c6fedb8f83b9",
+    "pl": "Królowa Galfrey jest absolutną władczynią krzyżowego państwa Mendev i przywódczynią krucjat mendeviańskich. Dziś imię Królowej Krzyżowców zna cały region Morza Wewnętrznego i łatwo zapomnieć, że Galfrey nie zaczęła rządów w Mendev jako paladynka Iomedae, lecz Arodena. Gdy otworzyła się Rana Świata i na zawsze zmieniła Mendev, Galfrey była młodą, niedoświadczoną władczynią. Musiała pogodzić się ze śmiercią swojego boga i jednocześnie zjednoczyć naród przeciw zagrożeniu z Otchłani na zachodzie. Sprostała jednak wyzwaniu. W kolejnych latach jej przywództwo miało kluczowe znaczenie nie tylko dla ochrony Mendev przed najazdami demonów, ale też dla utrzymania granicy z Raną Świata. Gdy kościół Iomedae zorganizował pierwszą krucjatę, połączył siły z Mendev, by odeprzeć armie demonów. W tych bitwach Galfrey raz po raz wyróżniała się znakomitym wyczuciem taktyki i talentem przywódczym. Inspiracja działała jednak w obie strony: w kościele Iomedae Galfrey znalazła coś, co zastąpiło jej utraconą wiarę. Zanim pierwsza krucjata skończyła się pozornym pokonaniem armii demonów, Galfrey nawróciła się na wiarę w Iomedae i wyszkoliła się od nowa na jedną z najbardziej oddanych paladynek Dziedziczki. Kościół Iomedae chciał zachować tak cenną przywódczynię na czele krucjat, więc dwukrotnie kupił i ofiarował królowej rzadki i drogi eliksir słonecznej orchidei, który przedłuża życie śmiertelnych ponad zwykłą miarę. Dzięki temu darowi królowa żyje i prowadzi krzyżowców od ponad stu lat."
+  },
+  "9726df8b-d390-4a51-bd28-c2b74c3eba8e": {
+    "src": "93006d6159aa",
+    "pl": "Magia wtajemniczeń"
+  },
+  "9764195d-bca0-4340-97a3-a2729796c528": {
+    "src": "9937e365aaf3",
+    "pl": "简体中文"
+  },
+  "97678239-aefa-431a-b316-e895246f053a": {
+    "src": "6d5f1a5b0768",
+    "pl": "W przygodzie „Władca niczego” {mf|zdołałeś|zdołałaś} odprawić rytuał i ocalić życie całego oddziału."
+  },
+  "976d0736-db62-4569-9436-6f9b2ed66c5c": {
+    "src": "17eb115119d3",
+    "pl": "W przygodzie „Władca niczego” Rekarth padł ofiarą odłamków duszy Sithhuda."
+  },
+  "979ba577-1607-46fa-9bd7-1f14c1642242": {
+    "src": "b94a9de06163",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Chivarro, lilitu, która prowadziła Dziesięć Tysięcy Rozkoszy."
+  },
+  "9825841d-0c53-4fa5-8bdc-a38b4e9b1708": {
+    "src": "32ada83bed55",
+    "pl": "Pokonanie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} celu wymaga udanego {g|Encyclopedia:Check}testu{/g}."
+  },
+  "98622d99-e5db-4baf-8dd5-8f0e401a93b9": {
+    "src": "824f94479ead",
+    "pl": "{mf|Wytropiłeś|Wytropiłaś} i {mf|zabiłeś|zabiłaś} smoczycę Devarrę, która zaatakowała twoją armię."
+  },
+  "991103d0-7a93-4c1c-b9f4-66e0b6e0d5a5": {
+    "src": "05602fc457df",
+    "pl": "Planeta Golarion krąży wokół żółtego słońca w odległym zakątku Planu Materialnego. Ta błękitna planeta, trzecia z jedenastu na orbicie, ma ogromne oceany i bujne zielone lądy i jest idealnym miejscem dla niezliczonych kultur. Golarion jest zresztą najludniejszą planetą swojego układu słonecznego. Jego gościnne, sprzyjające życiu środowisko to zapewne dzieło bogów, dlatego astronomowie nazywają czasem Golarion „Dzieckiem”. Astronomowie z innych planet mówią o nim jednak często „Klatka”, bo w kosmicznym porządku jest więzieniem szalonego boga Rovaguga, który leży spętany w jądrze świata."
+  },
+  "99540226-21f7-4437-a410-7c635b3ab235": {
+    "src": "d531241fb9e9",
+    "pl": "Astrologowie z Sanktuarium Pulury podzielili się z Dowódcą swoją wiedzą. Od wielu lat pracują nad artefaktem, który blaskiem zorzy Pulury mógłby osłabić więź między Progiem a Otchłanią."
+  },
+  "99a1c633-de63-4ed4-b139-fec136aa3a5b": {
+    "src": "f3261fcc1e35",
+    "pl": "W jaskini niedaleko siedliska roju vescavorów {mf|znalazłeś|znalazłaś} dziwną, złowieszczą magiczną różdżkę."
+  },
+  "99cb8393-f67f-4b41-b881-3fb0244a70de": {
+    "src": "1f32c1a94ecf",
+    "pl": "Markyll"
+  },
+  "9a0c0370-0a5d-4bf0-ba34-c5447d7999cd": {
+    "src": "97507b3be0e9",
+    "pl": "{g|Encyclopedia:Stealth}Skradanie się{/g} ({g|Encyclopedia:Dexterity}ZRĘ{/g}; {g|Encyclopedia:Armor_Check_Penalty}kara pancerza do testów{/g})"
+  },
+  "9a138e64-5c9b-4355-b995-ad7c268c1122": {
+    "src": "a7a937ba0562",
+    "pl": "Jistka"
+  },
+  "9a2a13a5-05be-4c14-b727-2cd745ee8ea3": {
+    "src": "567506e96739",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} jaja Devarry."
+  },
+  "9a838142-389a-4405-9251-46ab96d1cbe4": {
+    "src": "073705b36cdd",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Nurah Dendiwhar, by porzuciła zemstę."
+  },
+  "9aa7ca9b-9b24-4317-990f-ad5fbe105754": {
+    "src": "566e8d02019a",
+    "pl": "Druidzi"
+  },
+  "9aab13b4-00cd-47f0-b228-c26b2685fa89": {
+    "src": "15168fdd954d",
+    "pl": "Stanowczo {mf|podążałeś|podążałaś} ścieżką prawa."
+  },
+  "9ae08ac3-489e-4539-9e12-53ca55aa721f": {
+    "src": "4e06d91d9473",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii dalej dokonywać rytualnych mordów."
+  },
+  "9afea6ec-6716-434f-a2df-8d012736ebaa": {
+    "src": "e92c30981fbb",
+    "pl": "Nazwa (od A do Z)"
+  },
+  "9b2e5eda-e242-4436-873f-14dc91409d93": {
+    "src": "2303d108f5b3",
+    "pl": "punkty doświadczenia"
+  },
+  "9c4fb977-c5b7-4456-b180-601cd9935c43": {
+    "src": "2e47723752ed",
+    "pl": "Qadira"
+  },
+  "9c60c553-eacf-433d-a98e-dc4b25c0662d": {
+    "src": "1a65a1135f2e",
+    "pl": "Boskie"
+  },
+  "9c6e266e-e4d1-4a56-b7c3-12885b8f50fe": {
+    "src": "0f30e311104f",
+    "pl": "Twoje osiągnięcia krucjatowe w dowodzeniu, logistyce i wojskowości nie były szczególnie imponujące."
+  },
+  "9ccc2e10-368c-489f-b254-1c1ac3cc49fb": {
+    "src": "23c00915a887",
+    "pl": "Razmiran był kiedyś kolejnym burzliwym, pełnym przemocy Rzecznym Królestwem, Arcyksięstwem Melcatu, gdzie władza zmieniała się tak często jak lata. Skończyło się to w 4661 roku, gdy ziemie te podbił Razmir, tyran, który twierdzi, że osiągnął boskość."
+  },
+  "9d66b178-65a1-4827-8716-13bba130d60f": {
+    "src": "e0645b817fdb",
+    "pl": "Drugi miesiąc roku, nazwany na cześć Calistrii, bogini zemsty."
+  },
+  "9e135eef-fe35-4a2e-bc97-0e76ad0cfe17": {
+    "src": "edb5d00075c1",
+    "pl": "Grupy broni, w których walce postać jest biegła."
+  },
+  "9e55879f-f270-4b4f-8e6c-a42078dda00d": {
+    "src": "e2cad48e8bf3",
+    "pl": "Dyra"
+  },
+  "9e8750f2-7194-411f-8f5e-a5b2f26c5169": {
+    "src": "4a0393082393",
+    "pl": "Epoka Przeznaczenia zaczęła się od założenia cywilizacji osiriońskiej i trwała trzy i pół tysiąca lat, aż Aroden podniósł Gwiezdny Kamień z dna Morza Wewnętrznego i założył wielkie miasto Absalom. Ludzka cywilizacja odrodziła się wtedy po barbarzyństwie Epoki Ciemności i Epoki Udręki. Inne ważne wydarzenia tego czasu to założenie Taldoru i Krain Królów Linnormów."
+  },
+  "9e9025bc-6aee-40be-ba82-5b001970883f": {
+    "src": "c9e1c377224e",
+    "pl": "{mf|Zabiłeś|Zabiłaś} oddział alushinyrrskich strażników."
+  },
+  "9e967bb4-519e-43cc-a3b7-375627e05573": {
+    "src": "f20a93c7b6fc",
+    "pl": "Główne stajnie zapewniają cotygodniowy przyrost rekrutów: {g|WolfRiders}[Wilczy jeźdźcy]{/g}, dzika i szybka kawaleria. Wszyscy {g|MountedScouts}[Konni zwiadowcy]{/g} awansują na jednostkę {g|WolfRiders}[Wilczy jeźdźcy]{/g}."
+  },
+  "9eba4609-49dc-4290-a515-d01ab770f751": {
+    "src": "9a9ea154ef1f",
+    "pl": "Kraina Władców Mamutów leży na dalekiej północy Avistanu. Żyją w niej ogromne zwierzęta i ludzie niemal tak dzicy jak otaczające ich prehistoryczne bestie: niezliczone koczownicze plemiona kellidzkich barbarzyńców."
+  },
+  "9efd9eb5-3a02-4435-9d66-ebefaf9ae557": {
+    "src": "ba10333194ef",
+    "pl": "{mf|Powstrzymałeś|Powstrzymałaś} Woljifa przed przyjęciem demonicznego dziedzictwa i {mf|dowiodłeś|dowiodłaś}, że może na tobie polegać."
+  },
+  "9fe317b5-d373-4cfd-8fbe-c8c016ff00d3": {
+    "src": "5d9efded65f0",
+    "pl": "W przygodzie „Władca niczego” Sendri nie zdołał oprzeć się skażeniu odłamków duszy Sithhuda i zwrócił się przeciw sojusznikom."
+  },
+  "a02722b5-37c0-4b70-b5ca-6cddf1a51dba": {
+    "src": "ff6d6a6e65b7",
+    "pl": "Ulab był świadkiem śmierci brata i nie zdołał opuścić lochów velstraca."
+  },
+  "a048f54c-9f86-4729-80eb-239c1b6a0023": {
+    "src": "dee8f4f436e8",
+    "pl": "Wenduag, której {mf|dałeś|dałaś} drugą szansę, szpiegowała cię dla Savamelekha i zdradziła."
+  },
+  "a0ba0723-1238-4605-a671-605955124d6d": {
+    "src": "d1def9fa2e8d",
+    "pl": "Nie {mf|pozwoliłeś|pozwoliłaś} Arueshalae zmienić demonicznej natury. Pod twoim wpływem znów stała się zwykłym sukkubem."
+  },
+  "a0cf6f38-2a4a-473e-beb6-976b4b080364": {
+    "src": "9de1f339a166",
+    "pl": "Fortele wojenne"
+  },
+  "a0d23879-226e-42f9-b1a7-a741a5411caa": {
+    "src": "581510af8100",
+    "pl": "Kara pancerza do testów"
+  },
+  "a175ea21-49dc-417f-954a-4716792fb82d": {
+    "src": "5a06b370ee0a",
+    "pl": "{mf|Naprawiłeś|Naprawiłaś} relikwię, Dzwon Miłosierdzia, i {mf|zadzwoniłeś|zadzwoniłaś} nim. Moc relikwii ograniczyła zdolności wszystkich złych istot w okolicy."
+  },
+  "a1c7394c-2bc4-461b-a6a0-74953018db73": {
+    "src": "ba8d573442e0",
+    "pl": "Acemi"
+  },
+  "a28ebda9-e512-4824-88af-43b08658aa9b": {
+    "src": "9a8181997eaa",
+    "pl": "Rzeką Dusz nazywa się nieustanną wędrówkę dusz śmiertelnych z Planu Materialnego do Kościska Pharasmy w Sferze Zewnętrznej, gdzie są sądzone i kierowane ku wiecznemu przeznaczeniu.\nNa Planie Astralnym Rzeka Dusz przypomina ogromną, wijącą się srebrną nić. Kto się zbliży, zobaczy niezliczone dusze sunące przez srebrną mgłę niczym ławice ryb. Tradycja ezoteryczna uważa Rzekę Dusz za linię mocy, po prostu jedną z części sieci magicznych dróg multiwersum."
+  },
+  "a31d2c52-c9bd-47ae-acce-da52fa796535": {
+    "src": "500e0894a43f",
+    "pl": "KP nieprzygotowanego"
+  },
+  "a392d356-e53a-4d82-bebf-9c18a1adf35e": {
+    "src": "aec8c5578227",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} zachować feromony, którymi królowe vescavorów kierują rojem."
+  },
+  "a3af4793-e08a-47f6-b90f-6838573e4d7d": {
+    "src": "1a6aadb822b5",
+    "pl": "Drugi dzień tygodnia. Dzień pracy."
+  },
+  "a410d0f6-7ebc-4fcb-8198-80b3400b4d29": {
+    "src": "0683a31ceda9",
+    "pl": "Demony wciąż nie przełamały do końca obrony Kenabres, ale czasu jest coraz mniej."
+  },
+  "a416c61c-031d-465a-86b1-6ae38539db94": {
+    "src": "0e79c3374088",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża wiedzę postaci o {g|Encyclopedia:Spell}czarach{/g}, magicznych przedmiotach i niezliczonych magicznych ciekawostkach. {g|Encyclopedia:Knowledge_Arcana}Wiedza (tajemna){/g} pozwala postaci rozpoznawać magiczne przedmioty i potwory (takie jak konstrukty, smoki i magiczne bestie), uczyć się czarów z ksiąg i zwojów lub je z nich pożyczać oraz przypominać sobie wiedzę tajemną."
+  },
+  "a50874bd-722d-42cf-8420-fbdb18006c68": {
+    "src": "c7682f23fe30",
+    "pl": "Klasowe"
+  },
+  "a586b617-d4c9-4de4-a716-bce8452a6210": {
+    "src": "86c58ee7200d",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii zabić Horgusa."
+  },
+  "a59b73c8-5677-4e47-aa87-79ec2b17c8ab": {
+    "src": "bd946f4eb5a9",
+    "pl": "Pitax (miasto)"
+  },
+  "a61caa50-70cc-4a04-b812-41d835e96e67": {
+    "src": "e53196d6cfc9",
+    "pl": "W Wieży Estroda {mf|pozwoliłeś|pozwoliłaś} umrzeć skrybie Xanthira Zadżumionego."
+  },
+  "a74e64c5-60de-4fec-b734-8368d9a20cd6": {
+    "src": "e8238b8f9951",
+    "pl": "Rzeczne Królestwa od dawna są przystanią rzecznych piratów, anarchistów, wygnańców i wszystkich, którym nie wiedzie się w bardziej cywilizowanych krajach. Królestwa nie są jednolitym krajem, lecz wciąż zmieniającą się grupą państw-miast i lenn, które walczą ze sobą o większą władzę i o przetrwanie. Rzeczne Królestwa leżą na podmokłych nizinach dorzecza Sellen, gdzie jej trzy odnogi łączą się w drodze na południe, do Morza Wewnętrznego. Dróg jest tu niewiele, a głównym sposobem podróżowania po regionie jest rozgałęziona sieć Sellen i jej dopływów."
+  },
+  "a78c50a6-9d13-4eb9-9672-bdf275a4de39": {
+    "src": "f3298612f279",
+    "pl": "Morze Wewnętrzne to jeden z najbardziej uczęszczanych i zaludnionych akwenów Golarionu. Powstało w roku –5293, gdy podczas Upadku Ziemi runęło niebo i zmieniło oblicze planety. Leży między Avistanem a Garundem. Przed Upadkiem Ziemi oba kontynenty łączył szeroki pomost lądowy. Uderzenie zniszczyło to połączenie i wpuściło wody Oceanu Arkadyjskiego."
+  },
+  "a7ac6372-256a-41b3-902f-5da0a6fdb9c0": {
+    "src": "3c9d4632b018",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} krzyżowców okaleczonych rytuałem Vorimeraak i {mf|sprowadziłeś|sprowadziłaś} ich do Drezen."
+  },
+  "a7b4d579-e742-4dca-b490-2fe3b60e8d06": {
+    "src": "f6b7c2a1dc6d",
+    "pl": "{mf|Zdołałeś|Zdołałaś} uleczyć Rękę Dziedziczki ze skażenia Bafometa i {mf|odesłałeś|odesłałaś} go do Niebios."
+  },
+  "a80013f0-adcd-4c94-8bca-30b75fe30bca": {
+    "src": "7a85303a3ef2",
+    "pl": "Chaos"
+  },
+  "a8559633-9c76-41f4-a989-d7a815d51690": {
+    "src": "fcdd3391b0a2",
+    "pl": "{mf|Pokazałeś|Pokazałaś} Valmallosowi magiczny świat emocji."
+  },
+  "a8795d69-7a46-43a7-b9f6-dfbb3980e5c7": {
+    "src": "02f1bd7808dc",
+    "pl": "Drezen, założone jako miasto-twierdza w czasach pychy pierwszej krucjaty mendeviańskiej, zajęły hordy demonów z Rany Świata. Dziś jest demonicznym pomnikiem głupiej naiwności pierwszych krzyżowców."
+  },
+  "a8815c50-b2c6-4aa9-919c-a2de1767d419": {
+    "src": "df1bc4984a05",
+    "pl": "Duch"
+  },
+  "a8ca7204-6435-4889-b5d0-b0d26d285f69": {
+    "src": "6bf942c4c699",
+    "pl": "Ręka Dziedziczki"
+  },
+  "a91cd155-9019-43f4-b270-5a213a00eb0a": {
+    "src": "1a1ae5a9a74f",
+    "pl": "{mf|Zyskałeś|Zyskałaś} wsparcie zdrajczyni Nurah Dendiwhar."
+  },
+  "a93d9b4e-4ce4-4ec4-9463-14c90802593f": {
+    "src": "c2cafb6d294a",
+    "pl": "{mf|Odrzuciłeś|Odrzuciłaś} dar mocy od Areelu i {mf|pozwoliłeś|pozwoliłaś}, by przyjął go Szew."
+  },
+  "a9ac8a1b-3c91-41c9-9161-8f58ba225862": {
+    "src": "cde9ebc0d8dd",
+    "pl": "Hepzamirah"
+  },
+  "a9b2a820-3e86-4577-b4b1-343b535dc92b": {
+    "src": "457cc260ab2c",
+    "pl": "{mf|Postanowiłeś|Postanowiłaś} nie demaskować Wenduag po zabójstwie Dyry."
+  },
+  "aa05b015-86ba-4be5-827d-efc620fc76c3": {
+    "src": "0454a7b8dffa",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} anielicę Targonę z niewoli w laboratorium Areelu."
+  },
+  "aa449401-a797-46c4-b3f9-0c8a3526c109": {
+    "src": "ecd0e88c9434",
+    "pl": "{mf|Próbowałeś|Próbowałaś} zdradzić krzyżowców i zaproponować Bafometowi sojusz."
+  },
+  "aa717965-0d2e-41fd-acad-bc5980a6ed6e": {
+    "src": "45721ff9ee25",
+    "pl": "Absalom"
+  },
+  "aab49497-ffa9-48bd-b85f-1c7877c63102": {
+    "src": "4bd6870f0754",
+    "pl": "{mf|Próbowałeś|Próbowałaś} zabić demonicę Arueshalae, którą inne demony uwięziły w Drezen."
+  },
+  "aac55e7b-60a7-4481-a6ff-7e3dd31201b1": {
+    "src": "cca72314c6d3",
+    "pl": "Piąty dzień tygodnia. Dzień pracy, najczęściej targowy."
+  },
+  "aae84f72-e6ca-4829-a670-81da1410cf80": {
+    "src": "bea58ee24f7d",
+    "pl": "{g|Encyclopedia:Strength}Siła{/g} określa moc fizyczną postaci. Ten atrybut jest ważny dla walczących wręcz, takich jak wojownicy, mnisi, paladyni i niektórzy łowcy. Siła określa też największy ciężar, jaki postać może unieść.\nJeśli Siła postaci spadnie do 0, postać jest zbyt słaba, by się ruszać, i {g|Encyclopedia:Injury_Death}traci przytomność{/g}. Niektóre istoty (takie jak bezcielesne duchy) nie mają wartości Siły ani żadnego modyfikatora do zależnych od niej {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Check}testów{/g}.\n{g|Encyclopedia:Bonus}Modyfikator{/g} z Siły stosuje się do:\nTestów {g|Encyclopedia:MeleeAttack}ataku wręcz{/g}.\nTestów {g|Encyclopedia:Athletics}Atletyki{/g} i Siły (na przykład przy wyważaniu drzwi).\n{g|Encyclopedia:Damage}Testów obrażeń{/g} bronią do walki wręcz lub bronią miotaną, w tym procą. Uwaga: {g|Encyclopedia:Attack}ataki{/g} drugą ręką otrzymują tylko połowę premii z Siły, a ataki {g|Encyclopedia:Light_Weapon}dwuręczne{/g} 1,5 tej premii. Do ataków łukiem stosuje się {g|Encyclopedia:Penalty}karę{/g} z Siły, ale nie premię, chyba że jest to łuk kompozytowy."
+  },
+  "ab1d5a17-4280-4677-b755-863a3179994b": {
+    "src": "4068d9dfdb78",
+    "pl": "Mivon"
+  },
+  "ab30d364-964e-4f54-a04d-8c33043d223a": {
+    "src": "d8f62ad166dc",
+    "pl": "{mf|Wysłałeś|Wysłałaś} Jannah Aldori do więzienia za dezercję."
+  },
+  "ab81b070-e24b-4eb4-8c9e-00bdd6eca380": {
+    "src": "a4c1699c6ba7",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Voetiela, sługę Hepzamirah, który ścigał Woljifa."
+  },
+  "abb454d5-ce06-42b2-9cde-dfb0c041de2a": {
+    "src": "a4e2ee6d0744",
+    "pl": "Dzień Księżyca"
+  },
+  "abc6a5e4-2655-4802-8d64-6841e6543bcd": {
+    "src": "2ef18d5bf726",
+    "pl": "{g|Encyclopedia:Skills}Umiejętność{/g} wyraża zdolność istoty do wykonania zwykłego zadania, takiego jak wspięcie się na mur, przemknięcie korytarzem czy dostrzeżenie intruza. Liczba rang istoty w danej umiejętności określa jej biegłość."
+  },
+  "ac34ab6c-f4aa-4754-afe3-83aa365f2dbf": {
+    "src": "a4e5c1887739",
+    "pl": "{mf|Zabiłeś|Zabiłaś} odstępczynię Wenduag."
+  },
+  "ad01ce74-2683-419e-8dde-ca07db76fa1b": {
+    "src": "9dd9e64bba8e",
+    "pl": "Echo Deskariego"
+  },
+  "ad08a5ad-3a89-43c0-acff-1f855bef829f": {
+    "src": "2574b5ca76b0",
+    "pl": "Krwawienie"
+  },
+  "ad39ebcc-f541-4b54-89ad-ae089498c016": {
+    "src": "32b73caefac1",
+    "pl": "Axis"
+  },
+  "ad4a7b3a-b964-44b1-a5c6-f588495ad21c": {
+    "src": "1cd293eb7954",
+    "pl": "{mf|Przekonałeś|Przekonałaś} królową Galfrey, że tytuł Rycerza Dowódcy powinien pozostać przy tobie."
+  },
+  "ada74ae8-4a7c-43aa-82b2-f65f95fcdaf3": {
+    "src": "c909f8e497f6",
+    "pl": "Epoka Wstąpienia na Tron zaczęła się od założenia Absalomu, a jej początek jest też punktem wyjścia dla rachuby absalomskiej. Obejmuje lata od 1 do 4606, kiedy umarł Aroden, bóg ludzkości. W tej epoce pojawiło się kilku bogów, którzy osiągnęli boskość, przechodząc Próbę Gwiezdnego Kamienia."
+  },
+  "ade0c87f-e277-4c05-b7bc-b85388aa2df6": {
+    "src": "ef8f84f9044d",
+    "pl": "Wilczy jeźdźcy"
+  },
+  "aead3835-1773-440e-86c5-ae99a535450e": {
+    "src": "01dfed36e3e4",
+    "pl": "Zimne żelazo"
+  },
+  "aee10d9e-9399-4e1a-8e52-b016f167027b": {
+    "src": "2038d4397088",
+    "pl": "W Alushinyrrze {mf|pomógłeś|pomogłaś} Ember zasiać w kilku demonach ziarno zwątpienia w słuszność ich sposobu życia."
+  },
+  "af20eabf-bcf4-408d-b06f-71acd71fb26a": {
+    "src": "8b7992e40d0c",
+    "pl": "Nie {mf|zostałeś|zostałaś} przyjacielem Woljifa i nie {mf|poświęciłeś|poświęciłaś} dość czasu jego celowi: poszukiwaniom prawdziwego przeznaczenia Księżyca Otchłani i jego dziedzictwa."
+  },
+  "af959149-87a7-41cf-b6e0-23432f3c890d": {
+    "src": "2d6f44ecb085",
+    "pl": "Vellexia"
+  },
+  "b0084a2d-c867-4fda-880e-3fa796adf8cd": {
+    "src": "23bda1aa2872",
+    "pl": "{mf|Zniszczyłeś|Zniszczyłaś} tajemniczy fioletowy nóż, rozwiązując problem Kamienia Strażniczego."
+  },
+  "b05b17ea-d0ae-4967-8c60-0ce47fa3d9dd": {
+    "src": "590b9eef086e",
+    "pl": "Data (od najstarszych)"
+  },
+  "b10fab2e-be68-44a1-96d7-b99d241a6233": {
+    "src": "ec6cd5b6e3c1",
+    "pl": "Dzień Ognia"
+  },
+  "b1512daf-5b70-4dc0-b82a-4d3afd4958eb": {
+    "src": "a00644508de9",
+    "pl": "{0}"
+  },
+  "b16fb4ba-1de2-44ea-ac9b-6fac14a8439e": {
+    "src": "dad37b3d77e6",
+    "pl": "Premia do ataku wręcz"
+  },
+  "b1dab5b1-69b1-4806-ac7a-7cd88967c211": {
+    "src": "dcfaef92d0e5",
+    "pl": "{mf|Odniosłeś|Odniosłaś} sukces w dyplomacji."
+  },
+  "b23e8761-c3bc-41a6-8b87-e933723c7c55": {
+    "src": "f6a515644d4c",
+    "pl": "Ogromne Imperium Padyszacha Keleszu panuje nad dużą częścią południowo-środkowego Casmaronu. Wyrosło w Epoce Przeznaczenia, a jego linia cesarzy trwa nieprzerwanie od tysięcy lat. Qadirę dzieli od imperialnego serca Keleszu pół tuzina satrapii wielkości krajów. Każda satrapia oddaje hołd dekretom imperium, ale im dalej od jego serca, tym słabszy jest jego uścisk."
+  },
+  "b2a7e03e-4ca3-460b-b733-98e1a82d0636": {
+    "src": "ef911bfb1369",
+    "pl": "Katapesh"
+  },
+  "b2e15453-61ec-43fd-90a2-00b5c2943a62": {
+    "src": "ddc88c3dc49d",
+    "pl": "Krainy Królów Linnormów"
+  },
+  "b31fab50-69d8-409d-818e-59484a5b18e0": {
+    "src": "ce500ce580ae",
+    "pl": "Plan Materialny to rzeczywistość Sfery Wewnętrznej, w której znajduje się planeta Golarion ze swoim słońcem i dziesięcioma siostrzanymi planetami. To niekończąca się pustka, która czasem kryje życie na planetach skalistych lub innych, mniej stabilnych ciałach niebieskich."
+  },
+  "b324bd8c-e0f5-4bb7-8fb3-5726645fded3": {
+    "src": "1b9fa3570dc6",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Wenduag sprawić, by mieszańcy byli bezwzględnie lojalni wobec niej, a nie wobec ciebie."
+  },
+  "b335c1ed-ad01-4bed-9de2-948598d2dc62": {
+    "src": "4d0538952a1a",
+    "pl": "Numeria"
+  },
+  "b3af874f-7c6e-43f9-9a9e-cfe631dce2dc": {
+    "src": "97b779edbfb8",
+    "pl": "Drezen"
+  },
+  "b44681dc-7244-4a79-a678-33b33045bb7c": {
+    "src": "8d095cd2d795",
+    "pl": "Skradzione Ziemie to prawie całkiem niezasiedlony region w północno-wschodniej części Rzecznych Królestw. Graniczy z Brevoy i stanowi bufor między nim a Rzecznymi Królestwami. Skradzione Ziemie to tradycyjna kryjówka bandytów i potwornych humanoidów. Wszystkie kraje na ich granicy uważają je za „skradzione”, choć żaden nigdy nie zdołał ich długo utrzymać."
+  },
+  "b460ce8d-60c4-4fcf-b678-e5f01d8c9ce3": {
+    "src": "25f42e0149ab",
+    "pl": "Po wydaniu polecenia „{g|Encyclopedia:Attack}Atak{/g}” członkowie drużyny ruszą na wroga z {g|Encyclopedia:Speed}szybkością{/g} nie większą niż szybkość postaci stojącej na czele."
+  },
+  "b53e5f0b-7f2b-4929-a175-162fac4f01cf": {
+    "src": "a4580108988a",
+    "pl": "Morze Wewnętrzne"
+  },
+  "b54e24b5-74bd-446c-8b66-8408041a1051": {
+    "src": "2926cc7ae303",
+    "pl": "Garund to kontynent na południe od Avistanu, po drugiej stronie Morza Wewnętrznego, i na zachód od Casmaronu, od którego oddziela go Ocean Obari.\nW późnej Epoce Udręki i w Epoce Przeznaczenia środkowy Garund był sercem cywilizacji na półkuli, a dziedzictwo tajemnych odkryć przetrwało do dziś w Osirionie, Nex, Nantambu i Holomogu. Poza tymi bastionami cywilizacji Garund porastają niebezpieczne dzikie ostępy, od rozległych pustyń po nieprzebyte dżungle."
+  },
+  "b55a010d-2a1a-431e-a959-7b1767f78f85": {
+    "src": "887c3ac63ca3",
+    "pl": "Inkwizytor Iomedae, który bada tajemnicze wydarzenia w posiadłości Skraj Niebios i niezwykle interesuje się przeszłością Daerana Arendae."
+  },
+  "b579f046-1ff6-4d6a-b208-f8c345097226": {
+    "src": "c96c41b38cf8",
+    "pl": "Główna sala czempionów zapewnia cotygodniowy przyrost rekrutów: {g|Shifters}[Zmiennokształtni]{/g}, potężna piechota, która potrafi zmieniać się w różne zwierzęta. Wszyscy {g|HardenedVeterans}[Zahartowani weterani]{/g} awansują na jednostkę {g|Shifters}[Zmiennokształtni]{/g}."
+  },
+  "b5c565cb-07a5-41ec-8f76-cbcf06932d1b": {
+    "src": "a5ab410fab4b",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Galfrey, królową Mendev, by wyruszyła z tobą na Drezen."
+  },
+  "b6953a1c-e00e-4a0f-aafe-1e64dc398f3c": {
+    "src": "c33889cfe3e1",
+    "pl": "Ciar Cobelen to doświadczony krzyżowiec i paladyn, przywódca zakonu rycerskiego zwanego Wiecznie Jasnymi Krzyżowcami. Przybył do Drezen z rozkazu królowej Galfrey, by wspierać dowódcę piątej krucjaty."
+  },
+  "b8bbe8bb-d51c-4c2e-baec-01f6c36bea90": {
+    "src": "850d627a0283",
+    "pl": "Zanedra to jedna z najważniejszych kultystek Bafometa w ich twierdzy, Sanktuarium z Kości Słoniowej."
+  },
+  "b90511f6-e27c-4d5a-8dfd-9abab6667e05": {
+    "src": "a7bd4c80981f",
+    "pl": "{mf|Rozwiązałeś|Rozwiązałaś} zagadkę zamaskowanego ducha i {mf|opowiedziałeś|opowiedziałaś} mu o losie jego przyjaciela, Bajarza."
+  },
+  "b9664771-5a65-4c2f-a8fb-2a4d6f53bf92": {
+    "src": "3d98e3bcfa91",
+    "pl": "Jak prawdziwy eon {mf|zachowałeś|zachowałaś} bezstronność i wierność prawu."
+  },
+  "b96b7467-3a51-4364-9053-f79eade5c4e3": {
+    "src": "c59e96abc485",
+    "pl": "stóp"
+  },
+  "b9b53a00-7254-41d5-a518-423debaf9ae5": {
+    "src": "198ce526a03c",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Greyborowi przejąć Gildię Zabójców z Alushinyrry."
+  },
+  "b9f8b797-4a04-498b-bc57-056482348f11": {
+    "src": "ebed1b37d12c",
+    "pl": "Twoja {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}ataku{/g} bronią do walki wręcz wynosi:\n{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Strength}Siły{/g} + {g|Encyclopedia:Size}modyfikator z rozmiaru{/g}"
+  },
+  "ba2e2e7f-a4fc-412d-a148-f2fa29977c9d": {
+    "src": "fd371c801a96",
+    "pl": "Nulkineth"
+  },
+  "ba516db3-1d33-4bc4-835e-9c80c7756bd5": {
+    "src": "b3899d99b66b",
+    "pl": "Te punkty możesz wydać na podniesienie rang {g|Encyclopedia:Skills}umiejętności{/g}."
+  },
+  "ba7be8c8-f503-4275-8661-07bce79df4a6": {
+    "src": "a9b7f87d80c8",
+    "pl": "Jalmeray"
+  },
+  "bb2acf93-1cdd-443a-a428-f3204b2f1a4e": {
+    "src": "22c2175a7b2b",
+    "pl": "{mf|Dobiłeś|Dobiłaś} rannego sukkuba Laulieh, a przynajmniej tak ci się zdawało."
+  },
+  "bb4f7200-9e86-44b5-a18c-42059fcfd86d": {
+    "src": "114b31315ab4",
+    "pl": "Wszystkie jednostki zyskują atut {g|SpiritBlessing}[Błogosławieństwo ducha]{/g}."
+  },
+  "bb5cd94d-a3ee-42f4-9ed9-4fcebecb8c01": {
+    "src": "88b3d8eed54f",
+    "pl": "Klątwa"
+  },
+  "bb9a0dd7-cf59-470e-86f2-e14918d3f759": {
+    "src": "09efeb80321b",
+    "pl": "Liotr Hawkblade"
+  },
+  "bbc4d9aa-7a16-40b7-936c-5e778fad742c": {
+    "src": "fbf4ae901088",
+    "pl": "Imperium Jistki było pierwszym ludzkim królestwem, które powstało w regionie Morza Wewnętrznego po stuleciach ciemności i spustoszenia wywołanych przez Upadek Ziemi. Jego obywatele mówili prawie zapomnianym językiem jistka, którego alfabet stał się podstawą alfabetów współczesnych języków: skaldzkiego, varisiańskiego i taldańskiego. W szczytowym okresie panowało nad całym północno-zachodnim Garundem i częścią południowo-zachodniego Avistanu. Najazdy pustynnych koczowników i ataki potężnych przybyszów od roku –3300 oraz brak silnego szlaku handlowego na wschodzie powoli doprowadziły Jistkę do upadku.\nOsirion, wówczas rozkwitające królestwo pod władzą potężnego Faraona Zapomnianych Plag, parł na zachód. Obalił osłabioną już Jistkę, a około roku –2764 Imperium pogrążyło się w licznych wojnach sukcesyjnych, po których nigdy nie odzyskało dawnej potęgi politycznej, wojskowej i gospodarczej. Przez tę wojskową i gospodarczą klęskę ważne kulturalne, magiczne i techniczne osiągnięcia Imperium Jistki w większości zaginęły i popadły w zapomnienie."
+  },
+  "bc09317d-f6ab-4208-a2f4-de53483ec889": {
+    "src": "ec72f3848869",
+    "pl": "Zakon Boskiego Szponu to zakon piekielnych rycerzy, który wychwala cnoty pięciu bóstw i z wybranych nauk destyluje dogmat daleki od wiary któregokolwiek z nich. Członkom Zakonu Boskiego Szponu nie wystarczyło szukać boskiej aprobaty dla prawej ścieżki swojego rycerstwa. Wykuli swoje wierzenia z najsurowszych, najbardziej wymagających filozofii pięciu praworządnych bóstw: Abadara, Asmodeusa, Iomedae, Iroriego i Toraga. Bóstwa tego panteonu, przedstawiane jako pięć surowych, opancerzonych wzorów, zwane są wspólnie Boskim Szponem. Piekielni rycerze kierują się zmienionymi doktrynami, by z religijnym zapałem tępić nieład, a zwłaszcza jego boskie wcielenia i istoty absolutnego chaosu. Zakon nie zwalcza znaczących religii, lecz wspiera praworządne krucjaty (takie jak wojny Molthune i Mendev) i staje w awangardzie bitew z siłami chaosu. Żaden kraj nie stoi ponad prawem piekielnych rycerzy, co Zakon Boskiego Szponu bez końca stara się udowodnić."
+  },
+  "bc1e573f-aa2e-468e-afb2-7f5831aa1f91": {
+    "src": "5fb53862292f",
+    "pl": "Rzeka Dusz"
+  },
+  "bc4eb1e9-af7c-4dee-8ef5-6d06524d38dc": {
+    "src": "939d16c81b27",
+    "pl": "Abaddon to pustkowie o nieskończonych, apokaliptycznych rozmiarach, dom daimonów. Dominują na nim cytadele Czterech Jeźdźców, ale są tam też rozległe niezamieszkane pustkowia i mniejsze włości pomniejszych watażków i wasali. W Abaddonie bije źródło rzeki Styks, która płynie przez Maelstrom, często zahacza o Piekło i Otchłań, a w końcu rozlewa się u stóp iglicy Pharasmy."
+  },
+  "bc721150-ab58-47ee-833d-033e09ce1478": {
+    "src": "f64a0d810b3a",
+    "pl": "{mf|Uśmierzyłeś|Uśmierzyłaś} gniew czerwonych wojowników w Kamieniu Strażniczym."
+  },
+  "bc89c44c-3e22-47a1-b1c8-9108684c83ea": {
+    "src": "07ae474b613f",
+    "pl": "Nie pamiętasz, skąd masz karwasze ze swoim imieniem i napisem „Obiecuję”. Zdaje się, że były z tobą od zawsze."
+  },
+  "bca85b8c-65fa-44c0-aed4-2e5250b9e04c": {
+    "src": "a34afcf3a8cc",
+    "pl": "W Otchłani {mf|uratowałeś|uratowałaś} Uroczą Spryciulę, zbiegłą niewolnicę z rasy kitsune."
+  },
+  "bcb17444-73e6-4d74-9745-0b943b503ddd": {
+    "src": "43735142bfe3",
+    "pl": "Spadająca Gwiazda"
+  },
+  "bd2825ad-3736-41a8-bc3b-8d68afe0e2aa": {
+    "src": "9046f3a1d17d",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża zdolność postaci do unikania wykrycia. Pozwala prześlizgnąć się obok wrogów lub zaatakować z ukrycia. Obejmuje ukrywanie się i ciche poruszanie. {g|Encyclopedia:Stealth}Skradanie się{/g} pozwala postaci pozostać niezauważoną."
+  },
+  "bd3c28f9-9893-45e3-a13f-220476b9a119": {
+    "src": "ecfab6404297",
+    "pl": "Malessa: rybaczka z wioski Zimny Potok, siostra Markylla."
+  },
+  "bd8f54c1-c8e0-45d3-a659-0c344b16ce50": {
+    "src": "e85a9153fbb1",
+    "pl": "Nie {mf|odkryłeś|odkryłaś} spisku Wenduag z Savamelekhem i nie {mf|przekonałeś|przekonałaś} łowczyni, by zdradziła swojego „stwórcę”."
+  },
+  "bda4c025-474d-45ff-9d35-301e852a4c2f": {
+    "src": "ebe0220a26db",
+    "pl": "Jednostka otrzymuje premię +2 do najwyższego atrybutu, premię +1 do ataku i obrażeń oraz premię +3 do KP."
+  },
+  "be2b02f6-9e22-4305-b88c-b90ab2d7bf05": {
+    "src": "e0a1b33cd5c6",
+    "pl": "{mf|Powiedziałeś|Powiedziałaś} plemieniu mieszańców prawdę i {mf|ujawniłeś|ujawniłaś} Światło Niebios, choć Wenduag próbowała cię od tego odwieść."
+  },
+  "be3d6c3f-2351-45df-a82e-b38e1c35f624": {
+    "src": "05602fc457df",
+    "pl": "Planeta Golarion krąży wokół żółtego słońca w odległym zakątku Planu Materialnego. Ta błękitna planeta, trzecia z jedenastu na orbicie, ma ogromne oceany i bujne zielone lądy i jest idealnym miejscem dla niezliczonych kultur. Golarion jest zresztą najludniejszą planetą swojego układu słonecznego. Jego gościnne, sprzyjające życiu środowisko to zapewne dzieło bogów, dlatego astronomowie nazywają czasem Golarion „Dzieckiem”. Astronomowie z innych planet mówią o nim jednak często „Klatka”, bo w kosmicznym porządku jest więzieniem szalonego boga Rovaguga, który leży spętany w jądrze świata."
+  },
+  "be57ee1c-49cc-4803-bba0-7f23b7994680": {
+    "src": "4a2a5426a15c",
+    "pl": "Staunton Vhane"
+  },
+  "bed1c2a2-4180-4ae9-8cbc-41b65dd4df89": {
+    "src": "b56809caeffa",
+    "pl": "{g|Encyclopedia:Mobility}Mobilność{/g} ({g|Encyclopedia:Dexterity}ZRĘ{/g}; {g|Encyclopedia:Armor_Check_Penalty}kara pancerza do testów{/g})"
+  },
+  "bf16ad94-9a3f-4388-898c-f2f056c6e562": {
+    "src": "4668bbf39693",
+    "pl": "Jezioro Srebrnego Kroku, najczystsze źródło wody na Skradzionych Ziemiach, zasilają niezliczone krystaliczne strumienie i potoki, które spływają ze stromych skał na wschodzie. Dziesiątki małych wodospadów i spienionych kaskad nadają wschodnim brzegom jeziora niesamowite piękno. Pradawne wierzby rozpościerają tam omszałe korony nad wyspami kwitnących trzcin i lilii. Niejeden wędrowiec, natchniony baśniami o klejnotach i smoczym srebrze, odkrył jaskinie ukryte za wodospadami, tuż przy powierzchni jeziora i pod nią. Ci, którzy wracają, mówią o korytarzach biegnących głęboko pod Skałami Levenies, o potwornych ossuariach i o dziwnych oczach, które świecą w głębinach. Większości jednak nikt już nigdy nie zobaczył."
+  },
+  "c022e16b-794e-469c-91a2-9d428b644d8e": {
+    "src": "8df7cc61440c",
+    "pl": "Miecz Męstwa, największa relikwia krzyżowców, to sztandar, który niegdyś nosiła w bitwie sama Iomedae. Jest zarówno symbolem, jak i potężnym artefaktem. Roztacza aurę, która blokuje moce demonów. Działa tak jednak tylko w prawych rękach. Ukryty przed oczami wiernych, traci swoje właściwości."
+  },
+  "c03e2621-2834-4c71-8453-8cc05220e651": {
+    "src": "215d3ac459b2",
+    "pl": "Mendeviańskie polowania na czarownice"
+  },
+  "c08030b1-5e06-4ed4-ab36-cb2b0e80f2d2": {
+    "src": "3fe806213b03",
+    "pl": "Pożarte ciało: przybysz"
+  },
+  "c0934f6c-8061-4a07-ac72-21b3f5516e6f": {
+    "src": "0c626d942153",
+    "pl": "Mroczne Krainy"
+  },
+  "c09b3f75-73e9-43e7-bb69-ecdb1579f1f4": {
+    "src": "2d8ef145788f",
+    "pl": "Sir Elan z Zakonu Psiego Serca to młody rycerz i przyjaciel Seelah. Należy do tych, którzy wyróżnili się podczas obrony Kenabres."
+  },
+  "c0cb6009-41f0-49f7-95a9-e933f789cb62": {
+    "src": "cff6c78be487",
+    "pl": "Miecz Męstwa"
+  },
+  "c17abccb-9a11-48a3-a894-6f97b7f6f0ec": {
+    "src": "7e519e32e91e",
+    "pl": "Piekło to najpełniejszy w Wielkich Zaświatach wyraz złego porządku: słabych podporządkowanych silnym, całkowitego posłuszeństwa i bezkrytycznej wiary. Jego tortury nie są samowolne i przypadkowe jak męki Otchłani ani czysto sadystyczne i złośliwe jak te z Abaddonu. Zło i posłuszeństwo wyostrzono tu jak brzytwę w służbie wyższego celu: nagięcia woli dusz i samej architektury stworzenia ku większej chwale władcy Asmodeusa i jego doskonałego porządku. Piekło dzieli się na dziewięć warstw, a każdą rządzi arcydiabeł wierny Asmodeusowi. To dom niezliczonych diabłów i innych złych przybyszów, a niestety także ostatni przystanek niezliczonych dusz śmiertelnych."
+  },
+  "c19b27ee-447f-46ad-b0f7-f510d756a69c": {
+    "src": "3229189ccd40",
+    "pl": "Sarkoris"
+  },
+  "c21a51b1-7871-4e2c-892c-28f62634d5df": {
+    "src": "b4c835dc849e",
+    "pl": "Ciebie i Arueshalae połączyła prawdziwa miłość."
+  },
+  "c25e8e86-7c6c-4d01-b04d-feecf5dce542": {
+    "src": "837b5f9e94b0",
+    "pl": "Po podróży w czasie {mf|przekonałeś|przekonałaś} maga Opona i łowcę czarownic Setreia, by współpracowali."
+  },
+  "c276344f-b62e-4bda-9056-0f8afd67d300": {
+    "src": "b74338aecc41",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Minagho, lilitu, swojego odwiecznego wroga."
+  },
+  "c294299f-be12-47a2-922d-3a0061bd6a8d": {
+    "src": "ce3ffddfdb01",
+    "pl": "Ramiona"
+  },
+  "c310fc49-165c-4061-877e-316c8d94f524": {
+    "src": "d08d6cb1a02f",
+    "pl": "Główna loża rzucających czary zapewnia cotygodniowy przyrost rekrutów: {g|Druids}[Druidzi]{/g}, strażnicy natury, którzy potrafią leczyć i chronić sojuszników. Wszyscy {g|ChurchGuards}[Strażnicy kościelni]{/g} awansują na jednostkę {g|Druids}[Druidzi]{/g}."
+  },
+  "c3f08b60-e6c3-4c6c-ab46-2f4d1c655fe8": {
+    "src": "00a02c099c8c",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Vellexię, potężną demonicę z Alushinyrry."
+  },
+  "c40e383a-1e62-4c4d-932f-0cd0af36013a": {
+    "src": "252ce48cc822",
+    "pl": "Avistan"
+  },
+  "c49ecae7-7046-4190-b64b-081746b431ee": {
+    "src": "857348c5a7ab",
+    "pl": "Poziom rzucającego"
+  },
+  "c4aa3968-5e44-4c5c-aeb2-56a5186922fa": {
+    "src": "f3f73c7eb6a9",
+    "pl": "Crinukh: koboldzki podróżnik, twój przyjaciel."
+  },
+  "c4d94652-97ca-4328-acab-941dca4bb3a2": {
+    "src": "3fe14da4102e",
+    "pl": "Premia do ataku dystansowego"
+  },
+  "c4eb1a0a-9770-4ad1-b654-e0b025f8372a": {
+    "src": "25b7366409cf",
+    "pl": "{g|Encyclopedia:Lore_Religion}Znawstwo (religia){/g} ({g|Encyclopedia:Wisdom}ROZ{/g}; tylko wyszkolone)"
+  },
+  "c558fedd-4f41-478c-8b87-1e554c616eb5": {
+    "src": "41e452237484",
+    "pl": "Willodus"
+  },
+  "c573da1d-0619-461a-b992-fc524c92b3ef": {
+    "src": "c748aea76941",
+    "pl": "Epoka Legend to ogólna nazwa „prehistorycznych” czasów przed zniszczeniem, jakie przyniósł Upadek Ziemi, który zapoczątkował Epokę Ciemności. Powstały wtedy pierwsza ludzka cywilizacja na zaginionym kontynencie Azlant i Imperium Thassilońskie na avistańskim lądzie, a także wznieśli się smoczy władcy w Tian Xia i narodził się cyklopi kraj Koloran na kontynencie Casmaron."
+  },
+  "c5823118-35c5-4f34-a636-a2a3f3e57102": {
+    "src": "518ff11d7932",
+    "pl": "Kowal Joran Vhane obiecał wykonać nową pochwę dla miecza zwanego Blaskiem."
+  },
+  "c5a62e20-bb88-4372-b7cf-a4a48d1d6832": {
+    "src": "0f32158b43e7",
+    "pl": "Nie {mf|ufałeś|ufałaś} Lannowi i {mf|zadbałeś|zadbałaś}, by o tym wiedział."
+  },
+  "c5f12e1e-448d-4d12-96ec-967fa14dcb89": {
+    "src": "49c9e156afc3",
+    "pl": "Typ (malejąco)"
+  },
+  "c6056627-dc52-4793-b241-bb18f48af283": {
+    "src": "519a57057a0e",
+    "pl": "Savamelekh"
+  },
+  "c66985b8-d020-4926-91fe-83cccfb281f9": {
+    "src": "87ec4125753a",
+    "pl": "Waga (rosnąco)"
+  },
+  "c6a18d11-f2b2-465a-b92a-0392291a3c74": {
+    "src": "ac18d180c499",
+    "pl": "{mf|Zabiłeś|Zabiłaś} Szew, sługę Areelu."
+  },
+  "c7585cc6-a913-486d-ac72-26bb744999ca": {
+    "src": "bd514ee56797",
+    "pl": "Epoka Zaginionych Wróżb"
+  },
+  "c7672377-79f1-4693-ae69-56a01d00d612": {
+    "src": "77672fafa51d",
+    "pl": "Percepcja (ROZ)"
+  },
+  "c77055b7-c7aa-4941-8fb1-2908709eaadb": {
+    "src": "b78c1618fd97",
+    "pl": "Prawo"
+  },
+  "c7aad3b2-7b2d-4bbd-b092-8ee70858e374": {
+    "src": "de09a0c79da5",
+    "pl": "Nie tylko {mf|ocaliłeś|ocaliłaś} Lannowi życie w jego konflikcie z Wenduag, ale też {mf|zdobyłeś|zdobyłaś} jego szacunek szczerością."
+  },
+  "c7e7b58b-dafa-4efb-8dbe-ae4796eb62b8": {
+    "src": "2e0e523b12f6",
+    "pl": "{mf|Znalazłeś|Znalazłaś} leże Echa Deskariego i {mf|wszedłeś|weszłaś} do niego bez wiedzy właściciela."
+  },
+  "c8268f65-679d-45ce-8c2e-a5dc49d06878": {
+    "src": "b28512a522b2",
+    "pl": "Calistril"
+  },
+  "c8a88ab9-694f-4966-a213-e7e762629f8d": {
+    "src": "c9ae7156fa32",
+    "pl": "{mf|Stłumiłeś|Stłumiłaś} wolę Sosiela, wykorzystując jego uczucia do ciebie."
+  },
+  "c8c6164e-6f63-4c23-951b-e72b86611f4d": {
+    "src": "0cc4e3d6df82",
+    "pl": "Trochę {mf|zawstydziłeś|zawstydziłaś} królową pytaniem, czy pierścień od niej oznacza wasze zaręczyny."
+  },
+  "c8fa9dc6-c54f-4c34-8263-0e9331e3ef39": {
+    "src": "a922cc1184ac",
+    "pl": "Shamira poznała od ciebie właściwości i przeznaczenie kryształów Nahyndriego."
+  },
+  "c90cf135-9f31-4fc4-b2b8-fdbb891c98a7": {
+    "src": "7c1c52e693a5",
+    "pl": "Mutasafen"
+  },
+  "c9244d9f-2eff-47ea-b1c2-3664af7f4212": {
+    "src": "616ed9f69974",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża zdolność postaci do wpływania na innych negocjacjami, oszustwem lub zastraszaniem. {g|Encyclopedia:Persuasion}Perswazja{/g} pozwala postaci zmieniać nastawienie innych, odwracać uwagę, zbierać informacje, zastraszać, kłamać i tak dalej."
+  },
+  "c95dccbc-fb48-4510-8838-72e94096f57a": {
+    "src": "9dd9e64bba8e",
+    "pl": "Echo Deskariego"
+  },
+  "c96610e7-8e15-4179-8a68-0f11cd2f7e02": {
+    "src": "27d64450fd08",
+    "pl": "(Dobry) Morale krucjaty wzrasta o 35."
+  },
+  "c96fd63a-1e82-46a0-9b75-281fc0c2f49c": {
+    "src": "f98025b2b0ca",
+    "pl": "Andoran"
+  },
+  "c98b77f7-0178-4881-9ef7-5500e3145e4d": {
+    "src": "956f3b049620",
+    "pl": "{mf|Poświęciłeś|Poświęciłaś} kogoś, na kim ci zależało."
+  },
+  "c9f23152-243f-4d0c-b75f-e89eeeb49422": {
+    "src": "68177b0a698d",
+    "pl": "Król Noleski Surtova włada Brevoy od 4699 roku, kiedy to cały panujący ród Rogarvia w tajemniczy sposób zniknął. Objął tron po królu Urzenie Rogarvii. Zanim przyjął koronę i Tron ze Smoczych Łusek w Rubinowej Fortecy w Nowym Stetven, władał Port Ice, tak jak pokolenia rodu Surtova przez ponad tysiąc lat."
+  },
+  "ca7dba10-04cb-4603-98e3-34710af129d9": {
+    "src": "69ce75abbaf3",
+    "pl": "Nie {mf|interesowałeś|interesowałaś} się celami Regilla ani innych piekielnych rycerzy."
+  },
+  "ca88a16f-3e9d-44d7-81a0-a26556fc7ad0": {
+    "src": "be5e88abdcfb",
+    "pl": "Sull"
+  },
+  "cab87277-2683-4530-a658-b1e7f9cdd5d6": {
+    "src": "6c93d91a29cd",
+    "pl": "{mf|Zgodziłeś|Zgodziłaś} się pomóc służce Tag'Tkhaara i {mf|sam|sama} {mf|spaliłeś|spaliłaś} więźniów."
+  },
+  "cafd8d27-4184-48c1-a3b9-b14e3a165981": {
+    "src": "1337f8e28b43",
+    "pl": "Niektóre magiczne istoty mają {g|Encyclopedia:Special_Abilities}nadnaturalną zdolność{/g} natychmiastowego {g|Encyclopedia:Healing}leczenia{/g} {g|Encyclopedia:Damage}obrażeń{/g} od broni lub całkowitego ignorowania ciosów, jakby były niezniszczalne. Czasem {g|Encyclopedia:Damage_Reduction}redukcja obrażeń{/g} (RO) oznacza takie natychmiastowe leczenie. Czasem oznacza twardą skórę istoty. Tak czy inaczej, gdy postać widzi, że jej {g|Encyclopedia:Attack}ataki{/g} zawodzą, może przejść na inny rodzaj ataku.\nRO istoty to liczba obrażeń ze zwykłych ataków, które istota ignoruje. Zwykle określony rodzaj ataku może tę redukcję pokonać. Informację tę podaje się po ukośniku za wartością redukcji obrażeń. Na przykład RO 5/magia oznacza, że istota otrzymuje o 5 punktów obrażeń mniej od każdej broni oprócz magicznej. Jeśli po ukośniku jest kreska, redukcja działa na każdy atak oprócz tych, które ignorują RO.\nGdy redukcja całkowicie zneguje obrażenia od ataku, neguje też większość towarzyszących mu efektów specjalnych, takich jak trucizna, ogłuszenie mnicha i choroby przenoszone przez rany. Redukcja obrażeń nie neguje {g|Encyclopedia:TouchAttack}ataków dotykowych{/g}, zadawanych wraz z atakiem {g|Encyclopedia:Energy_Damage}obrażeń od energii{/g} ani wyssania energii. Nie wpływa też na trucizny i choroby działające przez wdychanie, połknięcie lub kontakt. Ataki, których obrażenia zneguje RO celu, nie przerywają rzucania {g|Encyclopedia:Spell}czarów{/g}.\nCzary, zdolności czaropodobne i ataki energią (w tym niemagiczny ogień) ignorują redukcję obrażeń.\nJeśli istota ma redukcję obrażeń z więcej niż jednego źródła, redukcje się nie kumulują. Istota korzysta wtedy z tej, która w danej sytuacji jest lepsza."
+  },
+  "cafdd48f-f7d0-42a5-b8e7-3d96dc8f1fb5": {
+    "src": "61cd30e53319",
+    "pl": "Lariel był aniołem, który zginął w jaskiniach pod Kenabres. Przed śmiercią zdołał zapieczętować w skale strzęp swoich wspomnień i płonący miecz. Miecz zniknął pod twoim dotykiem, ale część jego mocy przeszła do twojej duszy."
+  },
+  "cbbb769f-1bc0-442d-988e-d7f4cc985164": {
+    "src": "6d677630df2b",
+    "pl": "Mivon to jedno ze stabilniejszych Rzecznych Królestw. Zaczęło jako schronienie mistrzów miecza Aldori, którzy uciekli z Rostlandu za rządów Chorala Zdobywcy. Wielu mistrzów miecza osiadło w Mivon i przyniosło ze sobą doświadczenie i wiedzę o swojej pradawnej dyscyplinie. Wojownicy z miejsc tak odległych jak Garund pielgrzymują do Mivon, by poznawać ich tajemnice. Aby zasłużyć na prawo pobytu, kandydat musi zwyciężyć w serii coraz trudniejszych pojedynków."
+  },
+  "cbf756ed-c61d-4447-b2a3-ef6cda645e8c": {
+    "src": "bef26d731c03",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} zaufanie Daerana, a z nim szansę, by ocalić go przed strasznym losem i trybunałem inkwizycji."
+  },
+  "cbfa0bf9-e21b-4c86-8025-389019c71016": {
+    "src": "3904bc0ba0f6",
+    "pl": "Na placu w Kenabres, w miejscu, gdzie Deskari zabił smoczycę Terendelev, {mf|znalazłeś|znalazłaś} dziwny sztylet z fioletowego kamienia."
+  },
+  "cc888b8d-23cf-41b2-91cd-bfa21d3b59eb": {
+    "src": "fb8a7c10ea47",
+    "pl": "W przygodzie „Władca niczego” podczas próby powstrzymania władcy demonów Sithhuda zginęli wszyscy bohaterowie oprócz jednego. Przeżył tylko przywódca oddziału."
+  },
+  "ccdf9b7f-13b5-43dc-9aa1-b909eaf3eaed": {
+    "src": "2289dfb4e23e",
+    "pl": "Nie {mf|zdołałeś|zdołałaś} lub nie {mf|chciałeś|chciałaś} zdobyć zaufania Daerana."
+  },
+  "cd83437b-6e2a-4b83-b1d6-7f5389bbbff9": {
+    "src": "23f344ed6e84",
+    "pl": "Ryzyko niepowodzenia czaru wtajemniczeń"
+  },
+  "ce3306fc-ad7f-4d45-ac86-d99b32883ad2": {
+    "src": "3b81c4b6a7a7",
+    "pl": "Od ponad 4000 lat Absalom jest Miastem w Środku Świata, metropolią, która wystawia na pokaz największe skarby całego Golarionu. Miasto nie tylko zajmuje kluczowe strategicznie miejsce dla handlu i wojen w regionie, ale też mieści miejsce wyniesienia czterech bóstw i twierdzi, że założył je nie kto inny jak Ostatni Azlantyjczyk, bóg Aroden."
+  },
+  "ce71b8d5-3ee0-4e42-a6d1-5a9ad342e380": {
+    "src": "6438c1e7c50d",
+    "pl": "Czwarty dzień tygodnia. Dzień pracy, często uważany za dobry do podpisywania umów i składania przysiąg."
+  },
+  "ce72af11-ce77-4ce0-b28b-bc4fd13a69e2": {
+    "src": "63139e899aa8",
+    "pl": "Kenabres"
+  },
+  "cee7746c-9051-4ff3-a69b-c78b3a24bb1c": {
+    "src": "8d586f8b60df",
+    "pl": "Piekło"
+  },
+  "cf4befb2-1cf3-4ddf-ab2a-75c9f8799d6b": {
+    "src": "8d509bc3ad3d",
+    "pl": "Władca demonów, pan zimna i zemsty, zwany Nieśmiertelnym Mrozem. Niegdyś był człowiekiem. Jego kult składa się głównie z olbrzymów."
+  },
+  "cf4dd20b-54ad-4296-ba9c-373b150c81b4": {
+    "src": "7b977d3d89ba",
+    "pl": "Twoja {g|Encyclopedia:Bonus}premia{/g} do {g|Encyclopedia:Attack}ataku{/g} bronią dystansową wynosi:\n{g|Encyclopedia:BAB}Bazowa premia do ataku{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + {g|Encyclopedia:Size}modyfikator z rozmiaru{/g} + {g|Encyclopedia:Penalty}kara{/g} za zasięg"
+  },
+  "cf6a891e-3f7e-4c5d-916d-527482b09ded": {
+    "src": "e3c24053dfad",
+    "pl": "W wizji bitwy anioła Lariela {mf|postanowiłeś|postanowiłaś} poświęcić ostatnie krople swojej mocy, by ukarać zdrajców."
+  },
+  "cf907c96-5103-43cf-8525-fb96f94830d3": {
+    "src": "6b27a97151bb",
+    "pl": "Szyja"
+  },
+  "cfb03df7-1fb5-4099-90aa-a30bcb62316e": {
+    "src": "7be35978a094",
+    "pl": "{mf|Zgodziłeś|Zgodziłaś} się wydać Daerana na proces mendeviańskiej inkwizycji."
+  },
+  "cfc904b0-7e01-4417-8dcd-baf2934f2822": {
+    "src": "09b675043ba8",
+    "pl": "{mf|Zakazałeś|Zakazałaś} Camellii dalszych rytualnych mordów."
+  },
+  "d12ba113-6bbc-4fbc-94bd-6c93edfc904d": {
+    "src": "e18e5c9030bd",
+    "pl": "Nieuchronne to rodzina eonów, żywych maszyn, które aksjomici stworzyli do wiecznej wojny z proteanami i siłami chaosu."
+  },
+  "d12f58bb-4280-4294-8942-85d9e67cf906": {
+    "src": "b9c96eb91a36",
+    "pl": "Nie {mf|chciałeś|chciałaś} grać według zasad narzuconych przez Areshkagal i na każdym kroku {mf|opierałeś|opierałaś} się jej wpływowi."
+  },
+  "d21b18cc-7a25-48f0-9d71-74a826f1e383": {
+    "src": "dfe6bf4189b9",
+    "pl": "Nie {mf|zdobyłeś|zdobyłaś} zaufania Wenduag i nie {mf|poświęciłeś|poświęciłaś} dość uwagi jej osobistym celom i problemom."
+  },
+  "d24b2212-8e5d-48cd-af13-81e91873e1a2": {
+    "src": "c3455bdcea54",
+    "pl": "Cena (rosnąco)"
+  },
+  "d26316eb-c8e8-4d61-978b-19ef6949ec0c": {
+    "src": "f0d2bfb99ca8",
+    "pl": "Nie {mf|zaryzykowałeś|zaryzykowałaś}: nie {mf|przyjąłeś|przyjęłaś} broni z rąk nieznajomej osoby i nie {mf|stoczyłeś|stoczyłaś} walki z samym Deskarim."
+  },
+  "d292abf1-27ab-4640-8c81-eed6a1c56118": {
+    "src": "bf5905952b02",
+    "pl": "{mf|Uwięziłeś|Uwięziłaś} zdrajczynię Nurah Dendiwhar."
+  },
+  "d2975825-bd80-47d3-9480-64cefe4d7c51": {
+    "src": "9fbbeec590af",
+    "pl": "Każda klasa {g|Encyclopedia:Spell}rzucająca czary{/g} ma określony najwyższy dostępny poziom czarów."
+  },
+  "d2c8744c-d8a3-4b2a-b683-1f4a67ca9270": {
+    "src": "e60a5881c965",
+    "pl": "Pierwszy Świat zawdzięcza nazwę przekonaniu, że to pierwszy szkic bogów, z którego powstał później plan podzielony na Plan Materialny i Plan Cienia. Graniczy z Planem Materialnym i Planem Cienia, ale istnieje poza zwykłą kosmologią, jakby „za” tymi dwoma planami.\nNieukończonemu Pierwszemu Światu brakuje powszechnych, stałych praw fizyki. Jego regiony wciąż są poligonem dla różnych nieukończonych, a czasem zmiennych i ewoluujących właściwości fizycznych. Grawitacja jest w różnych częściach Pierwszego Świata inna, a prędkość światła dowolna i zmienna. Tam, gdzie regiony się nakładają, reakcje między tymi sprzecznymi prawami bywają nieprzewidywalne.\nPierwszy Świat zamieszkują najdziwniejsze stworzenia, najwyraźniej prototypy roślin i zwierząt z Planu Materialnego, choć jego głównymi mieszkańcami są istoty baśniowe, z których najpotężniejsze zwane są Najstarszymi."
+  },
+  "d30a2341-8a23-4d49-b1ce-50939a9e6b39": {
+    "src": "d0ac160b5a11",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Regilla, by pozwolił swojemu podwładnemu Yakerowi służyć ci w Drezen."
+  },
+  "d3b8a8d0-2fe9-421a-8822-ccd926ab236d": {
+    "src": "44d9c39e8431",
+    "pl": "Dla kaprysu {mf|napisałeś|napisałaś} swój epilog od nowa. Och, ci figlarze..."
+  },
+  "d3bd2be4-a5e7-41df-a313-5e5cba40bd10": {
+    "src": "ba80e5bdd869",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Irabeth opanować wewnętrzny zamęt i odzyskać ducha."
+  },
+  "d412b600-38ef-4f03-97ab-409cf6f3ac38": {
+    "src": "99548cdc9d07",
+    "pl": "{mf|Urządziłeś|Urządziłaś} rzeź w Drezen, {mf|zdradziłeś|zdradziłaś} krzyżowców i {mf|uwolniłeś|uwolniłaś} swoją mroczną moc."
+  },
+  "d415b46e-b552-47ef-9029-97b69f0cc26a": {
+    "src": "1694ef37997d",
+    "pl": "Każda postać ma {g|Encyclopedia:CMD}obronę przed manewrami bojowymi{/g} (OMB), która wyraża jej zdolność opierania się {g|Encyclopedia:Combat_Maneuvers}manewrom bojowym{/g}. OMB postaci oblicza się według wzoru:\n<b></b>\n<b>OMB = 10 + {g|Encyclopedia:BAB}bazowa premia do ataku{/g} + modyfikator z {g|Encyclopedia:Strength}Siły{/g} + modyfikator ze {g|Encyclopedia:Dexterity}Zręczności{/g} + {g|Encyclopedia:Size}modyfikator z rozmiaru{/g} + różne modyfikatory</b>\n<b></b>\nModyfikator z rozmiaru do obrony przed manewrami bojowymi istoty wynosi:\nFiligranowy –8\nDrobniutki –4\nDrobny –2\nMały –1\nŚredni +0\nDuży +1\nOlbrzymi +2\nGigantyczny +4\nKolosalny +8\nNiektóre {g|Encyclopedia:Feat}atuty{/g} i zdolności dają {g|Encyclopedia:Bonus}premię{/g} do OMB przeciw określonym manewrom.\nIstota może też dodać do OMB wszelkie premie do {g|Encyclopedia:Armor_Class}KP{/g} z okoliczności, z odbicia, z uniku, z intuicji, ze szczęścia, z morale oraz premie profanacyjne i sakralne. Wszelkie {g|Encyclopedia:Penalty}kary{/g} do KP istoty dotyczą również jej OMB. {g|Encyclopedia:Flat_Footed}Nieprzygotowana{/g} istota nie dodaje do OMB premii ze Zręczności."
+  },
+  "d51c1765-2f4f-4b67-a5bc-6339a7def983": {
+    "src": "ff1e9c00bb3c",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Lannowi zadbać o plemię i przywyknąć do nowej roli wodza."
+  },
+  "d526a8be-40a1-4837-9af5-9a3b67db5b08": {
+    "src": "256dcd9b5b1e",
+    "pl": "{mf|Zaryzykowałeś|Zaryzykowałaś}, {mf|przyjąłeś|przyjęłaś} broń z rąk nieznajomej osoby i {mf|stoczyłeś|stoczyłaś} walkę z samym Deskarim."
+  },
+  "d53df1e8-ff42-4a0f-a2f2-541fca133e1d": {
+    "src": "45123e8ab77a",
+    "pl": "Nie {mf|przekonałeś|przekonałaś} królowej Galfrey, że tytuł Rycerza Dowódcy powinien pozostać przy tobie."
+  },
+  "d6320cd2-6460-4753-9c25-65baa1b74c85": {
+    "src": "0e644e76fab2",
+    "pl": "Łowcy z toporami"
+  },
+  "d7db3ea0-6403-441c-a868-b98abc40dd76": {
+    "src": "b60da9425be3",
+    "pl": "Twój ruch w tajemniczej grze na najeżonym kolcami ciele więźnia nie zrobił wrażenia na Tag'Tkhaarze."
+  },
+  "d83cf69e-b218-4e7b-8403-8a6bc973e856": {
+    "src": "022bd9f35b10",
+    "pl": "Aby rzucić {g|Encyclopedia:Spell}czar{/g}, musisz się {g|Encyclopedia:Concentration}skoncentrować{/g}. Jeśli podczas rzucania coś przerwie twoją koncentrację, musisz zdać {g|Encyclopedia:Check}test{/g} koncentracji, inaczej tracisz czar. Przy teście koncentracji {g|Encyclopedia:Dice}rzucasz{/g} k20 i dodajesz {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} oraz modyfikator z atrybutu, który określa liczbę dodatkowych czarów tego typu. Kapłani, druidzi, inkwizytorzy i łowcy dodają modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}. Bardowie, paladyni i zaklinacze dodają modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g}. Czarodzieje dodają modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g}. Im bardziej rozprasza cię przeszkoda i im wyższy poziom czaru, który próbujesz rzucić, tym wyższe {g|Encyclopedia:DC}ST{/g}. Jeśli test się nie powiedzie, tracisz czar tak, jakby został rzucony bez żadnego efektu."
+  },
+  "d8a0ffe1-c1e7-47c2-95c6-2dd3318f6c44": {
+    "src": "18d723548f02",
+    "pl": "Brevoy to stosunkowo młody kraj, który istnieje dopiero od 4499 roku. Wcześniejsza historia Brevoy to dzieje dwóch często wojujących ze sobą krajów, Issii i Rostlandu. Wszystko zmieniło przybycie Chorala Zdobywcy. Gdy pokonał oba kraje i zmusił je do kapitulacji, nazwał swoją rodzinę rodem Rogarvia. Jego panowanie skończyło się w 4699 roku tajemniczym zniknięciem wszystkich członków rodu Rogarvia, co postawiło Brevoy w niepewnej sytuacji politycznej."
+  },
+  "d8a1f54e-de8c-4c8e-9e31-8f4af9e871a6": {
+    "src": "b6334d8ad3f2",
+    "pl": "{mf|Przyjąłeś|Przyjęłaś} propozycję Shyki Wielorakich, by zostać jedną z ich osobowości."
+  },
+  "d8b154f0-a1d4-4e86-a8c9-1b675c9ace2d": {
+    "src": "d0ab3256ae4e",
+    "pl": "{mf|Zaproponowałeś|Zaproponowałaś} Seelah pieniądze, by mogła kupić przyjaciołom droższy pierścionek w prezencie ślubnym."
+  },
+  "d8d23b27-e9e0-4ea9-9798-a1d11554c14c": {
+    "src": "de4caeddbbc3",
+    "pl": "Kamienie Strażnicze to łańcuch potężnych artefaktów, który powstrzymuje rozrost Rany Świata. Pierwszy i największy z nich wzniósł w mieście Kenabres sam Ręka Dziedziczki, złotoskrzydły anioł zesłany przez boginię Iomedae."
+  },
+  "d9310dd2-0f4d-42dd-8009-bd2d7c596a1c": {
+    "src": "51552aee735a",
+    "pl": "Słynny prałat Kenabres, Hulrun Shappok, zdobył zaufanie i podziw mieszkańców miasta, gdy organizował śledztwa przeciw podejrzanym o czczenie demonów i czary. Hulrun i jego oddział doborowych łowców czarownic zdemaskowali dziesiątki kultystów i szpiegów, a podobno stracili wielu innych tylko na podstawie podejrzeń, bez prawdziwych dowodów. Te wydarzenia zapoczątkowały trzecią krucjatę, powszechnie uważaną za najmniej skuteczną i najbardziej autodestrukcyjną z czterech. Mimo to Hulrun budził w ludziach nie tylko strach, ale też szacunek i podziw, i zgodził się pokierować miastem jako prałat."
+  },
+  "d938440c-4e1f-415c-a475-7856bfa54aa2": {
+    "src": "4a4985be2288",
+    "pl": "Napad niepohamowanego szału pchnął cię do ataku na krzyżowca Stauntona Vhane'a, który próbował przywrócić ci rozsądek."
+  },
+  "d9548b5c-948f-44a1-9aea-ba4e432567b8": {
+    "src": "399547f5b844",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża wiedzę postaci o ludziach, o tym, jak działa cywilizacja, i o wydarzeniach historycznych, które ukształtowały społeczeństwa. {g|Encyclopedia:Knowledge_World}Wiedza (o świecie){/g} pozwala postaci tworzyć i wykrywać falsyfikaty, odszyfrowywać pisma, rozpoznawać potwory (humanoidy) i przypominać sobie wiedzę o geografii, historii, ludziach i miejscach."
+  },
+  "d96e77f2-1548-4454-807f-e91a8c8f6f63": {
+    "src": "b81ebdef3f26",
+    "pl": "{mf|Zyskałeś|Zyskałaś} zaufanie Ręki Dziedziczki nie tylko jako domniemany wybraniec, ale też swoimi czynami."
+  },
+  "d97e1806-27fa-404c-b10a-474382353838": {
+    "src": "f063f1cd17dd",
+    "pl": "Avistan to kontynent na Golarionie. To jeden z najgęściej zaludnionych obszarów planety. Ma tyle różnych kultur i krajobrazów, co każdy inny kontynent świata, a jego pradawna historia sięga dziesiątek tysięcy lat wstecz. Na Avistanie leżą Brevoy, Rzeczne Królestwa, Numeria i Skradzione Ziemie."
+  },
+  "d985d757-e102-4962-b43b-91ce538adfbd": {
+    "src": "6cbd42c4d396",
+    "pl": "Arueshalae nie podoba się obrana przez ciebie ścieżka. Gdy sukkub wróci do złych nawyków, nie będzie pomagać śmiertelnikom, którzy ją nudzą."
+  },
+  "d993df88-cca0-495a-916a-b7ddaf76d222": {
+    "src": "518a834b5514",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Lannowi pokonać wątpliwości, ale nie {mf|przekonałeś|przekonałaś} go o szczerości swoich uczuć."
+  },
+  "d99ae512-02ec-41b4-b668-7f67271b1363": {
+    "src": "0a6e7855d4ab",
+    "pl": "Za sprawą losu i serii dziwnych zdarzeń {mf|trafiłeś|trafiłaś} z towarzyszami do samej Otchłani. {mf|Zostałeś|Zostałaś} tam, bo nie {mf|chciałeś|chciałaś} porzucić Sendriego, gnoma, przez którego w ogóle {mf|trafiłeś|trafiłaś} do świata demonów."
+  },
+  "d9dd82e8-3983-4f89-a45b-049b2aaa58ab": {
+    "src": "c2a179ec3edc",
+    "pl": "Nie {mf|wtrąciłeś|wtrąciłaś} się w sprawę kary dla młodego piekielnego rycerza Yakera Ankelle'a."
+  },
+  "da93da3f-21f5-4e53-8fd5-c87ce508ffc0": {
+    "src": "219309ff8540",
+    "pl": "Umiejętność wpływania na innych podczas negocjacji. Zależy od Perswazji postaci oraz od specjalnych efektów i zdolności wpływających na dyplomację."
+  },
+  "daffa8b7-9ae5-4d06-a89a-8b736468a587": {
+    "src": "07fd7ec0e98c",
+    "pl": "Zdolność specjalna"
+  },
+  "db45f890-3060-4cc0-b43b-889876392704": {
+    "src": "ca8d7eb58194",
+    "pl": "Wielkimi Zaświatami nazywa się wszystkie plany istnienia, z których składa się znane multiwersum. Te rzeczywistości poza naszą rzeczywistością są domenami bogów, a zamieszkują je też godne czci potęgi, które nie są bogami, planarne smoki i zupełnie obce rasy."
+  },
+  "dbf5c2bf-739b-4855-bb71-0a27f177e9d1": {
+    "src": "4f2a06000dc7",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} nieszczęsnego karawaniarza, któremu vescavory wyżarły oczy. Potem jednak w tajemniczy sposób zniknął."
+  },
+  "dc67ac18-2935-4eac-804b-9a96d87e4fc1": {
+    "src": "28ee2a1c6542",
+    "pl": "Dzięki tobie Bajarz odzyskał pamięć i wybrał własną ścieżkę, odmawiając zostania przewodnikiem dusz Pharasmy."
+  },
+  "dc7ecc11-d5cf-4fe4-be37-a67ea0aec444": {
+    "src": "de09de590db7",
+    "pl": "{g|Encyclopedia:Spell_Resistance}Odporność na czary{/g} to specjalna zdolność obronna. Aby {g|Encyclopedia:Spell}czar{/g} wpłynął na istotę z odpornością na czary, musisz wykonać {g|Encyclopedia:Check}test{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} ({g|Encyclopedia:Dice}1k20{/g} + poziom rzucającego), którego wynik jest co najmniej równy odporności tej istoty. Odporność na czary działa jak {g|Encyclopedia:Armor_Class}KP{/g} przeciw magicznym {g|Encyclopedia:Attack}atakom{/g}. Do tego testu wlicza się wszelkie zmiany poziomu rzucającego.\nPole „Odporność na czary” i opis czaru mówią, czy odporność chroni przed nim istoty. W wielu przypadkach odporność na czary działa tylko wtedy, gdy czar obiera odporną istotę za cel, a nie wtedy, gdy istota natrafi na już działający czar.\nOkreślenia „przedmiot” i „nieszkodliwy” znaczą dla odporności na czary to samo, co dla {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Istota z odpornością na czary musi dobrowolnie ją obniżyć (w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g}), by takie czary działały na nią bez testu poziomu rzucającego."
+  },
+  "dd4ea05c-ab14-4df3-bd57-bdcca496215f": {
+    "src": "e849ff7b4ee8",
+    "pl": "{mf|Pokonałeś|Pokonałaś} władczynię demonów Areshkagal."
+  },
+  "dd84a7f6-6d1b-4079-b5d9-406415f3dc9f": {
+    "src": "44b79dee7d0c",
+    "pl": "Wola wyraża twoją odporność na wpływ na umysł i na wiele efektów magicznych.\nGdy padasz ofiarą niezwykłego lub magicznego {g|Encyclopedia:Attack}ataku{/g}, zwykle przysługuje ci {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, który pozwala uniknąć efektu lub go zmniejszyć. Tak jak test ataku, rzut obronny to rzut {g|Encyclopedia:Dice}k20{/g} plus premia zależna od klasy i poziomu oraz powiązanego atrybutu. Do rzutów obronnych na Wolę dodajesz modyfikator z {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "de3feeee-9bc3-419f-90fc-0f31826ae5b1": {
+    "src": "e79643bdf531",
+    "pl": "Axis to plan Sfery Zewnętrznej poświęcony powszechnemu prawu, którego nie kala walka dobra ze złem. Ma kształt gigantycznego miasta i jest lśniącym przykładem doskonałego porządku i harmonii, który wyrasta z kłębiącego się Maelstromu. W obrębie złotych murów planu ulice są idealnie uporządkowane i czyste, budynki wyglądają jak wzorce stylów architektonicznych niemal każdej kultury Wielkich Zaświatów, a mieszkańcy dążą do życia w doskonale zestrojonej harmonii."
+  },
+  "de541854-2892-4425-b721-2e8ce317ba65": {
+    "src": "998b40c5cd9b",
+    "pl": "Ten owadzi koszmar przewyższa słonia i włada kosą z kości. Jego skrzydła to roje gryzących much, a w nieludzkich oczach błyszczy okrutna inteligencja. Wielu uczonych uważa, że Deskari, władca demonów, przepaści, plag i szarańczy, zwiastuje apokalipsę. Swoje królestwo wyrzeźbił w surowej materii Otchłani wielką kosą, Tnącą Szczeliny. Wykuł ją ze szczątków dziwnej istoty, z którą jego ojciec Pazuzu spółkował dziesiątki tysięcy lat temu.\nDeskari i jego kult długo nękali północny kraj Sarkoris, aż Aroden zapędził kultystów do Jeziora Mgieł i Zasłon. Po śmierci Arodena wpływ Deskariego na Golarion dojrzał jednak i pękł jak wrzód, zmieniając Sarkoris w nawiedzoną przez demony Ranę Świata."
+  },
+  "de63398e-31ae-4cf6-93a1-eedf85060b45": {
+    "src": "b87273d2eaf6",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Yozzowi zrzucić narzuconą mu rolę męczennika i {mf|zyskałeś|zyskałaś} w nim sojusznika."
+  },
+  "de767cb3-8811-4a6f-8364-1cdd1c2627b6": {
+    "src": "2d4ee7dde156",
+    "pl": "Trafienie krytyczne"
+  },
+  "ded9ceb8-f08f-4fbe-80d2-a57676cb085e": {
+    "src": "629f05c547fb",
+    "pl": "Jernaugh"
+  },
+  "df305bcc-0be4-4f06-8825-d4146f444cc4": {
+    "src": "cbeb2418b01b",
+    "pl": "Nieznany"
+  },
+  "df951fe6-1586-4056-b99a-cb362cd8c54a": {
+    "src": "bd3a044a573c",
+    "pl": "W przygodzie „Władca niczego” Sendri i Penta zginęli, rzucając wyzwanie władcy demonów Sithhudowi."
+  },
+  "dfbad278-1578-424b-b6ab-0e2e07648b3d": {
+    "src": "6c21ad441388",
+    "pl": "Terendelev"
+  },
+  "e078289b-6b3c-4106-b094-8c155c61a230": {
+    "src": "54bf0dda4b11",
+    "pl": "{mf|Wywróciłeś|Wywróciłaś} Targi Ciał do góry nogami: {mf|zabiłeś|zabiłaś} łowców niewolników i {mf|uwolniłeś|uwolniłaś} niewolników."
+  },
+  "e0d91160-6c3c-4ae0-82d9-a08d392562dd": {
+    "src": "ba4949effd26",
+    "pl": "Waga (malejąco)"
+  },
+  "e1719b2b-10bb-46d2-954a-faa6488e07a5": {
+    "src": "77bedda17829",
+    "pl": "Varisia"
+  },
+  "e19e3d09-bc15-41f1-9179-223e2947ef6a": {
+    "src": "fd07993cfebe",
+    "pl": "Podstępem {mf|nakłoniłeś|nakłoniłaś} kultystów, by zastawili pułapkę w Szarym Garnizonie."
+  },
+  "e1b039ff-45fd-417a-8143-68b823b979fc": {
+    "src": "e206262d319c",
+    "pl": "Specjalny modyfikator wynikający z przynależności do danej {g|Encyclopedia:Race}rasy{/g}."
+  },
+  "e1c87216-776c-47a1-b1af-fa6c864320e4": {
+    "src": "f32aaa50fb31",
+    "pl": "Twojej relacji z Daeranem trudno nazwać miłością. Opiera się raczej na namiętności, wzajemnym zrozumieniu i pragnieniu, by w pełni cieszyć się życiem."
+  },
+  "e25146fc-a736-431b-a1fd-44fb49482dc8": {
+    "src": "bf0168d7b2e7",
+    "pl": "W przemowie do swoich ludzi {mf|ogłosiłeś|ogłosiłaś} decyzję: po zwycięstwie porzucisz stanowisko i ruszysz w podróż."
+  },
+  "e2727012-31a2-4719-9e5a-cc1f66049375": {
+    "src": "cfedd236f1b2",
+    "pl": "Razem z Seelah {mf|udaremniłeś|udaremniłaś} spisek demonów, {mf|ochroniłeś|ochroniłaś} narzeczoną Elana i {mf|ocaliłeś|ocaliłaś} go przed rozpaczą."
+  },
+  "e2ab54be-293f-4aec-a2b9-92d712e1fc9c": {
+    "src": "534217cdd65b",
+    "pl": "{mf|Zdradziłeś|Zdradziłaś} Radę i {mf|przeszedłeś|przeszłaś} na stronę Nocticuli."
+  },
+  "e2c02200-55df-4790-9ba4-3d1328d24c16": {
+    "src": "7c2965d0ec6d",
+    "pl": "Gdy {mf|wpadłeś|wpadłaś} w zasadzkę w Obozie Psiego Serca, Jannah Aldori uciekła, zostawiła cię w opałach i zdezerterowała z Orlej Straży."
+  },
+  "e31a3964-40e8-4b35-af97-03f86c512a5d": {
+    "src": "b3f278fb1ec4",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Płatnerzowi dokończyć eksperyment na Finneanie."
+  },
+  "e37ceffd-121b-4a25-8a68-c50f48ed21e0": {
+    "src": "e540748385a0",
+    "pl": "{mf|Pozwoliłeś|Pozwoliłaś} Camellii zamordować oszusta podającego się za Trevera Vaenica."
+  },
+  "e387a0fa-63ce-4cd8-b6ff-bd210d8d6d72": {
+    "src": "926ac4fc8cf9",
+    "pl": "Numeria, niegdyś wschodząca potęga gotowa zjednoczyć sąsiadów pod swoim sztandarem, popadła dziś w ruinę. Dzikość i nauka istnieją tu obok siebie. Do wraku gwiezdnego statku z odległego świata ściągają technomanci z całego Golarionu, by badać i wykorzystywać cuda techniki znalezione w nieziemskich ruinach. Tymczasem plemiona prymitywnych barbarzyńców trzymają się odwiecznych tradycji i odrzucają technikę na rzecz własnych umiejętności i sprawności w walce. W tym kraju, pod pozorem postępu techniki i dobra cywilizacji, garstka wybranych rządzi podbitym narodem jak despoci i tyrani, a własną władzę i panowanie stawia wyżej niż dobro obywateli."
+  },
+  "e3a9a34d-1fac-46cf-a89f-b58a2601de51": {
+    "src": "96b10826ac18",
+    "pl": "Rzeczne Królestwa"
+  },
+  "e43de05a-754c-4fa4-991d-0d33fcf1c767": {
+    "src": "e00b7065984d",
+    "pl": "Karwasze"
+  },
+  "e4456d51-9318-4dae-b429-db0bab58e380": {
+    "src": "d00edd332f47",
+    "pl": "Epoka Węży"
+  },
+  "e45f5f81-bc2d-4465-a2b7-642e004273a6": {
+    "src": "2f56c01dd674",
+    "pl": "Kuthona"
+  },
+  "e46849f4-e037-484a-be1d-422c41020a17": {
+    "src": "b83b86ff3884",
+    "pl": "Nidal to jeden z najstarszych krajów Avistanu, założony w niezliczonych latach Epoki Ciemności. Choć dziś podlega sąsiedniemu piekielnemu Cheliaxowi, zachował sporą autonomię i realizuje własne mroczne cele."
+  },
+  "e47c9ad6-e6f9-47e6-adc4-2ec79f329b61": {
+    "src": "d55ab9a61377",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Sosiela, że jego brat jest prawdziwym bohaterem."
+  },
+  "e4a466ce-1159-43c5-952e-98b1449a4467": {
+    "src": "9cac57bb7d27",
+    "pl": "Crinukh"
+  },
+  "e4a68595-e1e1-48d6-9544-50e996d024c4": {
+    "src": "714537531b02",
+    "pl": "Małe miasto handlowe w Numerii, niedaleko granicy z Rzecznymi Królestwami. Większość krzyżowców mija je w drodze znad Morza Wewnętrznego do Rany Świata. Gdy Kevoth-Kul, Czarny Władca Numerii, wygnał Stowarzyszenie Pathfinder ze swojej stolicy i spalił jego siedzibę do gołej ziemi, w tym mieście powstała nowa."
+  },
+  "e4dbd7fd-c0ac-4cb8-8a28-aa0ac019e50b": {
+    "src": "a39e9d9816a9",
+    "pl": "Oczy"
+  },
+  "e552f488-9310-4845-9efb-ebc8423b72ee": {
+    "src": "d16777d29b5d",
+    "pl": "Dzięki melodii otrzymanej od kapłanów Desny {mf|zdołałeś|zdołałaś} porozmawiać w wizjach z tajemniczą nieznajomą."
+  },
+  "e57bd72b-b484-43e1-82e7-4ed0e4085167": {
+    "src": "a17634af27bd",
+    "pl": "Azlant"
+  },
+  "e5a5d23e-6423-4373-b16b-5532d01026b1": {
+    "src": "2788ad0ab4a1",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża bystrość postaci, która pozwala jej zauważać drobne szczegóły, dostrzegać nadchodzące niebezpieczeństwo i poznawać, że ktoś kłamie lub zachowuje się podejrzanie. {g|Encyclopedia:Perception}Percepcja{/g} pozwala postaci odczytywać tajne wiadomości, mieć przeczucia, zauważać istoty i szczegóły, przeszukiwać miejsca, wyczuwać intencje i tak dalej."
+  },
+  "e5a9013a-39b1-4c39-9450-1c4fdf0c7077": {
+    "src": "2269a01a19b4",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Nenio i {mf|zostałeś|zostałaś} jej przyjacielem. A nawet {mf|przekonałeś|przekonałaś} ją, żeby to zapamiętała."
+  },
+  "e5e94f49-4bf6-4813-b4d7-8e4e9ede3d11": {
+    "src": "1710782c5d15",
+    "pl": "Broń"
+  },
+  "e607a1e8-7306-48c0-893c-4a360df47ea0": {
+    "src": "e33c6ad864b7",
+    "pl": "Dodaje 3000 punktów finansów. Morale krucjaty wzrasta o 30."
+  },
+  "e65cea84-9f83-4a03-b3dd-d9a231b0895a": {
+    "src": "af9b3b15f6c7",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża wiedzę postaci o świecie natury. {g|Encyclopedia:Lore_Nature}Znawstwo (natura){/g} pozwala postaci polować, rozpoznawać potwory, przypominać sobie wiedzę o podziemiach i naturze, skórować zwierzęta, unikać losowych spotkań i tak dalej."
+  },
+  "e683016b-906b-4302-a118-cb84e19ba5b4": {
+    "src": "efff193d7879",
+    "pl": "Po podróży w czasie {mf|zmieniłeś|zmieniłaś} bieg wydarzeń: nie {mf|dopuściłeś|dopuściłaś} do kradzieży Miecza Męstwa i {mf|ochroniłeś|ochroniłaś} Drezen przed upadkiem."
+  },
+  "e7283d67-8a15-48ab-bd9e-faee7eb23242": {
+    "src": "e8daf418b32d",
+    "pl": "W wizji z jaskiń pod Kenabres {mf|zobaczyłeś|zobaczyłaś}, jak anioła Lariela i jego towarzyszkę zdradzili ich kompani."
+  },
+  "e73aac5a-0a1b-449f-ac8c-ef79140f1949": {
+    "src": "78f1d3b8f9e8",
+    "pl": "{mf|Odmówiłeś|Odmówiłaś} mieszania się w problemy Mendev i {mf|uwolniłeś|uwolniłaś} Drezen od jego wpływów."
+  },
+  "e75b9742-5be8-4322-a6df-9e9890e9ec28": {
+    "src": "b673d8ef0dd9",
+    "pl": "Irabeth straciła życie w Iz."
+  },
+  "e7c8d9c1-f870-47ee-9107-4cbec4e353e0": {
+    "src": "ddfc70656930",
+    "pl": "Zbliżyliście się do siebie z Daeranem, ale nie jest on do końca pewien, jak głębokie jest jego uczucie."
+  },
+  "e817d2c0-646a-46bc-b94e-b433b9cb8f1e": {
+    "src": "a4fca274a424",
+    "pl": "W przygodzie „Władca niczego” Penta poświęciła się, by pomyślnie zakończyć rytuał."
+  },
+  "e8945bf5-6182-4c41-8328-ab08b2d4af97": {
+    "src": "591e2a1ef6e2",
+    "pl": "{mf|Zdobyłeś|Zdobyłaś} serce Daerana."
+  },
+  "e8996e63-9cca-4c46-9e2a-fe3fff470d10": {
+    "src": "3166444dfd68",
+    "pl": "Mocą eona {mf|odwróciłeś|odwróciłaś} skutki rytuału Vorimeraak, który okalecza śmiertelnych demonicznym skażeniem."
+  },
+  "e8ae6f94-22ff-471d-be93-d4cf36866a81": {
+    "src": "76d35d3878cd",
+    "pl": "Czas rzucania"
+  },
+  "e8bf5018-5935-4e6c-bb4e-281706df52dd": {
+    "src": "80d3353e4684",
+    "pl": "Trzecia warstwa Piekła, Erebus, to niekończący się loch pod Piekielnym Miastem Dis. To tutaj arcydiabeł Mammon prowadzi księgi Piekła i rozlicza wszystko, co wydano w piekielnym królestwie."
+  },
+  "e907de99-e0f0-4a67-bef1-84df635b973b": {
+    "src": "6d74de910643",
+    "pl": "Mendev"
+  },
+  "e945e745-823a-4e45-bd05-3fa23b9b04c5": {
+    "src": "675e31845ae7",
+    "pl": "W przygodzie „Władca niczego” Sendri poświęcił się, by pomyślnie zakończyć rytuał."
+  },
+  "e98721a3-0516-4f8e-82c3-a4171e427e27": {
+    "src": "aed478371e05",
+    "pl": "Proteany to nieodgadniony gatunek przybyszów, zrodzony z pierwotnego chaosu Maelstromu i będący jego wcieleniem."
+  },
+  "ea33a5f7-1722-4e91-be36-a1dc01b2c9c5": {
+    "src": "74ba4ffd1868",
+    "pl": "Wspólne przygody przekonały Ember, by nadal wierzyła we wrodzoną dobroć ludzi, i nie tylko ludzi."
+  },
+  "ea373e51-a433-4eea-93f4-3fd2fecd1501": {
+    "src": "4c22dd3c20d0",
+    "pl": "W twoich rękach, rękach prawdziwego paladyna, miecz Blask zyskał nową moc."
+  },
+  "ea878532-2d80-4963-8b26-b94d40f9ed0c": {
+    "src": "fe2b84b74c04",
+    "pl": "{mf|Puściłeś|Puściłaś} wolno vrocka Vorimeraak."
+  },
+  "eaa5a721-cbe8-4e69-92d5-def2910863d3": {
+    "src": "6d2abeb215d1",
+    "pl": "{mf|Uwolniłeś|Uwolniłaś} anioły uwięzione w Kamieniach Strażniczych."
+  },
+  "eabd6897-9ae6-4d7b-b674-1331b3b2d949": {
+    "src": "c51ded2264ef",
+    "pl": "Dodaje 1500 punktów doświadczenia wojskowego."
+  },
+  "eb8a7fdd-8612-46b0-b425-46f69588bb8b": {
+    "src": "776b2c953348",
+    "pl": "Nazwa (od Z do A)"
+  },
+  "ec11f1e0-72fd-46ae-9b42-1405315ed71b": {
+    "src": "86135c72a37e",
+    "pl": "Na długo przed otwarciem Rany Świata władca demonów Deskari wiedział o słabości tkanki Planu Materialnego w Sarkoris. W intrydze rozłożonej na pokolenia Pan Zastępu Szarańczy założył w całym północno-wschodnim Avistanie wiele kultów. Zwieńczyła ją przemiana najpotężniejszego z jego kapłanów w Echo Deskariego, awatara, który mógł sprowadzić Deskariego do Sarkoris i wyrwać w rzeczywistości dziurę do Zgrzytających Szczelin. Plan udaremniła dopiero bezpośrednia interwencja boga Arodena, który w 4433 roku zepchnął Echo Deskariego i jego armie do Jeziora Mgieł i Zasłon. Od tamtej pory Echo nieustępliwie nienawidzi ludzkości, a zwłaszcza wyznawców Arodena."
+  },
+  "ec50c2ba-4b97-4ef7-aa5e-57950096277c": {
+    "src": "3020021c23e1",
+    "pl": "Anevia i Irabeth odeszły, bo nie mogły znieść tego, kim się {mf|stałeś|stałaś}."
+  },
+  "ec8fb3c6-5758-4928-a299-3934bf1cc54a": {
+    "src": "c2205e50cf99",
+    "pl": "{mf|Walczyłeś|Walczyłaś} o wolność z niezłomnym zapałem i {mf|odniosłeś|odniosłaś} zwycięstwo."
+  },
+  "ec9a0a4c-0b79-4cd4-ad93-b59d327f10a7": {
+    "src": "2d4ee7dde156",
+    "pl": "Trafienie krytyczne"
+  },
+  "ec9a802a-97d2-409e-a8f6-3610d7b3da01": {
+    "src": "0c8bcd0c7094",
+    "pl": "{g|Encyclopedia:Dexterity}Zręczność{/g} określa zwinność, refleks i równowagę. To najważniejszy atrybut łotrzyków, kluczowy też dla postaci, które chcą się wyróżniać w walce bronią dystansową, taką jak łuk czy proca. Przydaje się również postaciom w lekkim lub średnim pancerzu albo zupełnie bez pancerza.\nJeśli Zręczność postaci spadnie do 0, postać zostaje unieruchomiona.\nModyfikator ze Zręczności stosuje się do:\n{g|Encyclopedia:RangedAttack}Ataków dystansowych{/g} łukami, kuszami i toporami do rzucania oraz wielu dystansowych {g|Encyclopedia:Attack}ataków{/g} {g|Encyclopedia:Spell}czarami{/g}, takimi jak {g|SpellsScorchingRay}palący promień{/g} czy {g|SpellsSearingLight}palące światło{/g}.\n{g|Encyclopedia:Armor_Class}Klasy Pancerza{/g} (KP), o ile postać jest w stanie zareagować na atak.\n{g|Encyclopedia:Saving_Throw}Rzutów obronnych na Refleks{/g}, by unikać kul ognia i innych ataków, przed którymi można uciec szybkim ruchem.\n{g|Encyclopedia:Check}Testów{/g} {g|Encyclopedia:Mobility}Mobilności{/g}, {g|Encyclopedia:Trickery}Złodziejstwa{/g} i {g|Encyclopedia:Stealth}Skradania się{/g}."
+  },
+  "ecbd06e8-6f76-45c5-ba1f-10e4508165af": {
+    "src": "1a746038d8a7",
+    "pl": "Rana Świata, nawiedzone przez demony pustkowie na północnym krańcu środkowego Avistanu, to zaraza przeciwna naturze: szczelina do Otchłani otwarta na Planie Materialnym. Pojawiła się tuż po śmierci boga Arodena, na początku Epoki Zaginionych Wróżb, i jest zapewne największym zagrożeniem dla życia na Golarionie."
+  },
+  "ecef418e-5c02-4115-bceb-c050b8a5e3ca": {
+    "src": "ffc8db6776fc",
+    "pl": "Ta {g|Encyclopedia:Skills}umiejętność{/g} wyraża zmysł równowagi i koordynację postaci, w tym manewry w powietrzu, gimnastykę i akrobacje.\n{g|Encyclopedia:Mobility}Mobilność{/g} pozwala postaci poruszać się blisko przeciwników bez prowokowania {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}, utrzymać równowagę, uwolnić się z więzów, złagodzić upadek, przecisnąć się przez wąskie przejścia i tak dalej."
+  },
+  "ed0fd4a9-07a5-4f57-b5ba-69089f36cde8": {
+    "src": "bffe6547a074",
+    "pl": "W Mendev, gdy mówi się o poległych bohaterach krucjaty, zawsze pada imię Yaniel. Żarliwa młoda wojowniczka zdobyła serca wszystkich odwagą, bezgraniczną wiarą w Iomedae i pogodnym usposobieniem. Gdy Drezen padło przez zdradę demonów i na ulicach zaczęła się rzeź, Yaniel osłaniała ucieczkę uchodźców. Ocaliła życie wielu przyjaciołom i cywilom kosztem własnego."
+  },
+  "ed1ba3e8-fc1a-4afb-8bcb-0e678194119b": {
+    "src": "e703ce4e1963",
+    "pl": "Dzięki tobie Bajarz odzyskał pamięć i wybrał ścieżkę przewodnika dusz Pharasmy."
+  },
+  "ede4cc6d-8d44-4a9c-b126-f3d31fcdbfda": {
+    "src": "992229f25426",
+    "pl": "Imperium Padyszacha Keleszu"
+  },
+  "ede91f25-0c96-4496-bac1-96065658e485": {
+    "src": "9897c691aac4",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Greybora, by wrócił do rodziny."
+  },
+  "ee02989a-83fc-4d3a-9dc8-976f769234e0": {
+    "src": "cb43f1c59ee3",
+    "pl": "{g|Encyclopedia:Intelligence}Intelekt{/g} określa, jak dobrze postać się uczy i rozumuje. Atrybut ten jest ważny dla czarodziejów, bo na wiele sposobów wpływa na {g|Encyclopedia:Spell}rzucanie czarów{/g}.\nJeśli Intelekt postaci spadnie do 0, postać traci przytomność. Niektóre istoty nie mają wartości Intelektu. Ich modyfikator do wszystkich {g|Encyclopedia:Skills}umiejętności{/g} i {g|Encyclopedia:Check}testów{/g} opartych na Intelekcie wynosi +0. Istoty kierujące się zwierzęcym instynktem mają Intelekt 1 lub 2. Każda istota, która rozumie mowę, ma co najmniej 3.\nModyfikator z Intelektu wpływa na:\n• Liczbę punktów umiejętności zdobywanych na każdym poziomie. Postać zawsze zyskuje co najmniej 1 punkt umiejętności na poziom.\n• Testy umiejętności Wiedza.\n• Uwaga: czarodzieje i alchemicy otrzymują dodatkowe czary zależnie od Intelektu. Minimalny Intelekt potrzebny czarodziejowi do rzucenia czaru to 10 + poziom czaru."
+  },
+  "ee0f8c56-10b9-4add-ad67-4bb23da76d14": {
+    "src": "5025b6bb14b8",
+    "pl": "Mimo dezaprobaty Yozza {mf|walczyłeś|walczyłaś} na arenie zwanej Bitewną Rozkoszą."
+  },
+  "ee4e416d-c1ce-42e2-97b6-d653133cd9d9": {
+    "src": "a41f9359e27f",
+    "pl": "Gdy {mf|błądziłeś|błądziłaś} po oblężonym Kenabres, demony przejęły inicjatywę i zadały obrońcom miasta ciężkie straty."
+  },
+  "ee8337f8-9caf-4256-b5d4-564ae4cf1757": {
+    "src": "04b1982f4ee3",
+    "pl": "Zagrożenie ze strony demonów zjednoczyło po stronie krzyżowców najróżniejsze istoty. Była wśród nich srebrna smoczyca Terendelev, która przez wiele lat chroniła Kenabres i wspierała armię królowej Galfrey. To potęga i odwaga Terendelev powstrzymały w 4692 roku hordy balora Khorramzadeha. Jednak nawet srebrna smoczyca była bezradna, gdy w Kenabres pojawił się sam władca demonów Deskari. Zginęła na twoich oczach, do ostatniego tchu broniąc miasta i jego mieszkańców."
+  },
+  "ef02cd2e-b59c-4cf6-8017-e1a3e7ac1250": {
+    "src": "456bafd0dabf",
+    "pl": "W Kenabres nie {mf|przeszkodziłeś|przeszkodziłaś} w egzekucji arcykapłana Desny."
+  },
+  "ef3e23cc-1924-480e-84ce-a56b6ac7cb23": {
+    "src": "792563a39940",
+    "pl": "Nie {mf|udaremniłeś|udaremniłaś} spisku demonów i nie {mf|ocaliłeś|ocaliłaś} narzeczonej Elana, przez co pogrążył się w rozpaczy."
+  },
+  "ef4e45db-b07b-4e21-8ef2-3d739e72aec2": {
+    "src": "a19a4fd04a3a",
+    "pl": "W przygodzie „Władca niczego” główny bohater i przywódca oddziału poświęcił się, by pomyślnie zakończyć rytuał."
+  },
+  "ef7d01dd-eb0d-41c6-b607-00d426616c75": {
+    "src": "6792c5f933f1",
+    "pl": "{mf|Wymazałeś|Wymazałaś} się z linii czasu, ale w ostatnim odruchu {mf|pozwoliłeś|pozwoliłaś} towarzyszom zachować wspomnienia o tobie."
+  },
+  "ef88d69c-1842-4d93-b8da-d99820aafb44": {
+    "src": "8a91ab70accb",
+    "pl": "Podczas spotkania z Hosillą i demonem Savamelekhem {mf|oparłeś|oparłaś} się krwawemu szałowi i {mf|przebudziłeś|przebudziłaś} w sobie Światło Niebios."
+  },
+  "efa55789-08cb-4635-8829-1172badc8c98": {
+    "src": "5a17f6c956bb",
+    "pl": "{mf|Zniszczyłeś|Zniszczyłaś} Kamień Strażniczy i {mf|odesłałeś|odesłałaś} jego więźniów na plany, do których należą."
+  },
+  "efb19a58-c72c-4d45-ba09-4efc08fca151": {
+    "src": "f277845b984b",
+    "pl": "Główna strzelnica zapewnia cotygodniowy przyrost rekrutów: {g|AxeThrowers}[Łowcy z toporami]{/g}, potężni, ale wrażliwi wojownicy dystansowi. Wszyscy {g|Archers}[Łucznicy]{/g} awansują na jednostkę {g|AxeThrowers}[Łowcy z toporami]{/g}."
+  },
+  "f18614c5-136a-49dc-8012-081be307faf0": {
+    "src": "d15c31fe7cf3",
+    "pl": "Kostchtchie"
+  },
+  "f1adc20c-a1af-4dbd-b92a-293c4456487d": {
+    "src": "d290082e4e4c",
+    "pl": "Podczas szturmu na Drezen dobrze {mf|spisałeś|spisałaś} się jako dowódca i {mf|zachowałeś|zachowałaś} większą część armii."
+  },
+  "f21e565f-612f-4e07-a3d1-ea212c978ac6": {
+    "src": "5ad06bcd6293",
+    "pl": "Podczas szturmu na Drezen nie {mf|sprostałeś|sprostałaś} roli dowódcy i twoja armia poniosła ciężkie straty."
+  },
+  "f280834b-13a2-412d-9a42-18624846f073": {
+    "src": "06d58c51b619",
+    "pl": "Katapesh to kraj handlu, w którym sprzedaje się każdy możliwy towar, od zwyczajnego po egzotyczny. Na bazary Katapesh zjeżdżają kupcy z całego świata, a nawet z innych planów. Dwa z głównych towarów eksportowych to pesz i niewolnicy."
+  },
+  "f2bf7caa-1ff7-46be-a67b-ea2de3d71264": {
+    "src": "17d5dbe8172a",
+    "pl": "{mf|Zaatakowałeś|Zaatakowałaś} posiadłość Savamelekha, twórcy mieszańców."
+  },
+  "f2eda64b-b8e5-4b8f-93b8-2a9c66af4537": {
+    "src": "0fb32a90163c",
+    "pl": "Uratowanych aasimarów {mf|wysłałeś|wysłałaś} do Nexusu."
+  },
+  "f312da8f-8fcd-40ce-a71f-9f1b805fd63f": {
+    "src": "2c38307d62f7",
+    "pl": "W przygodzie „Władca niczego” Sendri oparł się skażeniu odłamków duszy Sithhuda i poświęcił się, by pomyślnie zakończyć rytuał i osłabić władcę demonów."
+  },
+  "f3145b66-2be9-41d3-b297-93620c62173b": {
+    "src": "e3941f7880af",
+    "pl": "Kiny"
+  },
+  "f36ff40a-68f9-42c7-9e9e-81d88015da5f": {
+    "src": "27d64450fd08",
+    "pl": "(Dobry) Morale krucjaty wzrasta o 35."
+  },
+  "f3a29bb2-0f44-4703-8990-626e3fa67c4a": {
+    "src": "1ad72f753af0",
+    "pl": "W walce gladiatorów {mf|pokonałeś|pokonałaś} zgraję mefitów i {mf|dorobiłeś|dorobiłaś} się zabawnego przydomka."
+  },
+  "f3fbe8a2-2e74-4440-9f3c-5cdc545029f1": {
+    "src": "2643f8f6066a",
+    "pl": "W przygodzie „Władca niczego” nie {mf|odprawiłeś|odprawiłaś} rytuału, który osłabiłby władcę demonów Sithhuda."
+  },
+  "f426dd09-fefd-45cb-8f2e-294909f199f1": {
+    "src": "a57bb4758aa8",
+    "pl": "Nie {mf|posłuchałeś|posłuchałaś} ostrzeżenia Kyada i {mf|wszedłeś|weszłaś} w tajne drzwi, co przypieczętowało los młodego kapłana."
+  },
+  "f46ea0e9-cff0-478b-bdfa-a0ffa88a8abd": {
+    "src": "38136dc4fea2",
+    "pl": "Golarion"
+  },
+  "f4a8769a-780a-4a7f-b23a-2331e9036272": {
+    "src": "c3b87f4cd830",
+    "pl": "Sir Elan"
+  },
+  "f4e0fd15-fb77-41c7-a87d-81a258e60860": {
+    "src": "ee6851f6cb8a",
+    "pl": "Nie {mf|zostałeś|zostałaś} przyjacielem Sosiela i nie {mf|poświęciłeś|poświęciłaś} czasu jego celowi: poszukiwaniom zaginionego brata."
+  },
+  "f5c9828b-d310-427f-a9a5-d946eb682c84": {
+    "src": "e26001ea6581",
+    "pl": "{0} / miesiąc"
+  },
+  "f67da711-66f8-400d-890e-4f4c766bcf05": {
+    "src": "e14dffb1c3fb",
+    "pl": "Nie {mf|zdobyłeś|zdobyłaś} zaufania Daerana i nie {mf|poświęciłeś|poświęciłaś} dość uwagi jego celom i problemom."
+  },
+  "f68e9cad-ebb6-44ec-a498-4f2641be299f": {
+    "src": "a474a2260d09",
+    "pl": "{mf|Pomógłeś|Pomogłaś} Lannowi uwierzyć, że mu ufasz."
+  },
+  "f6e08bb4-f4d1-4985-95ee-0eac7c0a76fc": {
+    "src": "4bfb122dc5cd",
+    "pl": "Kapitan Seilkind"
+  },
+  "f7902aa3-ddbe-4e2a-bc54-f22ffa4711c2": {
+    "src": "ffc8f6ca0ce4",
+    "pl": "{mf|Ocaliłeś|Ocaliłaś} paladynkę Yaniel z niewoli Minagho."
+  },
+  "f7eab873-418e-49c1-b840-d7e5d6c4b71f": {
+    "src": "94c094430929",
+    "pl": "Roztropność (Roz)"
+  },
+  "f8ae8093-457b-4f25-ad0a-c0af1da95dee": {
+    "src": "10515be64abb",
+    "pl": "{mf|Zmieniłeś|Zmieniłaś} przeszłość i {mf|pozwoliłeś|pozwoliłaś} Terendelev uniknąć śmierci."
+  },
+  "f992be58-dc97-42ea-8fa9-d1e92215a263": {
+    "src": "c2c7bbd88d7d",
+    "pl": "Horgus Gwerm"
+  },
+  "f9bfaa41-b52a-417e-9bf7-534dbaab0288": {
+    "src": "74a8d86ad45a",
+    "pl": "Wzgórza Dzierzb wzięły nazwę od wijącej się między nimi rzeki Dzierzby, a ta od licznych stad ptaków, które gniazdują wzdłuż jej brzegów. Głęboka i zasobna w wodę, mogłaby być świetnym szlakiem handlowym, gdyby nie liczne zabójcze bystrza. Wzgórza są równie zwodnicze: zielone i bujne, kryją niezliczone potwory i bandytów."
+  },
+  "f9bfd0b2-f665-46e3-ba46-8c082a25f47c": {
+    "src": "0a7d59575b1b",
+    "pl": "Xanthir Vang"
+  },
+  "f9fd15c8-8efc-436f-9504-dd55a32327f6": {
+    "src": "eb3a5853968a",
+    "pl": "{mf|Uwolniłeś|Uwolniłaś} władcę run Alderpasha."
+  },
+  "fa4fe4aa-6820-46d9-90f8-f02277da0685": {
+    "src": "54b5cf0583df",
+    "pl": "{mf|Przekonałeś|Przekonałaś} Lanna, by został wodzem plemienia."
+  },
+  "fa68c0c3-43f2-4949-bdd4-43fba4b8850a": {
+    "src": "b04a8f0e2a29",
+    "pl": "Velstrac odebrał Sendriemu odłamek duszy Sithhuda."
+  },
+  "fa99ea78-e692-4cde-8518-9901e790e337": {
+    "src": "79dd730a7490",
+    "pl": "Indarah to wojowniczka oread z Garundu, znawczyni historii wojskowości i sztuki wojennej."
+  },
+  "fab9971e-eccf-4ed9-860e-01efc8f1c834": {
+    "src": "64623e696442",
+    "pl": "{mf|Ujawniłeś|Ujawniłaś} swoją anielską moc i {mf|natchnąłeś|natchnęłaś} kapłana Kyada, by stawił czoła kultystce Zanedrze."
+  },
+  "fb26150e-62a1-4af3-aa75-96915c22f79b": {
+    "src": "ab2f8934bf42",
+    "pl": "Epoka Wstąpienia na Tron"
+  },
+  "fb393da2-92c6-4a49-8fc0-93590cf596de": {
+    "src": "7b50d3e8a065",
+    "pl": "HBAO"
+  },
+  "fb5948b1-ff1c-40f3-87f3-5aa7c033a9bd": {
+    "src": "6a3390d94e84",
+    "pl": "{mf|Zdołałeś|Zdołałaś} utrzymać przy życiu Devala, więźnia, którego kultyści zamierzali złożyć w ofierze."
+  },
+  "fba0f4ca-e71b-4187-a2c0-564ef7a1ccc9": {
+    "src": "ddec1845daa1",
+    "pl": "Piekielny Cheliax pozostaje jedną z największych potęg wojskowych regionu Morza Wewnętrznego. Panuje nad Łukiem Arodena, przejściem między Morzem Wewnętrznym a Oceanem Arkadyjskim, dlatego odgrywa też kluczową rolę w dużej części handlu regionu. Choć jest dziś tak ważny, blednie wobec swojej dawnej imperialnej chwały. Dzisiejszy Cheliax cierpi od skrajnego diabolizmu i tyranii, przez co nie może w pełni wykorzystać swoich możliwości. Miejscowi obserwatorzy, w tym nowa szlachta Cheliaxu, mocno wierzą, że to Asmodeus i Piekło służą Cheliaxowi i pomagają utrzymać potęgę niezbędną, by zajął należne mu miejsce wśród czołowych krajów Morza Wewnętrznego."
+  },
+  "fbb8ec06-b40a-4e95-ad34-a35cfef40d15": {
+    "src": "9c4e3718e6ba",
+    "pl": "Nieśmiertelne Księstwo Ustalavu to spowity mgłą kraj niezliczonych okropności, niegdyś dumne królestwo, które przez wieki cierpiało w szponach Szepczącego Tyrana."
+  },
+  "fbbd3086-4729-4367-82d2-1ba4400d7168": {
+    "src": "e2c9fbd7b600",
+    "pl": "Zaginione królestwo Ghol-Gan to pradawne imperium cyklopów, które obejmowało dzisiejsze Kajdany i wyspę Mediogalti, a także południe Rozmokłych Ziem i część zachodnich Przestworzy Mwangi. Jest starsze niż Azlant, a szczyt potęgi osiągnęło w Epoce Węży. Jego magowie wplatali swoją sztukę w budynki i inne budowle, więc niektóre przetrwały próbę czasu. Większość dzisiejszej wiedzy o Ghol-Gan przyniosły wyprawy do tych niezwykle niebezpiecznych ruin."
+  },
+  "fc286e12-74ef-44ae-b518-56234f451922": {
+    "src": "1261060c066f",
+    "pl": "{mf|Odstraszyłeś|Odstraszyłaś} Arueshalae."
+  },
+  "fc4459d3-7139-4f1d-bfd2-2bb3db13b20f": {
+    "src": "137eed759508",
+    "pl": "Hajoth Hakados"
+  },
+  "fc4d8233-bad9-4b09-9c38-0b2ba9d575e7": {
+    "src": "10e3af0fa442",
+    "pl": "Cheliax"
+  },
+  "fc508481-3951-421f-b688-505941be4be3": {
+    "src": "14ec2d3c8f6d",
+    "pl": "{g|Encyclopedia:Knowledge_World}Wiedza (o świecie){/g} ({g|Encyclopedia:Intelligence}INT{/g}; tylko wyszkolone)"
+  },
+  "fc62e6ac-27b2-4c12-8564-f104d0df9f5f": {
+    "src": "6df1bb18a59a",
+    "pl": "Umiejętność"
+  },
+  "fc99aead-a217-4620-b6c2-582d5411030c": {
+    "src": "4f0110610788",
+    "pl": "Epoka Przeznaczenia"
+  },
+  "fcbec699-c95e-4741-bcb6-bc33b3a450c7": {
+    "src": "20969e9389fd",
+    "pl": "Taldor"
+  },
+  "fcd8ffed-85ff-4f7a-aefb-7c12dc25418b": {
+    "src": "2313843e605b",
+    "pl": "{mf|Doprowadziłeś|Doprowadziłaś} Woljifa do przyjęcia jego demonicznej natury i dziedzictwa."
+  },
+  "fcec3a16-5918-4fda-ae0e-c535f95cf4de": {
+    "src": "47fd99570982",
+    "pl": "Trzeci dzień tygodnia. Dzień pracy."
+  },
+  "fd2c1441-81d9-492b-82c2-368bf6d9557a": {
+    "src": "ebdac58f743e",
+    "pl": "Nie {mf|pozwoliłeś|pozwoliłaś} Shamirze stłumić twojej woli magią, czym publicznie {mf|upokorzyłeś|upokorzyłaś} faktyczną władczynię Alushinyrry."
+  },
+  "fe512fcc-ad27-4d76-82db-44168f7c442f": {
+    "src": "dda55997352b",
+    "pl": "Wytrwałość wyraża twoją zdolność znoszenia bólu i ataków na zdrowie i siły życiowe.\nGdy padasz ofiarą niezwykłego lub magicznego ataku, zwykle przysługuje ci {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, który pozwala uniknąć efektu lub go zmniejszyć. Tak jak test ataku, rzut obronny to rzut {g|Encyclopedia:Dice}k20{/g} plus premia zależna od klasy i poziomu oraz powiązanego atrybutu. Do rzutów obronnych na Wytrwałość dodajesz modyfikator z {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "feb1b68f-c984-41e0-b56c-8acf4d88ddbe": {
+    "src": "498abf0e0f6d",
+    "pl": "Pierwszy dzień tygodnia. Zwykle dzień pracy, choć niektóre religie odprawiają nocą ceremonie."
+  },
+  "fec11220-abb9-4ee1-b337-cc7b51b47d3b": {
+    "src": "e02a3acf4c7d",
+    "pl": "Wenduag otworzyła się przed tobą i opowiedziała ci o swoim ojcu."
+  },
+  "fecea765-8df3-45d4-866a-61b1eacc8d0c": {
+    "src": "9023fd84bf57",
+    "pl": "{mf|Oszczędziłeś|Oszczędziłaś} szamankę Soanę i {mf|pozwoliłeś|pozwoliłaś} jej stworzyć nowego strażnika lasu."
+  },
+  "ff389383-1f53-4c7c-b3b5-1498fa8f55c0": {
+    "src": "030c926e794f",
+    "pl": "Poziom postaci"
+  },
+  "ff740f7e-5cd3-492e-9c81-633d0e453f55": {
+    "src": "fa5a34417fa9",
+    "pl": "Cała szkolona piechota i jednostki dystansowe zyskują zdolność {g|CunningTactics}[Przebiegła taktyka]{/g}."
+  },
+  "ffd3c657-3515-4c7e-8523-4b8a4f7481c4": {
+    "src": "1b0b79f7c936",
+    "pl": "Garund"
+  },
+  "ffe7318d-f09f-48c9-8bcd-ee100193e38a": {
+    "src": "490f2ed1a22a",
+    "pl": "SSR"
+  }
+}

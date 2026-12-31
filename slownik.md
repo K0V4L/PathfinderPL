@@ -86,3 +86,30 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Domeny: Liberation, Community, Healing, Rune, Undead, Travel | wyzwolenie, społeczność, leczenie, runy, nieumarli, podróż |
 
 W komunikatach interfejsu unikaj form zależnych od płci gracza. W dialogach używaj `{mf|męska|żeńska}`.
+
+## Postacie, miejsca i świat (dodane przy zapisie decyzji gracza)
+
+| Angielski | Polski |
+|---|---|
+| Storyteller / Suture / Bladesmith | Bajarz (m) / Szew (m) / Płatnerz |
+| Hand of the Inheritor / Inheritor | Ręka Dziedziczki (m) / Dziedziczka |
+| Xanthir the Plagued One | Xanthir Zadżumiony |
+| Lady in Shadow / Shamira the Ardent Dream | Pani w Cieniu / Shamira, Płomienny Sen |
+| Spinner of Nightmares / Den of Sweet Horror | Tkaczka Koszmarów / Nora Słodkiej Grozy |
+| Defender's Heart / Gray Garrison / Tower of Estrod / Shield Maze | Serce Obrońcy / Szary Garnizon / Wieża Estroda / Labirynt Tarczy |
+| Midnight Fane / Ivory Sanctum / Threshold / Lost Chapel | Nocna Świątynia / Sanktuarium z Kości Słoniowej / Próg / Zaginiona Kaplica |
+| Midnight Isles / Fleshmarkets / Battlebliss / Ten Thousand Delights | Nocne Wyspy / Targi Ciał / Bitewna Rozkosz / Dziesięć Tysięcy Rozkoszy |
+| Blackwing Library / Next-Door Theater / Half Measure | Biblioteka Czarnego Skrzydła / Teatr z Sąsiedztwa / Pół Miarki |
+| Shrine of Pulura / Pulura's Fall | Sanktuarium Pulury / Wodospad Pulury |
+| Eagle Watch / Order of the Flaming Lance / Sunrise Sword / Everbright Crusaders / Order of Houndhearts | Orla Straż / Zakon Płonącej Lancy / Miecz Świtu / Wiecznie Jaśni Krzyżowcy / Zakon Psiego Serca |
+| Sword of Valor / Radiance / Bell of Mercy / Moon of the Abyss / Lexicon of Paradox | Miecz Męstwa / Blask / Dzwon Miłosierdzia / Księżyc Otchłani / Leksykon Paradoksu |
+| Light of Heaven / Echo of Deskari / Council | Światło Niebios / Echo Deskariego / Rada |
+| Wintersun clan / Red Morning Massacre / First Crusade | klan Zimowego Słońca / Rzeź Czerwonego Poranka / pierwsza krucjata |
+| Paralictor / Prelate / Hellknight | paraliktor / prałat / piekielny rycerz |
+| Hell / Heaven / Elysium / Abyss / Maelstrom / Axis | Piekło / Niebiosa / Elizjum / Otchłań / Maelstrom / Axis |
+| Earthfall / Starstone / Whispering Tyrant / Shining Crusade | Upadek Ziemi / Gwiezdny Kamień / Szepczący Tyran / Lśniąca Krucjata |
+| River Kingdoms / Stolen Lands / Realm of the Mammoth Lords / Hold of Belkzen | Rzeczne Królestwa / Skradzione Ziemie / Kraina Władców Mamutów / Twierdza Belkzena |
+| Moonday … Sunday | Dzień Księżyca, Trudu, Pomyślności, Przysięgi, Ognia, Gwiazd, Słońca (miesiące bez zmian) |
+| vescavor / velstrac / siabrae / lilitu | vescavor / velstrac / siabrae / lilitu (bez zmian) |
+
+Formy zależne od płci gracza zapisujemy jako `{mf|zrobiłeś|zrobiłaś}`.

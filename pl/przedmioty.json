@@ -887,6 +887,10 @@
     "src": "2983e64275c7",
     "pl": "Amulet sczerniałego lustra"
   },
+  "10ae2b53-6a3f-4660-943a-725acc612063": {
+    "src": "c503690be0eb",
+    "pl": "Pomniejsze berło kinetyka"
+  },
   "10c11676-7ee5-4053-b729-d2b20201b0eb": {
     "src": "6fe9095f17d3",
     "pl": "Gorset złowieszczego wiedźmiarstwa"
@@ -1190,6 +1194,10 @@
   "160dfb79-84b3-4b86-b7fd-65b3b2d8c888": {
     "src": "82182b3b310e",
     "pl": "Ten podarty i wystrzępiony strój wydłuża przemianę zmiennokształtnego: może on przyjmować mniejsze formy swoich aspektów przez 5 dodatkowych minut dziennie. Gdy noszący przyjmuje większą formę, otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g}, {g|Encyclopedia:Dexterity}Zręczność{/g} i {g|Encyclopedia:Constitution}Kondycja{/g}."
+  },
+  "161e0663-c9df-46ed-89d0-ff26f80b0354": {
+    "src": "98f57296607e",
+    "pl": "Dawno temu ta różdżka przywoływała straszliwego niewidzialnego potwora. Niestety z czasem jej moc osłabła."
   },
   "1625cabf-0e84-43d6-bfac-e39933768932": {
     "src": "58c05b1e9578",
@@ -1851,6 +1859,10 @@
     "src": "d96f3cb69a9f",
     "pl": "Sygnet rodu Vespertilio: Percepcja"
   },
+  "204efe6f-26ba-4e95-bbde-2456f5cc45a1": {
+    "src": "3311c020e27d",
+    "pl": "Lilia północy"
+  },
   "205a090d-d588-414e-b4ab-ece84f156f36": {
     "src": "703826e63c3a",
     "pl": "Przyzywa Jharsygaxa.\nJharsygax przy udanym trafieniu bronią dodaje losowo {g|Encyclopedia:Dice}1k4{/g} obrażeń od zimna, ognia, kwasu lub {g|Encyclopedia:Energy_Damage}elektryczności{/g}."
@@ -1909,7 +1921,7 @@
   },
   "211a5a06-bf4f-4b17-8d9c-740833ff8ade": {
     "src": "be1320bc653e",
-    "pl": "Klucz ze Świątyni Północy z symbolem Bafometa."
+    "pl": "Klucz z Nocnej Świątyni z symbolem Bafometa."
   },
   "21459787-245e-4691-a59b-d8361ae2a111": {
     "src": "01798615b604",
@@ -2273,7 +2285,7 @@
   },
   "274a1c99-852d-4e09-aa8c-e5706b5c6c26": {
     "src": "17cbe6dba8d6",
-    "pl": "Ten przedmiot wygląda jak jadeitowy medalion w kształcie żuka.\nPosiadacz skarabeusza zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} 20 i stale działa na niego czar {g|SpellsDeathWard}osłona przed śmiercią{/g} ({g|Encyclopedia:Caster_Level}poziom rzucającego{/g} 18)."
+    "pl": "Ten przedmiot wygląda jak jadeitowy medalion w kształcie żuka.\nPosiadacz skarabeusza zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} 20 i stale działa na niego czar {g|SpellsDeathWard}ochrona przed śmiercią{/g} ({g|Encyclopedia:Caster_Level}poziom rzucającego{/g} 18)."
   },
   "275bbaf3-5a15-43a0-a7ef-c193dbeb6301": {
     "src": "c94b8bf50983",
@@ -2358,6 +2370,10 @@
   "28b95c57-b869-4e8b-ac47-750391e73b0a": {
     "src": "d2b95c5a2db0",
     "pl": "Gdy ten przedmiot jest aktywny, wszystkie {g|Encyclopedia:Critical}trafienia krytyczne{/g}, zarówno twoje, jak i zadane tobie, są automatycznie potwierdzane."
+  },
+  "28e84dee-0355-4ab3-815b-22d31daf6919": {
+    "src": "26e26419332d",
+    "pl": "Ten surowiec należy do regionu poza twoimi terytoriami"
   },
   "28fcf27c-8d3b-4306-b994-89c1d2c0b4a6": {
     "src": "d44f0294292f",
@@ -2519,6 +2535,10 @@
     "src": "969b5f08bad1",
     "pl": "Te rękawice zapewniają noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +6 do {g|Encyclopedia:Dexterity}Zręczności{/g}, premię z odporności +3 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} na Refleks i pozwalają dowolną liczbę razy rzucać {g|Encyclopedia:Spell}czar{/g} pomniejszenie osoby jak czarodziej 5. poziomu."
   },
+  "2b5c2d7f-a82a-46ab-a783-c1556fa678ea": {
+    "src": "a4ac206a9035",
+    "pl": "Różdżka leczenia kaca"
+  },
   "2b5f62bb-e02f-4150-8dd2-046262f9c129": {
     "src": "50cf21a97a1d",
     "pl": "Ta mithralowa koszulka kolcza +5 zapewnia noszącemu {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 30."
@@ -2578,6 +2598,14 @@
   "2c8fcb09-e2f8-48d9-8068-a9e1e7ada72f": {
     "src": "32cdd0ef0713",
     "pl": "Ciemna stal tego pancerza niemal nie odbija światła."
+  },
+  "2c900ccb-a815-442e-b03c-ec2dc0e4c30e": {
+    "src": "a44d103ea458",
+    "pl": "Punkty kryzysowe dają dodatkowe wsparcie doradcom rozstrzygającym wydarzenia w królestwie. Zwiększają szansę na sukces i całkowicie wykluczają katastrofę."
+  },
+  "2cb062ff-1dde-414b-aa17-3bfb19ccc28a": {
+    "src": "deb9b90d02f0",
+    "pl": "Zadanie."
   },
   "2ce18af8-8b1d-4512-b318-2b5d22fb7633": {
     "src": "38523502c7cc",
@@ -2659,9 +2687,17 @@
     "src": "d73dada19ec9",
     "pl": "Ta prosta, niepozorna suknia z czesanej bawełny ma silną aurę magii wtajemniczeń. Suknia zaklinaczki zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z odporności +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i premię z kompetencji +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g}. Gdy nosi ją ktoś, kto rzuca czary wtajemniczeń, premie te są podwojone."
   },
+  "2e7dce1d-c7b1-4623-8c2b-a0bba2e61239": {
+    "src": "63716a148de6",
+    "pl": "Uszkodzony pancerz"
+  },
   "2e94032a-a37a-45e8-80ea-35a48219317a": {
     "src": "d68bedd4966e",
     "pl": "Łuski warana"
+  },
+  "2ea2d520-4dfd-4144-a2c5-492772d8a826": {
+    "src": "9cf9f50925b2",
+    "pl": "Nieznane."
   },
   "2ea59198-f155-4160-9560-745c68e546a0": {
     "src": "cf5a4ea1c156",
@@ -2714,6 +2750,10 @@
   "2f888ae8-eb58-48eb-a7da-4af96d976c8d": {
     "src": "2e74ac1b75fd",
     "pl": "Przy udanym {g|Encyclopedia:Attack}ataku{/g} w szarży noszący te buty dodaje do {g|Encyclopedia:Damage}testu obrażeń{/g} {g|Encyclopedia:Bonus}premię{/g} równą swojej randze {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Athletics}Atletyka{/g}."
+  },
+  "2fa4fc0e-8cde-4987-9f71-db5ebb275706": {
+    "src": "bc299773c292",
+    "pl": "Szybkie dźgnięcie"
   },
   "2fb0391f-6cca-4522-815d-516c2642c92d": {
     "src": "edd192d8d554",
@@ -2887,6 +2927,10 @@
     "src": "55c37d4af003",
     "pl": "Olbrzymia jajecznica z kłapaczkiem"
   },
+  "3208abfd-d220-4eb5-807d-aa530e0869d7": {
+    "src": "9fbaff1ae5d5",
+    "pl": "Odłamek pustki"
+  },
   "320975fc-fee7-4dea-8586-a066c03562ab": {
     "src": "17dfbe0f9339",
     "pl": "Gdy noszący ten pas używa zwoju lub mikstury, ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} wzrasta o 1."
@@ -2942,6 +2986,10 @@
   "331d03f6-e26b-4752-b486-84ab2d033a9d": {
     "src": "31b19741f907",
     "pl": "To oko demona wciąż ma w sobie trochę mocy. Trzy razy dziennie możesz przekląć wroga. Przeklęty cel otrzymuje {g|Encyclopedia:Penalty}karę{/g} –8 do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}."
+  },
+  "33421e9c-f001-40f9-a0f5-a302e3fbf77a": {
+    "src": "552651049b91",
+    "pl": "Gdy bard lub skald gra na tym instrumencie pieśń zagłady, występ ma dodatkowy efekt. Aby efekt zadziałał, wróg musi słyszeć występ i znajdować się w odległości 30 stóp. Co {g|Encyclopedia:Combat_Round}rundę{/g} każdy wróg w zasięgu wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu występującego w klasie, z której pochodzi występ, + modyfikator z atrybutu, od którego zależą jego {g|Encyclopedia:Spell}czary{/g}), by zanegować efekt. Jeśli się powiedzie, stworzenie jest niewrażliwe na tę zdolność przez 24 godziny. Przy nieudanym rzucie żywy cel otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od energii negatywnej{/g}, a nieumarły jest {g|ConditionStaggered}zachwiany{/g} przez 1 rundę."
   },
   "334b2d30-134e-4edf-8237-2866a14012b4": {
     "src": "5e2a2586efed",
@@ -3123,6 +3171,10 @@
     "src": "b796d497a03e",
     "pl": "Zestaw skryby zwojów VI"
   },
+  "357212b5-a165-427c-84f0-91349fa2217e": {
+    "src": "9a473eb33057",
+    "pl": "Okaleczony anioł"
+  },
   "358dde73-c25a-4886-b616-56a14ca42648": {
     "src": "b7a6cf4bd14f",
     "pl": "Żałobny zwój wymiany"
@@ -3202,6 +3254,10 @@
   "36df7714-03e2-43d0-95e4-efbd036a644a": {
     "src": "561e7ec8530c",
     "pl": "Pewna ręka strzelca"
+  },
+  "36e09a11-dd20-4ce0-bef1-1ed5498df3fa": {
+    "src": "aedfbb18f221",
+    "pl": "Pomniejsze szkło nocy"
   },
   "36eda69a-8d5b-4096-85f9-187552ca3220": {
     "src": "9fa9461ffbfc",
@@ -3363,6 +3419,10 @@
     "src": "35200c365c99",
     "pl": "Ta księga daje {g|Encyclopedia:Bonus}premię{/g} z kompetencji +1 do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Wytrwałość{/g} przeciw wypaczonym demonom."
   },
+  "39bdf148-5dc5-412e-b118-2a770efe909c": {
+    "src": "27628b58ae46",
+    "pl": "To adamantowa glewia +5. Gdy władający {g|Encyclopedia:Attack}atakuje{/g} nią {g|Encyclopedia:Alignment}złą{/g} istotę, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +5 do testu ataku i przy trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}1k12{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g}.\nKażde trafienie tą bronią nakłada do końca walki {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Armor_Class}KP{/g}. Kara kumuluje się maksymalnie do –5.\nWładający otrzymuje karę –3 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Charisma}Charyzma{/g}."
+  },
   "39c07602-41c0-48a6-83e0-dab7e9a2a0d6": {
     "src": "b54f58dd2bf6",
     "pl": "Grube wyściółki"
@@ -3506,6 +3566,10 @@
   "3d0bbf8c-a2af-4db7-af70-c861da4b41c8": {
     "src": "9a8825fa6a45",
     "pl": "Świt życia"
+  },
+  "3d16b9a7-39cd-4e98-ba37-be00e156a91e": {
+    "src": "12a536faaa17",
+    "pl": "Topór bojowy strażnika"
   },
   "3d3062d7-296e-4965-830f-0b3f7cd6855c": {
     "src": "0927d8293cb4",
@@ -4231,6 +4295,10 @@
     "src": "e946b3e01f01",
     "pl": "Adamantytowa półpłytówka +5"
   },
+  "47d1416b-75b5-4034-bcf5-9cdd552f126c": {
+    "src": "e48cfe02de30",
+    "pl": "Bezcenna niedola"
+  },
   "47eb5d48-0b1c-4495-aefd-2bd9afe6b7b1": {
     "src": "8be2040b8de0",
     "pl": "Buty kroczącego po kościach"
@@ -4695,6 +4763,10 @@
     "src": "ee1c6bec9958",
     "pl": "Mętny płyn o ziołowym zapachu. Umie przełamać każdy urok miłosny rzucony przez istoty baśniowe."
   },
+  "4f4d4459-9474-4e61-b112-53cfe1c22140": {
+    "src": "00b651438498",
+    "pl": "Ten adamantowy topór bojowy +3 zapewnia władającemu {g|Encyclopedia:Bonus}premię{/g} z kompetencji +3 do {g|Encyclopedia:Attack}testów ataku{/g} przy {g|Encyclopedia:Attack_Of_Opportunity}atakach okazyjnych{/g}. Jeśli władający używa też Tarczy strażnika, premia rośnie do +6, a trafione ataki okazyjne tym toporem zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g}."
+  },
   "4f5e524d-9a1c-44fa-9272-6acc33388ecb": {
     "src": "3d5215d5c5ee",
     "pl": "Zjedzenie rosołu z kwaśnych flaków daje na jeden dzień niewrażliwość na trucizny i choroby, przywraca wszystkie {g|Encyclopedia:HP}PW{/g} oraz usuwa wszystkie efekty trucizn i chorób."
@@ -4747,6 +4819,10 @@
     "src": "e412e0e7e37c",
     "pl": "Pomniejsze berło metamagii: wzmocnienie"
   },
+  "505dcfb9-bbcc-4024-aea3-fa7be5c9893b": {
+    "src": "b6301490bb38",
+    "pl": "Sprzęt obozowy i racje żywnościowe"
+  },
   "50708402-b98f-406f-92f2-4541f8e13d62": {
     "src": "8a4090140622",
     "pl": "Ten hełm zwiększa o 1 {g|Encyclopedia:DC}ST{/g} wszystkich rzucanych przez noszącego {g|Encyclopedia:Spell}czarów{/g} ze szkoły Nekromancja i daje mu szansę przerazić cel przy trafieniu. ({g|Encyclopedia:Saving_Throw}rzut obronny{/g} na Wolę, ST 15)."
@@ -4762,6 +4838,10 @@
   "50bcdcd6-7935-4eb3-9dc2-05d6297eae0e": {
     "src": "8b139eb06fc8",
     "pl": "To nakrycie głowy zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +8 do wszystkich {g|Encyclopedia:Ability_Scores}atrybutów{/g} umysłowych ({g|Encyclopedia:Intelligence}Intelektu{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g}). Premie tego samego typu zwykle się nie kumulują. Zapewnia mu też niewrażliwość na {g|Encyclopedia:Spell}czary{/g} i stany wpływające na umysł."
+  },
+  "50bd568f-6f43-416e-8017-cd6ffeb964e4": {
+    "src": "bfc89dd8228b",
+    "pl": "Cena:"
   },
   "50c2d619-21ee-4fc6-8c1b-ae46b3db12b5": {
     "src": "a6d439b32444",
@@ -4842,6 +4922,10 @@
   "523391e0-746f-483c-a5d0-132d9d69c397": {
     "src": "e3d732745c83",
     "pl": "Ten pierścień stale pozwala noszącemu unikać {g|Encyclopedia:Damage}obrażeń{/g} tak, jakby miał zdolność Uchylanie się. Gdy wykonuje {g|Encyclopedia:Saving_Throw}rzut obronny{/g} na Refleks, który w razie sukcesu zmniejsza obrażenia o połowę, udany rzut sprawia, że nie otrzymuje żadnych."
+  },
+  "5241389b-2125-4941-8c27-a321d2f2ba23": {
+    "src": "fea4f8f76fc1",
+    "pl": "Forteca"
   },
   "524bb85f-c6bf-442f-9fb1-e6f0bffa12bb": {
     "src": "4efac293199c",
@@ -4990,6 +5074,10 @@
   "54dc990e-b515-4818-9c1e-be1a474169ec": {
     "src": "b76003c0ea8e",
     "pl": "Gdy noszący ten hełm jest pod wpływem niewidzialności, zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 10/—."
+  },
+  "54e2cda9-dc94-4fd7-83b5-145f2dd81777": {
+    "src": "36fc027830b5",
+    "pl": "Kapao"
   },
   "54f2effa-11fe-4f4c-b0f0-0042bda673c7": {
     "src": "065f534bb136",
@@ -5411,6 +5499,10 @@
     "src": "49286b7bb0f1",
     "pl": "Gustowna garderoba gorejącego granatu"
   },
+  "5bc80618-b098-43de-863b-2a0068049ae1": {
+    "src": "b941900a01f4",
+    "pl": "Żelazna modlitwa"
+  },
   "5bca5c1c-60f2-4222-a039-62d89024d3c6": {
     "src": "ead782ce78ed",
     "pl": "Przyzywa maleńkiego smoka jako pupila.\nPożyteczne rady smoka dają {g|Encyclopedia:Bonus}premię{/g} z morale +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Knowledge_World}Wiedzy (o świecie){/g}, {g|Encyclopedia:Knowledge_Arcana}Wiedzy (tajemnej){/g} i {g|Encyclopedia:Lore_Religion}Znawstwa (religii){/g}."
@@ -5434,6 +5526,10 @@
   "5c47623f-8ef9-4564-91f7-50a14aaa39f0": {
     "src": "b8d3575c872c",
     "pl": "Niebieski kapelusz urody"
+  },
+  "5c74e090-14a6-48d3-b36c-50d4b99f56b5": {
+    "src": "2af1a4751733",
+    "pl": "Placówka"
   },
   "5c7c4218-7386-4730-956c-3c4e8ec5c3fe": {
     "src": "b75513f0e264",
@@ -5575,6 +5671,10 @@
     "src": "764a2529afeb",
     "pl": "Opaska ujarzmiciela"
   },
+  "5ee9acef-4e7e-4795-ad9b-75eb337c3147": {
+    "src": "0861ce2ac319",
+    "pl": "Ta różdżka dziwnych cudów ma 3 ładunki, które odnawiają się podczas {g|Encyclopedia:Rest}odpoczynku{/g}. Gdy władający użyje tej różdżki, rzuca ona jeden z następujących {g|Encyclopedia:Spell}czarów{/g}: {g|SpellsDaze}oszołomienie{/g}, {g|SpellsElementalAssessor}żywiołowy asesor{/g}, {g|SpellsFeeblemind}otępienie{/g}, {g|SpellsHideousLaughter}upiorny śmiech{/g}, {g|SpellsNaturesExile}wygnaniec natury{/g}, {g|SpellsRainbowPattern}tęczowy wzór{/g}, {g|SpellsScintillatingPattern}migotliwy wzór{/g}, {g|SpellsTouchOfGracelessness}dotyk niezdarności{/g}, {g|SpellsWavesOfEcstasy}fale ekstazy{/g} lub {g|SpellsWeird}koszmar{/g}."
+  },
   "5f17ac35-f878-4877-aee5-99ec2919186a": {
     "src": "1fcd1c5d6665",
     "pl": "„Mój towarzysz z celi jest dość rozmowny. Powiedział, że z sali tortur można uciec tajnym przejściem, i wyjaśnił, jak je otworzyć. Przejście miało prowadzić do kytona, który terroryzuje tutejszych fetchlingów. Szedłem nim, aż padłem z wyczerpania. Kiedy się obudziłem, byłem z powrotem w swojej celi. Nie ma żadnego tajnego przejścia do „pana”. To był tylko kolejny sposób na dręczenie więźniów”."
@@ -5679,6 +5779,10 @@
     "src": "d1631e008d73",
     "pl": "Ulubione danie"
   },
+  "60e30c1a-59f8-402c-b56b-ff5ea0fe305d": {
+    "src": "90381763c3bf",
+    "pl": "Rozstrzygnięcie wydarzenia."
+  },
   "610a9501-91a7-4a42-b128-5c8a3d39b4ec": {
     "src": "c13c7e090426",
     "pl": "Jaszczurzy ogon"
@@ -5771,6 +5875,10 @@
     "src": "0b63f160df50",
     "pl": "Te karwasze zapewniają noszącemu {g|Encyclopedia:Bonus}premię{/g} z morale +1 do {g|Encyclopedia:Damage}testów obrażeń{/g} przeciw demonom."
   },
+  "62814aa3-36ad-4c60-a49d-92968db0dd03": {
+    "src": "1b4786d62161",
+    "pl": "Można przejąć"
+  },
   "629fce77-dab9-415a-bf9e-5f168061ea92": {
     "src": "edbe162eb17b",
     "pl": "Ten amulet zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +6 do {g|Encyclopedia:Constitution}Kondycji{/g} i pozwala dwa razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} leczenie poważnych ran jak kapłan 5. poziomu."
@@ -5810,6 +5918,10 @@
   "63b8c0ff-3013-4606-8ae2-7f84177252ec": {
     "src": "75f7f2c0c99f",
     "pl": "Przywołanie jelenia Erastila"
+  },
+  "63c6281a-6de8-48f3-b909-05e8848cf3f5": {
+    "src": "27422558b47a",
+    "pl": "Rozłupywacz"
   },
   "63de9588-b1c2-4c49-947e-3952099faf75": {
     "src": "bcba479903c5",
@@ -6043,6 +6155,10 @@
     "src": "fcea2f043d22",
     "pl": "Karwasze badacza tajemnic"
   },
+  "67b6c581-16ce-4e3b-bbf1-1eed20198117": {
+    "src": "95d5e40bd540",
+    "pl": "Wyborna różdżka o niezwykłej mocy, wykonana przez prawdziwego wirtuoza."
+  },
   "68204dd7-e16d-47d0-928c-7374c2ee51c6": {
     "src": "6b4238a646d6",
     "pl": "To haramaki +5 zwiększa o 2 {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw wszystkim rzucanym przez noszącego {g|Encyclopedia:Spell}czarom{/g} ze szkoły Nekromancja. Ponadto gdy noszący zada wrogowi śmiertelne {g|Encyclopedia:Damage}obrażenia{/g}, na 1 minutę do walki u jego boku zostaje przyzwana losowa istota spośród następujących:\n1) żądny krwi szkielet\n2) mumia\n3) mumia spisana czarami\n4) nocny pełzacz\nNaraz może być obecna tylko 1 taka istota. Jeśli efekt wystąpi, gdy poprzednia istota jeszcze żyje, znika ona, a zamiast niej zostaje przyzwana nowa."
@@ -6215,6 +6331,10 @@
     "src": "6d28e7665491",
     "pl": "To berło pozwala władającemu uczynić przebijającymi do trzech rzucanych {g|Encyclopedia:Spell}czarów{/g} dziennie, tak jakby użyto {g|Encyclopedia:Feat}atutu{/g} {g|FeaturePiercingSpell}Przebijający czar{/g}.\nPotężniejszych bereł można używać z czarami 9. lub niższego poziomu."
   },
+  "6af0d512-d472-438b-af4c-6e558dc05102": {
+    "src": "add116a41c21",
+    "pl": "Gdy władający tym kosturem bojowym +4 rzuca dowolny {g|Encyclopedia:Spell}czar{/g} przywołania potworów, wszystkie przywołane istoty otrzymują {g|Encyclopedia:Bonus}premię{/g} z kompetencji +6 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g}, {g|Encyclopedia:Dexterity}Zręczność{/g} i {g|Encyclopedia:Constitution}Kondycja{/g}."
+  },
   "6affa2d0-1635-4a2e-bedb-d95e6b28589d": {
     "src": "cb351983fb4e",
     "pl": "W ramach szybkiej {g|Encyclopedia:CA_Types}akcji{/g} noszący maskę może otrzymać na 3 {g|Encyclopedia:Combat_Round}rundy{/g} {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20."
@@ -6326,6 +6446,10 @@
   "6c7c7604-1528-497e-af1b-fc9c853b6046": {
     "src": "997c4846c445",
     "pl": "Ten pierścień zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +2 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Strength}Siła{/g}. Noszący otrzymuje premię z usprawnienia +2 do {g|Encyclopedia:Attack}testów ataku{/g} przeciw nieumarłym. Raz dziennie noszący ten pierścień może rzucić nim {g|Encyclopedia:Spell}czar{/g} {g|SpellsPrayer}modlitwa{/g} o czasie działania 5 {g|Encyclopedia:Combat_Round}rund{/g}."
+  },
+  "6c9abbeb-7285-4c5a-8158-73bb4120f139": {
+    "src": "f58f07952c67",
+    "pl": "Magiczne skrawki"
   },
   "6c9e97d8-9d5f-43e9-bc7e-ba69fc910c07": {
     "src": "8c747ca99f59",
@@ -6527,6 +6651,10 @@
     "src": "bbc5c733e318",
     "pl": "Ciężki pancerz: zbroja paskowa"
   },
+  "6ff58d9d-b981-4293-bf8b-46aa0ff0d7f2": {
+    "src": "d8d13465bdbd",
+    "pl": "Ta różdżka pozwala władającemu rzucić czar {g|SpellsFingerOfDeath}palec śmierci{/g} jak czarodziej 17. poziomu. Jeśli włada nią licz, czary rzucone z tej różdżki ignorują wszelką {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} celu i wymagają dwóch udanych {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} z rzędu zamiast jednego."
+  },
   "6fff11a4-2dbd-4117-8510-8249cda2a172": {
     "src": "506146d695b1",
     "pl": "Tom zrozumienia +2"
@@ -6578,6 +6706,10 @@
   "716c8bf7-efe9-4fb6-8d76-6388334f838e": {
     "src": "9d3975c12d51",
     "pl": "Pierścień usprawnionych przywołań"
+  },
+  "717018a1-3df8-4464-914a-a2b0d9b007a3": {
+    "src": "c22b146dcf67",
+    "pl": "Raz dziennie właściciel tego srebrnego lustra może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} spojrzeć w nie i otrzymać na 1 godzinę {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Charisma}Charyzma{/g}. Efekt ten zapewnia też premię z kompetencji do {g|Encyclopedia:Attack}testów ataku{/g} i {g|Encyclopedia:Armor_Class}KP{/g} równą modyfikatorowi z {g|Encyclopedia:Wisdom}Roztropności{/g} właściciela (jeśli jest dodatni). Jeśli w chwili aktywacji efektu właściciel nosi Płaszcz słodkich kłamstw, efekt {g|Encyclopedia:Healing}leczy{/g} go też o {g|Encyclopedia:Dice}4k8{/g}+15 {g|Encyclopedia:HP}PW{/g}."
   },
   "717b6bbd-dd84-4af8-8508-284da761240b": {
     "src": "7a86133de9fb",
@@ -6811,6 +6943,10 @@
     "src": "d41ff239cd42",
     "pl": "Na tym pancerzu ciąży klątwa, która popycha noszącego ku złu. Wysysa z niego życie za każdym razem, gdy on lub ktoś z jego towarzyszy zrobi coś dobrego: jego {g|Encyclopedia:Constitution}Kondycja{/g} spada wtedy o 2, minimalnie do 1. Ulgę przynosi tylko zły uczynek, który usuwa {g|Encyclopedia:Penalty}karę{/g} do Kondycji i daje w zamian 10 tymczasowych {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Pancerz można zdjąć dopiero po rzuceniu na noszącego usunięcia klątwy i udanym {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} o {g|Encyclopedia:DC}ST{/g} 33."
   },
+  "76102c19-2bb4-4a71-9ad8-ca6b1a9959de": {
+    "src": "3d8d7f30308e",
+    "pl": "To berło pozwala władającemu użyć dziennie przy maksymalnie trzech {g|Encyclopedia:Spell}czarach{/g} efektu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureQuickenSpell}Przyspieszenie czaru{/g}.\nZwykłych bereł można używać z czarami 6. lub niższego poziomu.\nZa każdym razem, gdy władający zabija żywą istotę czarem {g|SpellsBoneshaker}wstrząsanie kośćmi{/g}, {g|SpellsVampiricTouch}dotyk wampira{/g}, {g|SpellsBoneshatter}strzaskanie kości{/g} lub wykrwawienie, berło odzyskuje jedno dzienne użycie. Efekt ten może zadziałać do trzech razy dziennie."
+  },
   "762065bc-c175-443b-a151-dd8b43472778": {
     "src": "2f635a4b5883",
     "pl": "Płaszcz wielkiego festiwalu"
@@ -6874,6 +7010,10 @@
   "7752df7f-37c2-4f4a-83e5-70d544ff91d3": {
     "src": "72bc556112e9",
     "pl": "Perła"
+  },
+  "77724195-1743-4b73-83b8-7e7aeb0dec72": {
+    "src": "e22d716364fc",
+    "pl": "Ta różdżka pozwala władającemu rzucić czar {g|SpellsFingerOfDeath}palec śmierci{/g} jak czarodziej 20. poziomu. Czar rzucony z tej różdżki jest wzmocniony, tak jakby użyto {g|Encyclopedia:Feat}atutu{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}, ignoruje wszelką {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} celu i wymaga dwóch udanych {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} z rzędu zamiast jednego."
   },
   "77789f5d-c524-4b63-a1c1-8cefb323c1cf": {
     "src": "f8b7dbf5625a",
@@ -7017,7 +7157,7 @@
   },
   "79ed9e02-77b9-43ff-afa6-4bd5c137a71b": {
     "src": "2769e75c0894",
-    "pl": "Klucz ze Świątyni Północy z symbolem Deskariego."
+    "pl": "Klucz z Nocnej Świątyni z symbolem Deskariego."
   },
   "7a0b39c1-bdee-4195-b3e3-8b2bd951a4c8": {
     "src": "421993984286",
@@ -7230,6 +7370,10 @@
   "7d48f828-3b2f-4de4-bc41-13143d8a9830": {
     "src": "37fbe053a01e",
     "pl": "Ta szata pozwala noszącemu rzucić dziennie do sześciu {g|Encyclopedia:Spell}czarów{/g} zmaksymalizowanych tak, jakby użyto {g|Encyclopedia:Feat}atutu{/g} Maksymalizacja czaru. Działa na czary 6. poziomu i niższych.\nWszystkie zmienne wartości liczbowe czaru zmodyfikowanego tym atutem są maksymalne. Nie dotyczy to {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, {g|Encyclopedia:Dice}rzutów{/g} przeciwstawnych ani czarów bez zmiennych losowych."
+  },
+  "7d6c9456-2067-4932-ad30-ac83d5bbed19": {
+    "src": "59fcc2672dd9",
+    "pl": "Mówi się, że delikatne płatki tego rzadkiego kwiatu potrafią wyleczyć każdą chorobę, naturalną i magiczną."
   },
   "7d9754eb-6e1c-4ff2-9ef3-4b4d61f044e8": {
     "src": "41ddd47c150d",
@@ -7607,6 +7751,10 @@
     "src": "b70f852b4d0d",
     "pl": "Amulet jest ciepły w dotyku, jakby w środku uwięziono mistyczny płomień."
   },
+  "847914e2-157c-4600-8dff-ed439e450af6": {
+    "src": "953dfe2d71cd",
+    "pl": "Gdy tym długim mieczem +1 z zimnego żelaza {g|Encyclopedia:Attack}atakuje{/g} się demona, otrzymuje on {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +2 do testu ataku i przy trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}1k10{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g}."
+  },
   "84924246-8a63-47c8-8724-f68eb05057ac": {
     "src": "669763c63008",
     "pl": "Klejnot opleciony łańcuchami, bluźnierczy symbol martwego władcy demonów Nahyndriego. Zawiera duszę jego szalonego arcykapłana, który tylko czeka, by przejąć cudze ciało, jeśli go wypuścisz."
@@ -7703,6 +7851,10 @@
     "src": "428315d585c9",
     "pl": "Kolczuga zrywającego łańcuchy"
   },
+  "8626bc5a-5119-4c65-969a-c96160ab2a07": {
+    "src": "240b02bd1a58",
+    "pl": "Oszpecony anioł"
+  },
   "86481c9a-be1d-4913-8aed-d76d0359982f": {
     "src": "0dc92a47f211",
     "pl": "Adamantyt jest niezwykle twardy. Płatnerze i zbrojmistrze cenią go za to, że z łatwością przecina lite przeszkody i znosi ciężkie ciosy.\nPancerz z adamantytu zapewnia noszącemu {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 1/— w przypadku lekkiego pancerza, 2/— w przypadku średniego i 3/— w przypadku ciężkiego. Adamantyt jest tak drogi, że broń i pancerze z niego zawsze są mistrzowskiej jakości. Jej koszt wliczono w podane ceny. Dlatego adamantytowa broń i amunicja mają {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +1 do {g|Encyclopedia:Attack}testów ataku{/g}, a {g|Encyclopedia:Armor_Check_Penalty}kara pancerza do testów{/g} adamantytowego pancerza jest o 1 mniejsza niż w przypadku zwykłego pancerza tego rodzaju. Z adamantytu nie można wykonać przedmiotów bez metalowych części. Można zrobić z niego strzałę, ale nie kostur."
@@ -7766,6 +7918,10 @@
   "877f2aa5-596b-46a6-824d-174949210a68": {
     "src": "1770b96be50b",
     "pl": "Szczurołak"
+  },
+  "879b764a-97f2-4adb-8f68-9c082c0c9878": {
+    "src": "9ce060b6d5a8",
+    "pl": "Pancerz tej istoty uszkodziła glewia Oszpecony anioł. Istota otrzymuje kumulującą się {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Armor_Class}KP{/g}."
   },
   "87a488a8-11f1-40d2-851d-0e4489281cc6": {
     "src": "38380ce47b37",
@@ -7921,7 +8077,7 @@
   },
   "8a4b43b2-aca2-4895-b1fb-de98de05ed09": {
     "src": "5530e86bc2d5",
-    "pl": "Gdy władający tym {g|EnhancementCruel}okrutnym{/g} sejmitarem dwuręcznym +2 potwierdzi nim {g|Encyclopedia:Critical}trafienie krytyczne{/g}, natychmiast wykonuje kolejny {g|Encyclopedia:Attack}atak{/g} na ten sam cel. Ten dodatkowy atak może wystąpić najwyżej raz na {g|Encyclopedia:Combat_Round}rundę{/g}."
+    "pl": "Gdy władający tym {g|EnhancementCruel}okrutnym{/g} falchionem +2 potwierdzi nim {g|Encyclopedia:Critical}trafienie krytyczne{/g}, natychmiast wykonuje kolejny {g|Encyclopedia:Attack}atak{/g} na ten sam cel. Ten dodatkowy atak może wystąpić najwyżej raz na {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
   "8a60a97c-4afa-476c-8391-ec5e42a49b30": {
     "src": "2808a667133b",
@@ -8627,6 +8783,14 @@
     "src": "c0932de32062",
     "pl": "Groza śmierci"
   },
+  "95ce1142-c919-4725-981c-0e34e289ff23": {
+    "src": "df8374972a30",
+    "pl": "Na ostrzu tego dekapitującego bluźnierczego długiego miecza +5 wytrawiono ciemną żółcią słowa: „Mój skarbiec jest moim więzieniem”. Przy każdym trafieniu cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 15 + {g|Encyclopedia:Character_Level}poziom postaci{/g} władającego), inaczej zostaje na 1 {g|Encyclopedia:Combat_Round}rundę{/g} uwięziony w krysztale. Stan ten jest identyczny jak {g|ConditionParalyzed}paraliż{/g}, ale można go nałożyć także na istoty zwykle niewrażliwe na paraliż."
+  },
+  "95d13551-22b4-42b5-bbc4-c81e26c60e15": {
+    "src": "2cbefdc28379",
+    "pl": "Surowiec przejęty"
+  },
   "95e95293-d93a-41d8-b192-454dd06c0d45": {
     "src": "4c6d201718fe",
     "pl": "Gdy noszący te karwasze trafi bronią dystansową wroga, który jest powalony, ogłuszony lub zachwiany, wróg musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 23), inaczej jego obecny stan przedłuża się o 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
@@ -8679,6 +8843,10 @@
     "src": "41925e1fbd39",
     "pl": "Ta opaska zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z okoliczności +1 do testów {g|Encyclopedia:Attack}ataku{/g} i {g|Encyclopedia:Damage}obrażeń{/g} (maksymalnie 6) za każde zwłoki i każdego nieumarłego w promieniu 30 stóp od noszącego."
   },
+  "96ec39a1-7a74-47b1-8826-fe8d539dea03": {
+    "src": "4e531d87cf03",
+    "pl": "Sztuki złota"
+  },
   "96f56eb5-3f70-4481-b4b8-ec1bc09eb29f": {
     "src": "5ace45d0573d",
     "pl": "Znak stworzenia"
@@ -8714,6 +8882,10 @@
   "976056f2-bdaf-4228-9af6-f608fe173aa5": {
     "src": "2f6766df2f58",
     "pl": "Średni pancerz: napierśnik"
+  },
+  "9765ad42-6390-4fd9-ba7b-4fd3d6d8fc6c": {
+    "src": "3e11462309f1",
+    "pl": "Przy pierwszym {g|Encyclopedia:Attack}ataku{/g} w {g|Encyclopedia:Combat_Round}rundzie{/g} ta ciężka kusza +1 wystrzeliwuje naraz dwa bełty. Jeśli trafią oba, cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 25), inaczej otrzymuje dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} i jest {g|ConditionStaggered}zachwiany{/g} przez 1 rundę."
   },
   "97883a4c-4213-48d6-9e48-d079717f12a9": {
     "src": "e77302a5d745",
@@ -8922,6 +9094,10 @@
   "9abc436f-4616-415b-aece-6eb87e4b74b3": {
     "src": "0a2ceed9af10",
     "pl": "Korgath był półorkiem i piekielnym rycerzem Zakonu Gwoździa. Mało kto widział go bez zbroi, a rozpoznawano go głównie po pasie, którego nigdy nie zdejmował. Miał za zadanie szukać w Rzecznych Królestwach miejsc na placówkę Zakonu Gwoździa, która zaprowadziłaby prawo na dzikim pograniczu. Wychowany w brutalności i okrucieństwie orków, był uosobieniem nienawiści do samego siebie i z czasem pogardzał własnym rodzajem. W młodym wieku uciekł od swojego plemienia i w małym miasteczku pod Korvosą natknął się na ludzkiego kowala. Człowiek ten go przygarnął i wychował na fanatycznego wyznawcę prawa i sprawiedliwości. Gdy Korgath dorósł, wstąpił do Zakonu Gwoździa. Pas paradoksalnie trzymał jego dzikość w ryzach, a zarazem przypominał mu o wychowaniu. Ilekroć napotkał wyjątkowo dziką bestię lub straszliwego wroga, wyrywał mu kilka zębów i dodawał do pasa na pamiątkę, że dzikość, którą każdy nosi w sobie, trzeba poskromić za wszelką cenę."
+  },
+  "9ac32024-02ac-4248-a145-da9f3072b9d0": {
+    "src": "72e90f77df9a",
+    "pl": "{0} w ostatnim miesiącu"
   },
   "9ad30b51-1a7c-4b7d-9874-fa96d5541977": {
     "src": "90900cc21cdd",
@@ -9183,6 +9359,10 @@
     "src": "3295babe7a56",
     "pl": "Na skraju śmierci"
   },
+  "9e92decd-5f4a-4742-b87e-fe4eb81c3395": {
+    "src": "a77370c8440b",
+    "pl": "Gdy ta kosa szybkości +5 trafi wroga, który nie jest bezcielesny, zadaje {g|Encyclopedia:Dice}2k6{/g} dodatkowych {g|Encyclopedia:Damage}obrażeń{/g} precyzyjnych."
+  },
   "9e93cf40-154b-4dc1-80f6-a1e270a91bb6": {
     "src": "0a3ceffb1984",
     "pl": "Stek z mastodonta"
@@ -9222,6 +9402,10 @@
   "9f493b0b-5402-4db2-b789-c742750c5751": {
     "src": "24b01092f97a",
     "pl": "Gogle straszliwego sędziego"
+  },
+  "9f5fc260-7acd-4d86-b9e6-853c35ed2f05": {
+    "src": "31a4fb048c7e",
+    "pl": "Użycie odłamka pustki dodaje na 1 {g|Encyclopedia:Combat_Round}rundę{/g} +2 do {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Spell}czarom{/g} ze szkoły Nekromancja, które rzuca używający."
   },
   "9f630503-6943-465d-be32-9d9d4da22b30": {
     "src": "de8376012c41",
@@ -9583,6 +9767,10 @@
     "src": "cfe3c533f07e",
     "pl": "Noszący te gogle jest stale zdezorientowany."
   },
+  "a58fe292-3f23-4565-a819-87814a40bd7d": {
+    "src": "249c5d6657c7",
+    "pl": "Apteczka"
+  },
   "a59d636e-8b16-43f5-819e-9d731ac48825": {
     "src": "052c6d2283e7",
     "pl": "Pomniejsze berło metamagii: umocnienie"
@@ -9927,6 +10115,10 @@
     "src": "ec8458eb4df2",
     "pl": "Pierścień daje noszącemu efekt {g|Encyclopedia:Spell}czaru{/g} rozmycie i {g|Encyclopedia:Bonus}premię{/g} z intuicji +4 do wszystkich {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}."
   },
+  "ab7635aa-b621-46b9-a7ab-a2ab0bfe6a1e": {
+    "src": "ded2e8640971",
+    "pl": "To berło zwiększa {g|Encyclopedia:Damage}obrażenia{/g} zadawane przez proste podmuchy energetyczne kinetyka o {g|Encyclopedia:Dice}1k6{/g}, a przez jego proste podmuchy fizyczne o 1k6+1. Złożone podmuchy energetyczne zadają zaś dodatkowo 2k6 obrażeń, a złożone podmuchy fizyczne dodatkowo 2k6+2 obrażeń."
+  },
   "ab95d23a-415b-49d0-84db-4173f5582f53": {
     "src": "1acc45a9eaf3",
     "pl": "Niektóre efekty dają postaci {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g}. Dodaje się je do obecnych {g|Encyclopedia:HP}punktów wytrzymałości{/g} postaci, a wszelkie otrzymane {g|Encyclopedia:Damage}obrażenia{/g} odejmuje się najpierw od nich. Obrażenia przekraczające tymczasowe punkty wytrzymałości odejmuje się normalnie od obecnych punktów wytrzymałości postaci. Jeśli efekt, który dał tymczasowe punkty wytrzymałości, się skończy lub zostanie rozproszony, wszystkie pozostałe tymczasowe punkty znikają. Obrażenia, które przyjęły, nie przechodzą na obecne punkty wytrzymałości postaci.\nUtraconych tymczasowych punktów wytrzymałości nie można odzyskać tak jak prawdziwych, nawet za pomocą magii."
@@ -10103,6 +10295,10 @@
     "src": "d541d520cb5c",
     "pl": "Latarnia do pasa"
   },
+  "af1d134c-1530-450a-a293-ee8e546b5409": {
+    "src": "752a5c1d90fc",
+    "pl": "Różdżka dziwnych cudów"
+  },
   "af1fdd61-864e-4489-a06b-f984b8a156d7": {
     "src": "d2b247d72205",
     "pl": "Obietnica figlarza: Odporność na kwas"
@@ -10267,6 +10463,10 @@
     "src": "80a092f3d014",
     "pl": "Ciężkie łapy"
   },
+  "b243f552-1d2e-45d4-aaee-32cdc60cfa66": {
+    "src": "ad53d22fba31",
+    "pl": "Ten piękny kwiat rodzi się ze światła księżyca i gwiazd, a umiera z nastaniem poranka."
+  },
   "b26d32e1-031d-423c-89d4-28843ddc73bf": {
     "src": "1fb7bf9d49c8",
     "pl": "Na noszącego te okulary stale działa czar {g|SpellsTrueSeeing}prawdziwe widzenie{/g}. Zapewniają też noszącemu profanacyjną {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Dice}rzutów{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g}. Noszone razem z Szatą niewypowiedzianej prawdy, dają ponadto premię z kompetencji +2 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Intelligence}Intelekt{/g}."
@@ -10282,6 +10482,10 @@
   "b28d6f0a-9cb4-419a-ab0b-63cfb7a67783": {
     "src": "f4f5a04506cd",
     "pl": "Mikstura potężniejszej niewidzialności"
+  },
+  "b2a7e8d7-89af-4095-a89f-a3f24e92c9db": {
+    "src": "8980560f731a",
+    "pl": "Ten surowiec może przejąć każde królestwo, które zajęło okoliczne terytorium"
   },
   "b2ab60c7-a238-4ed8-b84a-73222138d951": {
     "src": "9112c180dbb8",
@@ -10437,7 +10641,7 @@
   },
   "b57dfb6f-8091-4f50-b4b8-b45e93b2aa4e": {
     "src": "fd02a32f8728",
-    "pl": "Klucz ze Świątyni Północy z symbolem Nocticuli."
+    "pl": "Klucz z Nocnej Świątyni z symbolem Nocticuli."
   },
   "b591c688-df9b-4ec2-9dba-e6f1a5b27f2d": {
     "src": "23909d63965b",
@@ -10482,6 +10686,10 @@
   "b6193c26-74aa-44c7-9d7f-838d95023045": {
     "src": "b336e5382e92",
     "pl": "Ten przeklęty zwój spisano krwawymi runami na ludzkiej skórze. Można go odczytać w ramach {g|Encyclopedia:Free_Action}akcji darmowej{/g}. Gdy go odczytasz, w pełni przywracasz {g|Encyclopedia:HP}punkty wytrzymałości{/g} wszystkim sojusznikom w promieniu 30 stóp. Rzucający otrzymuje jednak {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Character_Level}poziom postaci{/g} (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o {g|Encyclopedia:DC}ST{/g} 35 zmniejsza je o połowę) i jest {g|ConditionFatigued}zmęczony{/g}."
+  },
+  "b623bc80-8f9f-4851-8ca5-aeb5da86eee4": {
+    "src": "f61913b45073",
+    "pl": "Porywacz kości"
   },
   "b62e8a83-8a7d-46ef-9e05-c5cd3fd08164": {
     "src": "894e960bd63b",
@@ -10651,6 +10859,10 @@
     "src": "2cc627e6b2c7",
     "pl": "Półpłytówka stabilności"
   },
+  "b9de42ac-2c56-4b1b-b4cb-fb6a212443e0": {
+    "src": "863cf03d3363",
+    "pl": "Bastion"
+  },
   "b9e70b18-9712-4473-ade9-f2eea1d8d443": {
     "src": "7e2bd6d45b9e",
     "pl": "Pas narzędziowy bombardiera"
@@ -10751,6 +10963,10 @@
     "src": "82c268188cd6",
     "pl": "Szkło"
   },
+  "bb6e2865-500f-4e76-958f-93e3e447c1fe": {
+    "src": "3b6206111b28",
+    "pl": "Wieczny chłód"
+  },
   "bb7dca2d-0f6f-47a2-a6f3-ebaa54e541e7": {
     "src": "f04363117d03",
     "pl": "Gdy noszący ten kapelusz używa dowolnej pieśni, daje ona też {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 1 na 1. poziomie i 2 na 5. poziomie, a potem o 1 punkt więcej co 4 poziomy."
@@ -10810,6 +11026,10 @@
   "bc3767e8-1bba-4d3b-bdd1-d096e6ad0dc9": {
     "src": "545bbb10a27f",
     "pl": "Gdy noszący ten płaszcz przekazuje energię, by {g|Encyclopedia:Healing}leczyć{/g}, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g}, a {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw jego {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} przymusu wzrasta o 2. Efekt trwa tyle {g|Encyclopedia:Combat_Round}rund{/g}, ile wynosi poziom postaci.\nGdy noszący ten płaszcz przekazuje energię, by ranić, istoty pod jej wpływem muszą wykonać udany rzut obronny na Wolę, inaczej są oszołomione przez jedną rundę. ST rzutu obronnego = 10 + połowa {g|Encyclopedia:Character_Level}poziomu postaci{/g} + modyfikator z {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
+  "bc487af3-a401-4226-a521-04f7d8b700f5": {
+    "src": "f62087edf42b",
+    "pl": "Powszechna waluta Golarionu."
   },
   "bc63a5eb-1687-410a-afef-ac29f0835bbf": {
     "src": "e5a9d4170d79",
@@ -11083,6 +11303,10 @@
     "src": "bc81ca75fcbd",
     "pl": "Specjalne zasady ruchu"
   },
+  "c0e5a9e3-94e6-4042-8f5f-0d6ccea00063": {
+    "src": "d55a08d82636",
+    "pl": "Ten zestaw zawiera wszystko, czego potrzeba, by odpocząć przez jedną noc w głuszy i przywrócić drużynie zdrowie, zdolności i czary."
+  },
   "c0fb4a9d-4660-4019-abe9-013de941adc8": {
     "src": "8a2a181ce134",
     "pl": "Rzadki kwiat"
@@ -11347,6 +11571,10 @@
     "src": "8c844185060d",
     "pl": "Plugawa posoka: śmiercionośne szczypce"
   },
+  "c5ce8b1c-b5aa-4a79-88fa-f0a03c1bc9b4": {
+    "src": "5a88cb280e8c",
+    "pl": "Gniew przywoływacza"
+  },
   "c5d64448-bd42-4079-b920-669ca36df7a2": {
     "src": "cfb806639bcd",
     "pl": "Zapewnia {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Armor_Class}klasy pancerza{/g}. {g|Encyclopedia:Armor_Check_Penalty}Kara do testów{/g} magicznej tarczy jest o 1 mniejsza niż przy zwykłej tarczy tego samego rodzaju."
@@ -11366,6 +11594,10 @@
   "c5fcb9cb-0afd-4198-8f30-a963c5f3a01d": {
     "src": "eabf500b5573",
     "pl": "Adamantytowa zbroja płytowa +1"
+  },
+  "c60c6cf2-0a47-4262-9b3c-cd8253df6bf8": {
+    "src": "f29737150e3c",
+    "pl": "Do ukończenia budowy pozostało dni: <b>{0}</b>."
   },
   "c60dac98-7dab-440f-8618-7b3c31309c2c": {
     "src": "03cd0dfe0ce3",
@@ -11442,6 +11674,10 @@
   "c73a0707-5c57-43a5-9a09-583adb02e50c": {
     "src": "a23ce444d41c",
     "pl": "To królewskie nakrycie głowy zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +6 do {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Intelligence}Intelektu{/g} i {g|Encyclopedia:Wisdom}Roztropności{/g} oraz premię z odporności +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw przymusom."
+  },
+  "c7511382-3de1-4e7f-b4fb-a72168ec628a": {
+    "src": "f64f3bd04928",
+    "pl": "Ten magiczny topór potrafi tworzyć małe kopie samego siebie i ciskać nimi we wroga."
   },
   "c76786fe-5d5b-43bb-afd1-5d4d15186862": {
     "src": "b2873739744d",
@@ -11527,6 +11763,10 @@
     "src": "4b0307e42cd6",
     "pl": "Hełm zmiennokształtnego"
   },
+  "c8451507-1b84-446f-943a-e677c1e11997": {
+    "src": "56db89b99017",
+    "pl": "To adamantowa glewia +5. Gdy władający {g|Encyclopedia:Attack}atakuje{/g} nią istotę o {g|Encyclopedia:Alignment}złym charakterze{/g}, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +5 do testu ataku i przy trafieniu zadaje dodatkowo {g|Encyclopedia:Dice}2k10{/g} {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g}.\nPrzy każdym trafieniu cel otrzymuje do końca walki kumulującą się {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Armor_Class}KP{/g}.\nWładający otrzymuje karę –6 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Charisma}Charyzma{/g}. Za każdym razem, gdy władający atakuje tą bronią, sam otrzymuje 1k6 obrażeń ciętych."
+  },
   "c8466a4c-df4e-4c08-bde5-e6f8259ca01e": {
     "src": "d1589e6f06eb",
     "pl": "Skóra łosia"
@@ -11610,6 +11850,10 @@
   "c9d1f814-57bc-48c4-962e-aa7cf42c7c95": {
     "src": "fdf3b07fbc1f",
     "pl": "Zapiekanka pasterska"
+  },
+  "c9e332e5-0ed5-4af6-bed2-aaf7f1315777": {
+    "src": "eb07cbb8cebe",
+    "pl": "Zwierciadło pięknego oszustwa"
   },
   "c9f4d8a4-7040-4964-8fc3-38cdb7c10485": {
     "src": "e2241b529357",
@@ -12311,6 +12555,10 @@
     "src": "2177cfaa6f1e",
     "pl": "Kolczuga czystego nieba"
   },
+  "d5c1ba22-c883-4550-b011-9d293a25d82f": {
+    "src": "4d97b3c0c9b0",
+    "pl": "Gdy władający tym bluźnierczym długim mieczem +5 trafi nim wroga, cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o {g|Encyclopedia:DC}ST{/g} 35, inaczej otrzymuje dodatkowo {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} i 1k8 obrażeń od energii negatywnej."
+  },
   "d5e13095-66a2-452d-9ccd-2d8419560447": {
     "src": "2a7f4b6f74c2",
     "pl": "Te rękawice zapewniają noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +4 do {g|Encyclopedia:Dexterity}Zręczności{/g} i pozwalają trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} celny cios jak czarodziej 1. poziomu."
@@ -12727,6 +12975,10 @@
     "src": "031e3bcccfc7",
     "pl": "Adamantytowa zbroja płytowa +2"
   },
+  "dd282c11-6af6-4762-8c6d-643e1b8c4942": {
+    "src": "2274efb587d1",
+    "pl": "Ten niezwykły, podobny do harfy instrument jest równie makabryczny, co piękny. Wykonano go ze zwłok: ma kościaną ramę, skórę naciągniętą na pudło rezonansowe do wybijania rytmu i struny ze skręconych włosów."
+  },
   "dd2b74ec-ea0e-4c66-8ed5-16880cf59c3d": {
     "src": "3ac683a3dbe4",
     "pl": "Płyta z czerwonym symbolem"
@@ -13031,6 +13283,10 @@
     "src": "bc0cf343d15b",
     "pl": "Żałobna furia"
   },
+  "e22d79f8-1530-4a57-8dc5-3f4a04645b0a": {
+    "src": "60d2dc1772c2",
+    "pl": "Chór żałobnika"
+  },
   "e236c28f-6fec-4068-943b-5646a3c817e3": {
     "src": "efcff75c79f4",
     "pl": "Ten kamień zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z usprawnienia naturalnego pancerza +7 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} 38 oraz zwiększa o 3 {g|Encyclopedia:DC}ST{/g} wszystkich jego {g|Encyclopedia:Spell}czarów{/g}."
@@ -13231,6 +13487,10 @@
     "src": "37bbaeb95bac",
     "pl": "Otrzymujesz na 1 godzinę {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw truciznom."
   },
+  "e57efa80-cedd-40c0-a1e5-b60250e04e44": {
+    "src": "0314f3686661",
+    "pl": "Gdy tym puncherem +1 dotyku ducha trafi się atakiem z zaskoczenia, zadaje on dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Damage_Type}obrażeń kłutych{/g}, które także mnożą się przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}."
+  },
   "e5826257-3eac-4f00-8fe7-1603d95649f7": {
     "src": "2d196ecd1374",
     "pl": "Odporność na czary 19"
@@ -13310,6 +13570,10 @@
   "e66983ce-b194-4ed2-8da0-7fd49ae7cbcf": {
     "src": "1e6492510390",
     "pl": "Noszący Pierścień okoliczności otrzymuje {g|Encyclopedia:Bonus}premię{/g} z okoliczności +2 do {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "e66e52e6-a415-4ba6-9ad9-7f9d53e0481f": {
+    "src": "ea86b0f7bf04",
+    "pl": "Ten ostry młot bojowy +3 zrodzony z furii ma podwojony {g|Encyclopedia:Critical}zakres trafienia krytycznego{/g}. Gdy grozi trafieniem krytycznym istocie o średnim {g|Encyclopedia:Size}rozmiarze{/g}, trafienie jest automatycznie potwierdzane. Przy każdym trafieniu cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 35), inaczej jest {g|ConditionStaggered}zachwiany{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
   },
   "e671229a-4354-491b-9fd6-bd0f3561625c": {
     "src": "d287bcf83627",
@@ -13499,6 +13763,10 @@
     "src": "aaf9fd8ad9c3",
     "pl": "Tasak rzeźnika"
   },
+  "e9ea0640-b892-4550-bb20-aafefb1493f5": {
+    "src": "6ac7d30a3fc3",
+    "pl": "Gdy tym {g|EnhancementHeartseeker}szukającym serca{/g} nunczako +1 włada mnich, otrzymuje on {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +5 do {g|Encyclopedia:CMD}OMB{/g} i {g|Encyclopedia:CMB}PMB{/g}."
+  },
   "e9ffc305-bf18-44f5-8e15-a955b1af9d62": {
     "src": "832e45b46c5e",
     "pl": "Pierścień obfitych łowów"
@@ -13526,6 +13794,10 @@
   "ea413b8f-0829-4735-a95d-4e477a0767fb": {
     "src": "e7bad66de0ce",
     "pl": "Tarcza magicznego odwetu"
+  },
+  "ea73e599-5cf2-4648-8ce7-833dcebf5626": {
+    "src": "c6459d998ae4",
+    "pl": "Uszkodzony pancerz"
   },
   "eaa5aef9-f1a9-4d31-b1d5-c517f99bcd36": {
     "src": "79832e19eb90",
@@ -13599,6 +13871,10 @@
     "src": "55347ad476a8",
     "pl": "To berło pozwala władającemu użyć dziennie przy maksymalnie trzech {g|Encyclopedia:Spell}czarach{/g} efektu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureExtendSpell}Przedłużenie czaru{/g}.\nZwykłych bereł można używać z czarami 6. lub niższego poziomu."
   },
+  "ebe9fdcc-a8a4-432d-bb4f-74e8d2ba3aea": {
+    "src": "98a2dd1d05fa",
+    "pl": "Władający tym adamantowym wielkim toporem +5 może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wykonać {g|Encyclopedia:MeleeAttack}atak wręcz{/g} przeciw dowolnemu wrogowi w odległości 30 stóp. Jeśli {g|Encyclopedia:Attack}atak{/g} trafi, cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} 30), inaczej zostaje {g|ConditionProne}powalony{/g}."
+  },
   "ebf1b68e-bfae-47e7-adb0-1fcf8cf59250": {
     "src": "b2e93d647332",
     "pl": "Hełm oddania"
@@ -13663,6 +13939,10 @@
     "src": "5f3a60270e6f",
     "pl": "Za każdym razem, gdy wróg potwierdzi {g|Encyclopedia:Critical}trafienie krytyczne{/g} w noszącego tę zbroję z surowej skóry +2, działa na niego odpowiednik {g|Encyclopedia:Spell}czaru{/g} rozproszenie magii."
   },
+  "ed350f3f-87f6-4761-b6cd-55d778304fde": {
+    "src": "90f7c0b6674b",
+    "pl": "Dni: <b>{0}</b>"
+  },
   "ed517f6b-a97f-4611-94f3-97d8d0565610": {
     "src": "c9bbee855a96",
     "pl": "Pas fizycznej potęgi +6"
@@ -13698,6 +13978,10 @@
   "ee1c894d-cf7b-49c0-8f1c-aca96ac7555f": {
     "src": "1ced300d0b73",
     "pl": "Zdolności tego reliktu budzą się wraz z rozwojem noszącego.\nPierwsze przebudzenie: na 1. poziomie płaszcz zapewnia noszącemu {g|Encyclopedia:Bonus}premię{/g} z odporności +1 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}.\nDrugie przebudzenie: na 6. poziomie płaszcz zapewnia noszącemu premię z odporności +2 do wszystkich rzutów obronnych i niewrażliwość na {g|ConditionBlind}oślepienie{/g}.\nTrzecie przebudzenie: na 9. poziomie płaszcz zapewnia noszącemu, oprócz wcześniejszych korzyści, premię z odporności +3 do wszystkich rzutów obronnych i niewrażliwość na {g|ConditionParalyzed}paraliż{/g}.\nCzwarte przebudzenie: na 12. poziomie płaszcz zapewnia noszącemu, oprócz wcześniejszych korzyści, premię z odporności +4 do wszystkich rzutów obronnych i {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—.\nPiąte przebudzenie: na 15. poziomie płaszcz zapewnia noszącemu, oprócz wcześniejszych korzyści, premię z odporności +5 do wszystkich rzutów obronnych i niewrażliwość na efekty utrudniające ruch.\nSzóste przebudzenie: na 18. poziomie płaszcz zapewnia noszącemu, oprócz wcześniejszych korzyści, premię z odporności +6 do wszystkich rzutów obronnych i zwiększa o 1 {g|Encyclopedia:DC}ST{/g} wszystkich jego {g|Encyclopedia:Spell}czarów{/g} i zdolności.\nSiódme przebudzenie: na 20. poziomie płaszcz zapewnia noszącemu, oprócz wcześniejszych korzyści, premię z odporności +7 do wszystkich rzutów obronnych i pozwala raz na {g|Encyclopedia:Combat_Round}rundę{/g} w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} teleportować się na krótką odległość (do 25 stóp)."
+  },
+  "ee23b95c-7d43-4fa5-9845-08d1a4eb4c3f": {
+    "src": "e2c30fd2d059",
+    "pl": "Ten odłamek zdaje się pochłaniać światło wokół siebie i pokazuje niszczycielską moc Planu Energii Negatywnej."
   },
   "ee59ddf9-217c-4ba4-81ed-f9305eb01d7d": {
     "src": "23e8ade2a34c",
@@ -13815,6 +14099,10 @@
     "src": "77dc2a655f8e",
     "pl": "Kwiat"
   },
+  "f0c6ab72-f029-4f88-8324-b5786a90b2d8": {
+    "src": "17955783911f",
+    "pl": "Zestaw podstawowych leków. Niezbędny, by użyć zdolności Leczenie dolegliwości. Zużywa się przy użyciu."
+  },
   "f0c93796-94cf-426e-bab4-aacaf4883b95": {
     "src": "88972d50874d",
     "pl": "Ta tarcza wieżowa +5 ma {g|Encyclopedia:Bonus}premię{/g} z odbicia +6 do {g|Encyclopedia:Armor_Class}KP{/g} i pozwala władającemu uczynić wszystkich członków drużyny oprócz siebie {g|ConditionInvisible}niewidzialnymi{/g}, jak za pomocą czaru {g|SpellsGreaterInvisibility}potężniejsza niewidzialność{/g}. Tej mocy można używać przez 20 {g|Encyclopedia:Combat_Round}rund{/g} dziennie. Rundy nie muszą następować po sobie."
@@ -13854,6 +14142,10 @@
   "f0fd16f3-f8ca-41b5-87e5-4e0b7462c043": {
     "src": "78837ce3e423",
     "pl": "Mithralowa koszulka kolcza +3"
+  },
+  "f1059718-1511-4f32-8450-fc37e6efcfdf": {
+    "src": "0a7231ea03a0",
+    "pl": "Raz dziennie właściciel tej świecy może przywołać sukkuba, który będzie walczył u jego boku. Musi wtedy wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, inaczej otrzymuje jeden negatywny poziom, tak jakby podziałała na niego zdolność sukkuba do wysysania energii."
   },
   "f1679421-ff72-48fc-9ce2-29e95088ec3d": {
     "src": "fe0d9ea46389",
@@ -14015,6 +14307,10 @@
     "src": "615837b41e5a",
     "pl": "Szybkość określa, jak prędko postać może się poruszać. Mierzy się ją liczbą stóp, które postać może przebyć w 3 sekundy (czyli w połowie swojej tury). Poza walką drużyna zawsze porusza się z szybkością najwolniejszego członka."
   },
+  "f462f247-7839-47e3-871d-4e1a2440c0d9": {
+    "src": "3504346910a8",
+    "pl": "Bezcenne fundusze rezerwowe gromadzone podczas rozwoju królestwa."
+  },
   "f466f628-f6b7-4b08-a67e-d14efa0a7419": {
     "src": "43c1cb3cc481",
     "pl": "Ta tarcza +3 zapewnia władającemu niewrażliwość na powalenie. Daje mu też jeden dodatkowy {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} na {g|Encyclopedia:Combat_Round}rundę{/g}. Używana razem z Toporem bojowym strażnika, nadaje toporowi specjalną właściwość szybkości."
@@ -14051,6 +14347,10 @@
     "src": "bc6835cc86d3",
     "pl": "Ten sygnet pozwala noszącemu trzy razy dziennie rzucić {g|Encyclopedia:Spell}czar{/g} błogosławieństwo jak kapłan 1. poziomu."
   },
+  "f5747aea-a38d-4a86-a67d-e6deb15fee1b": {
+    "src": "d52e1628ed1c",
+    "pl": "Najróżniejsze materiały i zapasy potrzebne do budowy królestwa."
+  },
   "f582bc7c-2548-4f5f-9e24-50258e2de87b": {
     "src": "c611df1e6723",
     "pl": "Raz dziennie ten hełm pozwala noszącemu wpaść w szał jak barbarzyńca i na 20 {g|Encyclopedia:Combat_Round}rund{/g} przywołać do pomocy w walce dwa duchy barbarzyńców. Dziedzictwo Duthiki nie odda swojej mocy słabym: nie mogą założyć hełmu postacie o {g|Encyclopedia:Strength}Sile{/g} niższej niż 15."
@@ -14058,6 +14358,10 @@
   "f5948988-3b38-4735-9a6d-a5a328b0aea1": {
     "src": "3bca405a1502",
     "pl": "Powierzchnię tej tarczy pokrywają wgniecenia."
+  },
+  "f5a133e9-ea56-4099-817b-49708b8585b3": {
+    "src": "ae6e98909c98",
+    "pl": "Logistyka"
   },
   "f5af89ee-b27b-4a82-bd8b-9d7b53686026": {
     "src": "170191d97a3c",
@@ -14078,6 +14382,10 @@
   "f5f6d3ec-452d-429d-92fb-9831fad73e46": {
     "src": "90442bd64a6d",
     "pl": "W ciemnych miejscach, takich jak jaskinie, trudno rozejrzeć się po otoczeniu. Ciemność można rozproszyć na dwa sposoby. Pierwszy to rzucenie {g|Encyclopedia:Spell}czaru{/g} Światło na postać idącą na przedzie drużyny. Drugi to danie jednej z postaci pochodni."
+  },
+  "f62efe55-6680-4ccd-9d8c-ac0136d90d66": {
+    "src": "e4956eff401d",
+    "pl": "Szkieletowy palec"
   },
   "f66a5b82-738e-40da-8f49-73a8294dd6c6": {
     "src": "32044f8fca97",
@@ -14411,6 +14719,10 @@
     "src": "b6337bdcf05e",
     "pl": "Lina"
   },
+  "fbeae8d8-3d5a-4b2f-aa50-7212ccb667a6": {
+    "src": "27f59825c9d3",
+    "pl": "Pancerz tej istoty uszkodziła glewia Okaleczony anioł. Istota otrzymuje {g|Encyclopedia:Penalty}karę{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, która kumuluje się maksymalnie do –5."
+  },
   "fc0d4883-8148-4662-a835-341fe5aa5d43": {
     "src": "e3c06be340c8",
     "pl": "Pełne ladry +1"
@@ -14426,6 +14738,10 @@
   "fc487d19-7f4c-4b88-9385-dea70ec6eaf3": {
     "src": "17a1c16e90e1",
     "pl": "Ta zbroja płytowa +5 zapewnia noszącemu {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię negatywną 30, ogień 10, kwas 10, zimno 10 i elektryczność 10. Pozwala też noszącemu raz dziennie rzucić palące światło jak kapłan 5. poziomu."
+  },
+  "fc4ad2d6-96cc-4c86-8603-be69507cbeab": {
+    "src": "9881e94cc3d8",
+    "pl": "Miażdżygęba"
   },
   "fc83a9d3-df23-48f4-b1b5-1d93613e8645": {
     "src": "61fe7a171081",
@@ -14446,6 +14762,10 @@
   "fcfa345c-d7af-4b94-b10b-2c0c98625bd9": {
     "src": "88d88cacaf54",
     "pl": "Oliwin"
+  },
+  "fcfcf18c-918c-4310-ac77-c5346ee767a6": {
+    "src": "ea12107a74a9",
+    "pl": "Dojmujące wyrzuty sumienia"
   },
   "fcfdd246-eb5c-49b5-a0ac-80a2e15fab10": {
     "src": "d502445e9524",
