@@ -2305,7 +2305,7 @@
   },
   "33663de0-6cd5-4d13-a152-30a6fccd5748": {
     "src": "aa62d28a28ce",
-    "pl": "Mistrzostwo w broni mistrza ostrzy"
+    "pl": "Mistrzostwo płatnerza w broni"
   },
   "33b3533e-80ef-46c1-82e0-37a312cbf1e3": {
     "src": "0e7ea95a72d8",
@@ -3801,7 +3801,7 @@
   },
   "54bfc2bd-0850-497a-b795-feea510642d1": {
     "src": "809e728d283d",
-    "pl": "Mistrz ostrzy pochłania część magicznej mocy kuźni i dzięki temu otrzymuje {g|Encyclopedia:Bonus}premię{/g} z uniku do {g|Encyclopedia:Armor_Class}KP{/g} równą swojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Intelektu{/g}. {g|Encyclopedia:Attack}Ataki{/g} bronią dystansową mają 50% szansy na chybienie, bo ogień pochłania część amunicji. Dzięki tej mocy każdy pancerz jest niemal nieważki i wygodny, więc mistrz ostrzy nie otrzymuje żadnej {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} za noszenie pancerza. Kuźnia daje też {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 20."
+    "pl": "Płatnerz pochłania część magicznej mocy kuźni i dzięki temu otrzymuje {g|Encyclopedia:Bonus}premię{/g} z uniku do {g|Encyclopedia:Armor_Class}KP{/g} równą swojemu modyfikatorowi z {g|Encyclopedia:Intelligence}Intelektu{/g}. {g|Encyclopedia:Attack}Ataki{/g} bronią dystansową mają 50% szansy na chybienie, bo ogień pochłania część amunicji. Dzięki tej mocy każdy pancerz jest niemal nieważki i wygodny, więc płatnerz nie otrzymuje żadnej {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Dexterity}Zręczności{/g} za noszenie pancerza. Kuźnia daje też {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 20."
   },
   "54e923d2-4b69-4183-9bcf-e7ce5ef3be88": {
     "src": "e5cbea091e0a",
@@ -5869,7 +5869,7 @@
   },
   "80e6bf93-947d-4f85-95c4-4bca35b64b34": {
     "src": "b9b31f0643f5",
-    "pl": "Mistrz ostrzy wykuł dziesiątki sztuk broni, opanował je i wie, jak władać nimi do perfekcji. Dodaje modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g} do {g|Encyclopedia:Attack}testów ataku{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
+    "pl": "Płatnerz wykuł dziesiątki sztuk broni, opanował je i wie, jak władać nimi do perfekcji. Dodaje modyfikator z {g|Encyclopedia:Intelligence}Intelektu{/g} do {g|Encyclopedia:Attack}testów ataku{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
   },
   "80fd10a9-cddb-4f96-9703-51f94fe4a92f": {
     "src": "8135c9644ed3",
@@ -6049,7 +6049,7 @@
   },
   "855ba6a8-013f-4878-a845-eb6dabe054fe": {
     "src": "159cccb01991",
-    "pl": "Zaklęcie mistrza ostrzy"
+    "pl": "Zaklęcie płatnerza"
   },
   "856152da-adb7-4ea8-a430-ab4c6c105575": {
     "src": "888717acd7aa",
