@@ -297,7 +297,7 @@
   },
   "5b3d695a-0ba1-4898-a44d-093f43903c26": {
     "src": "d5899c1f13d4",
-    "pl": "Twój wróg {t|TargetUnit} jest bardzo odporny na {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} z deskryptorem {t|Descriptor}."
+    "pl": "Twój wróg {t|TargetUnit} jest bardzo odporny na {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} z określnikiem {t|Descriptor}."
   },
   "5d308461-a254-440c-9678-7136975c85e0": {
     "src": "9f58ab400f01",
@@ -429,7 +429,7 @@
   },
   "7e6f165a-57c0-47ff-89f5-31c03ff28eb7": {
     "src": "f5e4823f4606",
-    "pl": "Twój wróg {t|TargetUnit} jest całkowicie niewrażliwy na wszystkie {g|Encyclopedia:Damage}obrażenia{/g} z deskryptorem {t|Descriptor}."
+    "pl": "Twój wróg {t|TargetUnit} jest całkowicie niewrażliwy na wszystkie {g|Encyclopedia:Damage}obrażenia{/g} z określnikiem {t|Descriptor}."
   },
   "7e962ee7-4f5a-4ca9-bbd2-acdd2011085c": {
     "src": "1b58ecdf33e7",
@@ -841,7 +841,7 @@
   },
   "ef290d20-fba8-4937-b014-6b3a446684f0": {
     "src": "26609b3b928c",
-    "pl": "Połączony {g|Encyclopedia:Spell}czar{/g} zyskuje wszystkie {g|Encyclopedia:Spell_Descriptor}deskryptory{/g} czarów wyjściowych. Wybór kształtu określa jego zasięg i cele oraz to, czy wpływa na niego {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} celu. Jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości. Jeśli jakieś efekty połączonego czaru wymagają od celu {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru {g|SpellsPhantasmalKiller}widmowy zabójca{/g})."
+    "pl": "Połączony {g|Encyclopedia:Spell}czar{/g} zyskuje wszystkie {g|Encyclopedia:Spell_Descriptor}określniki{/g} czarów wyjściowych. Wybór kształtu określa jego zasięg i cele oraz to, czy wpływa na niego {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} celu. Jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości. Jeśli jakieś efekty połączonego czaru wymagają od celu {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru {g|SpellsPhantasmalKiller}widmowy zabójca{/g})."
   },
   "efbeac7b-0793-4715-bde4-8c39b727a3b7": {
     "src": "a55f53b545fe",

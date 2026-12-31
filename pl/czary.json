@@ -1829,7 +1829,7 @@
   },
   "839c2dc5-276a-4ba7-b74e-c651990a6171": {
     "src": "903bf9eab079",
-    "pl": "Sprowadzasz miniaturowe lodowe komety (najwyżej jedną za każde cztery {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g}), które krążą wokół ciebie. Zapewniają ci {g|Encyclopedia:Bonus}premię{/g} z okoliczności do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom ognia, równą liczbie komet.\nRaz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy podziała na ciebie {g|Encyclopedia:Spell}czar{/g} rzucony przez wroga, w odwecie wystrzeliwujesz jedną z komet. Jest to dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, który zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} i 3k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} + 1 punkt obrażeń od zimna za każde dwa poziomy rzucającego (maksymalnie +10). Jeśli czar, za który się odpłacasz, miał {g|Encyclopedia:Spell_Descriptor}deskryptor{/g} ognia, wystrzeliwujesz jedną dodatkową kometę."
+    "pl": "Sprowadzasz miniaturowe lodowe komety (najwyżej jedną za każde cztery {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g}), które krążą wokół ciebie. Zapewniają ci {g|Encyclopedia:Bonus}premię{/g} z okoliczności do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom ognia, równą liczbie komet.\nRaz na {g|Encyclopedia:Combat_Round}rundę{/g}, gdy podziała na ciebie {g|Encyclopedia:Spell}czar{/g} rzucony przez wroga, w odwecie wystrzeliwujesz jedną z komet. Jest to dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, który zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} i 3k6 punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} + 1 punkt obrażeń od zimna za każde dwa poziomy rzucającego (maksymalnie +10). Jeśli czar, za który się odpłacasz, miał {g|Encyclopedia:Spell_Descriptor}określnik{/g} ognia, wystrzeliwujesz jedną dodatkową kometę."
   },
   "843c195d-ca95-4af9-9375-5c5f9a18f44f": {
     "src": "ffbe2e5e9f0a",
@@ -2109,7 +2109,7 @@
   },
   "9823fc00-ff8a-4ded-92fd-e6b6a8e06f66": {
     "src": "949bd38dcc0e",
-    "pl": "Otacza cię aureola cienia. Każde {g|Encyclopedia:Alignment}dobre{/g} stworzenie, które trafi cię {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub bronią trzymaną w ręku, zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale samo otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Stworzenia władające bronią do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g} nie otrzymują tych obrażeń, gdy cię {g|Encyclopedia:Attack}atakują{/g}. Przed obrażeniami tymi chroni {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto otrzymujesz połowę obrażeń od magicznych ataków z deskryptorem dobra. Jeśli taki atak pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} zmniejszający obrażenia o połowę, udany rzut oznacza, że nie otrzymujesz obrażeń."
+    "pl": "Otacza cię aureola cienia. Każde {g|Encyclopedia:Alignment}dobre{/g} stworzenie, które trafi cię {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub bronią trzymaną w ręku, zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale samo otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Stworzenia władające bronią do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g} nie otrzymują tych obrażeń, gdy cię {g|Encyclopedia:Attack}atakują{/g}. Przed obrażeniami tymi chroni {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto otrzymujesz połowę obrażeń od magicznych ataków z określnikiem dobra. Jeśli taki atak pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} zmniejszający obrażenia o połowę, udany rzut oznacza, że nie otrzymujesz obrażeń."
   },
   "982882d1-c181-4f9c-8067-d4fc3c4ebd03": {
     "src": "a45e379a28b0",
@@ -2321,7 +2321,7 @@
   },
   "a501ad63-71b3-4f54-8066-21989f9c51ad": {
     "src": "748bb0169ba6",
-    "pl": "Otacza cię aureola złotego światła. Każde {g|Encyclopedia:Alignment}złe{/g} stworzenie, które trafi cię {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub bronią trzymaną w ręku, zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale samo otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Stworzenia władające bronią do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g} nie otrzymują tych obrażeń, gdy cię {g|Encyclopedia:Attack}atakują{/g}. Przed obrażeniami tymi chroni {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto otrzymujesz połowę obrażeń od magicznych ataków z deskryptorem zła. Jeśli taki atak pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} zmniejszający obrażenia o połowę, udany rzut oznacza, że nie otrzymujesz obrażeń."
+    "pl": "Otacza cię aureola złotego światła. Każde {g|Encyclopedia:Alignment}złe{/g} stworzenie, które trafi cię {g|Encyclopedia:UnarmedAttack}ciosem bez broni{/g}, {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub bronią trzymaną w ręku, zadaje zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale samo otrzymuje {g|Encyclopedia:Dice}1k6{/g} punktów obrażeń + 1 punkt za każdy {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} (maksymalnie +15). Stworzenia władające bronią do walki wręcz o wydłużonym {g|Encyclopedia:Reach}zasięgu{/g} nie otrzymują tych obrażeń, gdy cię {g|Encyclopedia:Attack}atakują{/g}. Przed obrażeniami tymi chroni {g|Encyclopedia:Spell_Resistance}odporność na czary{/g}. Ponadto otrzymujesz połowę obrażeń od magicznych ataków z określnikiem zła. Jeśli taki atak pozwala na {g|Encyclopedia:Saving_Throw}rzut obronny{/g} zmniejszający obrażenia o połowę, udany rzut oznacza, że nie otrzymujesz obrażeń."
   },
   "a5465876-50d3-4688-9920-7347291272ee": {
     "src": "6e7f058b680c",
@@ -2453,7 +2453,7 @@
   },
   "b00dbd86-2600-494a-9c8f-f4353d1b03ea": {
     "src": "e715b4801017",
-    "pl": "Masz za sobą bardzo błogi sen. Przez następne 24 godziny otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} snu rośnie o 3."
+    "pl": "Masz za sobą bardzo błogi sen. Przez następne 24 godziny otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Concentration}koncentracji{/g}. {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko twoim {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} snu rośnie o 3."
   },
   "b0a722d8-6939-4dd6-9e6d-9f77f28da9eb": {
     "src": "dd5303bc7e1a",
@@ -2929,7 +2929,7 @@
   },
   "d4867d72-e619-424e-9bb1-6d02d2a98995": {
     "src": "1930c472a6da",
-    "pl": "Tworzysz pędzącą falę wody wysokości 10 stóp, w stożku o długości 30 stóp lub w linii o długości 60 stóp. Zadaje ona {g|Encyclopedia:Dice}1k10{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} za każde 2 {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 10k10 na 20. poziomie). Stworzenia, którym nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, zostają ponadto odepchnięte od ciebie na odległość 1k4×5 stóp i {g|ConditionProne}powalone{/g}. Na magiczne efekty z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ognia, które działają na cele na obszarze fali przypływu, oraz na podobne efekty obszarowe w wybranym punkcie działa ona jak {g|SpellsDispelMagic}rozproszenie magii{/g}."
+    "pl": "Tworzysz pędzącą falę wody wysokości 10 stóp, w stożku o długości 30 stóp lub w linii o długości 60 stóp. Zadaje ona {g|Encyclopedia:Dice}1k10{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} za każde 2 {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g} (maksymalnie 10k10 na 20. poziomie). Stworzenia, którym nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, zostają ponadto odepchnięte od ciebie na odległość 1k4×5 stóp i {g|ConditionProne}powalone{/g}. Na magiczne efekty z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} ognia, które działają na cele na obszarze fali przypływu, oraz na podobne efekty obszarowe w wybranym punkcie działa ona jak {g|SpellsDispelMagic}rozproszenie magii{/g}."
   },
   "d48f1fd6-d6eb-4463-8d01-ff209ea4e687": {
     "src": "3e283c72bc69",
@@ -3025,7 +3025,7 @@
   },
   "d91ed0bd-66be-409d-b7e6-d707a5ab6c31": {
     "src": "e1b0d1816409",
-    "pl": "Ziemię pokrywa lód, od którego bije nadprzyrodzony chłód i na którym trudno utrzymać równowagę. Oblodzony grunt liczy się jako trudny teren. W chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} i w każdej następnej {g|Encyclopedia:Combat_Round}rundzie{/g} stworzenia na tym obszarze muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zostaną {g|ConditionProne}powalone{/g}. W każdej rundzie otrzymują też {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} i dopóki nie opuszczą obszaru, mają {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów obronnych przeciwko czarom z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} zimna."
+    "pl": "Ziemię pokrywa lód, od którego bije nadprzyrodzony chłód i na którym trudno utrzymać równowagę. Oblodzony grunt liczy się jako trudny teren. W chwili rzucenia {g|Encyclopedia:Spell}czaru{/g} i w każdej następnej {g|Encyclopedia:Combat_Round}rundzie{/g} stworzenia na tym obszarze muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, bo inaczej zostaną {g|ConditionProne}powalone{/g}. W każdej rundzie otrzymują też {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} i dopóki nie opuszczą obszaru, mają {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów obronnych przeciwko czarom z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zimna."
   },
   "d9272661-d5cc-49db-b68a-31b30fc32dea": {
     "src": "f6e75f8f8263",

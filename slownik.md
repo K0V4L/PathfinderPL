@@ -69,7 +69,7 @@ Tłumacząc kolejne partie, trzymaj się tych odpowiedników.
 | Premie: deflection / dodge / resistance | z odbicia / z uniku / z odporności |
 | Premie: sacred / profane / morale | sakralna / profanacyjna / z morale |
 | Force damage | obrażenia od mocy |
-| Spell descriptor | deskryptor |
+| Spell descriptor | określnik |
 | Wardstone / Knight Commander | Kamień Strażniczy / Rycerz Dowódca |
 | First World / Eldest | Pierwszy Świat / Najstarsi |
 | Boneyard / Great Beyond | Kościsko / Wielkie Zaświaty |

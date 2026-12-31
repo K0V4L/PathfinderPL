@@ -1185,7 +1185,7 @@
   },
   "0a70a684-275f-45a7-b251-399474c4ad2b": {
     "src": "f88992156a69",
-    "pl": "Na 1. poziomie zimowa wiedźma tak mistrzowsko włada zimnem, że {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} każdego jej {g|Encyclopedia:Spell}czaru{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} zimno rośnie o 1. Za to ST rzutu obronnego wszystkich jej czarów z deskryptorem ogień maleje o 1.\nNa 5. i 10. poziomie ta {g|Encyclopedia:Bonus}premia{/g} i {g|Encyclopedia:Penalty}kara{/g} rosną o 1, maksymalnie do 3.\nJeśli zimowa wiedźma ma Sługę zamieci (zdolność klasową dziecka zimy), premia ta zwiększa też ST jej zdolności Wir gradu."
+    "pl": "Na 1. poziomie zimowa wiedźma tak mistrzowsko włada zimnem, że {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} każdego jej {g|Encyclopedia:Spell}czaru{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zimno rośnie o 1. Za to ST rzutu obronnego wszystkich jej czarów z określnikiem ogień maleje o 1.\nNa 5. i 10. poziomie ta {g|Encyclopedia:Bonus}premia{/g} i {g|Encyclopedia:Penalty}kara{/g} rosną o 1, maksymalnie do 3.\nJeśli zimowa wiedźma ma Sługę zamieci (zdolność klasową dziecka zimy), premia ta zwiększa też ST jej zdolności Wir gradu."
   },
   "0a72079c-c0df-484e-bc54-f55d4b355a0b": {
     "src": "70ab8b524b9c",
@@ -1513,7 +1513,7 @@
   },
   "0dc23da5-7f87-42c7-abcd-7f1618cddb97": {
     "src": "4d81ba0c0e71",
-    "pl": "Na 2. poziomie jędza Gyronny zyskuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g}. Ponadto {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw jej {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} strach rośnie o 2.\nZdolność ta zastępuje urok wiedźmy z 2. poziomu."
+    "pl": "Na 2. poziomie jędza Gyronny zyskuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Persuasion}Perswazji{/g}. Ponadto {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw jej {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} strach rośnie o 2.\nZdolność ta zastępuje urok wiedźmy z 2. poziomu."
   },
   "0de9e1b0-d9fa-4313-8b9e-a7d70f8669ef": {
     "src": "415f8b3cf388",
@@ -1865,7 +1865,7 @@
   },
   "1124bf8d-7b1a-49a8-be5c-3bf29b6b4e3e": {
     "src": "eea6f94bc4ee",
-    "pl": "Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako {g|Encyclopedia:Alignment}dobre{/g} na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą połowie twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+    "pl": "Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako {g|Encyclopedia:Alignment}dobre{/g} na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą połowie twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
   },
   "1125dee9-2e56-4c64-846f-47b3c4889dae": {
     "src": "70e326031c35",
@@ -5365,7 +5365,7 @@
   },
   "2f6e8570-24e1-4a2f-8358-b28b3579251e": {
     "src": "1f92daf01db0",
-    "pl": "Na 12. poziomie {g|Encyclopedia:Damage}obrażenia{/g} od Uderzeń żywiołu rosną do {g|Encyclopedia:Dice}2k6{/g}, a {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu rośnie o 2."
+    "pl": "Na 12. poziomie {g|Encyclopedia:Damage}obrażenia{/g} od Uderzeń żywiołu rosną do {g|Encyclopedia:Dice}2k6{/g}, a {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} twojego żywiołu rośnie o 2."
   },
   "2f6e85a0-ded5-49a7-9a98-7e411aa1e0f6": {
     "src": "2c882e34324a",
@@ -6153,7 +6153,7 @@
   },
   "35d8d319-19ed-4731-90a3-c71820dbcc2f": {
     "src": "d2b0e6437e74",
-    "pl": "Cechuje cię złowrogość i okrucieństwo, a twoja dusza należy w całości do sprawy zła.\nDotyk zła: Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako {g|Encyclopedia:Alignment}dobre{/g} na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nKosa zła: Na 8. poziomie możesz nadać dotkniętej broni specjalną właściwość {g|EnhancementUnholy}bluźniercza{/g} na liczbę rund równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8."
+    "pl": "Cechuje cię złowrogość i okrucieństwo, a twoja dusza należy w całości do sprawy zła.\nDotyk zła: Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako {g|Encyclopedia:Alignment}dobre{/g} na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nKosa zła: Na 8. poziomie możesz nadać dotkniętej broni specjalną właściwość {g|EnhancementUnholy}bluźniercza{/g} na liczbę rund równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8."
   },
   "35db3d31-4c86-4af3-82e1-a180cf458e67": {
     "src": "7b9bf50e75b1",
@@ -6345,7 +6345,7 @@
   },
   "3740fc00-212c-4e5b-a85b-234d13fc81f7": {
     "src": "1d7142331a15",
-    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2.\nWszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
+    "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} ogień rośnie o 2.\nWszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
   },
   "37478e7c-edbc-43f2-af56-ca048c5f38e9": {
     "src": "8cce65843478",
@@ -6781,7 +6781,7 @@
   },
   "3b4ba887-80b2-4c4d-bc60-725740a4f924": {
     "src": "22b9dc7962f5",
-    "pl": "Od 7. poziomu róg herolda wzmacnia jego {g|Encyclopedia:Spell}czary{/g} dźwiękowe. Jeśli czar skalda z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} dźwięk zostanie rzucony za pomocą rogu, jego {g|Encyclopedia:DC}ST{/g} rośnie o 1. Na 13. i 19. poziomie te ST rosną o kolejne 1."
+    "pl": "Od 7. poziomu róg herolda wzmacnia jego {g|Encyclopedia:Spell}czary{/g} dźwiękowe. Jeśli czar skalda z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} dźwięk zostanie rzucony za pomocą rogu, jego {g|Encyclopedia:DC}ST{/g} rośnie o 1. Na 13. i 19. poziomie te ST rosną o kolejne 1."
   },
   "3b573975-7ed8-4ad8-b4b8-ac6b1ffe5d9d": {
     "src": "e5c78fde7ef7",
@@ -7209,7 +7209,7 @@
   },
   "3f058a64-ca27-4963-92e3-4c3f8e205112": {
     "src": "36b8978dd3f7",
-    "pl": "Na 8. poziomie twoja podstawowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp i otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i zdolnościom z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} twojego żywiołu."
+    "pl": "Na 8. poziomie twoja podstawowa {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp i otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i zdolnościom z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} twojego żywiołu."
   },
   "3f181a70-c0b4-465c-9648-352c1c82438e": {
     "src": "6e05f9f1d38f",
@@ -8393,7 +8393,7 @@
   },
   "490f5202-1c1c-4a00-9334-1864d414a6b0": {
     "src": "9b2c0747599a",
-    "pl": "Na 1. poziomie magiczny zwodziciel zyskuje zdolność tworzenia połączonych czarów, które łączą efekty dwóch zwykłych czarów z jego księgi. Nie otrzymuje dodatkowych czarów za atrybuty i nie może dodawać do księgi czarów z list innych klas. Z powodu odmiennych zasad używania magii nie może wybrać klas mistyczny teurg i mistrz wiedzy.\nKażdemu połączonemu czarowi magiczny zwodziciel nadaje nazwę i zapisuje go w księdze. Taki czar ma efekty obu czarów wyjściowych, które działają po kolei, jeden po drugim.\nPołączony czar zyskuje wszystkie deskryptory czarów wyjściowych, ma poziom równy wyższemu z ich poziomów, zawsze rzuca się go w ramach akcji standardowej i nie można go modyfikować metamagią. Jeśli czary wyjściowe należą do różnych szkół magii, mają różne kształty lub wymagają różnych rzutów obronnych, magiczny zwodziciel określa te właściwości podczas tworzenia, wybierając spośród właściwości czarów wyjściowych. Wybór kształtu określa też zasięg i cele oraz to, czy na czar wpływa odporność na czary celu (jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości). Jeśli jakieś efekty połączonego czaru wymagają od celu rzutów obronnych, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru widmowy zabójca).\nMagiczny zwodziciel może mieć w księdze jednocześnie do 10 połączonych czarów.\nJeśli efekty połączonego czaru mają ograniczoną maksymalną liczbę kości obrażeń, obowiązują zamiast tego następujące limity:\nCzar 1. poziomu: do 5 kości obrażeń\nCzar 2. poziomu: do 7 kości obrażeń\nCzar 3. poziomu: do 10 kości obrażeń\nCzar 4. poziomu: do 15 kości obrażeń\nCzar 5. poziomu: do 20 kości obrażeń\nCzar 6. poziomu: nieograniczona liczba kości obrażeń"
+    "pl": "Na 1. poziomie magiczny zwodziciel zyskuje zdolność tworzenia połączonych czarów, które łączą efekty dwóch zwykłych czarów z jego księgi. Nie otrzymuje dodatkowych czarów za atrybuty i nie może dodawać do księgi czarów z list innych klas. Z powodu odmiennych zasad używania magii nie może wybrać klas mistyczny teurg i mistrz wiedzy.\nKażdemu połączonemu czarowi magiczny zwodziciel nadaje nazwę i zapisuje go w księdze. Taki czar ma efekty obu czarów wyjściowych, które działają po kolei, jeden po drugim.\nPołączony czar zyskuje wszystkie określniki czarów wyjściowych, ma poziom równy wyższemu z ich poziomów, zawsze rzuca się go w ramach akcji standardowej i nie można go modyfikować metamagią. Jeśli czary wyjściowe należą do różnych szkół magii, mają różne kształty lub wymagają różnych rzutów obronnych, magiczny zwodziciel określa te właściwości podczas tworzenia, wybierając spośród właściwości czarów wyjściowych. Wybór kształtu określa też zasięg i cele oraz to, czy na czar wpływa odporność na czary celu (jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości). Jeśli jakieś efekty połączonego czaru wymagają od celu rzutów obronnych, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru widmowy zabójca).\nMagiczny zwodziciel może mieć w księdze jednocześnie do 10 połączonych czarów.\nJeśli efekty połączonego czaru mają ograniczoną maksymalną liczbę kości obrażeń, obowiązują zamiast tego następujące limity:\nCzar 1. poziomu: do 5 kości obrażeń\nCzar 2. poziomu: do 7 kości obrażeń\nCzar 3. poziomu: do 10 kości obrażeń\nCzar 4. poziomu: do 15 kości obrażeń\nCzar 5. poziomu: do 20 kości obrażeń\nCzar 6. poziomu: nieograniczona liczba kości obrażeń"
   },
   "49136ca4-aa59-4a16-b57a-6be8676eb4ac": {
     "src": "3e35e4f0a3b6",
@@ -8413,7 +8413,7 @@
   },
   "4935fabe-5046-42ff-9f56-d23c74ae64c1": {
     "src": "3256e9fcaed4",
-    "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} barbarzyńcy przeciwko {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} {g|Encyclopedia:Alignment}zło{/g}. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom złych stworzeń."
+    "pl": "Podczas szału barbarzyńca zyskuje {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + {g|Encyclopedia:Class_Level}poziom klasowy{/g} barbarzyńcy przeciwko {g|Encyclopedia:Spell}czarom{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} {g|Encyclopedia:Alignment}zło{/g}. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +2 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko czarom i efektom złych stworzeń."
   },
   "494763da-6df3-4273-b87a-c4139d650d70": {
     "src": "eccfe841d2a9",
@@ -9161,7 +9161,7 @@
   },
   "4fb20c1e-a757-405d-836a-6e718f956d67": {
     "src": "c4ce88e4f46e",
-    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na {g|Encyclopedia:Energy_Damage}obrażenia od energii negatywnej{/g} i wszystkie {g|Encyclopedia:Spell}czary{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} klątwy. Ilekroć potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią do walki wręcz, możesz natychmiast użyć przeciwko celowi {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} {g|SpellsBestowCurse}rzucenie klątwy{/g} z losowym efektem klątwy."
+    "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na {g|Encyclopedia:Energy_Damage}obrażenia od energii negatywnej{/g} i wszystkie {g|Encyclopedia:Spell}czary{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} klątwy. Ilekroć potwierdzisz {g|Encyclopedia:Critical}trafienie krytyczne{/g} bronią do walki wręcz, możesz natychmiast użyć przeciwko celowi {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g} {g|SpellsBestowCurse}rzucenie klątwy{/g} z losowym efektem klątwy."
   },
   "4fc59cfd-8274-490b-8583-3530d240b75e": {
     "src": "f50253964702",
@@ -10993,7 +10993,7 @@
   },
   "5fc4ec8e-25c4-45e8-a9be-5247968800f9": {
     "src": "2aeb38bfc891",
-    "pl": "Na 1. poziomie mistrz żywiołów musi wybrać jeden żywioł: powietrze, ziemię, ogień lub wodę. Może przygotować dziennie jeden dodatkowy {g|Encyclopedia:Spell}czar{/g} każdego poziomu, który potrafi rzucać, ale musi on mieć deskryptor wybranego żywiołu. Ponadto każdy czar z przeciwnej szkoły żywiołu (powietrze przeciwstawia się ziemi, a ogień wodzie) zajmuje dwa miejsca na przygotowane czary."
+    "pl": "Na 1. poziomie mistrz żywiołów musi wybrać jeden żywioł: powietrze, ziemię, ogień lub wodę. Może przygotować dziennie jeden dodatkowy {g|Encyclopedia:Spell}czar{/g} każdego poziomu, który potrafi rzucać, ale musi on mieć określnik wybranego żywiołu. Ponadto każdy czar z przeciwnej szkoły żywiołu (powietrze przeciwstawia się ziemi, a ogień wodzie) zajmuje dwa miejsca na przygotowane czary."
   },
   "5fe27717-92aa-4b6f-bcf7-6ebb82b69c2c": {
     "src": "d15f03200a31",
@@ -16033,7 +16033,7 @@
   },
   "8c2f085d-6e62-41b3-a4be-95d1608cbc93": {
     "src": "ba479d4b1cbd",
-    "pl": "Na 10. poziomie bard żałobny może swoim występem sprawić, że martwe kości i ciała powstaną, aby poruszać się i walczyć na jego rozkaz. Zdolność działa jak czar {g|SpellsAnimateDead}ożywienie zmarłych{/g}, ale stworzone szkielety i zombie pozostają ożywione tylko tak długo, jak długo bard kontynuuje występ. Gdy przestanie, rozpadają się. W odróżnieniu od ożywienia zmarłych Taniec umarłych nie ma deskryptora {g|Encyclopedia:Alignment}zło{/g}."
+    "pl": "Na 10. poziomie bard żałobny może swoim występem sprawić, że martwe kości i ciała powstaną, aby poruszać się i walczyć na jego rozkaz. Zdolność działa jak czar {g|SpellsAnimateDead}ożywienie zmarłych{/g}, ale stworzone szkielety i zombie pozostają ożywione tylko tak długo, jak długo bard kontynuuje występ. Gdy przestanie, rozpadają się. W odróżnieniu od ożywienia zmarłych Taniec umarłych nie ma określnika {g|Encyclopedia:Alignment}zło{/g}."
   },
   "8c314bbb-e416-4fb3-b865-243689b006e9": {
     "src": "cac7c2b432df",
@@ -16301,7 +16301,7 @@
   },
   "8e0e4c17-b537-49e3-ac4d-fd1c2e0f4fe2": {
     "src": "7aa1ae423766",
-    "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
+    "pl": "Na tę wyspę wpływa płynący pod nią magiczny prąd. Wyspę nęka straszliwy żar. {g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} ogień rośnie o 2, a wszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}. Ponadto stworzenia bez {g|Encyclopedia:Energy_Immunity}niewrażliwości{/g} na ogień (w tym tymczasowej, zapewnianej przez efekty takie jak czar {g|SpellsProtectionFromEnergy}ochrona przed energią{/g}) otrzymują obrażenia przy każdym rzuceniu czaru, a ich średnie i ciężkie pancerze są rozgrzane do czerwoności i ranią je w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}. Na wyspie są też kałuże lawy. Stworzenie, które w nie wejdzie, otrzymuje 20k6 obrażeń od ognia (udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} o ST 40 zmniejsza je o połowę)."
   },
   "8e142c78-7e87-4794-bb0e-ae183c2ddcd3": {
     "src": "4072ad7e2823",
@@ -26765,7 +26765,7 @@
   },
   "ea426169-9429-43f4-8b59-cf2c3333a0c8": {
     "src": "a2b0b8930533",
-    "pl": "Cechuje cię złowrogość i okrucieństwo, a twoja dusza należy w całości do sprawy zła.\nDotyk zła: Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako dobre na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nKosa zła: Na 8. poziomie możesz nadać dotkniętej broni specjalną właściwość {g|EnhancementUnholy}bluźniercza{/g} na liczbę rund równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8.\nCzary domeny: {g|SpellsRayOfSickening}promień zamroczenia{/g}, {g|SpellsBoneshaker}wstrząs kości{/g}, {g|SpellsContagion}zaraza{/g}, {g|SpellsUnholyBlight}bluźniercza zaraza{/g}, {g|SpellsSlayLiving}zabicie żywego{/g}, {g|SpellsCreateUndead}stworzenie nieumarłego{/g}, {g|SpellsBlasphemy}bluźnierstwo{/g}, {g|SpellsUnholyAura}bluźniercza aura{/g}, {g|SpellsSummonMonsterIX}przywołanie potwora IX{/g}."
+    "pl": "Cechuje cię złowrogość i okrucieństwo, a twoja dusza należy w całości do sprawy zła.\nDotyk zła: Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz sprawić, że stworzenie będzie {g|ConditionSickened}zamroczone{/g}. Zamroczone przez ciebie stworzenia liczą się jako dobre na potrzeby {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zło. Zdolność działa przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum 1). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nKosa zła: Na 8. poziomie możesz nadać dotkniętej broni specjalną właściwość {g|EnhancementUnholy}bluźniercza{/g} na liczbę rund równą 1/2 twojego poziomu w klasie zapewniającej tę domenę. Zdolności możesz użyć raz dziennie na 8. poziomie i raz więcej co cztery poziomy powyżej 8.\nCzary domeny: {g|SpellsRayOfSickening}promień zamroczenia{/g}, {g|SpellsBoneshaker}wstrząs kości{/g}, {g|SpellsContagion}zaraza{/g}, {g|SpellsUnholyBlight}bluźniercza zaraza{/g}, {g|SpellsSlayLiving}zabicie żywego{/g}, {g|SpellsCreateUndead}stworzenie nieumarłego{/g}, {g|SpellsBlasphemy}bluźnierstwo{/g}, {g|SpellsUnholyAura}bluźniercza aura{/g}, {g|SpellsSummonMonsterIX}przywołanie potwora IX{/g}."
   },
   "ea42fb2f-5ba6-4119-9c8a-bd5b169470ff": {
     "src": "6c17a859fa8c",

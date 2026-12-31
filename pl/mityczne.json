@@ -11,6 +11,10 @@
     "src": "b3c5fc60742f",
     "pl": "Azata tworzy obszar kwitnących kwiatów o promieniu 30 stóp. Kwiaty {g|ConditionEntangled}oplątują{/g} i uspokajają wrogów, którzy w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} na tym obszarze muszą wykonywać {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}. Gdy wrogowi po raz pierwszy nie powiedzie się rzut, kwiaty rozpraszają jego uwagę. Rozproszeni wrogowie otrzymują {g|Encyclopedia:Penalty}karę{/g} –2 do rzutów na {g|Encyclopedia:Attack}atak{/g} i na {g|Encyclopedia:Damage}obrażenia{/g}. Gdy rzut nie powiedzie się po raz drugi, wróg jest {g|ConditionStaggered}zachwiany{/g}. Gdy nie powiedzie się po raz trzeci, wróg zasypia na {g|Encyclopedia:Dice}1k4{/g} rund. Po przebudzeniu jest niewrażliwy na zachwianie i sen wywoływane tym {g|Encyclopedia:Spell}czarem{/g}, ale nadal otrzymuje kary."
   },
+  "007286c2-014c-42c5-aaa6-12d861fbd67d": {
+    "src": "8948a2a4888c",
+    "pl": "Twoja przekazywana energia jest wyjątkowo potężna, bez względu na to, czy nią {g|Encyclopedia:Healing}leczysz{/g}, czy zabijasz.\nKorzyść: Gdy przekazujesz energię, zadawane lub leczone {g|Encyclopedia:Damage}obrażenia{/g} rosną o liczbę punktów równą twojej podwojonej {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Charisma}Charyzmy{/g}."
+  },
   "007fb415-8440-445f-a5a9-4b0da943ae90": {
     "src": "8c1f89196447",
     "pl": "Dekret zauroczenia"
@@ -19,9 +23,17 @@
     "src": "ec95aa4b81f2",
     "pl": "Narzucające spojrzenie: normalizacja rozmiaru"
   },
+  "00ee5df9-00dd-4da2-addf-32edae263b8c": {
+    "src": "6e6e9bbff162",
+    "pl": "Skupienie na statystyce: atak"
+  },
   "012a8b9d-29f9-415e-9988-7e8c06e3704b": {
     "src": "d1fa0e3cb830",
     "pl": "Diabeł może nakładać na sojuszników Pieczęcie Piekła. Aktywują się one po spełnieniu określonych warunków.\nMożesz używać tej zdolności liczbę razy dziennie równą twojej randze mitycznej, ale na jednym sojuszniku może być naraz tylko jedna pieczęć."
+  },
+  "01983afb-922d-4529-8d6b-d6caa4609278": {
+    "src": "c32f72737987",
+    "pl": "Bezbłędne ataki"
   },
   "01ffc4a0-c782-4238-bba8-5e3d8f2bf13d": {
     "src": "0c3a146b9ca4",
@@ -30,6 +42,10 @@
   "020da064-fa9d-41e6-92e2-de0d90fd4e1a": {
     "src": "3f747aea8c40",
     "pl": "Zyskujesz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 11 + twój {g|Encyclopedia:Character_Level}poziom postaci{/g} + liczba twoich odłamków. Ponadto zyskujesz do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} {g|Encyclopedia:Bonus}premię{/g} profanacyjną równą liczbie twoich odłamków."
+  },
+  "021e067f-62ef-4b6b-b4cf-400deca63059": {
+    "src": "4a865c14c89b",
+    "pl": "Kościany bard I"
   },
   "024a8a45-4d33-45a3-a60e-cbb956ecd4c8": {
     "src": "2635f01f5453",
@@ -43,6 +59,14 @@
     "src": "dba3c9c500c2",
     "pl": "Demoniczny zwierzchnik może dać sobie {g|Encyclopedia:Bonus}premię{/g} profanacyjną +2 do dwóch {g|Encyclopedia:Ability_Scores}atrybutów{/g}. Naraz może działać tylko jeden taki efekt."
   },
+  "034fcf1e-63e7-49a4-bd74-b128616a2e06": {
+    "src": "44c3430e3b77",
+    "pl": "Ulepszone ulepszone trafienie krytyczne"
+  },
+  "035676f7-1fe4-4780-bc6f-e49815aefbb7": {
+    "src": "44e578a2bc95",
+    "pl": "{mf|Przysiągłeś|Przysięgłaś} służyć Dahakowi i jego mroczne moce cię skaziły."
+  },
   "03779539-cc39-4ea4-9e4f-78692b065f8f": {
     "src": "2ae5f838fe3a",
     "pl": "Ta zdolność przywołuje vrocka na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -50,6 +74,14 @@
   "038c85cf-dbc4-45fc-84dd-0bbeac6fdfca": {
     "src": "bea9b41b960e",
     "pl": "Na 2., 4., 6. i 8. randze mitycznej anioł może wybrać ulepszenie zdolności Miecz niebios. Ulepszenia dostępne na 6. i 8. randze mitycznej są znacznie potężniejsze."
+  },
+  "039e3e97-d701-424b-b2b7-63815dba26cc": {
+    "src": "93b854ca93c7",
+    "pl": "Skupienie na statystyce"
+  },
+  "03a23422-b883-4baa-b1cd-ec81df1861d2": {
+    "src": "2700050d47d3",
+    "pl": "Przyzywasz moc Apsu. Z nieba spadają srebrne gwiazdy, które niosą wrogom zgubę.\nZdolność zadaje wszystkim wrogom {g|Encyclopedia:Dice}2k12{/g} {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Połowa to obrażenia {g|Encyclopedia:Damage_Type}obuchowe{/g}, a połowa {g|Encyclopedia:Energy_Damage}święte{/g} (udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza je o połowę). Sojusznicy objęci zdolnością nie otrzymują obrażeń, lecz zyskują na 1 minutę do rzutów na {g|Encyclopedia:Attack}atak{/g}, rzutów na obrażenia i rzutów obronnych {g|Encyclopedia:Bonus}premię{/g} sakralną równą twojej randze mitycznej."
   },
   "03e3977b-e5a1-4345-9eef-125cdd9e5c8b": {
     "src": "1a2ff49e51bd",
@@ -59,6 +91,10 @@
     "src": "0dfa99f3f20b",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} pozwala ci przemienić się w derakniego, kalavakusa lub nabasu na 1 minutę na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
   },
+  "044e38d5-9e90-422b-8f6d-d4862afc132f": {
+    "src": "b5a23eab71d6",
+    "pl": "Odporność Legendy na spaczenie"
+  },
   "051658f5-0978-4d07-9144-8a9083950d5b": {
     "src": "3e434c8a24ad",
     "pl": "Tęczowa kopuła: zimno"
@@ -66,6 +102,10 @@
   "05602581-d76b-41b3-aa99-ed58346397a2": {
     "src": "68ab3f79f627",
     "pl": "Przywołanie dew astralnych"
+  },
+  "05730d77-c476-4b84-9e95-a3e047ba649b": {
+    "src": "d9b4d96d54df",
+    "pl": "Twoje zionięcie rozprasza na sojusznikach na swoim obszarze wszystkie efekty wpływające na umysł, które nałożyli wrogowie. Ponadto rozpraszasz wszystkie efekty wpływające na umysł na wrogach trafionych zionięciem (także te, które nałożyli twoi sojusznicy pod wpływem dominacji lub oczarowania)."
   },
   "0588fd80-d7b0-43e0-9219-4864ad2f896f": {
     "src": "4d0881b2be3c",
@@ -94,6 +134,10 @@
   "07050ee1-a9f4-45f1-8b4c-8d777d61817c": {
     "src": "08ab816b18b1",
     "pl": "Zguba demonów"
+  },
+  "075f4ea3-1046-4af3-83e3-5a537d77c3f0": {
+    "src": "ee2b598f15d5",
+    "pl": "Dodatkowy atut"
   },
   "077540ea-ebc6-490c-a92f-8511f1a20e38": {
     "src": "7778cb7e4167",
@@ -143,6 +187,10 @@
     "src": "e3b0f443375d",
     "pl": "Anulowanie tego wydarzenia oznacza jego natychmiastową porażkę."
   },
+  "0b3cb55c-f757-40c1-b1d1-5b70e04d1a5b": {
+    "src": "5f466c417515",
+    "pl": "Spaczony złoty smok"
+  },
   "0b4e815d-eed9-421f-9be6-db478e582817": {
     "src": "aa8abc5981c4",
     "pl": "Ta zdolność przywołuje dewę movanic na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -175,6 +223,10 @@
     "src": "a3833b41ca76",
     "pl": "Dziesięć Tysięcy Rozkoszy"
   },
+  "0d428b26-5986-4ce0-bf38-b67a6a3d81b6": {
+    "src": "780ef5c93071",
+    "pl": "Twoje {g|Encyclopedia:Critical}trafienia krytyczne{/g} wybraną bronią są bardziej zabójcze niż zwykle.\nKorzyść: Mnożnik trafienia krytycznego wybranej broni rośnie o 1."
+  },
   "0d85a9a9-e2e6-4357-9c68-f1048670941b": {
     "src": "86b8773ba087",
     "pl": "Cała {g|Encyclopedia:NaturalAttack}broń naturalna{/g} demona ignoruje {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} demonów i liczy się tak, jakby miała {g|Encyclopedia:Bonus}premię{/g} z usprawnienia +2. Ponadto wszystkie ataki naturalne demona liczą się jako główne."
@@ -195,6 +247,10 @@
     "src": "008d74eb5a1b",
     "pl": "Narzucające spojrzenie: atak"
   },
+  "0e69ac55-a195-488c-ba0a-7b1491aecb09": {
+    "src": "68d5ba08adc8",
+    "pl": "Twoje magiczne specjalności są wyjątkowo skuteczne.\nKorzyść: Wybierz {g|Encyclopedia:Magic_School}szkołę magii{/g}, do której masz już Skupienie na szkole magii. {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} z atutów Skupienie na szkole magii i Większe skupienie na szkole magii dla tej szkoły rośnie o 1."
+  },
   "0e71ec64-0df6-43e1-967b-c06c13a30e70": {
     "src": "16e374e26f32",
     "pl": "Przywołanie azaty bralani"
@@ -207,6 +263,10 @@
     "src": "016a4f5885c4",
     "pl": "Jako diabeł możesz wydawać Dekrety Piekła liczbę razy dziennie równą twojej randze mitycznej.\nJeśli dekret wymaga {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g}, jego {g|Encyclopedia:DC}ST{/g} wynosi 10 + twoja podwojona ranga mityczna."
   },
+  "0f806d95-5fbc-4fb2-8052-a2fe7b3f8b2b": {
+    "src": "862ea81f32d5",
+    "pl": "Postać półsmoka"
+  },
   "0fab52fd-8204-49ce-9f03-81efe1125cb9": {
     "src": "13e14663a142",
     "pl": "Tworzysz szalejącą supernową na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu {g|Encyclopedia:Caster_Level}poziomowi rzucającego{/g}. Każdy cel w jej zasięgu musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, inaczej będzie {g|ConditionBlind}oślepiony{/g} przez liczbę rund równą twojemu poziomowi rzucającego. W każdej rundzie wszystkie cele na tym obszarze otrzymują ({g|Encyclopedia:Dice}2k6{/g} + poziom rzucającego) obrażeń od ognia i boskich (udany rzut na Refleks zmniejsza je o połowę)."
@@ -218,6 +278,10 @@
   "0fb74e32-bc4d-40b9-8602-47aa534a9ae3": {
     "src": "be2c4937654d",
     "pl": "Tym {g|Encyclopedia:Spell}czarem{/g} azata tworzy jedną z pięciu możliwych tęczowych kopuł o promieniu 10 stóp. W jej wnętrzu członkowie drużyny mają {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na obrażenia od ognia, zimna, kwasu, elektryczności lub {g|Encyclopedia:Energy_Damage}dźwięku{/g}, zależnie od wyboru azaty."
+  },
+  "100ed9a4-9209-42f4-89db-b09988e83c67": {
+    "src": "c8961adb4c9c",
+    "pl": "Kościany czempion otrzymuje Pieśń zagłady, Długotrwały występ i następujące pomniejsze {g|Encyclopedia:Spell}czary{/g} barda:\nCzary 1. poziomu: {g|SpellsCauseFear}wywołanie strachu{/g}, {g|SpellsEarPiercingScream}rozdzierający uszy krzyk{/g}, {g|SpellsTouchOfGracelessness}dotyk niezdarności{/g}, {g|SpellsVanish}zniknięcie{/g}, {g|SpellsFeatherStep}piórkowy krok{/g}\nCzary 2. poziomu: {g|SpellsBlindness}ślepota{/g}, {g|SpellsScare}nastraszenie{/g}, {g|SpellsMirrorImage}lustrzane odbicie{/g}, {g|SpellsHeroism}bohaterstwo{/g}, {g|SpellsSoundBurst}wybuch dźwięku{/g}\nCzary 3. poziomu: {g|SpellsCrushingDespair}miażdżąca rozpacz{/g}, {g|SpellsHaste}przyspieszenie{/g}, {g|SpellsConfusion}dezorientacja{/g}, {g|SpellsSlow}spowolnienie{/g}\nCzary 4. poziomu: {g|SpellsFreedomOfMovement}swoboda ruchów{/g}, {g|SpellsDominatePerson}dominacja nad osobą{/g}"
   },
   "10d63211-518d-4751-893f-fca4febf2e76": {
     "src": "8472302ee010",
@@ -243,6 +307,10 @@
     "src": "7529f47538ba",
     "pl": "Równa siła"
   },
+  "11bff979-4976-4395-91f3-25d2f02f3624": {
+    "src": "a233cbd0eeaa",
+    "pl": "Zyskujesz niewrażliwość na efekty wpływające na umysł i {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 15 + twój {g|Encyclopedia:Character_Level}poziom postaci{/g} + połowa twojej rangi mitycznej. Możesz zmieniać wszystkie zadawane przez siebie obrażenia w {g|Encyclopedia:Energy_Damage}święte obrażenia{/g} (lub bluźniercze, jeśli służysz Dahakowi).\nJeśli twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} jest niższa niż 15 + ranga mityczna, zyskujesz premię wyrównującą ją do tej wartości.\nWszystkie {g|Encyclopedia:Skills}umiejętności{/g} stają się twoimi umiejętnościami klasowymi. Jeśli masz w umiejętności mniej rang, niż wynosi twoja ranga mityczna, zyskujesz premię wyrównującą je do tej wartości.\nJeśli którykolwiek z twoich atrybutów (przed modyfikatorami) jest niższy niż 18, zyskujesz premię wyrównującą go do tej wartości.\n{g|Encyclopedia:Bonus}Premia{/g} do twojego najwyższego {g|Encyclopedia:Ability_Scores}atrybutu{/g} rośnie do +6.\nKości wszystkich {g|Encyclopedia:Spell}czarów{/g} zadających {g|Encyclopedia:Damage}obrażenia{/g} zmieniają się na {g|Encyclopedia:Dice}k8{/g}, jeśli były mniejsze. Jeśli były to już k8 lub większe, czar zadaje zamiast tego 1 dodatkowy punkt obrażeń na każdą rzuconą kość."
+  },
   "11e4944f-d461-4876-b8d0-4a7a1e4c6c9c": {
     "src": "3d70b55a34a3",
     "pl": "Mityczne postacie, które czerpią moc z Prawa, potrafią narzucać rzeczywistość pobliskim wrogom. Na każdego wroga w promieniu 30 stóp od mitycznej postaci działa czar {g|SpellsGreaterDispelMagic}Potężniejsze rozproszenie magii{/g}, ale wpływa on tylko na efekty ze szkoły iluzji.\nNa 2. randze mitycznej postać potrafi uwalniać sojuszników od szkodliwych nieprawidłowości. Na jednego sojusznika na bliskim zasięgu działa czar Potężniejsze rozproszenie magii, który wpływa na wszystkie negatywne efekty.\n{g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} tych zdolności jest równy twojemu {g|Encyclopedia:Character_Level}poziomowi postaci{/g} plus twoja ranga mityczna. Możesz ich używać liczbę razy dziennie równą 3 plus ranga mityczna."
@@ -254,6 +322,10 @@
   "122da963-7ed6-44a2-b8e5-6afa1ca5dd47": {
     "src": "cd54465bc958",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} eon może spróbować stłumić efekty mitycznych mocy wrogów. Zdolność działa tylko na mityczne demony, które mogą się jej oprzeć udanym {g|Encyclopedia:Saving_Throw}rzutem obronnym na Wolę{/g}. Niezniekształcone mityczne demony zyskują {g|Encyclopedia:Bonus}premię{/g} +4 do tego rzutu.\nNa 7. randze mitycznej zniekształconym mitycznym demonom nie przysługuje już rzut obronny, a niezniekształcone nie otrzymują do niego premii.\nNa 9. randze mitycznej żadnym mitycznym demonom nie przysługuje rzut obronny przeciw tej zdolności.\nNiektóre mityczne demony są na nią niewrażliwe."
+  },
+  "125d25ba-0893-44a3-924b-f94409c98ddd": {
+    "src": "9fa6183471b8",
+    "pl": "Smocze żądanie"
   },
   "1274e0c9-8d9a-437e-be6f-def8526bc544": {
     "src": "a90e04ec8453",
@@ -295,6 +367,10 @@
     "src": "20bde40c22a4",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} usuwa z celu wszystkie negatywne poziomy i daje mu niewrażliwość na wyssanie energii oraz efekty wpływające na umysł na 1 minutę na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} azaty."
   },
+  "142e2ad3-a381-474d-91a3-9f6367c5d1ee": {
+    "src": "4a865c14c89b",
+    "pl": "Kościany bard I"
+  },
   "14678159-c86b-465e-b839-1d1fd2d4c018": {
     "src": "446cb9ab7af0",
     "pl": "Zamglony umysł"
@@ -315,6 +391,10 @@
     "src": "23aea6a0ca3e",
     "pl": "Mityczne skupienie na pancerzu (ciężki pancerz): unikanie"
   },
+  "154bc772-0ea0-46de-9dab-b57c0c0a6296": {
+    "src": "78e43943e116",
+    "pl": "Mityczne skupienie na umiejętności: Skradanie się"
+  },
   "1565c77e-89e1-476f-b391-f0ce7160e495": {
     "src": "be1cda7551e7",
     "pl": "Burza sprawiedliwości"
@@ -330,6 +410,10 @@
   "15e812a7-8397-40d0-8e72-28922e228492": {
     "src": "a5561b31b486",
     "pl": "Pieśń odważnego obrońcy: wybierz towarzysza"
+  },
+  "16027418-7330-4b26-aa77-192a2f8e0a32": {
+    "src": "d8e5dcdf8b2d",
+    "pl": "Rozrywające zionięcie"
   },
   "160bf96e-f0ce-4c17-8ff6-703f6f978e89": {
     "src": "a2ced633aa20",
@@ -367,6 +451,10 @@
     "src": "0dba6537b008",
     "pl": "Ta zdolność przywołuje dwie dewy astralne na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "1838bfcb-9cd3-4ab5-891f-0c415c20be80": {
+    "src": "02604b83a011",
+    "pl": "Wszystkie twoje {g|Encyclopedia:Ability_Scores}atrybuty{/g} rosną o 4. Twój maksymalny poziom wynosi teraz 40 (w jednej klasie nadal możesz mieć tylko 20 poziomów), a liczba {g|Encyclopedia:XP}PD{/g} potrzebnych do awansu drastycznie maleje."
+  },
   "18880ee0-f6b3-475d-a411-94af76eaed5b": {
     "src": "86c9b7ff456b",
     "pl": "Demoniczna postać: brimorak"
@@ -379,6 +467,10 @@
     "src": "1c96457cc885",
     "pl": "Pomiń jeden dzień"
   },
+  "1975ed9c-3d85-4311-acb2-d17b06056446": {
+    "src": "aa3fcadf5e59",
+    "pl": "Mityczne skupienie na umiejętności: Znawstwo (religia)"
+  },
   "1a33254e-a3d9-4c12-99bb-5752fde57d40": {
     "src": "eb2b4e20a18c",
     "pl": "Przekazywana przez ciebie energia negatywna nie oszczędza nikogo.\nKorzyść: Wszystkie twoje {g|Encyclopedia:Spell}czary{/g}, które zadają {g|Encyclopedia:Energy_Damage}obrażenia od energii negatywnej{/g}, ignorują {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} i są zmienione jak przy użyciu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}. Gdy obierzesz za cel wroga {g|Encyclopedia:Energy_Immunity}niewrażliwego{/g} na obrażenia od energii negatywnej czarem lub zdolnością, które je zadają, wróg jest {g|ConditionStaggered}zachwiany{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą liczbie twoich odłamków."
@@ -387,9 +479,25 @@
     "src": "95272bfc5d96",
     "pl": "Mrożący strzał"
   },
+  "1b2b2bd7-8ff7-4984-9fc4-a17bdfcb9001": {
+    "src": "f575bb59a8dd",
+    "pl": "Przeznaczenie silniejsze niż pochodzenie"
+  },
+  "1b374d8c-59cf-4fd1-8a67-4aea49b1babf": {
+    "src": "fe3bc337ca96",
+    "pl": "Możesz przyjąć postać złotego smoka. Zyskujesz następujące zdolności: {g|Encyclopedia:Bonus}premia{/g} z {g|Encyclopedia:Size}rozmiaru{/g} +10 do {g|Encyclopedia:Strength}Siły{/g}, premia z rozmiaru +8 do {g|Encyclopedia:Constitution}Kondycji{/g}, premia z naturalnego pancerza +8 do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Blindsense}ślepowyczucie{/g} 60 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k8{/g}), dwa ataki pazurami (2k6), dwa ataki skrzydłami (1k8) i jedno uderzenie ogonem (2k6)."
+  },
+  "1b5f6c51-50da-4c99-9fbf-aca43a5d8e49": {
+    "src": "10fe130bbd03",
+    "pl": "{g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw wszystkim {g|Encyclopedia:Spell}czarom{/g} wrogów trafionych zionięciem otrzymuje {g|Encyclopedia:Penalty}karę{/g} równą połowie twojej rangi mitycznej na {g|Encyclopedia:Dice}1k4{/g}+1 {g|Encyclopedia:Combat_Round}rund{/g}."
+  },
   "1bb31e08-fe72-45c7-aab3-f34afc6cbb9b": {
     "src": "ca8d2993b97a",
     "pl": "Przywołanie żelaznego golema"
+  },
+  "1bc61e1a-71e9-4991-ba7c-826525f877b6": {
+    "src": "741e45304562",
+    "pl": "Świetnie zwalasz wrogów z nóg.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej do {g|Encyclopedia:Check}testów{/g} podcięcia oraz do {g|Encyclopedia:CMD}OMB{/g}, gdy przeciwnik próbuje cię podciąć. Premie te kumulują się z premiami z atutu Ulepszone podcięcie.\nPonadto możesz wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciw każdej istocie, która próbuje cię podciąć, chyba że ona też ma ten {g|Encyclopedia:Feat}atut{/g}."
   },
   "1bd1d73b-1f09-4d09-838c-8a3c6bf8cab1": {
     "src": "6b3770f5aca9",
@@ -403,6 +511,14 @@
     "src": "cfab817cd19f",
     "pl": "Tęczowa kopuła: dźwięk"
   },
+  "1c451159-9bb3-47d2-a3f5-d188f3ae955f": {
+    "src": "ef6182afb60c",
+    "pl": "Gdy się skupisz, prawie nie da się ciebie trafić.\nKorzyść: {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Armor_Class}KP{/g} z atutu Unik rośnie o 1. Zyskujesz też premię z uniku do KP równą swojej randze mitycznej przeciw pierwszemu w {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Attack}atakowi{/g}, którego jesteś celem."
+  },
+  "1c4bd4a6-e87a-4528-8fa0-e0eb0a3dd0ca": {
+    "src": "8c0e84ed192d",
+    "pl": "Twoje {g|Encyclopedia:Attack}ataki{/g} są naprawdę niszczycielskie.\nKorzyść: Gdy używasz atutu Potężny atak, zyskujesz do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz {g|Encyclopedia:Bonus}premię{/g} +3 zamiast +2. Gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} osiągnie +4 i co każde kolejne 4 punkty, premia do obrażeń rośnie o +3 zamiast +2.\nPremia ta wynosi +5, jeśli atakujesz bronią {g|Encyclopedia:Light_Weapon}dwuręczną{/g}, bronią jednoręczną trzymaną oburącz lub główną {g|Encyclopedia:NaturalAttack}bronią naturalną{/g}, która dodaje do rzutów na obrażenia 1,5 modyfikatora z {g|Encyclopedia:Strength}Siły{/g}."
+  },
   "1c6a8a9d-4d04-4d4a-a00b-2a1290afea0e": {
     "src": "8314ad145fe4",
     "pl": "Ta zdolność przywołuje dwa złote golemy na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -410,6 +526,14 @@
   "1ca3de42-e703-4192-8e5a-44e30fb1d49a": {
     "src": "b23f46ba1fda",
     "pl": "Edykt wytrwałości"
+  },
+  "1cff46d3-ec60-4a9d-bbb3-847acd9c7343": {
+    "src": "3c25d7785d37",
+    "pl": "Ulepszone ulepszone ulepszone trafienie krytyczne"
+  },
+  "1d1e2fb6-c364-4f53-b550-3313e82f5800": {
+    "src": "de62b753db2f",
+    "pl": "Smoczy gniew"
   },
   "1d2ec80b-8fda-4c33-8139-56d2ca23850d": {
     "src": "4b1eccd35191",
@@ -443,6 +567,10 @@
     "src": "56539b4ca10c",
     "pl": "Możesz dać korzyści ze zdolności Miecz niebios wszystkim sojusznikom w promieniu 50 stóp."
   },
+  "1efe16db-ae87-4091-9600-ec446dfc2b7a": {
+    "src": "456857da5691",
+    "pl": "Smocze ugodzenie"
+  },
   "1f563fc3-db3a-4726-a506-b5156684f5ac": {
     "src": "7e90a97bd007",
     "pl": "Niespokojny duch"
@@ -454,6 +582,10 @@
   "208b4d7c-cbaf-4aa2-a350-e6dae512dca7": {
     "src": "8daf5fe75e4f",
     "pl": "Tęczowa kopuła: elektryczność"
+  },
+  "21af2d3b-c899-430e-8f09-d1e74a1610bd": {
+    "src": "b044db1af400",
+    "pl": "Do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciw zionięciu dodajesz podwojoną rangę mityczną zamiast zwykłej."
   },
   "21f03fc8-d945-423b-b3f9-349ce59f2b8e": {
     "src": "98ba82362df0",
@@ -507,6 +639,10 @@
     "src": "e9f2d0fa3b0a",
     "pl": "Edykt odwetu"
   },
+  "25b9db6a-ed16-49e6-bc85-0c31184c5bba": {
+    "src": "a64ead10a4bc",
+    "pl": "Skupienie na statystyce: Wytrwałość"
+  },
   "25d0e167-eca2-4150-bfa5-bba4f1ab1413": {
     "src": "02e04d2452a3",
     "pl": "Ochrona przed chorobą — wspólnie"
@@ -514,6 +650,10 @@
   "25d3ea73-fecf-40c0-83f9-a1f45cdff0b6": {
     "src": "a218b7220ef2",
     "pl": "Radość życia"
+  },
+  "2645e152-48eb-4e86-9f1d-a66eb61ab2cc": {
+    "src": "f96284f0c285",
+    "pl": "Świetnie wytrącasz wrogom broń z rąk.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej do {g|Encyclopedia:Check}testów{/g} rozbrojenia oraz do {g|Encyclopedia:CMD}OMB{/g}, gdy przeciwnik próbuje cię rozbroić. Premie te kumulują się z premiami z atutu Większe rozbrojenie.\nPonadto możesz wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciw każdej istocie, która próbuje cię rozbroić, chyba że ona też ma ten {g|Encyclopedia:Feat}atut{/g}."
   },
   "2649b01f-8914-4443-8761-bd8ced3b9fb9": {
     "src": "7f9540b30426",
@@ -543,6 +683,10 @@
     "src": "b682eb55a7fd",
     "pl": "Mityczni bohaterowie wyróżniają się spośród innych. Potrafią dokonywać zdumiewających, odważnych czynów wobec przytłaczającej przewagi. Mimo to pod wieloma względami przypominają innych poszukiwaczy przygód. Mają punkty wytrzymałości, klasę pancerza i rzuty obronne, a większość ich statystyk jest podobna jak u zwykłych postaci na tym samym poziomie. Różnią się od nich specjalnymi zdolnościami mitycznymi. Zdolności te wzmacniają mityczne postacie w walce i poza nią, dzięki czemu mogą one brać udział w niezwykłych, wielkich przygodach."
   },
+  "282268a0-f002-45ff-a178-157525cdb6c0": {
+    "src": "439c78bbe127",
+    "pl": "Przywołujesz 2 duże srebrne smoki (lub 2 duże czarne smoki, jeśli służysz Dahakowi). Przywołane smoki {g|Encyclopedia:Attack}atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
   "283f7ccc-1c24-4bf7-8256-e4bb2d061f93": {
     "src": "efa3f80134f9",
     "pl": "Przywołanie dew movanic"
@@ -554,6 +698,10 @@
   "286064ad-69ba-45cb-a92e-c9f26eb526d8": {
     "src": "ec41b408c6a3",
     "pl": "{g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} sojuszników rośnie o 1 plus 1 za każde trzy rangi mityczne. Poziom rzucającego wszystkich czarów i {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g} wrogów, którym nie powiódł się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, spada o tę samą wartość.\nPo aktywacji zdolność działa do końca walki, a wtedy wszystkie {g|Encyclopedia:Bonus}premie{/g} natychmiast znikają. Wrogowie mogą próbować oprzeć się temu efektowi rzutem obronnym na Wolę, ale {g|Encyclopedia:Alignment}chaotyczni{/g} otrzymują do niego {g|Encyclopedia:Penalty}karę{/g} –2.\nZdolności można używać liczbę razy dziennie równą 1 plus ranga mityczna."
+  },
+  "28d32601-2360-4c91-8ef3-eaee59cd337c": {
+    "src": "6a739384ef65",
+    "pl": "Twoje zionięcie unicestwia siłę życiową żywych wrogów. Żywi wrogowie trafieni zionięciem otrzymują dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od energii negatywnej{/g} równe {g|Encyclopedia:Damage}obrażeniom{/g} zionięcia (udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} o {g|Encyclopedia:DC}ST{/g} zionięcia zmniejsza je o połowę)."
   },
   "291358d3-6d53-43a7-9a79-8ec59468f8eb": {
     "src": "f1cc700cbdfd",
@@ -579,6 +727,10 @@
     "src": "c8d33e4b20ec",
     "pl": "Tęczowa kopuła: ogień"
   },
+  "2acd7845-23e8-4edb-98f9-dfec2765489e": {
+    "src": "115f38a74aff",
+    "pl": "Mroczne obrzędy"
+  },
   "2ae0cf69-4e38-4d45-86d4-dff0fd112e9d": {
     "src": "4d8cfb6e94e6",
     "pl": "Przytłaczające myśli o własnym wielkim przeznaczeniu sprawiają, że tracisz skupienie. Otrzymujesz do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw efektom wpływającym na umysł {g|Encyclopedia:Penalty}karę{/g} –2 za każdy odłamek. Ponadto przez całą pierwszą {g|Encyclopedia:Combat_Round}rundę{/g} walki dotyka cię {g|ConditionStaggered}zachwianie{/g}."
@@ -590,6 +742,14 @@
   "2b35f2b3-4208-495a-9552-2d5ca609d534": {
     "src": "d89d0d3f1dfd",
     "pl": "Koszt: {0}"
+  },
+  "2b9b7f6e-536b-450f-9c06-585e9f23a7ef": {
+    "src": "90a54038d6e5",
+    "pl": "Rzucasz się w wir walki szybko i pewnie.\nKorzyść: {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g} z atutu Ulepszona inicjatywa rośnie o twoją rangę mityczną."
+  },
+  "2bb5486c-403b-4bf4-84bf-f622d956137a": {
+    "src": "d6a38ebad176",
+    "pl": "Wybierz jeden rodzaj broni, dla którego masz atut Ulepszone ulepszone ulepszone trafienie krytyczne. Mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wybranej broni rośnie o jeden.\nSpecjalne: Ten atut można wybrać kilka razy. Efekty się nie kumulują. Za każdym razem {g|Encyclopedia:Feat}atut{/g} dotyczy nowego rodzaju broni."
   },
   "2bf8277b-896c-42f9-926d-aa5d18828030": {
     "src": "92f53dee40b4",
@@ -619,6 +779,10 @@
     "src": "3f3905cc54d4",
     "pl": "Dekret iluzji"
   },
+  "2e1b64f9-0bae-462b-8a04-5c80976e1ffa": {
+    "src": "d3f91ef302ad",
+    "pl": "Twoje zionięcie {g|Encyclopedia:Healing}leczy{/g} sojuszników na swoim obszarze. Leczy tyle {g|Encyclopedia:Damage}obrażeń{/g}, ile zadaje."
+  },
   "2e5bd69e-9af6-48e7-81dd-fcba1f22eb36": {
     "src": "4d8cdcabcc04",
     "pl": "Broń anioła staje się zgubą wszystkich chorób. Istota, która nią włada, jest niewrażliwa na choroby. Jej {g|Encyclopedia:Healing}leczące{/g} {g|Encyclopedia:Spell}czary{/g} usuwają teraz z celu wszystkie choroby oraz {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionExhausted}wyczerpanie{/g}, {g|ConditionSickened}zamroczenie{/g} i {g|ConditionNauseated}mdłości{/g}. Istoty, które zarażają chorobami przy {g|Encyclopedia:Attack}atakach{/g} lub są z chorobami ściśle związane, otrzymują od niej dodatkowe 50% {g|Encyclopedia:Damage}obrażeń{/g} w postaci {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g}."
@@ -642,6 +806,10 @@
   "30404608-8b29-435c-9e5e-3f3c163b7a3f": {
     "src": "5b0bce463a0a",
     "pl": "Za mało zasobów"
+  },
+  "3054efe7-8b0d-4855-a134-39ea4ed19d1f": {
+    "src": "1fc88e383c51",
+    "pl": "Gnilne zionięcie"
   },
   "3145c796-bd06-4df8-9e65-1d9c140a536e": {
     "src": "9c59018a1482",
@@ -711,6 +879,10 @@
     "src": "045fa66e7ea7",
     "pl": "Podejmij decyzję:"
   },
+  "3694e627-8937-4fb0-b63f-e21c8d0c0646": {
+    "src": "3cb0c709d6a4",
+    "pl": "Utrata sił fizycznych to wysoka cena, którą płacisz za przemianę w licza."
+  },
   "3739a25a-d2b6-48ce-a3e5-3f18205853c2": {
     "src": "e14a4006a15f",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak egida wiernych, ale obejmuje wszystkich sojuszników w promieniu 20 stóp i trwa 1 godzinę."
@@ -738,6 +910,10 @@
   "382206cb-878e-49e5-a7ac-db52c2891efe": {
     "src": "9d053cf3e4b5",
     "pl": "Ta zdolność przywołuje balora na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
+  "38232375-7fc6-40d6-b354-0e0bb7472de3": {
+    "src": "e243c9205f60",
+    "pl": "Po mistrzowsku osłaniasz się tarczą.\nKorzyść: Dodaj {g|Encyclopedia:Bonus}premię{/g} z tarczy i premię z usprawnienia tarczy do swojego {g|Encyclopedia:Touch_AC}dotykowego KP{/g}."
   },
   "384984bf-7539-4d69-92f7-d9894f6d395b": {
     "src": "f36d822b9cca",
@@ -803,6 +979,10 @@
     "src": "b71c8d7f73cb",
     "pl": "Gdy Anielska aureola działa, wszystkie demony i nieumarli w promieniu 50 stóp otrzymują w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} ({g|Encyclopedia:Dice}2k6{/g} + ranga mityczna) punktów {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g}."
   },
+  "3cc514da-620e-412f-857c-b27a87d4a08e": {
+    "src": "51c1bb2c5b4a",
+    "pl": "Twoje {g|Encyclopedia:UnarmedAttack}ataki bez broni{/g} są potężniejsze niż inne.\nKorzyść: Do {g|Encyclopedia:Damage}obrażeń{/g} ataków bez broni możesz dodać połowę swojej rangi mitycznej."
+  },
   "3ccce3ff-1a99-46e8-b0a4-46f2a947a998": {
     "src": "87a779abd52e",
     "pl": "Demoni ogon"
@@ -810,6 +990,10 @@
   "3cfd1b1e-b27f-4310-a0d7-49a974b8186d": {
     "src": "00b644a41c2f",
     "pl": "Dziecko wolności"
+  },
+  "3d25a712-d66e-4f45-a7ad-102827175a9d": {
+    "src": "03da846b4aa7",
+    "pl": "Twoja mityczna moc magiczna przebija obronę wrogów.\nKorzyść: Do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Caster_Level}poziomu rzucającego{/g} na przebicie {g|Encyclopedia:Spell_Resistance}odporności na czary{/g} dodaj połowę swojej rangi mitycznej. Jeśli masz atut Większe przebicie odporności na czary, dodaj pełną rangę mityczną."
   },
   "3d2e16cc-1526-4f6e-a50e-ea6b34189396": {
     "src": "daedf0a83154",
@@ -822,6 +1006,10 @@
   "3ddb97d1-060c-4256-9b48-5d1f67b17d07": {
     "src": "a5fec8468edd",
     "pl": "Prawdziwy demoni ród"
+  },
+  "3deff7e5-2534-4f4a-93a0-3f9fa3a3d8f9": {
+    "src": "c135f839ed9d",
+    "pl": "Możesz zmieniać wszystkie zadawane przez siebie obrażenia w {g|Encyclopedia:Energy_Damage}święte obrażenia{/g}."
   },
   "3dffdfbf-a08b-45eb-8836-d7c58723df6f": {
     "src": "c1b4ef86411e",
@@ -867,6 +1055,10 @@
     "src": "6c717f3ec488",
     "pl": "Wszyscy wrogowie w promieniu 50 stóp muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Jeśli się nie powiedzie, stają się wrogami wszystkich i zaczynają atakować cele na oślep. Podstawowe {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + połowa twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} + twoja ranga mityczna + modyfikator z twojego najwyższego atrybutu."
   },
+  "407fb34e-7ea1-4e1a-b9ee-71d89c1138ed": {
+    "src": "caffa8492a88",
+    "pl": "Pradawny czarny smok"
+  },
   "408d30f1-21e7-46a1-b686-a29bab3df69a": {
     "src": "4ba3db641955",
     "pl": "Gdy liczba {g|Encyclopedia:HP}PW{/g} sojusznika spadnie poniżej 5 × ranga mityczna, natychmiast ginie i zadaje wszystkim wrogom w promieniu 30 stóp {g|Encyclopedia:Dice}2k10{/g} × ranga mityczna {g|Encyclopedia:Damage}obrażeń{/g} (połowę {g|Encyclopedia:Energy_Damage}od ognia{/g}, połowę bluźnierczych)."
@@ -875,13 +1067,25 @@
     "src": "8002399115f7",
     "pl": "Nieugiętość"
   },
+  "41291f8f-d882-4ecb-80c5-9c9fed4d71fb": {
+    "src": "35202df91086",
+    "pl": "Do kolejnych {g|Encyclopedia:Attack}ataków{/g} otrzymujesz tylko {g|Encyclopedia:Penalty}karę{/g} –4 zamiast –5."
+  },
   "41493abc-3cb5-4eea-ac17-141b47b9ac92": {
     "src": "0eaf6e5df989",
     "pl": "Ta zdolność przywołuje ooliodru na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "41946f2e-48cb-46e2-b810-883a232f1f91": {
+    "src": "c32a87d48c30",
+    "pl": "Gdy używasz tarczy wieżowej, po mistrzowsku blokujesz {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g} i zyskujesz {g|Encyclopedia:Damage_Reduction}RO{/g} N/—, gdzie N to połowa {g|Encyclopedia:Armor_Class}KP{/g} twojej tarczy. RO kumuluje się z innymi źródłami redukcji obrażeń."
+  },
   "420af1b1-9bfe-4621-abc9-17b335befa51": {
     "src": "c8f3b10ac970",
     "pl": "Autorytet Piekła"
+  },
+  "42675cab-c0e8-4bd9-9f75-ecbe10b07c11": {
+    "src": "aa9762d46d7a",
+    "pl": "Młody czarny smok"
   },
   "428f6aaa-70e3-47a2-b155-eb7255da79b6": {
     "src": "8e260c1d7405",
@@ -903,6 +1107,14 @@
     "src": "50cc28ee98e4",
     "pl": "Aspekt demonicznego władcy"
   },
+  "43d71802-8305-4283-be86-6fb55f8e0677": {
+    "src": "b38e815a920f",
+    "pl": "Mityczne skupienie na pancerzu (średni pancerz): wytrzymałość"
+  },
+  "449563ff-ef7b-48c0-8217-b9effc08147c": {
+    "src": "9d1b1f31e108",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} +1 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Zyskujesz też dodatkowe {g|Encyclopedia:HP}punkty wytrzymałości{/g} w liczbie równej twojej randze mitycznej."
+  },
   "44b95e6b-8fbb-4905-b3f3-fab14123e906": {
     "src": "249fb03fcec3",
     "pl": "Wszyscy są śmiertelni"
@@ -919,9 +1131,17 @@
     "src": "35d480e12e1e",
     "pl": "Nieuchronny los"
   },
+  "456f5f6f-b1b2-404a-bf16-4cb0d1d07bb0": {
+    "src": "350049cad1a8",
+    "pl": "Mityczne skupienie na umiejętności: Perswazja"
+  },
   "4584a350-a2fa-48c9-8f44-7e6387b69ff8": {
     "src": "41b75455f10c",
     "pl": "Oślepiające światło"
+  },
+  "45d01924-1604-4a21-a4b5-10a2cbad245a": {
+    "src": "4eee7f24d3ac",
+    "pl": "Na 2. randze mitycznej postacie, które czerpią moc ze {g|Encyclopedia:Injury_Death}śmierci{/g}, jeszcze lepiej panują nad energią negatywną. Zrozumienie jej przepływu daje im też przewagę w walce z wrogami z nią związanymi, takimi jak nieumarli lub demony nabasu.\nPostacie te stają się niewrażliwe na negatywne poziomy i zyskują {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw efektom śmierci. Zyskują też premię +2 do {g|Encyclopedia:Armor_Class}KP{/g}, rzutów obronnych oraz rzutów na {g|Encyclopedia:Attack}atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią przeciw istotom związanym z energią negatywną. {g|Encyclopedia:DC}ST{/g} ich zdolności klasowych przeciw tym przeciwnikom rośnie o 2."
   },
   "45de6634-80df-4d03-a6ae-9672e9956a4f": {
     "src": "b1c3a53ac79a",
@@ -930,6 +1150,10 @@
   "4633d827-4297-4a0d-a3dd-31d0d898dcda": {
     "src": "add7fde8d681",
     "pl": "Gdy walczysz u boku sojuszników, nie możesz uwolnić się od lęku przed ciosem w plecy. Otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –1 do {g|Encyclopedia:Armor_Class}KP{/g}, gdy w promieniu 5 stóp od ciebie jest sojusznik. Kara ta podwaja się, jeśli sojusznik ten ma odłamek.\nPonadto nieustanne napięcie walki grozi uwolnieniem chaotycznej mocy odłamka, gdy tylko osłabisz nad nim kontrolę. Gdy {g|Encyclopedia:Attack}atakujesz{/g} lub rzucasz {g|Encyclopedia:Spell}czar{/g}, z szansą 10% z twojego ciała tryska wybuch energii, który uderza losową istotę w promieniu 50 stóp i zadaje jej {g|Encyclopedia:Dice}4k6{/g} {g|Encyclopedia:Energy_Damage}bluźnierczych obrażeń{/g}."
+  },
+  "465b48dc-5075-491a-bf9e-6eb521f499b0": {
+    "src": "ba37738cba50",
+    "pl": "Doskonały umysł"
   },
   "478f9f2b-b4a8-4ede-b783-8558a3978907": {
     "src": "2bfd768363b1",
@@ -950,6 +1174,10 @@
   "48056704-7681-44a9-a2cb-7cd7ecdf5d87": {
     "src": "3fbe4a1e6633",
     "pl": "Gdy azata rzuca {g|Encyclopedia:Spell}czar{/g}, którego celem są pojedyncze istoty, a nie obszar, czar działa na jedną dodatkową istotę w promieniu 30 stóp od celu. Jeśli celem jest wróg, czar działa na jednego dodatkowego wroga, a jeśli sojusznik, na jednego dodatkowego sojusznika. Ponadto czary wymierzone we wrogów zadają im {g|Encyclopedia:Dice}2k6{/g} + ranga mityczna azaty {g|Encyclopedia:Damage}obrażeń{/g}."
+  },
+  "4872626f-6c9e-4c5d-a892-cc2995c60564": {
+    "src": "b7ffeb1c5401",
+    "pl": "Barbarzyńskie moce I"
   },
   "493e727c-06bc-48bb-80dd-4e5817cea5f9": {
     "src": "842dda61af8b",
@@ -974,6 +1202,10 @@
   "4a107d57-9482-446f-a15e-6e8de3d2d65c": {
     "src": "099d2cdfd76d",
     "pl": "Azata przyzywa moc samego Życia. {g|Encyclopedia:Attack}Ataki{/g} azaty i jej towarzyszy zadają {g|Encyclopedia:Energy_Damage}święte obrażenia{/g} przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} na dwa {g|Encyclopedia:Caster_Level}poziomy rzucającego{/g}. Ten {g|Encyclopedia:Spell}czar{/g} przywraca wszystkim towarzyszom komórki czarów do 5. poziomu, ale nie działa na mityczną księgę czarów azaty."
+  },
+  "4aa5f43d-966d-437f-92d3-0bb1b75c943d": {
+    "src": "5cf392073938",
+    "pl": "Twoje ataki z zaskoczenia zadają dodatkowe {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}."
   },
   "4ac4e028-91c1-49cc-a3d5-11d69d3b4879": {
     "src": "ef87d06d5880",
@@ -1015,6 +1247,10 @@
     "src": "b1cf9e3a111d",
     "pl": "Przywołanie skutych lodem abrikandilu"
   },
+  "4d97605e-1f0f-44d7-b1cd-72f459f815ca": {
+    "src": "b8fe801b02c7",
+    "pl": "Sojusznik ze Stylem latającej tarczy daje ci do {g|Encyclopedia:Armor_Class}KP{/g} {g|Encyclopedia:Bonus}premię{/g} z tarczy równą jego własnej."
+  },
   "4da0e0ea-d67f-4159-9732-ed17308a43dd": {
     "src": "f1f943f0845d",
     "pl": "Miecz niebios: zezwolenie na użycie"
@@ -1038,6 +1274,10 @@
   "4eb9e7a8-85c2-4421-9132-e90cecaadc32": {
     "src": "c33646c458c3",
     "pl": "Dekret niekończącej się wojny"
+  },
+  "4f82931c-a905-4f83-b7c0-0d382ab4d239": {
+    "src": "e63471f83c1d",
+    "pl": "Skupienie na statystyce: Refleks"
   },
   "4faafc48-7fc4-48b6-aafb-b5eed31f0659": {
     "src": "50f11159e063",
@@ -1079,6 +1319,10 @@
     "src": "87d61b242fab",
     "pl": "Narzucające spojrzenie: poziom rzucającego"
   },
+  "51c12fcf-1de0-4877-8a1f-8e41e2b8453b": {
+    "src": "f2551fbd323d",
+    "pl": "Zionięcie oczyszczające umysł"
+  },
   "51efbd26-2062-4625-888c-934e10ec9bcd": {
     "src": "8bad68b5bc0b",
     "pl": "Lodowa powłoka"
@@ -1103,6 +1347,18 @@
     "src": "ccca5ce3893f",
     "pl": "Azata rozpoczyna występ, który daje wszystkim sojusznikom w promieniu 50 stóp do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} {g|Encyclopedia:Bonus}premię{/g} ze szczęścia równą połowie rangi mitycznej azaty. Gdy sojusznik pod tym efektem wykona udany rzut obronny, {g|Encyclopedia:Healing}leczy{/g} liczbę {g|Encyclopedia:HP}punktów wytrzymałości{/g} równą {g|Encyclopedia:Dice}2k6{/g} + ranga mityczna azaty."
   },
+  "52f6025e-54cb-4293-b1fe-64a22c87cb11": {
+    "src": "ae9278f25d36",
+    "pl": "Masz mityczną odporność i wytrzymałość.\nKorzyść: Twardość daje ci dwa razy więcej {g|Encyclopedia:HP}punktów wytrzymałości{/g}. Ponadto gdy masz mniej niż 0 punktów wytrzymałości, zyskujesz {g|Encyclopedia:Damage_Reduction}RO{/g} 10/epicka."
+  },
+  "534be575-f4bc-43e9-9791-eca49d3835e5": {
+    "src": "37fe7a2d4c68",
+    "pl": "Możesz zmieniać wszystkie zadawane przez siebie obrażenia w {g|Encyclopedia:Energy_Damage}bluźniercze obrażenia{/g}."
+  },
+  "535251a7-722e-41e2-b3f9-7f0d7eb3efe0": {
+    "src": "a82f0adbd26e",
+    "pl": "Zyskujesz dodatkową zdolność mityczną. Ten mityczny {g|Encyclopedia:Feat}atut{/g} można wybrać wiele razy."
+  },
   "5356542a-3870-4013-9547-bfd37212e7e3": {
     "src": "ad7e94cf7862",
     "pl": "Nieufność wobec towarzyszy"
@@ -1111,9 +1367,17 @@
     "src": "e3e96b6a05f5",
     "pl": "Pieczęć Piekła"
   },
+  "53f925c9-820c-47b0-8d9e-857899f4d49b": {
+    "src": "ecaec3044e9f",
+    "pl": "Przytłaczające zionięcie"
+  },
   "541bf09a-cb51-4350-a4c3-6ff4a707a4c7": {
     "src": "fe4f7af4ef75",
     "pl": "Gdy anioł aktywuje Miecz niebios, odzyskuje 10 {g|Encyclopedia:HP}PW{/g}, {g|Encyclopedia:Healing}leczy{/g} wszystkie {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g} i usuwa następujące negatywne stany: {g|ConditionBlind}oślepienie{/g}, {g|ConditionConfusion}dezorientacja{/g}, {g|ConditionDaze}oszołomienie{/g}, {g|ConditionDazzled}olśnienie{/g}, choroba, {g|ConditionExhausted}wyczerpanie{/g}, {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionNauseated}mdłości{/g}, zatrucie, {g|ConditionSickened}zamroczenie{/g}, {g|ConditionStunned}ogłuszenie{/g}. Rozprasza też efekty czaru {g|SpellsFeeblemind}Otępienie umysłu{/g} i zdolności ekorsza Zabranie skóry."
+  },
+  "54348153-bd1a-4135-ac55-284c0814b69c": {
+    "src": "e06cdac79856",
+    "pl": "Zyskujesz niewrażliwość na trucizny, choroby, strach, {g|ConditionConfusion}dezorientację{/g}, {g|ConditionParalyzed}paraliż{/g} i sen. Zyskujesz też odporność na wszystkie rodzaje energii równą twojemu {g|Encyclopedia:Character_Level}poziomowi postaci{/g} + połowa twojej rangi mitycznej.\nJeśli którakolwiek z twoich {g|Encyclopedia:Bonus}premii{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} (przed modyfikatorami) jest niższa niż 5 + twoja ranga mityczna, zyskujesz premię wyrównującą ją do tej wartości.\nJeśli którykolwiek z twoich atrybutów (przed modyfikatorami) jest niższy niż 14, zyskujesz premię wyrównującą go do tej wartości.\nTwój najwyższy {g|Encyclopedia:Ability_Scores}atrybut{/g} otrzymuje premię +4.\nWszystkie twoje {g|Encyclopedia:Hit_Dice}Kostki Wytrzymałości{/g} to teraz {g|Encyclopedia:Dice}k12{/g}.\nKości wszystkich {g|Encyclopedia:Spell}czarów{/g} zadających {g|Encyclopedia:Damage}obrażenia{/g} zmieniają się na k6, jeśli były mniejsze. Jeśli były to już k6 lub większe, czar zadaje zamiast tego 1 dodatkowy punkt obrażeń na każdą rzuconą kość.\nCała twoja broń liczy się jako broń +5."
   },
   "54621d36-e99f-4dd7-8ca5-96c1b04dda99": {
     "src": "288f9bacb02b",
@@ -1135,6 +1399,14 @@
     "src": "5cb61dc0eebb",
     "pl": "Bluźniercze błogosławieństwo: Roztropność"
   },
+  "557d84bd-58a2-406e-8ff2-426553ff1385": {
+    "src": "df43b5dc0a2e",
+    "pl": "Odpychasz wrogów ze zdumiewającą łatwością.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej do {g|Encyclopedia:Check}testów{/g} szarży byka oraz do {g|Encyclopedia:CMD}OMB{/g}, gdy przeciwnik wykonuje szarżę byka przeciw tobie. Premie te kumulują się z premiami z niemitycznego atutu Większa szarża byka.\nPonadto możesz wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciw każdej istocie, która próbuje szarży byka przeciw tobie, chyba że ona też ma ten {g|Encyclopedia:Feat}atut{/g}."
+  },
+  "55d905bb-9561-4a76-bd52-9914fdef1d6b": {
+    "src": "6ed20e73e528",
+    "pl": "Mityczne warzenie mikstur"
+  },
   "55e6d7b2-caeb-4ae6-9c9e-a0984c31a7fe": {
     "src": "e3218c5c52ab",
     "pl": "Narzucające spojrzenie: ataki okazyjne"
@@ -1150,6 +1422,10 @@
   "5679b356-45d3-4b54-a4c3-446900273839": {
     "src": "7754d6a68e65",
     "pl": "Każdy wróg w zasięgu {g|Encyclopedia:Spell}czaru{/g} musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej otrzyma {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Sojusznicy otrzymują 1 punkt świętych obrażeń na poziom rzucającego, ale czar automatycznie {g|Encyclopedia:Healing}leczy{/g} ich ze wszystkich {g|Encyclopedia:AbilityDamage}obrażeń atrybutów{/g} oraz stanów: {g|ConditionBlind}oślepienie{/g}, {g|ConditionConfusion}dezorientacja{/g}, {g|ConditionDazzled}olśnienie{/g}, {g|ConditionExhausted}wyczerpanie{/g}, {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionNauseated}mdłości{/g} i {g|ConditionSickened}zamroczenie{/g}. Ponadto próbuje rozproszyć wszystkie choroby, trucizny i klątwy tych sojuszników."
+  },
+  "5682190c-eeb4-4fca-88b0-ee2d98977214": {
+    "src": "7b1547aa4b65",
+    "pl": "Mityczne skupienie na umiejętności: Wiedza (o świecie)"
   },
   "56a73815-d9c4-41c1-bce4-5a09b0ab2434": {
     "src": "1e7176565916",
@@ -1195,6 +1471,10 @@
     "src": "46a956691525",
     "pl": "Możesz bez ograniczeń używać {g|SpellsHellfireRay}promienia piekielnego ognia{/g} i {g|SpellsPowerWordStun}słowa mocy: ogłuszenie{/g} jako {g|Encyclopedia:Special_Abilities}zdolności czaropodobnych{/g}. Ponadto zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień oraz {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno i kwas 10, a cała twoja broń liczy się jako {g|Encyclopedia:Alignment}praworządna i zła{/g}."
   },
+  "59f31824-4b64-4f34-8b0c-0552ff5e86d5": {
+    "src": "5ab1f09c7ab8",
+    "pl": "Żywi wrogowie trafieni zionięciem otrzymują {g|Encyclopedia:AbilityDamage}obrażenia{/g} {g|Encyclopedia:Constitution}Kondycji{/g} równe {g|Encyclopedia:Dice}1k4{/g} + połowa twojej rangi mitycznej (udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} o {g|Encyclopedia:DC}ST{/g} zionięcia zmniejsza je o połowę)."
+  },
   "5a04d6b8-cd67-4493-b71b-64c931f39308": {
     "src": "7fae498580a5",
     "pl": "Absolutny rozkaz: stój"
@@ -1219,6 +1499,10 @@
     "src": "a6cd987fd45b",
     "pl": "Nie umierasz, dopóki liczba twoich ujemnych {g|Encyclopedia:HP}punktów wytrzymałości{/g} nie będzie równa co najmniej podwojonej wartości {g|Encyclopedia:Constitution}Kondycji{/g}."
   },
+  "5c8485eb-9c3c-4af0-9534-627d9262adda": {
+    "src": "07e7acb892c1",
+    "pl": "Gdy twoje strzały trafiają cel, zadają naprawdę niszczycielskie {g|Encyclopedia:Damage}obrażenia{/g}.\nKorzyść: Gdy używasz atutu Zabójczy cel, zyskujesz do rzutów na obrażenia dystansowe {g|Encyclopedia:Bonus}premię{/g} +3 zamiast +2. Gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} osiągnie +4 i co każde kolejne +4, premia do rzutów na obrażenia dystansowe rośnie o +3 zamiast +2."
+  },
   "5e7b9ff9-28da-43f9-ad59-b8f2d4d88483": {
     "src": "a22b7d3c8067",
     "pl": "Gdy Anielska aureola działa, wszyscy sojusznicy w promieniu 50 stóp otrzymują {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Energy_Resistance}odporności{/g} na ogień, zimno, kwas i elektryczność równą 5 za każdą rangę mityczną anioła, premię do odporności na dźwięk i energię negatywną równą 3 za każdą rangę mityczną anioła oraz premię do odporności na obrażenia od mocy, bluźniercze, święte i boskie równą randze mitycznej anioła."
@@ -1235,6 +1519,10 @@
     "src": "b67976be4a7a",
     "pl": "Azata wydaje okrzyk, który zadaje ({g|Encyclopedia:Dice}4k6{/g} + {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}) {g|Encyclopedia:Energy_Damage}obrażeń od dźwięku{/g} wszystkim istotom w promieniu 30 stóp. Okrzyk ten podburza szeregi wrogów do buntu. Wszyscy objęci nim wrogowie muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, inaczej zaczną {g|Encyclopedia:Attack}atakować{/g} najsilniejszego spośród siebie. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} mogą spróbować zakończyć efekt nowym rzutem na Wolę. Jeśli rzut się powiedzie i bunt się skończy, wróg przez 1k6 rund otrzymuje w każdej rundzie 4k6 + poziom rzucającego azaty obrażeń od dźwięku, gdy wewnętrzne głosy krzyczą w nim, by żałował tego, co zrobił."
   },
+  "5fae1c11-888a-4d3c-90af-141f9235e80e": {
+    "src": "4b2f830cf4cd",
+    "pl": "Mityczna determinacja"
+  },
   "5ffcc41e-1282-468b-8e98-25d39fe648fa": {
     "src": "a849e021e33c",
     "pl": "Tworzysz obszar o promieniu 30 stóp na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą twojemu {g|Encyclopedia:Caster_Level}poziomowi rzucającego{/g}. W każdej rundzie każda istota na tym obszarze {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:HP}punktów wytrzymałości{/g} na dwa poziomy rzucającego."
@@ -1250,6 +1538,10 @@
   "604f7a44-d075-4ab4-a243-d2c3f5d19a1d": {
     "src": "36244d6666a0",
     "pl": "Gdy demon miałby zostać {g|ConditionParalyzed}sparaliżowany{/g}, {g|ConditionFrightened}przerażony{/g}, skulony ze strachu lub {g|ConditionStunned}ogłuszony{/g}, zamiast tego wpada na ten sam czas w niekontrolowany szał. Demon zyskuje niewrażliwość na {g|ConditionDaze}oszołomienie{/g}, paraliż, petryfikację, przerażenie, kulenie się ze strachu, sen, ogłuszenie i {g|ConditionConfusion}dezorientację{/g} oraz inne efekty, które utrudniają ruch i działanie. {g|Encyclopedia:BAB}Bazowa premia do ataku{/g} demona staje się równa jego {g|Encyclopedia:Character_Level}poziomowi postaci{/g}, a jego {g|Encyclopedia:Ability_Scores}atrybut{/g} {g|Encyclopedia:Strength}Siła{/g} ma wartość podwojonej rangi mitycznej + 16. Demon zyskuje do {g|Encyclopedia:Speed}szybkości{/g} {g|Encyclopedia:Bonus}premię{/g} równą podwojonej randze mitycznej + 10, premię z usprawnienia +6 do Siły, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g} oraz premię z naturalnego pancerza +4 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Cała broń demona zadaje {g|Encyclopedia:Damage}obrażenia{/g} tak, jakby była o dwie kategorie {g|Encyclopedia:Size}rozmiaru{/g} większa.\nW niekontrolowanym szale demon nie odróżnia przyjaciół od wrogów: traci nad sobą panowanie i {g|Encyclopedia:Attack}atakuje{/g} najbliższą istotę."
+  },
+  "60aa0ff9-cb89-44e9-a458-bd171a5f3c7f": {
+    "src": "2447d86248cf",
+    "pl": "Oznaczasz wszystkich wrogów w promieniu 30 stóp efektem smoczego ugodzenia. Każdy oznaczony wróg {g|Encyclopedia:Attack}zaatakowany{/g} przez ciebie lub sojuszników otrzymuje dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe połowie twojego modyfikatora z {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
   "60d17cb3-cd32-4c07-86a9-d822ebd03a51": {
     "src": "ca70cc1796f6",
@@ -1311,6 +1603,10 @@
     "src": "7c9f5e936131",
     "pl": "Ta zdolność przywołuje {g|Encyclopedia:Dice}k3{/g}+1 azat ghael i dwie dewy astralne na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
+  "6306d192-999e-4b47-8f2a-80d0c8562dba": {
+    "src": "9386ff5ad751",
+    "pl": "Możesz bez ograniczeń używać {g|SpellsCommandUndead}rozkazywania nieumarłym{/g}. Wszyscy nieumarli pod twoim rozkazem w promieniu 50 stóp od ciebie zyskują do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Charisma}Charyzmy{/g} {g|Encyclopedia:Bonus}premię{/g} równą połowie twojej rangi mitycznej plus 1. Ich {g|Encyclopedia:Attack}ataki{/g} ignorują teraz {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} z wyjątkiem N/—."
+  },
   "630aaece-1993-4a5a-b728-f450d6df4127": {
     "src": "1e5f76df20bb",
     "pl": "Podczas demonicznego szału wrogowie, na których działa {g|Encyclopedia:Spell}czar{/g} lub zdolność demona, {g|Encyclopedia:Dice}wykonują{/g} {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} dwa razy i wybierają gorszy wynik."
@@ -1323,9 +1619,25 @@
     "src": "f9e3725e9999",
     "pl": "Uwierz w siebie"
   },
+  "63690138-a47a-4440-a0f4-a887b8a85333": {
+    "src": "4a5924dd93e1",
+    "pl": "Władca zza grobu"
+  },
   "637776ea-3b33-494e-9a7b-4a387e662411": {
     "src": "49afe837a576",
     "pl": "Azata tworzy na obszarze o promieniu 40 stóp wywołujące mdłości rośliny na 1 {g|Encyclopedia:Combat_Round}rundę{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Każda istota na tym obszarze musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, inaczej ma {g|ConditionNauseated}mdłości{/g} i co rundę otrzymuje {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g}. W każdej rundzie istota może spróbować pozbyć się mdłości kolejnym rzutem na Wytrwałość. Udany rzut daje jej niewrażliwość na ten efekt do końca walki."
+  },
+  "642dc374-14ba-429f-9931-455f48d8c887": {
+    "src": "9c7348818e67",
+    "pl": "Potrafisz uderzać wrogów z niewiarygodną siłą.\nKorzyść: Gdy używasz atutu Witalny cios, Ulepszony witalny cios lub Większy witalny cios, aby pomnożyć liczbę {g|Encyclopedia:Dice}rzucanych{/g} kości {g|Encyclopedia:Damage}obrażeń{/g}, mnożysz przez tę samą liczbę także {g|Encyclopedia:Bonus}premię{/g} z {g|Encyclopedia:Strength}Siły{/g}, premię z usprawnienia broni i inne premie, które zwykle mnoży się przy {g|Encyclopedia:Critical}trafieniu krytycznym{/g}.\nTen {g|Encyclopedia:Feat}atut{/g} nie mnoży dodatkowych obrażeń ze źródeł, których zwykle nie mnoży się przy trafieniu krytycznym."
+  },
+  "64915bc3-f757-4b44-a6fa-da68f5175de7": {
+    "src": "0331dd79843a",
+    "pl": "Ulepszone ulepszone ulepszone trafienie krytyczne ulepszone"
+  },
+  "64ce42b6-b182-4b1b-a9b5-f2d53117b6aa": {
+    "src": "2837df1f4c26",
+    "pl": "Smocza potęga"
   },
   "6526f960-271f-4be4-bde8-d767956cb609": {
     "src": "fbbab7c078ae",
@@ -1342,6 +1654,10 @@
   "665fb3bb-7995-4141-92f3-b8c39f607d54": {
     "src": "f56f0c969447",
     "pl": "Płomienie Otchłani: promień"
+  },
+  "668003d7-126c-4d49-9ab9-75bf3ceec002": {
+    "src": "4cd82931166a",
+    "pl": "Dorosły srebrny smok"
   },
   "66d85a7f-3cb2-4683-b74b-57cd2dca068a": {
     "src": "8857634f6cfa",
@@ -1363,6 +1679,14 @@
     "src": "667080fef181",
     "pl": "Koniec za dni: {0}"
   },
+  "67d36492-0ab5-409a-a150-80d172f3e576": {
+    "src": "a8f61fc694e9",
+    "pl": "Czarnoksięski refleks"
+  },
+  "68057e29-0183-416b-8136-bde3ae35a595": {
+    "src": "25adec4dfe4b",
+    "pl": "Wzmocnione zionięcie"
+  },
   "683eaba7-d28c-4236-9f5c-45c8c6838f5d": {
     "src": "ac475d46764d",
     "pl": "Przywołanie babau"
@@ -1370,6 +1694,10 @@
   "68a3a6f0-395d-4e59-a83d-824ed4921a6b": {
     "src": "d4ef60b1b176",
     "pl": "Bramy Fortecy"
+  },
+  "68cb5a21-190f-431e-af8d-596ee9fde9cc": {
+    "src": "277c6907bfc5",
+    "pl": "Przywołujesz {g|Encyclopedia:Dice}1k3{/g}+1 średnich srebrnych smoków (lub 1k3+1 średnich czarnych smoków, jeśli służysz Dahakowi). Przywołane smoki {g|Encyclopedia:Attack}atakują{/g} twoich przeciwników najlepiej, jak potrafią."
   },
   "68e2fabe-079a-4cca-9d0a-9c88f9821b14": {
     "src": "b3df1f0d459e",
@@ -1391,6 +1719,10 @@
     "src": "7ec8aa5a0862",
     "pl": "Nexus"
   },
+  "6a19d980-b1a8-48b5-b88d-671c0d3bf31b": {
+    "src": "a1f840015125",
+    "pl": "Zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na kwas, zimno, elektryczność, ogień, wyssanie energii i energię negatywną. Wszystkie twoje {g|Encyclopedia:Spell}czary{/g} i zdolności są wzmocnione i zmaksymalizowane (jeśli to możliwe), jak przy użyciu {g|Encyclopedia:Feat}atutów{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g} i {g|FeatureMaximizeSpell}Maksymalizacja czaru{/g}.\nKości wszystkich czarów zadających {g|Encyclopedia:Damage}obrażenia{/g} zmieniają się na {g|Encyclopedia:Dice}k10{/g}, jeśli były mniejsze. Jeśli były to już k10 lub większe, czar zadaje zamiast tego 1 dodatkowy punkt obrażeń na każdą rzuconą kość.\nPremia do twojego najwyższego {g|Encyclopedia:Ability_Scores}atrybutu{/g} rośnie do +8."
+  },
   "6a1ede0c-cbed-4ac8-a4b6-819fd8af1e8f": {
     "src": "72569d54613d",
     "pl": "Dodatkowy pomniejszy aspekt"
@@ -1398,6 +1730,10 @@
   "6a7415d6-e9c8-40c2-bb47-7a2b64ec9fdb": {
     "src": "2a617622fb7e",
     "pl": "{g|Encyclopedia:Spell_Target}Czar obejmuje{/g} sojusznika na bliskim zasięgu. Cel zyskuje połączony efekt {g|Encyclopedia:Spell}czarów{/g} {g|SpellsDivinePower}Boska moc{/g}, {g|SpellsHolyAura}Święta aura{/g} i {g|SpellsGreaterHeroism}Potężniejsze bohaterstwo{/g} na 1 {g|Encyclopedia:Combat_Round}rundę{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
+  },
+  "6b60966f-a26e-463a-bb07-bddddb48af7b": {
+    "src": "a4cc93b0b7b2",
+    "pl": "Możesz wypić miksturę w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}."
   },
   "6bf5036c-a806-4363-8a73-94080cff4fac": {
     "src": "c91023f0b022",
@@ -1431,6 +1767,10 @@
     "src": "8e6534a9d94a",
     "pl": "Demoniczny szał"
   },
+  "6d49b656-831a-4326-937e-ae3e7b9399f3": {
+    "src": "27b6a89eeb40",
+    "pl": "Przywołujesz jednego olbrzymiego srebrnego smoka (lub jednego olbrzymiego czarnego smoka, jeśli służysz Dahakowi). Przywołany smok {g|Encyclopedia:Attack}atakuje{/g} twoich przeciwników najlepiej, jak potrafi."
+  },
   "6dccd7cf-7c23-419a-a5c7-f881f03a09ce": {
     "src": "8c4012cd7662",
     "pl": "Gdy rzucasz klątwę na przeciwników, osłabiasz ich obronę.\nKorzyść: Gdy obierzesz za cel wroga zdolnością lub {g|Encyclopedia:Spell}czarem{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} klątwy lub uroku, przez następną {g|Encyclopedia:Combat_Round}rundę{/g} wszystkie {g|Encyclopedia:Attack}ataki{/g} przeciw niemu liczą się jak ataki magiczną bronią z zimnego żelaza, a jego {g|Encyclopedia:Damage_Reduction}RO{/g} spada o liczbę twoich odłamków."
@@ -1442,6 +1782,10 @@
   "6debf178-4b6e-4e98-821c-b61d603a0b9c": {
     "src": "65af9fc8dcdd",
     "pl": "Dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} i {g|Encyclopedia:Healing}leczenie{/g} z Miecza niebios są teraz maksymalne."
+  },
+  "6df46593-39e5-488e-8b02-d3d15181d9c3": {
+    "src": "39f79e3b31fd",
+    "pl": "Po mistrzowsku walczysz nieczysto.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej do {g|Encyclopedia:Check}testów{/g} brudnej sztuczki oraz do {g|Encyclopedia:CMD}OMB{/g}, gdy przeciwnik próbuje brudnej sztuczki przeciw tobie. Premie te kumulują się z premiami z atutu Większa brudna sztuczka.\nPonadto możesz wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciw każdej istocie, która próbuje przeciw tobie {g|Encyclopedia:Combat_Maneuvers}manewru{/g} brudnej sztuczki, chyba że ona też ma ten {g|Encyclopedia:Feat}atut{/g}."
   },
   "6df738f4-2ceb-4c32-a3e5-fdfbd3eb04f0": {
     "src": "38302e0307a2",
@@ -1459,6 +1803,10 @@
     "src": "beceeb6d55d2",
     "pl": "Święta aura aureoli"
   },
+  "6ea7065a-ba53-4855-9953-1e38f1e9ce38": {
+    "src": "e406347ccd8f",
+    "pl": "Odmładzające zionięcie"
+  },
   "6eb4bcfd-ab1f-4db8-a6d3-b2777a37a805": {
     "src": "0c544a7e93cc",
     "pl": "Broń anioła staje się zgubą wszelkiego podstępu. Istota, która nią włada, jest niewrażliwa na efekty przymusu. Jej {g|Encyclopedia:Healing}leczące{/g} {g|Encyclopedia:Spell}czary{/g} usuwają teraz z celu wszystkie efekty wpływające na umysł. Istoty, które często posługują się przymusem, otrzymują od niej dodatkowe 50% {g|Encyclopedia:Damage}obrażeń{/g} w postaci {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g}."
@@ -1470,6 +1818,10 @@
   "6efbc8fb-c6e8-44fe-bdc7-a8d907318fc2": {
     "src": "45eefe514b56",
     "pl": "Edykt predeterminacji"
+  },
+  "6f391471-c15b-49eb-8eee-0694c10053b6": {
+    "src": "c0346b6c6ec1",
+    "pl": "Skupienie na statystyce: PMB"
   },
   "6fced58f-cf11-428b-bf28-936d197455a1": {
     "src": "2d146415fc17",
@@ -1511,6 +1863,10 @@
     "src": "5924b083babf",
     "pl": "Odłamki: 2"
   },
+  "72799983-41d3-400b-bb67-460099fbc7e6": {
+    "src": "1693d715deb6",
+    "pl": "Mityczne skupienie na umiejętności: Wiedza (tajemna)"
+  },
   "729612bc-29c0-446c-8d3f-f147106fdbb8": {
     "src": "b7849133fb82",
     "pl": "Prędkość światła"
@@ -1542,6 +1898,10 @@
   "74f5d034-8da7-4ce1-8752-10f0ae1dffad": {
     "src": "806f8b53f4ec",
     "pl": "Niewrażliwość"
+  },
+  "7586b4d6-a9b0-4142-8df0-8198110e2a35": {
+    "src": "1b17077f920a",
+    "pl": "Wybór ulepszenia szkieletu"
   },
   "75a78155-0251-4927-a907-4b5fbdc41755": {
     "src": "ebd84dffb900",
@@ -1599,6 +1959,10 @@
     "src": "4077a1c82fdb",
     "pl": "Aureola anioła roztacza teraz aurę podobną do efektu czaru {g|SpellsHolyAura}Święta aura{/g}.\nCele otacza jasny boski blask, który chroni je przed {g|Encyclopedia:Attack}atakami{/g}, daje im {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} {g|Encyclopedia:Alignment}złych{/g} istot i sprawia, że złe istoty, które uderzą cele, zostają {g|ConditionBlind}oślepione{/g}. Ten czar odrzucania ma cztery efekty.\nPo pierwsze, każde chronione stworzenie zyskuje {g|Encyclopedia:Bonus}premię{/g} z odbicia +4 do {g|Encyclopedia:Armor_Class}KP{/g} i premię z odporności +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g}. Inaczej niż {g|SpellsProtectionFromEvil}ochrona przed złem{/g}, korzyść ta działa przeciw wszystkim atakom, a nie tylko atakom złych istot.\nPo drugie, każda chroniona istota zyskuje odporność na czary 20 + ranga mityczna anioła przeciw złym czarom i czarom złych istot.\nPo trzecie, ochrona działa na wszystkie czary i efekty wpływające na umysł.\nI wreszcie, jeśli zła istota trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} istotę chronioną świętą aurą, zostaje oślepiona (udany rzut obronny na Wytrwałość neguje, jak przy czarze {g|SpellsBlindness}Ślepota{/g}, ale {g|Encyclopedia:DC}ST{/g} wynosi 10 + połowa {g|Encyclopedia:Character_Level}poziomu postaci{/g} anioła + jego ranga mityczna + modyfikator z jego najwyższego atrybutu)."
   },
+  "782f7631-eac9-428a-943a-9f0f0909eda5": {
+    "src": "f58fa67dd972",
+    "pl": "Mityczne postacie, które czerpią moc ze {g|Encyclopedia:Injury_Death}śmierci{/g}, mogą przekazywać energię negatywną, aby zadawać {g|Encyclopedia:Damage}obrażenia{/g} żywym lub {g|Encyclopedia:Healing}leczyć{/g} nieumarłych.\nPrzekazanie energii wywołuje falę, która leczy wszystkich nieumarłych albo rani wszystkie żywe istoty w promieniu 30 stóp od mitycznej postaci. Fala zadaje lub leczy {g|Encyclopedia:Dice}2k6{/g} plus 1k6 obrażeń za każdą rangę mityczną. Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + ranga mityczna + modyfikator postaci z {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Intelligence}Intelektu{/g} (najwyższy z nich). Leczenie przekazaną energią nie może przekroczyć maksymalnej liczby {g|Encyclopedia:HP}punktów wytrzymałości{/g} istoty: nadmiar przepada. Postać może przekazywać energię liczbę razy dziennie równą 3 + ranga mityczna.\nJest to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}.\nNa 2. randze mitycznej postacie te jeszcze lepiej panują nad energią negatywną. Zrozumienie jej przepływu daje im też przewagę w walce z wrogami z nią związanymi, takimi jak nieumarli lub demony nabasu.\nPostacie te stają się niewrażliwe na negatywne poziomy i zyskują {g|Encyclopedia:Bonus}premię{/g} +4 do rzutów obronnych przeciw efektom śmierci. Zyskują też premię +2 do {g|Encyclopedia:Armor_Class}KP{/g}, rzutów obronnych oraz rzutów na {g|Encyclopedia:Attack}atak{/g} i na obrażenia bronią przeciw istotom związanym z energią negatywną. ST ich zdolności klasowych przeciw tym przeciwnikom rośnie o 2."
+  },
   "783c6035-328f-44a5-b4a8-7cf597e1ba98": {
     "src": "87fa5b60511f",
     "pl": "Dochód z regionów"
@@ -1615,6 +1979,10 @@
     "src": "fe28cab6bbf9",
     "pl": "Gdy liczba {g|Encyclopedia:HP}PW{/g} sojusznika spadnie poniżej 15 × twoja ranga mityczna, pieczęć zadaje wszystkim wrogom {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Damage}obrażeń{/g} za każdą twoją rangę mityczną (połowę {g|Encyclopedia:Energy_Damage}od ognia{/g}, połowę bluźnierczych). Muszą oni wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej zapłoną i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} będą otrzymywać 2k6 obrażeń (połowę od ognia, połowę bluźnierczych). Podstawowe {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + połowa twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} + twoja ranga mityczna + modyfikator z twojego najwyższego atrybutu."
   },
+  "78d84c93-0bcd-4ded-9d26-071323803752": {
+    "src": "d696195ff17a",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g} twojego zionięcia rosną o liczbę {g|Encyclopedia:Dice}kości{/g} równą twojej randze mitycznej."
+  },
   "7937b3b0-49f8-4e70-9bea-33afe51f0d23": {
     "src": "e4d4973c48c9",
     "pl": "Blisko Otchłani"
@@ -1630,6 +1998,10 @@
   "7acef4e7-3bae-4697-bc25-414ea15df252": {
     "src": "0320446afb3e",
     "pl": "Wszystkie {g|Encyclopedia:Spell}czary{/g} sojuszników zadają wszystkim celom dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} równe twojej randze mitycznej. Wszystkie czary wrogów, którym nie powiódł się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, otrzymują taką samą {g|Encyclopedia:Penalty}karę{/g}.\nNaraz może działać tylko jedno spojrzenie Pierwotnej magii.\nPo aktywacji zdolność działa do końca walki, a wtedy wszystkie {g|Encyclopedia:Bonus}premie{/g} natychmiast znikają. Wrogowie mogą próbować oprzeć się temu efektowi rzutem obronnym na Wolę, ale {g|Encyclopedia:Alignment}chaotyczni{/g} otrzymują do niego karę –2.\nZdolności można używać (1 + twoja ranga mityczna) razy dziennie."
+  },
+  "7ae95909-146d-44f1-829b-ddfda2ce0897": {
+    "src": "fbc82413e9f6",
+    "pl": "Mikstura na ratunek"
   },
   "7b209cfe-fc49-4495-90fe-2b7733d7e0cc": {
     "src": "7ef2f22f404f",
@@ -1658,6 +2030,10 @@
   "7cdaaa71-b8db-44b8-b674-7caf5ded9f73": {
     "src": "d41038e40f85",
     "pl": "Mityczne skupienie na pancerzu (lekki pancerz): szturm"
+  },
+  "7cf5e245-f13c-436c-89e5-acc17af87357": {
+    "src": "cbe5573c4ecf",
+    "pl": "Danse macabre"
   },
   "7d29f671-ed39-45ae-a440-0b50e9495bb5": {
     "src": "8ad0574c88f1",
@@ -1715,6 +2091,10 @@
     "src": "192135a8adab",
     "pl": "Oficer"
   },
+  "80944a33-2723-4285-a7ab-3300da2f5dfb": {
+    "src": "902c5aed8b82",
+    "pl": "Wrogowie, którym nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciw zionięciu, stają w płomieniach i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymują {g|Encyclopedia:Damage}obrażenia{/g} zionięcia, dopóki nie ugaszą ognia udanym rzutem na Refleks o {g|Encyclopedia:DC}ST{/g} zionięcia."
+  },
   "80cd9b74-1e2b-4c6b-987f-f28e2bc892e3": {
     "src": "103305e60020",
     "pl": "Bijące od ciebie zimno zamraża przeciwników i utrudnia im ruch.\nKorzyść: Gdy zadajesz istocie {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g}, pokrywasz ją warstwą śniegu. Wszelkie obrażenia od ognia topią wierzchnią warstwę. Gdy na istocie zbiorą się 3 warstwy, śnieg zamienia się w lód, który krępuje i spowalnia ją na 3 {g|Encyclopedia:Combat_Round}rundy{/g}. Efekt działa jak połączenie czarów {g|SpellsEntangle}Oplątanie{/g} i {g|SpellsSlow}Spowolnienie{/g}."
@@ -1739,9 +2119,21 @@
     "src": "0e1256bcba28",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa na wszystkich towarzyszy. Usuwa {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionExhausted}wyczerpanie{/g} i wszystkie negatywne poziomy oraz przywraca wszystkie zdolności i komórki czarów do 7. poziomu. Nie działa na mityczną księgę czarów azaty."
   },
+  "81c147ea-46a6-4498-865e-d684f98592f1": {
+    "src": "d9ed2a4e8561",
+    "pl": "Zrozumienie energii negatywnej"
+  },
   "820a58bd-6689-424b-b9f0-eaf662a28f13": {
     "src": "d3f2b04b38c9",
     "pl": "Przywołanie drewnianego golema"
+  },
+  "821ca19c-f506-463d-8a2a-021a8d5fcefd": {
+    "src": "37cae631ca62",
+    "pl": "Przywołanie smoka I"
+  },
+  "822d52d7-d9f6-4abb-9841-f61f3f69f676": {
+    "src": "8ba31a15c1a6",
+    "pl": "Smocza duma"
   },
   "829914e8-409e-4058-b11e-09a9a9782a5e": {
     "src": "7ef58c49ccd0",
@@ -1827,6 +2219,10 @@
     "src": "c9c20f1a1f48",
     "pl": "Stan zerowy"
   },
+  "892f7aed-3ffe-4e41-b084-11a6a4bbad3b": {
+    "src": "3995a6eb31f1",
+    "pl": "Ulepszone zionięcie złotego smoka"
+  },
   "8974d9be-2640-4ba3-bd04-e75ad96728f5": {
     "src": "a4644f596ff5",
     "pl": "Ta zdolność przywołuje żelaznego golema na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
@@ -1879,9 +2275,17 @@
     "src": "2c1441025f1e",
     "pl": "Wieczna pieśń rozerwanych kajdan"
   },
+  "8be79af8-6de6-4b14-968a-a56f3bcf9df6": {
+    "src": "a1f0f8cef7d1",
+    "pl": "Wybierz jedną {g|Encyclopedia:Magic_School}szkołę magii{/g}. {g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} wszystkich twoich {g|Encyclopedia:Spell}czarów{/g} z tej szkoły rośnie o 1."
+  },
   "8be7cf7a-61ca-4cb8-89cd-56805984e68f": {
     "src": "323e3ae051e4",
     "pl": "Demon przyjmuje aspekt omoxa i zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} N/—, gdzie N to połowa jego rangi mitycznej plus 1.\nDzięki aspektowi omoxa wszystkie {g|Encyclopedia:Attack}ataki{/g} i zdolności pochwytują cel, chyba że wykona on udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}. Podstawowe {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + połowa {g|Encyclopedia:Character_Level}poziomu postaci{/g} demona + jego ranga mityczna + modyfikator z jego najwyższego atrybutu."
+  },
+  "8c4b3994-f1fc-4d5a-815d-6e3e77b709ed": {
+    "src": "e7b3ab793075",
+    "pl": "Twoje zionięcie skutecznie niszczy nieumarłych wrogów. Nieumarli wrogowie trafieni zionięciem otrzymują dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od energii pozytywnej{/g} równe {g|Encyclopedia:Damage}obrażeniom{/g} zionięcia (udany {g|Encyclopedia:Saving_Throw}rzut na Wytrwałość{/g} o {g|Encyclopedia:DC}ST{/g} zionięcia zmniejsza je o połowę)."
   },
   "8c5c9ed6-eeac-49c3-bf84-b5ffbbb3cb15": {
     "src": "4510950b4b30",
@@ -1890,6 +2294,10 @@
   "8c67d41c-6e64-48dc-834a-1f82aa73ba9d": {
     "src": "e4776b50762a",
     "pl": "Czy na pewno chcesz anulować dekret?"
+  },
+  "8c70ca32-0c34-4207-a711-fe9ca475d17a": {
+    "src": "b89965ea33df",
+    "pl": "Twoje mistrzostwo w tej {g|Encyclopedia:Skills}umiejętności{/g} nie ma sobie równych nawet w trudnych sytuacjach.\nKorzyść: W {g|Encyclopedia:Check}testach{/g} umiejętności wybranej w atucie Skupienie na umiejętności zawsze możesz wziąć 10, jeśli 10 na {g|Encyclopedia:Dice}rzucie{/g} wystarczy do udanego testu."
   },
   "8c8ab70c-cebe-43de-9a66-f9d07d4057e4": {
     "src": "cd4e74054b41",
@@ -1906,6 +2314,10 @@
   "8d01bedf-b85d-41b1-af36-ff8af0a68209": {
     "src": "9eb43ce80a24",
     "pl": "Słoneczne wiatry"
+  },
+  "8d0b23ca-a7c2-4fd7-842d-eeb626b41d4d": {
+    "src": "1787ee21f720",
+    "pl": "Kościany barbarzyńca I"
   },
   "8d9d1b44-1c4d-4b32-8175-87f81f276b2b": {
     "src": "abdda12de21e",
@@ -1927,6 +2339,10 @@
     "src": "236d46f371b2",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak rozkaz, ale obejmuje wielu wrogów w promieniu 30 stóp, a jego efekty trwają dłużej niż 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Na początku każdej tury po pierwszej stworzenie wykonuje nowy {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, aby uwolnić się od czaru. Wszystkie stworzenia muszą otrzymać ten sam rozkaz.\nJeśli istocie nie powiódł się pierwszy rzut obronny, to gdy uda się jej rzut na uwolnienie się spod czaru, za nieposłuszeństwo otrzymuje {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}boskich obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
   },
+  "8e50841e-fb99-45a0-b57d-43eb29a65a4f": {
+    "src": "d7ca32048839",
+    "pl": "Skupienie na statystyce: inicjatywa"
+  },
   "8eda9f6b-92f9-4127-a316-2726761b8fc3": {
     "src": "854b3e6146e1",
     "pl": "{g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw wszystkim {g|Encyclopedia:Spell}czarom{/g} sojuszników rośnie o 1 plus 1 za każde trzy rangi mityczne. ST rzutów obronnych przeciw wszystkim czarom i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} wrogów, którym nie powiódł się rzut obronny, spada o tę samą wartość.\nPo aktywacji zdolność działa do końca walki, a wtedy wszystkie {g|Encyclopedia:Bonus}premie{/g} natychmiast znikają. Wrogowie mogą próbować oprzeć się temu efektowi rzutem obronnym na Wolę, ale {g|Encyclopedia:Alignment}chaotyczni{/g} otrzymują do niego {g|Encyclopedia:Penalty}karę{/g} –2.\nZdolności można używać liczbę razy dziennie równą 1 plus ranga mityczna."
@@ -1935,9 +2351,17 @@
     "src": "c85a63c0e8d5",
     "pl": "Wyzwalasz potężne uderzenie energii, które zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Cel musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, inaczej zostanie {g|ConditionProne}powalony{/g}.\nJeśli cel jest {g|Encyclopedia:Alignment}zły{/g}, {g|Encyclopedia:Spell}czar{/g} zadaje zamiast tego 1k8 punktów świętych obrażeń na poziom rzucającego. Cel musi wykonać udany rzut obronny na Refleks, inaczej zostanie powalony i otrzyma {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Attack}rzutów na atak{/g} i rzutów obronnych.\nJeśli cel jest złym przybyszem lub nieumarłym, czar zadaje zamiast tego 1k10 punktów świętych obrażeń na poziom rzucającego. Cel musi wykonać udany rzut obronny na Refleks, inaczej zostanie powalony i otrzyma karę –4 do KP, rzutów na atak i rzutów obronnych.\nJeśli cel jest demonicznym władcą, złym smokiem lub władcą nieumarłych (potężnym nieumarłym, takim jak licz, nieumarły smok, nocny cień lub podobna istota), czar zadaje zamiast tego 1k12 punktów świętych obrażeń na poziom rzucającego. Cel otrzymuje karę –4 do KP, rzutów na atak i rzutów obronnych. Musi też wykonać udany rzut obronny na Refleks, inaczej zostanie powalony."
   },
+  "8ee5bdf6-9ae7-408b-a17a-a4959ad12a73": {
+    "src": "7026f68aa951",
+    "pl": "Umiesz wykonywać na polu bitwy głębokie wypady z tarczą, tak by odbijała {g|Encyclopedia:Attack}ataki{/g} wymierzone w sojuszników. Gdy używasz puklerza, wszyscy sojusznicy w promieniu 15 stóp zyskują do {g|Encyclopedia:Armor_Class}KP{/g} {g|Encyclopedia:Bonus}premię{/g} z tarczy równą KP twojej tarczy."
+  },
   "8f6a29fc-3844-44cc-836d-3437970d4fdb": {
     "src": "e1ef785ffb80",
     "pl": "Potężniejszy miecz niebios"
+  },
+  "8fa6ae2f-8b95-426d-b22d-41a22d138c0b": {
+    "src": "bf0faea88ff9",
+    "pl": "Mityczne skupienie na pancerzu (średni pancerz): unikanie"
   },
   "90139a7a-3ae8-4539-93b4-03959afd3ee8": {
     "src": "d441810f7bad",
@@ -1950,6 +2374,18 @@
   "90b8d12e-91aa-4467-97e0-f1fd7b614dc8": {
     "src": "c25c2d51f911",
     "pl": "Naprawa stanu"
+  },
+  "916a3f4d-2f7f-431a-9b29-58c12c510202": {
+    "src": "dc7c89981f89",
+    "pl": "Palące zionięcie"
+  },
+  "91e79557-4458-4b47-80dd-73b403598e96": {
+    "src": "d4bd3738188e",
+    "pl": "Smocza burza"
+  },
+  "92bc0950-f497-44cc-b004-224a6838efe2": {
+    "src": "94b23e90fea5",
+    "pl": "Przyzywasz moc Dahaka. Z nieba spadają bluźniercze meteory, które niosą wrogom zgubę.\nZdolność zadaje wszystkim wrogom {g|Encyclopedia:Dice}2k12{/g} {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Połowa to obrażenia {g|Encyclopedia:Damage_Type}obuchowe{/g}, a połowa {g|Encyclopedia:Energy_Damage}bluźniercze{/g} (udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza je o połowę). Bez względu na wynik rzutu wrogowie objęci zdolnością otrzymują na 1 minutę do rzutów na {g|Encyclopedia:Attack}atak{/g}, rzutów na obrażenia i rzutów obronnych {g|Encyclopedia:Penalty}karę{/g} równą połowie twojej rangi mitycznej."
   },
   "930baf61-b608-4809-8623-ec7367f62ab4": {
     "src": "0085258d3154",
@@ -2003,6 +2439,10 @@
     "src": "6ea85d6908b4",
     "pl": "Bluźniercza inwokacja: Kondycja"
   },
+  "959b65c0-1ea8-4926-9443-4a50d5d633cf": {
+    "src": "3b41795bd615",
+    "pl": "Gdy używasz ciężkiej tarczy, każdemu wrogowi, który trafi cię bronią do walki wręcz bez wydłużonego {g|Encyclopedia:Reach}zasięgu{/g}, {g|Encyclopedia:NaturalAttack}bronią naturalną{/g} lub {g|Encyclopedia:UnarmedAttack}atakiem bez broni{/g}, zadajesz {g|Encyclopedia:Damage_Type}obrażenia obuchowe{/g} równe {g|Encyclopedia:Armor_Class}KP{/g} twojej tarczy + twoja {g|Encyclopedia:Bonus}premia{/g} z {g|Encyclopedia:Strength}Siły{/g}."
+  },
   "95e4b7e0-1c58-48cf-9b0d-a88266c5f4a8": {
     "src": "3f8e1b53fd10",
     "pl": "Mityczna postać potrafi uwalniać sojuszników od szkodliwych nieprawidłowości. Na jednego sojusznika na bliskim zasięgu działa czar {g|SpellsGreaterDispelMagic}Potężniejsze rozproszenie magii{/g}, który wpływa na wszystkie negatywne efekty.\n{g|Encyclopedia:Caster_Level}Poziom rzucającego{/g} tej zdolności jest równy twojemu {g|Encyclopedia:Character_Level}poziomowi postaci{/g} plus ranga mityczna."
@@ -2023,6 +2463,10 @@
     "src": "942dfe614cab",
     "pl": "Demoniczna postać: glabrezu"
   },
+  "96b755e4-0573-42f6-af19-e3655df9fdf3": {
+    "src": "bcb344ca66db",
+    "pl": "W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} możesz oddać wiele strzałów ze zdumiewającą precyzją.\nKorzyść: Przy użyciu Szybkiego strzelania ignorujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Attack}rzutów na atak{/g} z tego {g|Encyclopedia:Feat}atutu{/g}."
+  },
   "96f33b03-e951-4e17-8d25-51e730e1ca1b": {
     "src": "bba32bfd048d",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} tworzy łańcuchy Otchłani, które {g|Encyclopedia:Damage}ranią{/g} i krępują wrogów.\nZadają głównemu celowi {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} i {g|ConditionEntangled}oplątują{/g} go na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi rzucającego. Po uderzeniu łańcuchy mkną do kolejnych celów w liczbie równej twojemu poziomowi rzucającego. Każdy z tych łańcuchów uderza jeden cel, zadaje takie same obrażenia jak główny i oplątuje cel.\nKażdemu celowi przysługuje {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, który zmniejsza obrażenia o połowę i pozwala uniknąć oplątania. Dodatkowe cele muszą być w promieniu 30 stóp od głównego, a żaden cel nie może zostać trafiony więcej niż raz."
@@ -2039,13 +2483,29 @@
     "src": "604ab078fcb3",
     "pl": "Demoniczna postać: babau"
   },
+  "9816d112-93a7-436b-aafd-da5101222af1": {
+    "src": "fa716e09d35c",
+    "pl": "Oświecające zionięcie"
+  },
+  "9893c2aa-a86b-42a8-806c-8d59cc0b3385": {
+    "src": "4cdb9af029b3",
+    "pl": "Mityczne skupienie na umiejętności: Mobilność"
+  },
   "98cb81df-4b63-4349-8b1d-8f41378cd84a": {
     "src": "673c05a3a211",
     "pl": "Niewiarygodna potęga: okaleczenie"
   },
+  "98fe84c1-63a8-4433-8615-102648bb8723": {
+    "src": "32cfd2a374bc",
+    "pl": "Nie otrzymujesz już rasowej {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Ability_Scores}atrybutu{/g}. Ten {g|Encyclopedia:Feat}atut{/g} mogą wybrać tylko rasy z karą do atrybutu."
+  },
   "990f1e19-a3c2-41b5-b7c3-61791c22d75e": {
     "src": "113736db7fa9",
     "pl": "Wybuch energii dźwięku"
+  },
+  "990feef9-76b6-4c17-b59c-0d09a2850baf": {
+    "src": "2526753f2cf2",
+    "pl": "Rozszerzony arsenał (szkoła magii)"
   },
   "9913a5c2-4e87-457b-9b78-9aec17fa7a00": {
     "src": "594664bdf0f9",
@@ -2107,6 +2567,10 @@
     "src": "fd0c0ca7d1b7",
     "pl": "Czarna dziura"
   },
+  "9dbb36db-7221-4aab-93d1-c504e1fe3845": {
+    "src": "45fa3ada4293",
+    "pl": "Skupienie na statystyce: szybkość"
+  },
   "9dd60141-e967-4566-9de1-4fbd52546517": {
     "src": "6b53bc225e0a",
     "pl": "Wodospad"
@@ -2123,13 +2587,33 @@
     "src": "136660314301",
     "pl": "Strefa predeterminacji"
   },
+  "9ef18aaf-419d-47f2-8bf1-969a12db1d52": {
+    "src": "9731915879f4",
+    "pl": "Masz nadludzki refleks.\nKorzyść: Gdy {g|Encyclopedia:Dice}wykonujesz{/g} {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g}, rzuć dwa razy i wybierz wyższy wynik."
+  },
+  "9f1068d0-af70-41b8-803b-6d412e66d15c": {
+    "src": "c75e6607dd2b",
+    "pl": "Mityczny atak z zaskoczenia"
+  },
+  "9f28b830-f682-4403-9471-37dc416d5c2f": {
+    "src": "821f314da7d6",
+    "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak {g|SpellsDominatePerson}dominacja nad osobą{/g}, ale nie ogranicza go typ istoty i ma {g|Encyclopedia:Spell_Descriptor}określnik{/g} strachu zamiast efektu wpływającego na umysł."
+  },
   "9f9be526-641f-42d8-bca8-09e6cbb8f15a": {
     "src": "79d2e2b9e362",
     "pl": "Demoniczna postać: gallu"
   },
+  "9fd6146c-d0d4-4f44-a746-d1ec3c471665": {
+    "src": "eecdccad35ca",
+    "pl": "Skupienie na statystyce: Wola"
+  },
   "a01ad399-d25a-4ddd-b26d-20d7a25c7156": {
     "src": "066cf3796372",
     "pl": "Rwący potok"
+  },
+  "a08cff24-0b7d-4e54-a83c-f09d94ef5e4f": {
+    "src": "caffa8492a88",
+    "pl": "Pradawny czarny smok"
   },
   "a199ef33-c3d9-4511-9893-3db77ffc4327": {
     "src": "2c981986066d",
@@ -2167,13 +2651,37 @@
     "src": "8725af2fb376",
     "pl": "Narzucające spojrzenie: Pierwotna magia, wsparcie"
   },
+  "a38cc625-4889-4112-9296-7281ff8fe357": {
+    "src": "5b716673df82",
+    "pl": "Kościany czempion otrzymuje zdolność szału barbarzyńcy i szybki ruch oraz 2 moce szału wybrane przez licza."
+  },
+  "a417dab2-61cf-4680-acc4-d3507ef02253": {
+    "src": "18467f71d524",
+    "pl": "Mistrzostwo szkoły"
+  },
+  "a4aa1648-d95b-47f1-8d9b-093f62edc9d3": {
+    "src": "0531cb78b848",
+    "pl": "Kościany czempion otrzymuje przekazywanie energii negatywnej {g|Encyclopedia:Dice}6k6{/g}, domeny Śmierć i Zniszczenie oraz pomniejsze {g|Encyclopedia:Spell}czary{/g} kapłana, czyli wszystkie czary kapłana do 5. poziomu."
+  },
   "a5123752-7144-4983-ba59-2bec913704d1": {
     "src": "4211799068ca",
     "pl": "Pod wpływem tego {g|Encyclopedia:Spell}czaru{/g} wszyscy towarzysze są niewrażliwi na efekty wpływające na umysł, oczarowanie, strach, przymus, emocje, {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionConfusion}dezorientację{/g}. Otrzymują też {g|Encyclopedia:Bonus}premię{/g} ze szczęścia +3 do wszystkich {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} 5/—, dopóki pozostają w promieniu 10 stóp od azaty."
   },
+  "a53544b7-e515-482d-965a-3882dbb37c55": {
+    "src": "d25fef8f7a7b",
+    "pl": "Niszczycielska fala uderzeniowa"
+  },
+  "a54b345b-298d-44f0-a616-7034e6052d00": {
+    "src": "af835cfdb320",
+    "pl": "Mityczna tarcza wieżowa: forteca"
+  },
   "a5f60e5f-9168-4841-bb9c-b51158cdc42d": {
     "src": "d3dd8b3fc1de",
     "pl": "Masz dość odłamków, aby stworzyć artefakt."
+  },
+  "a63272e1-646b-431a-a982-f6ca59dd82c8": {
+    "src": "4643098e12ba",
+    "pl": "Mityczne skupienie na umiejętności: Atletyka"
   },
   "a6fd6e0d-0849-47e8-accb-e1eff4cf7923": {
     "src": "6b67abefa850",
@@ -2195,6 +2703,10 @@
     "src": "ad88ff17a8a9",
     "pl": "Aspekt Deskariego podczas demonicznego szału zmienia wszystkie {g|Encyclopedia:Energy_Damage}obrażenia od energii{/g} zadawane przez demona w bluźniercze, a jego {g|Encyclopedia:Physical_Damage}obrażenia fizyczne{/g} ignorują niewrażliwość na obrażenia fizyczne i {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g}."
   },
+  "a78c12c4-334d-4665-b74a-c9e7988c64c0": {
+    "src": "8e4b1904bad8",
+    "pl": "Zionięcie zguby czarów"
+  },
   "a7a2edc5-eab0-4791-bc99-fe5f6c69fbdc": {
     "src": "8f0a92173aee",
     "pl": "Aspekt Nocticuli"
@@ -2202,6 +2714,18 @@
   "a7bec0a9-2da4-4bbd-853c-e5d06ecf3d67": {
     "src": "3fbfa217e881",
     "pl": "Odrażająca natura: mdłości"
+  },
+  "a7cdbfa7-0b54-4cd0-b3b6-1233a7bcee4e": {
+    "src": "f9ad29a93285",
+    "pl": "Przywołanie smoka III"
+  },
+  "a809f3b0-2240-4c95-aac9-3aa83a6a4dd9": {
+    "src": "1981617ed4e9",
+    "pl": "Moce Legendy są poza zasięgiem spaczenia Otchłani. Legenda i wszyscy towarzysze mogą {g|Encyclopedia:Rest}odpocząć{/g} do 5 razy, odkąd Legenda oczyści się z całego spaczenia w bezpiecznym miejscu."
+  },
+  "a828406c-34ea-4865-8a12-1ef4f8b5d919": {
+    "src": "05d529870065",
+    "pl": "Gdy nosisz średni pancerz, zyskujesz do {g|Encyclopedia:Armor_Class}KP{/g} {g|Encyclopedia:Bonus}premię{/g} z noszonego pancerza równą połowie jego KP. Średni pancerz nie zmniejsza też już twojej {g|Encyclopedia:Speed}szybkości{/g}."
   },
   "a866ac64-e305-4222-befb-63cacf15504e": {
     "src": "ca1e725b8c20",
@@ -2235,6 +2759,14 @@
     "src": "8daf949dcdd9",
     "pl": "Na 2. randze mitycznej postacie, które czerpią moc z Otchłani, stają się bliższe demonom: zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność 20 i niewrażliwość na trucizny."
   },
+  "a9428b28-0f00-4f90-accf-e84e8be2c9a4": {
+    "src": "63d6f59a38fc",
+    "pl": "Mityczne skupienie na umiejętności: Znawstwo (natura)"
+  },
+  "a95b74dc-8e04-48ce-9dfe-d8ea89512ebe": {
+    "src": "78e9c05830f2",
+    "pl": "Twoje potężne, miażdżące ciosy niszczą pancerze.\nKorzyść: Zyskujesz {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej do {g|Encyclopedia:Check}testów{/g} rozbicia pancerza oraz do {g|Encyclopedia:CMD}OMB{/g}, gdy przeciwnik próbuje rozbić przedmiot, którego używasz. Premie te kumulują się z premiami z atutu Większe rozbicie pancerza.\nPonadto możesz wykonać {g|Encyclopedia:Attack_Of_Opportunity}atak okazyjny{/g} przeciw każdej istocie, która próbuje rozbić twój pancerz, chyba że ona też ma ten {g|Encyclopedia:Feat}atut{/g}."
+  },
   "a991045c-fd32-4751-aa19-d6329a7e058d": {
     "src": "b6524a41b180",
     "pl": "Anioł zyskuje niebiańską aureolę. Każdy sojusznik w promieniu 50 stóp od anioła zyskuje {g|Encyclopedia:Bonus}premię{/g} równą połowie rangi mitycznej anioła plus 1 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciw {g|Encyclopedia:Attack}atakom{/g} i efektom {g|Encyclopedia:Alignment}złych{/g} istot."
@@ -2246,6 +2778,10 @@
   "a9b79bc3-ad32-43a1-a54c-ad5444fa34bc": {
     "src": "ab7c998bd9d5",
     "pl": "Bluźniercza inwokacja: pierwszy atrybut"
+  },
+  "aa17a300-061b-4989-a893-db81c0023483": {
+    "src": "0f029337f6be",
+    "pl": "Twoje zdolności obronne w walce nie mają sobie równych.\nKorzyść: Dodaj połowę swojej rangi mitycznej do {g|Encyclopedia:CMD}OMB{/g}."
   },
   "aa6423c8-de71-4c62-bf9e-29d390db33a3": {
     "src": "d6a6092d4901",
@@ -2275,6 +2811,10 @@
     "src": "cdb6b535debd",
     "pl": "Czysta postać"
   },
+  "acb43d0b-fd92-4a76-9a88-1937b4cdf997": {
+    "src": "b8be44d98a64",
+    "pl": "Doskonale posługujesz się bronią, która wymaga zwinności.\nKorzyść: Gdy korzystasz z atutu Finezja w broni, możesz w {g|Encyclopedia:Damage}rzutach na obrażenia{/g} używać modyfikatora ze {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast modyfikatora z {g|Encyclopedia:Strength}Siły{/g}."
+  },
   "acc8d249-df84-4f89-8809-7854bfe4f482": {
     "src": "f45025f96856",
     "pl": "Krępujący mróz: warstwy śniegu"
@@ -2299,6 +2839,14 @@
     "src": "1b118808f18e",
     "pl": "Na każdej broni, którą trzymasz, narasta warstwa poszarpanego lodu.\nKorzyść: Twoje {g|Encyclopedia:Attack}ataki{/g} bronią do walki wręcz zadają dodatkowo {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} za każdy odłamek."
   },
+  "ae7518ef-05e3-4756-9262-33e1ab0d5105": {
+    "src": "563bf115bea5",
+    "pl": "Mityczne skupienie na umiejętności: Używanie magicznych urządzeń"
+  },
+  "ae77997b-fa52-4836-8d77-290ef9d7adf5": {
+    "src": "439039d1431e",
+    "pl": "Tysiąc ukąszeń"
+  },
   "ae944bf0-95fb-4318-ab1f-a28a75387b2e": {
     "src": "0463d4279cf9",
     "pl": "Narzucające spojrzenie: punkty wytrzymałości"
@@ -2311,6 +2859,10 @@
     "src": "d7876d56810c",
     "pl": "Demon może w dowolnej chwili wysunąć pazury i zyskać dwa ataki pazurami. Są to ataki główne, wykonywane z pełną {g|Encyclopedia:BAB}bazową premią do ataku{/g} demona. Pazury zadają {g|Encyclopedia:Dice}1k8{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g} (1k6 przy {g|Encyclopedia:Size}małym{/g} rozmiarze) plus modyfikator demona z {g|Encyclopedia:Strength}Siły{/g}. Jeśli demon używa jednego pazura, a w drugiej ręce trzyma broń, atak pazurem wykonuje się z pełną bazową premią do ataku –5 i zadaje on 1k8 obrażeń plus połowę modyfikatora demona z Siły."
   },
+  "af51d913-00a8-48ec-bc71-36f1d4307dff": {
+    "src": "01861ba618f6",
+    "pl": "Unicestwiające zionięcie"
+  },
   "afc116e6-bf7e-4688-9e97-37e77b637c1d": {
     "src": "2eb6c93335d5",
     "pl": "Sprawiasz, że krew w tobie wrze, co daje ci szybkość i zaciekłość. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} na dwa poziomy rzucającego działa na ciebie czar {g|SpellsHaste}Przyspieszenie{/g}. Ponadto przedłużasz efekt za każdym razem, gdy liczba {g|Encyclopedia:HP}PW{/g} zranionej przez ciebie istoty spadnie poniżej zera. Jeśli zabita istota miała więcej {g|Encyclopedia:Hit_Dice}KW{/g}, niż wynosi twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}, czas trwania rośnie o 3 rundy. W przeciwnym razie rośnie o 1 rundę."
@@ -2322,6 +2874,10 @@
   "b0290cc6-ea92-4c60-9eae-870edab10e8b": {
     "src": "2fe888f17cc4",
     "pl": "Na 9. randze mitycznej wszyscy sojusznicy w promieniu 30 stóp od eona zyskują niewrażliwość na efekty wpływające na umysł."
+  },
+  "b0afa9d7-0efc-4071-a1d1-163c7ae7e811": {
+    "src": "7699878885ad",
+    "pl": "Leśny krok"
   },
   "b164b811-2e7c-41c7-bcd9-302defcde6e4": {
     "src": "b17e4097821b",
@@ -2338,6 +2894,10 @@
   "b28bad63-5f67-41ce-9e3e-3f6fb558c07d": {
     "src": "b4728f4d69a2",
     "pl": "Demoni ród"
+  },
+  "b2c5d753-f57b-4448-bb84-7de01ace1a56": {
+    "src": "acb95a918d73",
+    "pl": "Sprzedana młodość"
   },
   "b2c8842f-5ba6-42db-a348-cd0451038577": {
     "src": "df09b02c3bae",
@@ -2383,9 +2943,21 @@
     "src": "401ab538bff2",
     "pl": "Płomienie Otchłani"
   },
+  "b5bc6a9f-1c14-48c4-a221-0157939b7960": {
+    "src": "d5946adeefd6",
+    "pl": "Mitycznie władasz jednym rodzajem broni.\nKorzyść: Podwój {g|Encyclopedia:Bonus}premie{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} z atutów Skupienie na broni i Większe skupienie na broni."
+  },
+  "b5e5d955-e268-4020-89f7-4b0e72591b22": {
+    "src": "9ad3530f5a89",
+    "pl": "Zyskujesz {g|Encyclopedia:Bonus}premię{/g} mityczną +1 do wybranej statystyki."
+  },
   "b62dc3a1-5f49-4f4a-89c8-bd4923708fe5": {
     "src": "e845084865dd",
     "pl": "Przyjaźń na śmierć i życie"
+  },
+  "b6618f63-8654-47d8-b313-ee01d5f2aab8": {
+    "src": "bf8c914d2db9",
+    "pl": "Skupienie na statystyce: KP"
   },
   "b683d9a7-f442-45e3-b4f6-e101500c725c": {
     "src": "ff4e29828932",
@@ -2415,6 +2987,10 @@
     "src": "18b4985d5dbc",
     "pl": "Dekret odrzucania"
   },
+  "b8a47264-83af-4575-9807-10cbcf163315": {
+    "src": "0cb23f2a5bc5",
+    "pl": "Doskonała dusza"
+  },
   "b9d3a06a-20f0-49b8-995b-1ed61609ebd6": {
     "src": "88df5c19d2de",
     "pl": "Wszystkie twoje narządy pokrywa lód.\nKorzyść: Zyskujesz niewrażliwość na ataki z zaskoczenia i {g|Encyclopedia:Critical}trafienia krytyczne{/g} oraz {g|Encyclopedia:Damage_Reduction}RO{/g} 5/{g|Encyclopedia:Alignment}zło{/g} i RO 5/chaos."
@@ -2427,9 +3003,25 @@
     "src": "4c1e80409c4f",
     "pl": "Pożarcie"
   },
+  "ba3f586e-1862-444c-a191-1904b0426adc": {
+    "src": "f91c0c45b81c",
+    "pl": "{g|Encyclopedia:Damage}Obrażenia{/g}, które zadajesz wybraną bronią, budzą prawdziwy podziw.\nKorzyść: Gdy używasz wybranej broni, zyskujesz do rzutów na obrażenia {g|Encyclopedia:Bonus}premię{/g} równą połowie swojej rangi mitycznej. Kumuluje się ona z premią z atutów Specjalizacja w broni i Większa specjalizacja w broni."
+  },
   "ba50c25e-a36a-485c-92c3-6808fdfcb202": {
     "src": "49ba4b0fa95a",
     "pl": "Ochrona przed krzywdą — wspólnie"
+  },
+  "ba6134d8-a72f-4974-9c1c-49222ec43291": {
+    "src": "b0d691e8d801",
+    "pl": "Możesz przyjąć postać półsmoka. Wszystkie twoje atrybuty rosną o 2, a {g|Encyclopedia:Strength}Siła{/g} o 6. Twój {g|Encyclopedia:Size}rozmiar{/g} rośnie też o 1 kategorię i wyrastają ci złote skrzydła. Zyskujesz również {g|Encyclopedia:Attack}atak{/g} smoczym ugryzieniem."
+  },
+  "ba6f32c5-2de7-4f04-85bc-bf7db55877b8": {
+    "src": "6c97ebbb7b8c",
+    "pl": "Pradawny srebrny smok"
+  },
+  "babbeb23-47cf-4f06-b409-de9f63649d10": {
+    "src": "8cbd9268ffa7",
+    "pl": "Przekazanie energii negatywnej wywołuje falę, która {g|Encyclopedia:Damage}rani{/g} wszystkie żywe istoty w promieniu 30 stóp od postaci. Fala zadaje lub {g|Encyclopedia:Healing}leczy{/g} {g|Encyclopedia:Dice}2k6{/g} plus 1k6 obrażeń za każdą rangę mityczną. Stworzenia ranione energią wykonują {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g}, który zmniejsza obrażenia o połowę. {g|Encyclopedia:DC}ST{/g} tego rzutu wynosi 10 + ranga mityczna + modyfikator postaci z {g|Encyclopedia:Charisma}Charyzmy{/g}, {g|Encyclopedia:Wisdom}Roztropności{/g} lub {g|Encyclopedia:Intelligence}Intelektu{/g} (najwyższy z nich)."
   },
   "bacff493-b060-4684-b706-2ac9a9f75ec9": {
     "src": "cfeb542854c3",
@@ -2467,6 +3059,10 @@
     "src": "f23eab264fe7",
     "pl": "Mityczne skupienie na pancerzu (lekki pancerz): wytrzymałość"
   },
+  "bdd0c6a4-93d1-4bb2-9f12-437dc58db940": {
+    "src": "1976cb8cb422",
+    "pl": "Skupienie na statystyce: obrażenia"
+  },
   "bdf7e322-bba4-4b63-9edd-aa4060e3310d": {
     "src": "91c52ee51ecb",
     "pl": "Narzucające spojrzenie: ST rzutów obronnych"
@@ -2482,6 +3078,14 @@
   "beb52965-3cab-4f1a-97df-919c583c62aa": {
     "src": "aa47fcab2f72",
     "pl": "Na 3. randze mitycznej eon może narzucać reguły wszystkiemu wokół, co daje różne korzyści sojusznikom i utrudnia działania wrogom. Po aktywacji zdolność działa do końca walki, a wtedy wszystkie {g|Encyclopedia:Bonus}premie{/g} natychmiast znikają. Wrogowie mogą próbować oprzeć się temu efektowi {g|Encyclopedia:Saving_Throw}rzutem obronnym na Wolę{/g}, ale {g|Encyclopedia:Alignment}chaotyczni{/g} otrzymują do niego {g|Encyclopedia:Penalty}karę{/g} –2. Podstawowe {g|Encyclopedia:DC}ST{/g} tego rzutu obronnego wynosi 10 + połowa {g|Encyclopedia:Character_Level}poziomu postaci{/g} eona + jego ranga mityczna + modyfikator z jego najwyższego atrybutu.\nZdolności można używać liczbę razy dziennie równą 1 plus ranga mityczna."
+  },
+  "bf2d559e-3023-43b0-b9cd-2048d8e369b1": {
+    "src": "3d2e7eda70aa",
+    "pl": "W ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zwiększasz zadawane przez siebie {g|Encyclopedia:Damage}obrażenia{/g} o 50% na 1 {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "bf8b254b-f1e7-4d3b-85e1-262cb782f3b8": {
+    "src": "c178d795e186",
+    "pl": "Zyskujesz dodatkowy atut. Ten mityczny {g|Encyclopedia:Feat}atut{/g} można wybrać dowolną liczbę razy."
   },
   "bfb18d40-8a51-41c2-bf7e-f7e2351e80a3": {
     "src": "24ef582e208b",
@@ -2499,9 +3103,21 @@
     "src": "740386421fd9",
     "pl": "Moc odłamka pozwala ci zawładnąć umysłami istot o słabej woli.\nKorzyść: Trzy razy dziennie w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} możesz napełnić umysł istoty sprzecznymi myślami i sprawić, że będzie walczyć po twojej stronie jak sojusznik. Istota musi być w promieniu 30 stóp od ciebie, a liczba jej {g|Encyclopedia:Hit_Dice}Kostek Wytrzymałości{/g} nie może przekraczać twojego poziomu. Przez 3 rundy najlepiej, jak potrafi, {g|Encyclopedia:Attack}atakuje{/g} twoich przeciwników. Potem traci wolę walki i staje się {g|Encyclopedia:Helpless}bezbronna{/g}. Jeśli {g|Encyclopedia:Injury_Death}stracisz przytomność{/g}, gdy istota jest w ten sposób zdominowana, znów staje się wroga."
   },
+  "c112e32d-c820-4fea-b592-ec15ef2eec85": {
+    "src": "16ed989ef838",
+    "pl": "Twoja wytrwałość nie ma sobie równych.\nKorzyść: Gdy {g|Encyclopedia:Dice}wykonujesz{/g} {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, rzuć dwa razy i wybierz wyższy wynik."
+  },
   "c1295e7c-1348-4582-88d5-284e28ae1a72": {
     "src": "8f3439f5da6d",
     "pl": "Gdy Anielska aureola działa, wróg, który po raz pierwszy w danej {g|Encyclopedia:Combat_Round}rundzie{/g} {g|Encyclopedia:Attack}zaatakuje{/g} anioła, musi wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + połowa {g|Encyclopedia:Character_Level}poziomu postaci{/g} anioła + jego ranga mityczna + modyfikator z jego najwyższego atrybutu), inaczej będzie {g|ConditionBlind}oślepiony{/g} przez {g|Encyclopedia:Dice}1k4{/g}+1 rund. Jeśli rzut się powiedzie, wróg jest {g|ConditionDazzled}olśniony{/g} przez 1 minutę."
+  },
+  "c1929c13-44f1-41fe-adf7-41c448857366": {
+    "src": "6f7d478a3ce2",
+    "pl": "Mityczny puklerz: Styl latającej tarczy"
+  },
+  "c192e4e4-c461-4c2e-bc7c-d7c3a490f3fe": {
+    "src": "4720791757b4",
+    "pl": "Mityczne przekazywanie energii"
   },
   "c1a55049-4a14-4a4b-b5fc-0967d46650a4": {
     "src": "4b1e3f1a1718",
@@ -2523,9 +3139,21 @@
     "src": "5952ad0a069d",
     "pl": "Aspekt babau"
   },
+  "c28b8dec-d208-4472-bd2f-7c4c5163da73": {
+    "src": "b61fe2a598e1",
+    "pl": "Skupienie na statystyce: ataki okazyjne"
+  },
+  "c2df9eee-f253-4b41-9217-77fd9a9392fa": {
+    "src": "ed5b2865d6d8",
+    "pl": "Wybierz jeden rodzaj broni, dla którego masz atut Ulepszone ulepszone trafienie krytyczne. {g|Encyclopedia:Critical}Zakres trafień krytycznych{/g} wybranej broni rośnie o jeden. I jeszcze raz.\nSpecjalne: Ten atut można wybrać kilka razy. Efekty się nie kumulują. Za każdym razem {g|Encyclopedia:Feat}atut{/g} dotyczy nowego rodzaju broni."
+  },
   "c2e75056-e743-40be-8cc7-39f23da7aaae": {
     "src": "5a3187a47d6d",
     "pl": "Twoja {g|Encyclopedia:NaturalAttack}broń naturalna{/g} i {g|Encyclopedia:UnarmedAttack}ataki bez broni{/g} zostawiają w ranach wroga stale rosnące kryształy lodu.\nKorzyść: Gdy {g|Encyclopedia:Damage}zranisz{/g} cel bronią naturalną lub atakiem bez broni, zostawiasz na jego ciele krwawiącą ranę. W każdej {g|Encyclopedia:Combat_Round}rundzie{/g} cel otrzymuje za każdy odłamek {g|Encyclopedia:Dice}1k6{/g} obrażeń od krwawienia i 1k6 {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}. Kryształy lodu można usunąć dowolnym magicznym {g|Encyclopedia:Healing}leczeniem{/g}."
+  },
+  "c2ead968-9515-4a6c-8c53-3199d9087909": {
+    "src": "6b32f23d11c8",
+    "pl": "Twoje {g|Encyclopedia:Attack}ataki{/g} są naprawdę okrutne.\nKorzyść: Gdy używasz atutu Cios piranii, zyskujesz do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:Bonus}premię{/g} +3 zamiast +2. Gdy twoja {g|Encyclopedia:BAB}bazowa premia do ataku{/g} osiągnie +4 i co każde kolejne +4, premia do rzutów na obrażenia rośnie o +3 zamiast +2."
   },
   "c30cdefb-2da4-463c-8eb4-e7bbaf453c97": {
     "src": "deeb621a67fe",
@@ -2543,9 +3171,17 @@
     "src": "b9ccbbcc1c26",
     "pl": "Twoje {g|Encyclopedia:Spell}czary{/g} zimna są wzmocnione.\nKorzyść: Wszystkie twoje czary z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} zimna są wzmocnione jak przy użyciu {g|Encyclopedia:Feat}atutu{/g} {g|FeatureEmpoweredSpell}Wzmocnienie czaru{/g}. Ponadto zadają za każdą rzuconą {g|Encyclopedia:Dice}kość{/g} dodatkowe {g|Encyclopedia:Energy_Damage}obrażenia od zimna{/g} równe liczbie twoich odłamków."
   },
+  "c3f4d4e2-d7a7-4288-980d-6bcbf3d799e3": {
+    "src": "710ffbb44a2c",
+    "pl": "Możesz zionąć świętą energią, która ogarnia wszystkich wrogów w stożku o długości 50 stóp i zadaje im ({g|Encyclopedia:Character_Level}poziom postaci{/g} + połowa twojej rangi mitycznej){g|Encyclopedia:Dice}k8{/g} {g|Encyclopedia:Energy_Damage}świętych obrażeń{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} = 10 + połowa twojego poziomu postaci + twoja ranga mityczna + modyfikator z twojego najwyższego atrybutu) zmniejsza obrażenia o połowę.\nKażdy wróg trafiony zionięciem otrzymuje też {g|Encyclopedia:Penalty}karę{/g} –1 do wszystkich rzutów k20, a wrogowie, którym nie powiódł się rzut na Refleks, karę –2.\nMożesz zionąć raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Na 9. randze mitycznej czas odnowienia skraca się do 1k2 rund. Na 10. randze mitycznej możesz używać tej zdolności w każdej rundzie."
+  },
   "c42d2e7d-f47d-4249-92ce-6361bfc1527e": {
     "src": "6583c3a42934",
     "pl": "Narzucające spojrzenie"
+  },
+  "c45f8c1d-3224-4d98-8e02-24ed112b8814": {
+    "src": "096403ec2f45",
+    "pl": "W postaci złotego smoka możesz w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zyskać na 1 minutę 3 dodatkowe {g|Encyclopedia:Attack}ataki{/g}. Kumulują się one z dodatkowymi atakami z {g|SpellsHaste}przyspieszenia{/g} i podobnych efektów."
   },
   "c461105b-301e-4e81-bdc7-51eac69a2de3": {
     "src": "74739f1b2900",
@@ -2558,6 +3194,10 @@
   "c497a061-e870-49c9-ae71-a6c102f31cfe": {
     "src": "aa8abc5981c4",
     "pl": "Ta zdolność przywołuje dewę movanic na 1 minutę. Przywołane potwory pojawiają się we wskazanym przez ciebie miejscu i działają zgodnie z wynikiem {g|Encyclopedia:Check}testu{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}. {g|Encyclopedia:Attack}Atakują{/g} twoich przeciwników najlepiej, jak potrafią."
+  },
+  "c4c8ba73-5b1f-45c0-ac83-e0496ae65333": {
+    "src": "ba449875e7d1",
+    "pl": "Boskość śmierci"
   },
   "c4d8936b-5b60-4231-9f78-5d806c772bab": {
     "src": "edec72efb29d",
@@ -2575,6 +3215,10 @@
     "src": "212c243ca9ef",
     "pl": "Gdy trafisz {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g} wręcz, cel musi wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}. Jeśli rzut się powiedzie, cel otrzymuje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Jeśli się nie powiedzie, obrażenia rosną do 3k6 na poziom rzucającego. Jeśli obrażenia zabiją cel, {g|Encyclopedia:Healing}leczysz{/g} 10 {g|Encyclopedia:HP}punktów wytrzymałości{/g} na poziom rzucającego."
   },
+  "c5cf1c85-114e-4857-8bbb-c2cb11f38830": {
+    "src": "f1e7bd40affc",
+    "pl": "Razisz wrogów promieniami skupionej smoczej energii. W każdego wroga w promieniu 25 stóp możesz wystrzelić jeden promień na każde sześć {g|Encyclopedia:Caster_Level}poziomów rzucającego{/g} (maksymalnie 3 promienie na 18. poziomie). Każdy promień wymaga trafienia dystansowym {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g} i zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} na poziom rzucającego. Połowa to {g|Encyclopedia:Energy_Damage}obrażenia od ognia{/g}, ale druga połowa pochodzi wprost ze świętej (lub bluźnierczej, jeśli służysz Dahakowi) mocy, więc nie zmniejsza jej {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień."
+  },
   "c6346889-4724-4e12-bda0-2d567d03defc": {
     "src": "47a71f65ff41",
     "pl": "Błogosławieństwo mściciela"
@@ -2582,6 +3226,10 @@
   "c64f2845-0b3e-4372-86d5-69463dc03773": {
     "src": "47656f28c263",
     "pl": "Gdy sojusznik w {g|Encyclopedia:Attack}rzucie na atak{/g}, {g|Encyclopedia:Check}teście{/g} {g|Encyclopedia:Skills}umiejętności{/g} lub {g|Encyclopedia:Saving_Throw}rzucie obronnym{/g} uzyska wynik nie wyższy niż (1 + połowa twojej rangi mitycznej), wynik ten zmienia się na (2 + połowa twojej rangi mitycznej). Gdy wróg, któremu nie powiódł się rzut obronny, w rzucie na atak, teście umiejętności lub rzucie obronnym uzyska wynik wyższy niż (21 — połowa twojej rangi mitycznej), wynik ten zmienia się na (20 — połowa twojej rangi mitycznej).\nTa zdolność ma niższe {g|Encyclopedia:DC}ST{/g} rzutu obronnego niż inne twoje spojrzenia: (15 + twoja ranga mityczna).\nPo aktywacji zdolność działa do końca walki, a wtedy wszystkie {g|Encyclopedia:Bonus}premie{/g} natychmiast znikają. Wrogowie mogą próbować oprzeć się temu efektowi rzutem obronnym na Wolę, ale {g|Encyclopedia:Alignment}chaotyczni{/g} otrzymują do niego {g|Encyclopedia:Penalty}karę{/g} –2.\nZdolności można używać (1 + twoja ranga mityczna) razy dziennie."
+  },
+  "c70aaca9-4888-451c-8e7f-41bccd1143fe": {
+    "src": "9e36508ee75e",
+    "pl": "Gdy nosisz średni pancerz, dodajesz modyfikator z {g|Encyclopedia:Constitution}Kondycji{/g} (minimum 0) do jego {g|Encyclopedia:Max_Dex_Bonus}maksymalnej premii ze Zręczności{/g}."
   },
   "c74b7b1e-8e28-47f9-baaf-0a1b616efd86": {
     "src": "a2a1068deec8",
@@ -2598,6 +3246,14 @@
   "c7db537e-6e91-44f5-88b4-f071061072b3": {
     "src": "2e5ee18b40bb",
     "pl": "Telekinetyczny wybuch: przyciągnięcie"
+  },
+  "c7f84344-a4d8-4327-9388-c3b31e21c28c": {
+    "src": "5bbee011c893",
+    "pl": "Celność twoich {g|Encyclopedia:RangedAttack}ataków dystansowych{/g} z bliska nie ma sobie równych.\nKorzyść: {g|Encyclopedia:Bonus}Premia{/g} do rzutów na {g|Encyclopedia:Attack}atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} z atutu Bliski strzał rośnie do +2."
+  },
+  "c8aea146-b542-4d9e-9eac-1cce9f11925f": {
+    "src": "80d0cbe5cfd3",
+    "pl": "Mityczne skupienie na umiejętności: Złodziejstwo"
   },
   "c8f85a1a-9fc0-414f-83a1-814c5bf9f070": {
     "src": "ee4347e0d5d4",
@@ -2619,6 +3275,10 @@
     "src": "9e5a32023f78",
     "pl": "Ulice"
   },
+  "ca65d8e1-dd3a-4bba-a206-45af0a68b53a": {
+    "src": "70e71866bb52",
+    "pl": "Doskonale walczysz w pancerzu najeżonym kolcami. Gdy nosisz średni pancerz i trafisz cel {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, zadajesz dodatkowe {g|Encyclopedia:Damage_Type}obrażenia kłute{/g} równe {g|Encyclopedia:Dice}1k6{/g} + {g|Encyclopedia:Armor_Class}KP{/g} twojego pancerza."
+  },
   "ca71c853-b6d8-40cd-9665-15b84120c168": {
     "src": "7cc73d099c6f",
     "pl": "Przywrócenie"
@@ -2627,6 +3287,10 @@
     "src": "c0a2b223e79a",
     "pl": "Bluźniercze błogosławieństwo: Zręczność"
   },
+  "cb2dfb82-1313-4eeb-8a10-29bbb1d21985": {
+    "src": "9c3c39809089",
+    "pl": "Twoje pięści częściej i mocniej ogłuszają przeciwników.\nKorzyść: {g|Encyclopedia:DC}ST{/g} twojej Ogłuszającej pięści rośnie o połowę rangi mitycznej."
+  },
   "cb325c02-ce0a-4633-a703-4e2af1f20692": {
     "src": "220de6063e39",
     "pl": "Przyjmujesz postać babau i zyskujesz jego zdolność ochronnego śluzu."
@@ -2634,6 +3298,10 @@
   "cb64a5cf-0f4f-4963-8d7e-9ad229fe9bc6": {
     "src": "b6ceeb435fc0",
     "pl": "Więzisz cel w litym lodzie. Jeśli istocie nie powiedzie się {g|Encyclopedia:Saving_Throw}rzut obronny{/g}, jest {g|ConditionParalyzed}sparaliżowana{/g}, a jeśli się powiedzie, jest {g|ConditionEntangled}oplątana{/g} i nie może rzucać {g|Encyclopedia:Spell}czarów{/g}. Bez względu na wynik rzutu cel otrzymuje {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} i 2k6 boskich obrażeń w każdej {g|Encyclopedia:Combat_Round}rundzie{/g}, w której jest sparaliżowany lub oplątany lodem. W każdej rundzie po objęciu efektem istota może rozbić lód udanym {g|Encyclopedia:Check}testem{/g} {g|Encyclopedia:Strength}Siły{/g} ({g|Encyclopedia:DC}ST{/g} 15 + twój {g|Encyclopedia:Caster_Level}poziom rzucającego{/g})."
+  },
+  "cb9bd296-1d6d-450c-af5c-83cbafddade8": {
+    "src": "97a5349b40ba",
+    "pl": "Smoczy atut"
   },
   "cbad0f06-b88d-442a-a74f-150bf82bfb0f": {
     "src": "741d8640f552",
@@ -2675,6 +3343,10 @@
     "src": "c20c812de46b",
     "pl": "Aspekt Pazuzu podczas demonicznego szału zwiększa {g|Encyclopedia:Speed}szybkość{/g} demona o 30 stóp i daje mu jeden dodatkowy {g|Encyclopedia:Attack}atak{/g} (efekt ten kumuluje się z {g|SpellsHaste}przyspieszeniem{/g})."
   },
+  "cddec3bb-ba6a-455d-8ece-efa4133564fa": {
+    "src": "dc032db56c2b",
+    "pl": "Mityczna ciężka tarcza: agresywny blok"
+  },
   "cded7d55-9228-4a26-8a2a-6b420baf8236": {
     "src": "5a20a5fbf70c",
     "pl": "Cel zyskuje niewrażliwość na {g|ConditionNauseated}mdłości{/g}, {g|ConditionSickened}zamroczenie{/g}, choroby i trucizny na 10 minut na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
@@ -2682,6 +3354,10 @@
   "cf6b8499-9f79-4f48-871e-af983900f08f": {
     "src": "0c15bccca6c0",
     "pl": "Przywołanie kamiennego golema"
+  },
+  "cf96d4cc-520f-4476-9629-933ea21abcb6": {
+    "src": "7afd0d1315fc",
+    "pl": "Kościany czempion otrzymuje Pieśń zagłady, Długotrwały występ i pomniejsze {g|Encyclopedia:Spell}czary{/g} barda."
   },
   "d0224649-d9f7-48e7-b4da-3ac28834f6ec": {
     "src": "3dc03e7166b1",
@@ -2755,6 +3431,10 @@
     "src": "34cbc4edf28b",
     "pl": "Napór wody"
   },
+  "d338926d-99b5-4e86-9384-276a81b33ea1": {
+    "src": "9b52d85124e3",
+    "pl": "Licz i wszyscy jego towarzysze w promieniu 30 stóp rzucają {g|Encyclopedia:Spell}czary{/g} tak, jakby ich {g|Encyclopedia:Caster_Level}poziom rzucającego{/g} był o 2 wyższy."
+  },
   "d39b5aa8-2f50-47b9-9140-f7bb839f2c1e": {
     "src": "058d7b877eec",
     "pl": "Gdy nosisz ciężki pancerz, zyskujesz {g|Encyclopedia:Damage_Reduction}RO{/g} N/—, gdzie N to połowa {g|Encyclopedia:Armor_Class}KP{/g} twojego pancerza. RO kumuluje się z innymi źródłami redukcji obrażeń."
@@ -2763,6 +3443,14 @@
     "src": "9253ed59f10b",
     "pl": "Piorun sprawiedliwości"
   },
+  "d40ddae6-3300-4312-b860-be345a547dd6": {
+    "src": "90699a9b2ac0",
+    "pl": "Przywołanie smoka II"
+  },
+  "d42a5196-618e-42ca-9dd2-2bb59e3172ad": {
+    "src": "405ab11caf71",
+    "pl": "Wybierz jeden rodzaj broni, dla którego masz atut Ulepszone trafienie krytyczne. {g|Encyclopedia:Critical}Zakres trafień krytycznych{/g} wybranej broni rośnie o jeden.\nSpecjalne: Ten atut można wybrać kilka razy. Efekty się nie kumulują. Za każdym razem {g|Encyclopedia:Feat}atut{/g} dotyczy nowego rodzaju broni."
+  },
   "d436ca17-0ddc-412c-9430-9c7f201407e5": {
     "src": "d0255562db91",
     "pl": "Przywołanie vrocka"
@@ -2770,6 +3458,10 @@
   "d44c9a75-26aa-4951-96ae-210f07589143": {
     "src": "ec7580e28c6b",
     "pl": "Aspekt vrolikaia"
+  },
+  "d4ae75b6-802a-4f9e-bcc1-cbdcd6e88c5a": {
+    "src": "a7e63130fc11",
+    "pl": "Pierwszy {g|Encyclopedia:Spell}czar{/g} po {g|Encyclopedia:Dice}rzucie{/g} na {g|Encyclopedia:Initiative}inicjatywę{/g} możesz rzucić w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}, jeśli jest to czar 1. poziomu lub o co najmniej dwa poziomy niższy od najwyższego poziomu czarów, jakie możesz rzucać.\nCzarnoksięski refleks nie działa na czary zerowego poziomu ({g|Encyclopedia:Cantrips_Orisons}sztuczki{/g} i modlitwy)."
   },
   "d4b517a5-2fd5-4ba9-9eda-c4faf694789b": {
     "src": "713892e4f624",
@@ -2819,6 +3511,14 @@
     "src": "cca73acfa207",
     "pl": "Nierozerwalna więź"
   },
+  "d8278472-cbae-4a5e-9a8b-8e32cd733cb6": {
+    "src": "6520f0599784",
+    "pl": "Jako potężny licz możesz dać swojemu kościanemu czempionowi moce szału. Kościany czempion korzysta z nich tylko podczas szału, a niektóre wymagają najpierw wykonania {g|Encyclopedia:CA_Types}akcji{/g}. Jeśli nie zaznaczono inaczej, danej mocy nie można wybrać więcej niż raz."
+  },
+  "d82b5475-2168-4fd5-b1fc-082cf834c501": {
+    "src": "132a1c0e2ba4",
+    "pl": "Wybierz jedną {g|Encyclopedia:Magic_School}szkołę magii{/g}. Wszystkie {g|Encyclopedia:Bonus}premie{/g} z twoich {g|Encyclopedia:Feat}atutów{/g} i mitycznych atutów, które dotyczą innej szkoły magii (takich jak Skupienie na szkole magii i mityczny atut Mistrzostwo szkoły), dotyczą teraz także wybranej szkoły."
+  },
   "d889554c-89dc-4cda-b38d-4fad61adadd5": {
     "src": "f001b5668936",
     "pl": "Bluźniercze błogosławieństwo"
@@ -2830,6 +3530,14 @@
   "d92110de-622e-4531-b75d-216225f98158": {
     "src": "8d95b76184dc",
     "pl": "Wszyscy wrogowie w promieniu 50 stóp otrzymują {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Energy_Damage}bluźnierczych obrażeń{/g} za każdą twoją rangę mityczną i muszą wykonać {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}. Jeśli się nie powiedzie, zostają {g|ConditionProne}powaleni{/g} oraz zadają sobie i wszystkim sąsiednim wrogom dodatkowe 1k8 bluźnierczych obrażeń za każdą twoją rangę mityczną. {g|Encyclopedia:DC}ST{/g} rzutu obronnego wynosi 10 + połowa twojego {g|Encyclopedia:Character_Level}poziomu postaci{/g} + twoja ranga mityczna + modyfikator z twojego najwyższego atrybutu."
+  },
+  "d9588daf-6ca6-4a4b-a812-563f9a98327c": {
+    "src": "d0dcce92a1e8",
+    "pl": "Gdy chybisz {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g}, cel i tak otrzymuje {g|Encyclopedia:Damage}obrażenia{/g} równe twojej {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Strength}Siły{/g}. Obrażeń tych nie można w żaden sposób zwiększyć."
+  },
+  "d9ac1716-6daf-4822-8542-ef27cc57b541": {
+    "src": "6e13c698283e",
+    "pl": "Dorosły czarny smok"
   },
   "da891b32-da79-4942-918c-b6266da4b20a": {
     "src": "0086eb70fdf3",
@@ -2847,6 +3555,10 @@
     "src": "eb06eb31c5c3",
     "pl": "Wszystkie demony w promieniu 40 stóp od rzucającego wykonują {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}. Jeśli rzut się nie powiedzie, demon otrzymuje 10 {g|Encyclopedia:Damage}obrażeń{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}. Jeśli się powiedzie, demon otrzymuje {g|Encyclopedia:Dice}1k6{/g} obrażeń na poziom rzucającego."
   },
+  "daeef37e-aa11-4882-83c4-25af356c1af2": {
+    "src": "0e1360dc3a2f",
+    "pl": "Twoje zionięcie rozprasza na sojusznikach na swoim obszarze wszystkie trwałe i tymczasowe negatywne poziomy, {g|Encyclopedia:Healing}leczy{/g} wszystkie ich tymczasowe {g|Encyclopedia:AbilityDamage}obrażenia atrybutów{/g} i przywraca wszystkie trwale wyssane punkty {g|Encyclopedia:Ability_Scores}atrybutów{/g}."
+  },
   "daf55b6f-123f-4fcc-b8b8-db271c9d6887": {
     "src": "87746261fdb2",
     "pl": "Czynisz sojusznika doskonałym na ciele i umyśle. Jeśli którykolwiek z jego {g|Encyclopedia:Ability_Scores}atrybutów{/g} (przed modyfikatorami) jest niższy od najwyższego, otrzymuje premię wyrównującą go do tej wartości na 1 {g|Encyclopedia:Combat_Round}rundę{/g} na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
@@ -2863,9 +3575,17 @@
     "src": "2ece6aee8b40",
     "pl": "Przeszywające promienie"
   },
+  "dcb6b0e2-d8e0-4742-9721-5d1a93c26dbd": {
+    "src": "a6aabf30305e",
+    "pl": "Skupienie na statystyce: PW"
+  },
   "dcdf37fa-860f-42a8-ac53-4dcc82e21d0e": {
     "src": "85a9bd34006f",
     "pl": "Edykt niezdobytej twierdzy"
+  },
+  "dcf821b6-e7d1-4c10-bcf5-4338f26fe954": {
+    "src": "5b716673df82",
+    "pl": "Kościany czempion otrzymuje zdolność szału barbarzyńcy i szybki ruch oraz 2 moce szału wybrane przez licza."
   },
   "dd4d3364-7729-4a06-a367-f5cfe3ddb47c": {
     "src": "2abc1635f099",
@@ -2919,6 +3639,10 @@
     "src": "0079146b0cdd",
     "pl": "Dekret wstrząśnięcia posad"
   },
+  "e08333c2-454b-44a2-a51c-52a4b8309e11": {
+    "src": "0f039ac75e29",
+    "pl": "Przekazanie energii negatywnej wywołuje falę, która {g|Encyclopedia:Healing}leczy{/g} wszystkich nieumarłych w promieniu 30 stóp od postaci. Fala zadaje lub leczy {g|Encyclopedia:Dice}2k6{/g} plus 1k6 {g|Encyclopedia:Damage}obrażeń{/g} za każdą rangę mityczną."
+  },
   "e0cae293-4ba9-450d-9544-921bac008770": {
     "src": "0c0aa2b76220",
     "pl": "Postać słońca"
@@ -2967,6 +3691,10 @@
     "src": "e895bb951d0b",
     "pl": "Zasada nieoznaczoności"
   },
+  "e3e9d2f0-0d76-42a1-ac9b-ed4a19e81a64": {
+    "src": "38c35d7f378e",
+    "pl": "Gdy używasz lekkiej tarczy, zyskujesz do {g|Encyclopedia:Saving_Throw}rzutów obronnych na Refleks{/g} {g|Encyclopedia:Bonus}premię{/g} z tarczy równą {g|Encyclopedia:Armor_Class}KP{/g} twojej tarczy."
+  },
   "e4124016-b74b-428c-94e8-669816ed13f4": {
     "src": "4d442563efa0",
     "pl": "Przenikający urok"
@@ -2979,6 +3707,10 @@
     "src": "7a46d49d941e",
     "pl": "Niewrażliwości eona"
   },
+  "e4d05a5d-51fa-47fe-85fc-5e75414ba1d0": {
+    "src": "f0b5a6d74343",
+    "pl": "Skupienie na statystyce: OMB"
+  },
   "e4ff021e-1845-4f65-82a2-3dbcc775c6cd": {
     "src": "e7c6d53c8864",
     "pl": "Bijąca od ciebie aura zła przyspiesza zgubę wrogów.\nKorzyść: Gdy używasz zdolności lub rzucasz {g|Encyclopedia:Spell}czar{/g} z określnikiem zła, chaosu, uroku, klątwy lub śmierci, cel otrzymuje na 3 {g|Encyclopedia:Combat_Round}rundy{/g} jeden tymczasowy negatywny poziom."
@@ -2990,6 +3722,10 @@
   "e6fd475e-9944-4d21-a9da-a7464ae9c3f8": {
     "src": "8430680e715b",
     "pl": "Bluźnierczy hymn"
+  },
+  "e76114b3-8514-4cd5-a990-83fb83479493": {
+    "src": "dc2b19a540b4",
+    "pl": "Zyskujesz na 10 minut 10 ładunków smoczej dumy. Dopóki masz co najmniej 1 ładunek, otrzymywane przez ciebie {g|Encyclopedia:Damage}obrażenia{/g} są mniejsze o 50%. Przy każdym otrzymaniu obrażeń tracisz jeden ładunek. Gdy zużyjesz wszystkie ładunki, nie możesz używać tego {g|Encyclopedia:Spell}czaru{/g} przez 1 minutę, bo twoja duma potrzebuje czasu na odbudowę."
   },
   "e7ec7b9c-78a6-4c74-9074-d967354ccdb4": {
     "src": "1af7678586d9",
@@ -3006,6 +3742,10 @@
   "e94a2ae1-bd7c-4266-a51f-9d9e4348d759": {
     "src": "e5981a3eb568",
     "pl": "Mroźna nicość: oplątanie"
+  },
+  "e973f8ad-ae86-4b08-b4f1-a79523c1f4a4": {
+    "src": "cd3336ff51d2",
+    "pl": "Śluby Dahaka"
   },
   "ea210c82-33c5-4898-8f17-2720b3246440": {
     "src": "a05334a6d4e8",
@@ -3035,9 +3775,17 @@
     "src": "57b9518c40a7",
     "pl": "Otaczasz się obszarem blasku gwiazd. Wszystkie efekty niewidzialności wrogów na tym obszarze są tłumione, a {g|Encyclopedia:Attack}ataki{/g} przeciw znajdującym się na nim sojusznikom mają 20% szans na chybienie."
   },
+  "ebdf1ae0-effb-4b69-8d75-d1599f4c1a6d": {
+    "src": "603dbdd36c62",
+    "pl": "Dodatkowa zdolność mityczna"
+  },
   "ebf05335-868e-4799-b352-a6be8818ca05": {
     "src": "cd116451abbd",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} działa jak piorun sprawiedliwości, ale obejmuje wiele istot."
+  },
+  "ec3bdfb8-5330-44b0-9a53-63112ac54bb2": {
+    "src": "5bb1ae4a7d53",
+    "pl": "Otrzymujesz {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Ability_Scores}atrybutów{/g} {g|Encyclopedia:Strength}Siła{/g}, {g|Encyclopedia:Dexterity}Zręczność{/g} i {g|Encyclopedia:Constitution}Kondycja{/g}. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. Twoje {g|Encyclopedia:Attack}ataki{/g} mają 20% szans na chybienie."
   },
   "ec8d8277-5ef6-43de-bef6-593a9048c560": {
     "src": "202fea94b41c",
@@ -3095,6 +3843,10 @@
     "src": "1cad51ce8cff",
     "pl": "Uwierz w siebie: Roztropność"
   },
+  "f07f2c0a-2fee-49b3-bdd9-5bf8526f3de5": {
+    "src": "a3e222f4c92a",
+    "pl": "Możesz wybrać dowolny {g|Encyclopedia:Feat}atut{/g} bez względu na jego wymagania."
+  },
   "f085a453-d098-446f-af78-5c788624286f": {
     "src": "0e08761b7d81",
     "pl": "Przyjmujesz postać balora i zyskujesz jego zdolność dekapitującego uderzenia."
@@ -3103,9 +3855,21 @@
     "src": "7c11c78cccde",
     "pl": "Aspekt inkuba"
   },
+  "f1eedc3a-d618-4e3b-a046-eef7b8f5f764": {
+    "src": "a7ce06bd4a47",
+    "pl": "Masz boską więź ze śmiercią, dlatego możesz obdarzyć nieumarłych wyznawców boską mocą, każąc im oddawać ci cześć."
+  },
+  "f227d789-f3a6-44a5-a6a8-5f044a13b927": {
+    "src": "e4c840fbe3cd",
+    "pl": "Twojej woli nic nie zdoła skazić.\nKorzyść: Gdy {g|Encyclopedia:Dice}wykonujesz{/g} {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g}, rzuć dwa razy i wybierz wyższy wynik."
+  },
   "f22dcc43-2041-4d56-919b-f01caaaa0a0b": {
     "src": "917156721fbd",
     "pl": "Ten {g|Encyclopedia:Spell}czar{/g} pozwala ci przemienić się w balora, vavakię, gallu lub marilith na 1 minutę na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
+  },
+  "f2951d41-913c-436c-bbad-65e80a486e9e": {
+    "src": "d4fae6068dd0",
+    "pl": "Młody srebrny smok"
   },
   "f33db057-76e1-4079-b5b7-4941bbca71ec": {
     "src": "f555c95c9df3",
@@ -3123,6 +3887,10 @@
     "src": "052e0661df75",
     "pl": "Sprawiasz, że {g|Encyclopedia:Attack}ataki{/g} sojusznika stają się bardziej równomierne. Ataki celu z pełną {g|Encyclopedia:BAB}BPA{/g} otrzymują {g|Encyclopedia:Penalty}karę{/g} –2, ale wszystkie ataki z BPA–10 lub niższą otrzymują {g|Encyclopedia:Bonus}premię{/g} +5 do rzutów na atak. Efekt trwa 10 minut na {g|Encyclopedia:Caster_Level}poziom rzucającego{/g}."
   },
+  "f3eeeb87-c97d-4327-9d16-a77a536922f4": {
+    "src": "0fd46bbd0f38",
+    "pl": "Mityczne skupienie na umiejętności: Percepcja"
+  },
   "f4f3768b-b5f5-43d0-889d-d9fdfd0c3d97": {
     "src": "d0f86e0bbd5d",
     "pl": "Narzucające spojrzenie: dodatkowe spojrzenie"
@@ -3135,9 +3903,17 @@
     "src": "3642ed2e1dd4",
     "pl": "Odepchnięcie bluźnierców"
   },
+  "f65325fe-5088-4689-b5ca-23e1b1c77afa": {
+    "src": "85b45e8328f6",
+    "pl": "Doskonałe ciało"
+  },
   "f7081123-50fa-44e8-9ea1-f50eabca2711": {
     "src": "ed10f7f9b854",
     "pl": "Na 7. randze mitycznej eon staje się niewrażliwy na klątwy, efekty śmierci i wyssanie energii."
+  },
+  "f730f5e3-4cc3-4200-98ea-8eab043d91d2": {
+    "src": "fe7464b81e6b",
+    "pl": "Gdy masz broń w obu rękach, twoje zręczne ciosy są dwa razy groźniejsze.\nKorzyść: {g|Encyclopedia:Penalty}Kary{/g} do {g|Encyclopedia:Attack}rzutów na atak{/g} za walkę dwiema broniami maleją o 2."
   },
   "f761c2c4-b17e-46c2-b347-c20eb1d97170": {
     "src": "550bb4b8dc2d",
@@ -3178,6 +3954,10 @@
   "fa0ff768-e7ad-4e77-a703-cc8d8b14f99d": {
     "src": "d51177ef8e0c",
     "pl": "Koszt budowy: <b>{0}</b>"
+  },
+  "fa456557-ec56-47ec-86db-601015190bce": {
+    "src": "0dc7a5c3fb75",
+    "pl": "Mityczna lekka tarcza: odbicie"
   },
   "fac398e3-5a0a-42f9-bf08-3853a3ff7741": {
     "src": "3b57795a4a92",
@@ -3247,6 +4027,10 @@
     "src": "3e7020ac3508",
     "pl": "Ściągasz szczególną łaskę na siebie i sojuszników, a niełaskę na wrogów. Ty i każdy twój sojusznik otrzymujecie {g|Encyclopedia:Bonus}premię{/g} +2 ze szczęścia do {g|Encyclopedia:Attack}rzutów na atak{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią, {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} i {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g}, a każdy wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do tych samych {g|Encyclopedia:Dice}rzutów{/g}."
   },
+  "fd6b8d99-4d61-4a0f-b7c1-e45fa63cd9c3": {
+    "src": "6e6c1c781b65",
+    "pl": "Na każdej randze mitycznej złoty smok może wybrać ulepszenie zdolności Zionięcie złotego smoka. Na 10. randze mitycznej złoty smok wybiera dwa ulepszenia zamiast jednego."
+  },
   "fe400385-6f2d-4ec1-bfae-ba17f28d070d": {
     "src": "faa76044da6a",
     "pl": "Świętokradcza nieśmiertelność"
@@ -3262,5 +4046,9 @@
   "feab15b2-cf2e-46b7-9a1f-40ac2834fda1": {
     "src": "714da3dc2154",
     "pl": "Wszyscy sojusznicy w promieniu 20 stóp zyskują na 10 minut niewrażliwość na {g|ConditionNauseated}mdłości{/g}, {g|ConditionSickened}zamroczenie{/g}, choroby i trucizny."
+  },
+  "ffb62289-694d-470e-9619-85302aaa0ecb": {
+    "src": "ccd8f2d774ff",
+    "pl": "Pozwala podczas {g|Encyclopedia:Rest}obozowania{/g} wytwarzać mikstury do 6. poziomu."
   }
 }

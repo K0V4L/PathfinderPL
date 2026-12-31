@@ -137,7 +137,7 @@
   },
   "330fc7bf-11cc-4ba2-8a7a-070e6dee003e": {
     "src": "1b0cbc73e2be",
-    "pl": "Elf zrodzony ze skażenia traci niewrażliwości elfów i magię elfów, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} ze szkoły nekromancji oraz czarom i zdolnościom czaropodobnym z deskryptorem klątwa, a także premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko przybyszom o podtypie demon."
+    "pl": "Elf zrodzony ze skażenia traci niewrażliwości elfów i magię elfów, ale otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko {g|Encyclopedia:Spell}czarom{/g} i {g|Encyclopedia:Special_Abilities}zdolnościom czaropodobnym{/g} ze szkoły nekromancji oraz czarom i zdolnościom czaropodobnym z określnikiem klątwa, a także premię +1 do {g|Encyclopedia:Attack}rzutów na atak{/g} przeciwko przybyszom o podtypie demon."
   },
   "36f82968-a6e9-43d0-b59b-1cb04065614b": {
     "src": "f2428560a467",
@@ -601,7 +601,7 @@
   },
   "d4a93093-03cd-4f7c-a809-dc87e88e47ee": {
     "src": "26d57493f41b",
-    "pl": "Gdy oread rzuca {g|Encyclopedia:Spell}czar{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} kwas, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko niemu rośnie o 1."
+    "pl": "Gdy oread rzuca {g|Encyclopedia:Spell}czar{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} kwas, {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutu obronnego{/g} przeciwko niemu rośnie o 1."
   },
   "d62258e5-12d7-42c1-9a33-ac98f1e8401e": {
     "src": "5824d6c08d16",
@@ -657,7 +657,7 @@
   },
   "e42ad390-85ed-44f3-aa3b-aab01b405107": {
     "src": "e0c25d3109d3",
-    "pl": "Gnomy piromani tracą magię gnomów i odporność na iluzje, ale zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 5 i {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień."
+    "pl": "Gnomy piromani tracą magię gnomów i odporność na iluzje, ale zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 5 i {g|Encyclopedia:Bonus}premię{/g} +1 do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}określnikiem{/g} ogień."
   },
   "e5b99a4e-436a-4f1d-ae8b-3b7d652826c2": {
     "src": "a651a213cac0",
