@@ -31,6 +31,10 @@
     "src": "094ed39852f4",
     "pl": "Metakineza: maksymalizacja"
   },
+  "0049d9f7-50ac-40f0-8d8b-b38f5c2c867a": {
+    "src": "f26cd3017e8c",
+    "pl": "Zionięcie: zdolność nie jest jeszcze gotowa"
+  },
   "004a8a08-5886-4e0f-bcb4-150b32470f63": {
     "src": "3f4cf0b7e376",
     "pl": "W Lekkomyślnej postawie barbarzyńca przekazuje jej {g|Encyclopedia:Bonus}premię{/g} i {g|Encyclopedia:Penalty}karę{/g} wszystkim chętnym sojusznikom w promieniu 30 stóp. Aby wybrać tę moc szału, musi mieć moc szału Lekkomyślna postawa."
@@ -54,6 +58,10 @@
   "0095cc24-2eb7-4bdf-af0a-84af7d7b9446": {
     "src": "ab562798cd09",
     "pl": "Prąd dzikiej magii"
+  },
+  "009f784f-79b3-4cf3-bcd2-6ff45be96de2": {
+    "src": "fd551275d1e8",
+    "pl": "Niszczycielska postać"
   },
   "00b019b2-9a9e-4917-8e65-c08a3fabce96": {
     "src": "0edec33a3267",
@@ -174,6 +182,10 @@
   "0223b4a0-7bb1-4bb0-a474-ff4bf3b1220e": {
     "src": "e5702af56d29",
     "pl": "Żywioł: powietrze\nRodzaj: użytkowy\nPrzepalenie: 1\nWymagania: otaczające wiatry\nUżywasz wiatru, aby odpychać się od {g|Encyclopedia:Attack}ataków{/g} obszarowych. Zyskujesz zdolność Uchylanie się do chwili, gdy następnym razem usuniesz przepalenie.\nUchylanie się: Ilekroć wykonujesz {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g}, od którego zależy, czy otrzymasz połowę {g|Encyclopedia:Damage}obrażeń{/g}, po udanym rzucie nie otrzymujesz żadnych."
+  },
+  "0225d559-f618-4cb5-b06b-3b850268fbfc": {
+    "src": "82e8f6714d15",
+    "pl": "Potężniejszy aspekt daemona"
   },
   "022ab5dd-17f8-4ad7-97e9-758df8c42692": {
     "src": "b3811d9442ce",
@@ -371,6 +383,10 @@
     "src": "a666f902b857",
     "pl": "Na 1. poziomie magus zyskuje zasób mistycznej, magicznej energii, z którego może zasilać swoje moce i wzmacniać broń. Ta pula magii ma liczbę punktów równą 1/2 jego poziomu magusa (minimum 1) + modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Odnawia się raz dziennie, gdy magus przygotowuje {g|Encyclopedia:Spell}czary{/g}.\nNa 1. poziomie magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby zapewnić trzymanej broni {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia na 1 minutę. Za każde cztery poziomy powyżej 1. broń otrzymuje kolejną premię +1 z usprawnienia, maksymalnie do +5 na 17. poziomie. Premie te kumulują się z posiadaną już premią broni z usprawnienia, maksymalnie do +5. Kilka użyć tej zdolności się nie kumuluje.\nOd 5. poziomu premie te można wykorzystać, aby nadać broni dowolną z następujących właściwości: {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g}, {g|EnhancementShockingBurst}porażający wybuch{/g} lub {g|EnhancementSpeed}szybka{/g}.\nDodanie właściwości zużywa część premii równą modyfikatorowi ceny podstawowej tej właściwości. Właściwości te dochodzą do tych, które broń już ma, ale takie same się nie kumulują. Jeśli broń nie jest magiczna, przed dodaniem innych właściwości trzeba nadać jej premię z usprawnienia co najmniej +1. O premiach i właściwościach decyduje się w chwili wydania punktu z puli magii i nie można ich zmienić do następnego użycia tej zdolności. Premie nie działają, jeśli bronią włada ktoś inny niż magus.\nMagus może w ten sposób wzmacniać naraz tylko jedną broń. Jeśli użyje tej zdolności ponownie, pierwsze użycie natychmiast się kończy."
   },
+  "04bd19b2-bf4e-421e-bbca-0c2426df237a": {
+    "src": "0c525f23d94a",
+    "pl": "Większa forma likantropa (szczurołak)"
+  },
   "04c4e9ff-b5e9-455a-83bc-7810dc6ae41f": {
     "src": "2e47144fbe6c",
     "pl": "Prymalista"
@@ -402,6 +418,10 @@
   "051d5c48-88c0-457e-abc8-7d39f7a51353": {
     "src": "88ef6702982a",
     "pl": "Płomienne rondo"
+  },
+  "051fb5fc-f179-4816-81dc-675a4853f780": {
+    "src": "5644410aebff",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na zimno równa odporności z czarciej wytrzymałości i {g|Encyclopedia:Bonus}premia{/g} +4 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:NaturalAttack}atakami naturalnymi{/g}. Czarci zmiennokształtny otrzymuje też premię +4 wrodzoną do {g|Encyclopedia:Strength}Siły{/g}, a kość obrażeń wszystkich {g|Encyclopedia:Attack}ataków{/g} naturalnych rośnie o jedną kategorię."
   },
   "0551cf0a-6cf2-4637-b341-36fb82d6a384": {
     "src": "bd45fb1fbc1e",
@@ -526,6 +546,10 @@
   "06c78a56-1897-4a40-9968-79494451cfce": {
     "src": "155cf597c204",
     "pl": "Pieśń zagłady"
+  },
+  "06cbe87f-abdf-4cb8-b595-e07cbd8145da": {
+    "src": "e6850cc1b1b2",
+    "pl": "Ostateczny baśniowy aspekt"
   },
   "06ccc051-cef2-4234-8907-73aef293a70a": {
     "src": "f67b8e4ad4cd",
@@ -839,6 +863,10 @@
     "src": "ac4195e07fa7",
     "pl": "Od 2. poziomu paladyn może dotykiem {g|Encyclopedia:Healing}leczyć{/g} rany (własne lub cudze). Dziennie może używać tej zdolności tyle razy, ile wynosi 1/2 jego poziomu paladyna plus modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Jednym użyciem paladyn leczy obrażenia w liczbie {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:HP}punktów wytrzymałości{/g} za każde dwa posiadane poziomy paladyna. Użycie tej zdolności to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, chyba że paladyn leczy siebie: wtedy to {g|Encyclopedia:Swift_Action}akcja szybka{/g}.\nPaladyn może też użyć tej leczniczej mocy, aby zadać nieumarłemu 1k6 punktów {g|Encyclopedia:Damage}obrażeń{/g} za każde dwa posiadane poziomy. Takie nakładanie rąk wymaga udanego {g|Encyclopedia:TouchAttack}ataku dotykowego{/g} wręcz i nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataku okazyjnego{/g}. Nieumarłym nie przysługuje {g|Encyclopedia:Saving_Throw}rzut obronny{/g} przeciwko tym obrażeniom."
   },
+  "0a78c280-f4a0-4861-9f93-ea8e1d2bafb6": {
+    "src": "c4b2ca7d20bd",
+    "pl": "Większa baśniowa przemiana"
+  },
   "0ab988e0-bc61-471c-83e1-4d86bd3823d8": {
     "src": "a63c07fd4ed3",
     "pl": "Czar myśliwego (1. poziom)"
@@ -1059,6 +1087,10 @@
     "src": "42824744ddc6",
     "pl": "Na 5. poziomie pancerny olbrzym porusza się w średnim i ciężkim pancerzu szybciej: o 10 stóp więcej niż zwykle, maksymalnie do swojej {g|Encyclopedia:Speed}szybkości{/g}."
   },
+  "0de9e1b0-d9fa-4313-8b9e-a7d70f8669ef": {
+    "src": "415f8b3cf388",
+    "pl": "Baśniowi zmiennokształtni są głęboko związani z Pierwszym Światem i mogą czerpać z niego nieziemskie moce."
+  },
   "0debb7cf-4664-4010-a16c-2608a738db32": {
     "src": "e3a48405672e",
     "pl": "Ulepszona reakcja"
@@ -1094,6 +1126,10 @@
   "0e3a51f8-3d9d-49ff-93eb-33677d168664": {
     "src": "9099a6d92fe3",
     "pl": "Otchłań"
+  },
+  "0e3c4717-c141-4602-9de8-49b8462ed95b": {
+    "src": "1ad11fd9ca65",
+    "pl": "Na 3. poziomie grzmotnięcia omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro."
   },
   "0e6f64b0-ef32-4f4c-b456-68a1c7497b8d": {
     "src": "3fa0fa26acb4",
@@ -1142,6 +1178,10 @@
   "0f4174b2-9f69-415b-8a49-fda283580411": {
     "src": "f35d42a43a3c",
     "pl": "Szaman sprawia, że stworzenie w promieniu 30 stóp przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi szamana otrzymuje {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:CMD}OMB{/g}. Udany {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} skraca ten czas do 1 rundy. Na 8. poziomie kara wynosi –4. Bez względu na wynik rzutu obronnego stworzenie, na które zadziałał krępujący urok, nie może być ponownie jego celem przez 24 godziny."
+  },
+  "0f545b4a-6f21-43dd-a8b7-146911a7fdcb": {
+    "src": "d3d3a90e9ccc",
+    "pl": "Gniewnokształtny potrafi zadawać ciosy, które miażdżą wrogów. Działa to jak zdolność klasowa pazury zmiennokształtnego, ale jego {g|Encyclopedia:NaturalAttack}broń naturalna{/g} liczy się jako grzmotnięcia. Ponadto straszliwe grzmotnięcie zadaje więcej {g|Encyclopedia:Damage}obrażeń{/g} niż zwykłe. Na 1. poziomie zadaje 2 dodatkowe punkty obrażeń. Liczba ta rośnie do 5 na 5. poziomie, 7 na 10. i 10 na 15. Konstruktom straszliwe grzmotnięcie szkodzi jeszcze bardziej: oprócz premii przeciwko wszystkim stworzeniom zadaje im 5 punktów obrażeń na 1. poziomie, 10 na 5., 15 na 10. i 20 na 15.\nGniewnokształtny w naturalnej postaci może bez ograniczeń w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zyskać dwa grzmotnięcia i używać ich jako broni. Grzmotnięcie jest głównym atakiem naturalnym, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} (1k3, jeśli gniewnokształtny jest {g|Encyclopedia:Size}mały{/g}). Wraz z poziomami moc grzmotnięć rośnie. Na 3. poziomie grzmotnięcia omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro. Na 7. poziomie obrażenia grzmotnięć rosną do 1k6 (1k4, jeśli jest mały). Na 11. poziomie obrażenia grzmotnięć rosną do 1k8 (1k6, jeśli jest mały). Na 13. poziomie obrażenia grzmotnięć rosną do 1k10 (1k8, jeśli jest mały). Na 17. poziomie kość obrażeń nie rośnie, ale mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wynosi ×3. Na 19. poziomie grzmotnięcia omijają RO N/adamantyt i N/—."
   },
   "0f68cd2e-7ff2-47a4-b9d6-94f4a7ac5ace": {
     "src": "2f63d785f5c3",
@@ -1219,6 +1259,10 @@
     "src": "0cf00c57aa8c",
     "pl": "Furiaci krwi potrafią posługiwać się każdą bronią prostą i {g|Encyclopedia:Weapon_Proficiency}żołnierską{/g}, nosić lekkie i średnie pancerze oraz używać tarcz (z wyjątkiem tarcz wieżowych). W lekkim lub średnim pancerzu mogą rzucać {g|Encyclopedia:Spell}czary{/g} furiata krwi bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czaru wtajemniczeń{/g}. Nie dotyczy to czarów wtajemniczeń z innych klas. Jak inne postacie rzucające czary wtajemniczeń, furiat krwi w ciężkim pancerzu lub z tarczą ryzykuje niepowodzenie czaru z komponentami somatycznymi."
   },
+  "1079a20a-3f15-4b80-9a31-46ccc85167c9": {
+    "src": "04be9d15acee",
+    "pl": "Raz na użycie niszczycielskiej postaci gniewnokształtny może uderzyć w ziemię. Zadaje wtedy wszystkim wrogom w promieniu 20 stóp {g|Encyclopedia:Dice}1k8{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom zmiennokształtnego + dodatkowe 1k8 obrażeń obuchowych za każdego trafionego wroga i {g|ConditionProne}powala{/g} ich. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} gniewnokształtnego) zmniejsza obrażenia o połowę i zapobiega powaleniu."
+  },
   "1080431f-2dab-4115-b39e-ad19b185ad47": {
     "src": "326914dc7a8b",
     "pl": "Na 7. poziomie magus zyskuje biegłość w średnich pancerzach. Może rzucać {g|Encyclopedia:Spell}czary{/g} magusa w średnim pancerzu bez zwykłego {g|Encyclopedia:Spell_Fail_Chance}ryzyka niepowodzenia czarów wtajemniczeń{/g}. Jak każdy, kto rzuca czary wtajemniczeń, nosząc ciężki pancerz lub używając tarczy, ponosi ryzyko niepowodzenia czarów."
@@ -1250,6 +1294,10 @@
   "10e0df17-4a3d-4044-ae05-eda67de514f7": {
     "src": "07ae06366d19",
     "pl": "Gdy łotrzyk trafi {g|Encyclopedia:MeleeAttack}atakiem wręcz{/g} gwiezdnym nożem, dodaje do {g|Encyclopedia:Damage}rzutu na obrażenia{/g} modyfikator {g|Encyclopedia:Dexterity}Zręczności{/g} zamiast modyfikatora {g|Encyclopedia:Strength}Siły{/g}. Jeśli jakiś efekt nie pozwala mu dodać modyfikatora z Siły do rzutu na obrażenia, nie dodaje też modyfikatora ze Zręczności."
+  },
+  "10e9a778-f6a6-4227-a3a1-0aa2d3575c4b": {
+    "src": "229960ad2743",
+    "pl": "Gniewnokształtny"
   },
   "10f1d5da-e831-44a0-930d-5704fe0efc2d": {
     "src": "344689f19df0",
@@ -1294,6 +1342,10 @@
   "118d96a8-840a-4219-bc50-f65d93e4e651": {
     "src": "8648d3cd562f",
     "pl": "Na 20. poziomie szaman staje się duchem płomienia. Zyskuje {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 30. Do każdego rzucanego {g|Encyclopedia:Spell}czaru{/g} ognia może też zastosować dowolny z następujących {g|Encyclopedia:Feat}atutów{/g}, nie zwiększając poziomu czaru ani {g|Encyclopedia:Casting_Time}czasu rzucania{/g}: {g|FeatureReachSpell}Zwiększenie zasięgu czaru{/g}, {g|FeatureExtendSpell}Przedłużenie czaru{/g} lub {g|FeatureBolsteredSpell}Umocnienie czaru{/g}. Nie musi mieć tych atutów, aby używać tej zdolności."
+  },
+  "1190e4c0-669d-4e73-9a92-150c63aaa78d": {
+    "src": "c01cb61a35cc",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDaemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na kwas równa odporności z czarciej wytrzymałości i {g|Encyclopedia:Bonus}premia{/g} profanacyjna +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom."
   },
   "119e7a83-95ea-4125-bce7-f11ce23ecdd5": {
     "src": "2225e09a39c4",
@@ -1522,6 +1574,10 @@
   "13a8d56d-75a8-443f-b236-0afd48ac417c": {
     "src": "a2edf99b14a0",
     "pl": "Magiczna broń: widmowy dotyk"
+  },
+  "13b2a1bc-4fbd-44f4-a996-209fcb5ed6da": {
+    "src": "e8c636cd6748",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
   },
   "13c0fcc6-f66b-4eff-90bc-afb6979ea9c0": {
     "src": "4fea4eed607a",
@@ -2071,6 +2127,10 @@
     "src": "75d041a31d83",
     "pl": "Rada sensei: Przywrócenie"
   },
+  "1a2aa3dc-9c42-42de-9a70-ca89a9cbd652": {
+    "src": "3ed393f75a01",
+    "pl": "Uderzenie w ziemię"
+  },
   "1a30b5fd-f2bf-466a-9b42-d8544c151827": {
     "src": "eeb15b6f57c3",
     "pl": "Druid może stworzyć silną więź ze zwierzęciem i zyskać zwierzęcego towarzysza, który może nosić ladrowanie i rozwija się razem z nim. Może też stworzyć więź z domeną, aby zyskać zapewniane przez nią {g|Encyclopedia:Spell}czary{/g} i zdolności."
@@ -2291,6 +2351,10 @@
     "src": "7a85bba60933",
     "pl": "Mistrz noża to wyszkolony zabójca, który specjalizuje się w zwarciu oraz płynnych ruchach i zwodach walki na noże. W jego rękach sztylety i podobne lekkie ostrza stają się naprawdę śmiercionośne."
   },
+  "1ceb6c1e-7189-406e-8c1d-0fc4b6f216d5": {
+    "src": "dd56a987dbae",
+    "pl": "W szale gniewnokształtny otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz, rzutów na obrażenia bronią miotaną i {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g}. Otrzymuje też {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}Klasy Pancerza{/g}. Zyskuje również 2 {g|Encyclopedia:Temporary_HP}tymczasowe punkty wytrzymałości{/g} na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}.\nRaz na użycie niszczycielskiej postaci może użyć uderzenia w ziemię.\nUderzenie w ziemię: Raz na użycie niszczycielskiej postaci gniewnokształtny może uderzyć w ziemię. Zadaje wtedy wszystkim wrogom w promieniu 20 stóp {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom zmiennokształtnego + dodatkowe 1k6 obrażeń obuchowych za każdego trafionego wroga i {g|ConditionProne}powala{/g} ich. Udany rzut na Refleks ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} gniewnokształtnego) zmniejsza obrażenia o połowę i zapobiega powaleniu."
+  },
   "1cf4659b-5050-4d4f-9d49-bf097210e68f": {
     "src": "7c85fe63ee41",
     "pl": "Dotyk płomieni"
@@ -2342,6 +2406,10 @@
   "1d79a3d2-6c68-4bc2-b3eb-35e54a277172": {
     "src": "fa2c24cae663",
     "pl": "Talent łotrzyka"
+  },
+  "1d946fa9-c689-4941-ada0-3f818067049c": {
+    "src": "ba48a39923d5",
+    "pl": "Straszliwe grzmotnięcie"
   },
   "1d9b315f-ed13-4ed5-8160-c8da07a3a8e4": {
     "src": "897922748f5b",
@@ -2550,6 +2618,10 @@
   "207c1e97-f5cb-4952-af98-8274bdb3c577": {
     "src": "60ff11c16d31",
     "pl": "Ścigacz"
+  },
+  "209f8040-1f89-4026-a865-81dc79280334": {
+    "src": "b81191f45e50",
+    "pl": "Aspekt likantropa"
   },
   "209fe67d-fa59-4376-baab-57cb9352f3db": {
     "src": "c99ddb7d99e5",
@@ -2903,6 +2975,10 @@
     "src": "3dcc661705c9",
     "pl": "Boska intuicja"
   },
+  "2539b2c4-83c4-4d5b-b474-eb14affccf0d": {
+    "src": "b5fae435f762",
+    "pl": "Aspekt daemona"
+  },
   "253a8e25-81da-4f1d-aa07-8f3d481a337e": {
     "src": "43481610ae11",
     "pl": "Mroczne studia"
@@ -3050,6 +3126,10 @@
   "267bf5f3-fe5e-4643-9a70-bf8554600e39": {
     "src": "28099a998ce2",
     "pl": "Niezłomność"
+  },
+  "267c2d0a-b8c7-4366-914d-4d12aca84e1b": {
+    "src": "34e3a71c5e2f",
+    "pl": "Na 20. poziomie czarci zmiennokształtny może bez ograniczeń przyjmować mniejsze formy wszystkich swoich aspektów."
   },
   "268204a3-3df4-47f5-83c5-2a3fa484b110": {
     "src": "e263aef11047",
@@ -3467,6 +3547,10 @@
     "src": "66b9519c7bfa",
     "pl": "Plaga czarujących"
   },
+  "2b1a4a94-bc88-4550-a314-00a3b2afe51d": {
+    "src": "b76261191c98",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} gniewnokształtnego do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz, rzutów na obrażenia bronią miotaną i {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g} podczas szału rośnie do +3. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 3 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}. Ponadto może stać się większy maksymalnie o dwie kategorie {g|Encyclopedia:Size}rozmiaru{/g}, a kość obrażeń uderzenia w ziemię rośnie do {g|Encyclopedia:Dice}k8{/g}."
+  },
   "2b23bf15-0aa2-4c4f-bf57-81b6557b9062": {
     "src": "6fe6b9908021",
     "pl": "Dystansowy cios z czarem"
@@ -3474,6 +3558,10 @@
   "2b274c75-8513-4bac-8f02-04c96ba634c8": {
     "src": "1d90596b3aea",
     "pl": "Trening finezji (lekki nadziak)"
+  },
+  "2b281e46-3359-47df-af71-8859a7ebedac": {
+    "src": "86154a78b497",
+    "pl": "Zepsucie Rany Świata zmieniło twoje zmienne ciało w coś czarciego. Nowe ciało nie jest ci już obce, a zła energia, którą w sobie nosisz, służy ci do polowania na złych przybyszów."
   },
   "2b3b4834-a43c-4dfc-a5a5-89762f2119d7": {
     "src": "303bf8e30811",
@@ -3595,6 +3683,10 @@
     "src": "7286283854ff",
     "pl": "Boscy zielarze uprawiają mało znaną sztukę alchemiczną, której lecznicze i wzmacniające techniki wykraczają poza zwykłą alchemię i zacierają granicę między alchemiczną medycyną a boskimi cudami."
   },
+  "2cefa166-18d3-4468-acb4-45ae30bc87fb": {
+    "src": "fcf93b5c9910",
+    "pl": "Natchnienie"
+  },
   "2cf70f62-db6a-48e2-a938-046939077603": {
     "src": "ae8537042319",
     "pl": "Potrafisz władać wodą, mgłą i lodem, wzywać stworzenia wody i masz {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno.\nSopel lodu: W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz wykonać dystansowy {g|Encyclopedia:TouchAttack}atak dotykowy{/g} i wystrzelić z palca sopel lodu w dowolnego wroga w promieniu 30 stóp. Sopel zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} + 1 punkt za każde dwa poziomy w klasie zapewniającej tę domenę. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nOdporność na zimno: Na 6. poziomie zyskujesz odporność na zimno 10. Na 12. poziomie odporność ta rośnie do 20. Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na zimno.\n{g|Encyclopedia:Spell}Czary{/g} domeny: {g|SpellsRayOfSickening}promień zamroczenia{/g}, {g|SpellsScorchingRay}palący promień (zimno){/g}, {g|SpellsStinkingCloud}cuchnąca chmura{/g}, {g|SpellsFreedomOfMovement}swoboda ruchów{/g}, {g|SpellsIceStorm}lodowa burza{/g}, {g|SpellsConeOfCold}stożek zimna{/g}, {g|SpellsElementalBodyIVWater}ciało żywiołu IV (woda){/g}, {g|SpellsHorridWilting}straszliwe więdnięcie{/g}, {g|SpellsTsunami}tsunami{/g}."
@@ -3666,6 +3758,10 @@
   "2e70f84c-d000-4ed9-b6b4-9f82433b08ce": {
     "src": "c86da9a6d349",
     "pl": "Paladyni słyną z miłosierdzia i opieki nad chorymi. Szpitalnik stawia to powołanie ponad wszystkie inne i poświęca większość czasu na leczenie ubogich oraz niesienie pomocy i otuchy potrzebującym."
+  },
+  "2e88063a-088b-473c-bcdf-4d4445a8a148": {
+    "src": "4179a00c3631",
+    "pl": "Smoczy kształt (srebrny)"
   },
   "2e973de1-1536-47c2-8253-1a0a6a5829ff": {
     "src": "5db5788b8715",
@@ -3847,6 +3943,10 @@
     "src": "c52c706957eb",
     "pl": "Nawrócony czart"
   },
+  "3089c93d-7881-471d-aeea-a872296e0d72": {
+    "src": "5fd05669b1bb",
+    "pl": "Na 4. poziomie baśniowy zmiennokształtny może za pomocą zwierzęcej postaci zmienić się w ankou, {g|Encyclopedia:Size}dużą{/g} istotę baśniową. Zdolność trwa 1 minutę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Użycie baśniowego kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Baśniowy zmiennokształtny może używać baśniowego kształtu dziennie tyle razy, ile wynosi jego poziom zmiennokształtnego + modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. W tej postaci otrzymuje {g|Encyclopedia:Bonus}premię{/g} +20 stóp do {g|Encyclopedia:Speed}szybkości{/g}, dwa ataki pazurami ({g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}), dwa ataki skrzydłami (1k4 obrażeń) i atak ogonem (1k4 obrażeń). W tej postaci może wykonywać ataki z zaskoczenia, jak zdolność łotrzyka o tej nazwie. Przy określaniu obrażeń jego poziom zmiennokształtnego liczy się jako efektywny poziom łotrzyka. Na 8. poziomie może wybrać talent łotrzyka. Przy spełnianiu wymagań jego poziom zmiennokształtnego liczy się jako efektywny poziom łotrzyka. Na 10. poziomie zyskuje Uchylanie się, jak właściwość klasowa łotrzyka o tej nazwie, a na 14. może wybrać kolejny talent łotrzyka.\nGłówne {g|Encyclopedia:NaturalAttack}ataki naturalne{/g}: pazur, skrzydło i ogon\nZmienia to zwierzęcą postać."
+  },
   "308bb279-794b-4bb6-ae40-4909479925f1": {
     "src": "5c21e99158eb",
     "pl": "Drugi osąd"
@@ -3951,6 +4051,10 @@
     "src": "c1d65935ed96",
     "pl": "Ta dziwna choroba ma wyraźnie magiczne pochodzenie, więc zapewne tylko magia zdoła ją zwalczyć."
   },
+  "31f8691c-f8bf-4114-b3b9-a974605bfad6": {
+    "src": "f746b64f885a",
+    "pl": "Dotknięty likantropią może przybierać trzy postacie likantropów: tygrysołaka, szczurołaka i wilkołaka. Każda z nich daje w walce inne korzyści."
+  },
   "31fe1e94-48da-4992-81eb-13683aeb2360": {
     "src": "4e094eff6e16",
     "pl": "W Ostrożnej postawie barbarzyńca otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack}rzutom na atak{/g}, które mają potwierdzić {g|Encyclopedia:Critical}trafienie krytyczne{/g}. Aby wybrać tę moc szału, musi mieć moc szału Ostrożna postawa i co najmniej 8. poziom."
@@ -3986,6 +4090,10 @@
   "327d2517-869d-4691-9840-2692fdbe05ce": {
     "src": "a8a25414adfa",
     "pl": "Łuskowate pięści wyrosły z tradycji wojowniczych mnichów, których uczyli smoczy mistrzowie. Odrzucają bierną zadumę nad sobą na rzecz niezachwianej pewności siebie. Uczą się łączyć brutalne zastraszanie z bezczelną dzikością pradawnego smoka, aby niszczyć wrogów."
+  },
+  "32989d03-2811-4bf7-ad4e-ca9415695185": {
+    "src": "3a6f02d9a34b",
+    "pl": "Od 9. poziomu, gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność z poniższej listy. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDaemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na kwas równa odporności z czarciej wytrzymałości i {g|Encyclopedia:Bonus}premia{/g} profanacyjna +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom.\nDemon: Odporność na zimno równa odporności z czarciej wytrzymałości i premia +4 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:NaturalAttack}atakami naturalnymi{/g}.\nDiabeł: Premia +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} i premia profanacyjna +4 do rzutów na Refleks.\nZastępuje to aspekt chimery."
   },
   "329f22d3-e628-48d2-9e6e-b8fe33373cd1": {
     "src": "2a49910b208c",
@@ -4030,6 +4138,10 @@
   "330d909b-21c6-4346-b0cc-72feb2a7e296": {
     "src": "9cb883e5e51f",
     "pl": "Wróg otrzymuje {g|Encyclopedia:Penalty}karę{/g} alchemiczną –2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko truciznom.\nToksyczne kadzidło można wybrać do 3 razy. Efekty się kumulują."
+  },
+  "331abf24-41d0-4917-93fe-a3bbf02a3875": {
+    "src": "3ccca2e91bb5",
+    "pl": "Aspekt diabła"
   },
   "3330095e-a0c9-4779-aee3-f2f2dafe3124": {
     "src": "02724bf70e3a",
@@ -4427,6 +4539,10 @@
     "src": "1d7142331a15",
     "pl": "{g|Encyclopedia:DC}ST{/g} wszystkich {g|Encyclopedia:Spell}czarów{/g} z {g|Encyclopedia:Spell_Descriptor}deskryptorem{/g} ogień rośnie o 2.\nWszystkie trafienia {g|Encyclopedia:RangedAttack}atakami dystansowymi{/g} zadają dodatkowo {g|Encyclopedia:Dice}2k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g}."
   },
+  "375a26fb-a31a-4988-90b8-c1ef069141e9": {
+    "src": "34e3a71c5e2f",
+    "pl": "Na 20. poziomie czarci zmiennokształtny może bez ograniczeń przyjmować mniejsze formy wszystkich swoich aspektów."
+  },
   "375e282f-e4fe-433f-be59-ae5983c0e65e": {
     "src": "cf644220e25c",
     "pl": "Postać potrafi zareagować na niebezpieczeństwo, zanim zwykle pozwoliłyby jej na to zmysły. Nie można jej {g|Encyclopedia:Flat_Footed}zaskoczyć{/g} i nie traci {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, gdy atakujący jest {g|ConditionInvisible}niewidzialny{/g}. Nadal traci premię ze Zręczności do KP, gdy jest unieruchomiona. Postać z tą zdolnością nadal może stracić premię ze Zręczności do KP, jeśli przeciwnik skutecznie wykona przeciwko niej zwód.\nJeśli postać ma już Nieprawdopodobny unik z innej klasy, automatycznie zyskuje zamiast niego Ulepszony nieprawdopodobny unik."
@@ -4450,6 +4566,10 @@
   "377bf0d0-7c74-4111-a0d1-d997771c84d0": {
     "src": "7918073db288",
     "pl": "Uderzenie burzy"
+  },
+  "377d2602-265f-4ecf-b254-0945ac99647e": {
+    "src": "f70e56958e0b",
+    "pl": "Na 7. poziomie {g|Encyclopedia:Damage}obrażenia{/g} grzmotnięć rosną do {g|Encyclopedia:Dice}1k6{/g} (1k4, jeśli jest {g|Encyclopedia:Size}mały{/g})."
   },
   "37801d29-5f95-4002-bd7f-4b5591bad00e": {
     "src": "421d32bcfc70",
@@ -4494,6 +4614,10 @@
   "37d1398d-b23a-4aa2-b05e-d53a7d400663": {
     "src": "96698c999533",
     "pl": "Moc ki: Uderzenie mroźnego lodu"
+  },
+  "37d1cb28-884f-4efa-8257-73ba46d00dae": {
+    "src": "4a61ed3c8d41",
+    "pl": "Smoczy kształt (brązowy)"
   },
   "37f9b90c-c607-4172-a77d-357687b7b36e": {
     "src": "233249fa0275",
@@ -4611,6 +4735,10 @@
     "src": "1f28dd6acc0c",
     "pl": "Sobolowy cios"
   },
+  "39e392a0-7b01-4734-b01e-2ec3d673ef50": {
+    "src": "7d4777838d54",
+    "pl": "Potężniejszy aspekt diabła"
+  },
   "39e5c9d3-94b3-406a-b3be-e48f2502620a": {
     "src": "b7cf77b40f64",
     "pl": "Magiczny pancerz: odporność na czary 13"
@@ -4703,9 +4831,17 @@
     "src": "f14b772e645f",
     "pl": "Obronny wir"
   },
+  "3b0ca2f7-ae59-41bd-a99e-12dac2b344f6": {
+    "src": "affb0dd5df15",
+    "pl": "Rozpuszczanie się"
+  },
   "3b1672e3-d1ad-4ce1-8bec-f4a5ffd5053b": {
     "src": "68b260c17690",
     "pl": "Na 4. poziomie żywa księga może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wzmocnić świętą księgę boską mocą. Zdolność ta zapewnia świętej księdze {g|Encyclopedia:Bonus}premię{/g} +1 z usprawnienia. Za każde 4 poziomy inkwizytora powyżej 4. premia rośnie o 1 (maksymalnie do +5 na 20. poziomie).\nPremie te kumulują się z premiami, które księga już ma, maksymalnie do +5. Żywa księga może nadać świętej księdze dowolną z następujących specjalnych zdolności broni: {g|EnhancementBane}zguba{/g}, {g|EnhancementBrilliantEnergy}świetlista energia{/g}, {g|EnhancementFlaming}płonąca{/g}, {g|EnhancementFrost}mroźna{/g}, {g|EnhancementKeen}ostra{/g}, {g|EnhancementShocking}porażająca{/g}, {g|EnhancementFlamingBurst}ognisty wybuch{/g}, {g|EnhancementIcyBurst}lodowy wybuch{/g} i {g|EnhancementShockingBurst}porażający wybuch{/g}. Ponadto jeśli żywa księga jest {g|Encyclopedia:Alignment}chaotyczna{/g}, może dodać zdolność {g|EnhancementAnarchic}anarchiczna{/g}. Jeśli jest zła, może dodać zdolność {g|EnhancementUnholy}bluźniercza{/g}. Jeśli jest dobra, może dodać zdolność {g|EnhancementHoly}święta{/g}. Jeśli jest praworządna, może dodać zdolność {g|EnhancementAxiomatic}aksjomatyczna{/g}. Dodanie każdej z tych zdolności zużywa część premii z usprawnienia równą modyfikatorowi ceny podstawowej tej zdolności. Zanim żywa księga doda jakąkolwiek specjalną zdolność, święta księga musi mieć premię z usprawnienia co najmniej +1. Zdolności można używać dziennie przez liczbę minut równą połowie poziomu inkwizytora + modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g}. Czas ten nie musi być ciągły, ale trzeba go zużywać po 1 minucie."
+  },
+  "3b30fd4e-64fb-4dd1-83f7-2afc001d735d": {
+    "src": "4375c4be12e3",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}16k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w stożku o długości 50 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę. Sojusznicy w zasięgu zionięcia nie otrzymują obrażeń, lecz {g|Encyclopedia:Healing}leczą{/g} taką samą liczbę {g|Encyclopedia:HP}punktów wytrzymałości{/g}."
   },
   "3b3296d7-a2d2-4006-9d8f-55af6418f1ce": {
     "src": "8e6dcd78c062",
@@ -4967,6 +5103,10 @@
     "src": "a4416980fafb",
     "pl": "Dotyk dobra"
   },
+  "3e63b590-a4d8-401f-acbc-5e96728cc014": {
+    "src": "1fd620160f14",
+    "pl": "Na 10. poziomie gniewnokształtny w niszczycielskiej postaci może stać się większy maksymalnie o dwie kategorie {g|Encyclopedia:Size}rozmiaru{/g}. Jego szał liczy się teraz jako potężniejszy szał, jak zdolność barbarzyńcy o tej nazwie, a kość {g|Encyclopedia:Damage}obrażeń{/g} uderzenia w ziemię rośnie do {g|Encyclopedia:Dice}k8{/g}."
+  },
   "3e759fc2-a942-48e1-8419-19a571aacae7": {
     "src": "6bca557fb8e8",
     "pl": "Podmuch plazmy"
@@ -5199,6 +5339,10 @@
     "src": "eedce09d7b0d",
     "pl": "Domena pogody"
   },
+  "4110a4b0-af05-4600-a53d-6b0b742006fc": {
+    "src": "b6b30776bb4b",
+    "pl": "Na 20. poziomie dotknięty likantropią może bez ograniczeń przyjmować swoją większą lub mniejszą formę."
+  },
   "41125886-f94d-440f-9424-92eb6bf14311": {
     "src": "103b80e8771e",
     "pl": "Odrodzenie feniksa"
@@ -5234,6 +5378,10 @@
   "41a17b9c-192b-47d9-a541-d49de95e05ec": {
     "src": "2c363792a496",
     "pl": "Domena roślin"
+  },
+  "41a1e3cf-f305-4a2b-9413-3193c4c166f1": {
+    "src": "ae57c44409b9",
+    "pl": "Dumny i nieustraszony gryf bez reszty oddaje się ochronie swojego terytorium. W wielu kulturach te królewskie bestie są czczone jako symbole wolności i siły."
   },
   "41c57354-8e51-472c-8f20-08c09778fe50": {
     "src": "f2100412d0de",
@@ -5286,6 +5434,10 @@
   "4250b9ef-1424-4d7d-b88c-5ed746573bc6": {
     "src": "90da87ebbd68",
     "pl": "Postać zyskuje wiele dodatkowych {g|Encyclopedia:Feat}atutów{/g} współpracy, które wzmacniają ją i jej sojuszników mających ten sam atut, gdy walczą razem. Myśliwy może też obejmować działaniem tych atutów swojego zwierzęcego towarzysza."
+  },
+  "42614f6a-4971-461a-92e2-a6809ed55081": {
+    "src": "98a31551064c",
+    "pl": "Na 14. poziomie baśniowy zmiennokształtny zyskuje trzeci aspekt. Gdy za pomocą aspektu zmiennokształtnego przyjmuje baśniowy aspekt, może wybrać dwa aspekty i oprócz baśniowego przyjąć mniejszą formę każdego z nich.\nZmienia to potężniejszy aspekt chimery."
   },
   "426a2ea2-66dd-4ca1-82a8-96a2c1f6641f": {
     "src": "d53acddeb3a7",
@@ -5351,6 +5503,10 @@
     "src": "6fd7213b7e6d",
     "pl": "Zyskujesz biegłość w każdej {g|Encyclopedia:Weapon_Proficiency}broni prostej{/g}."
   },
+  "42f23348-d07e-46c0-99cc-e4aebbe94398": {
+    "src": "079448274148",
+    "pl": "Na 1. poziomie dotknięty likantropią może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} za pomocą zwierzęcej postaci zmienić się w tygrysołaka. W tej postaci zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 5/srebro, dwa ataki pazurami ({g|Encyclopedia:Dice}1k6{/g}), ugryzienie (1k6), {g|Encyclopedia:Bonus}premię{/g} do {g|Encyclopedia:Armor_Class}KP{/g} równą połowie poziomu zmiennokształtnego (minimum +1) i dodatkowy {g|Encyclopedia:Feat}atut{/g} Biegłość w walce. Zdolność trwa 1 godzinę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Zdolności tej może używać raz dziennie, a na 8. i 12. poziomie o jeden raz dziennie więcej. Na 8. poziomie RO rośnie do 10/srebro, a {g|Encyclopedia:Damage}obrażenia{/g} pazurów do 2k6. Zyskuje też zdolność {g|FeaturePounce}skok{/g} i zwierzęcy ryk. Na 15. poziomie RO rośnie do 15/srebro, a obrażenia pazurów do 2k8. Zyskuje też {g|Encyclopedia:Fast_Healing}szybkie leczenie{/g} 5 i dodatkowy atut Wypad."
+  },
   "42f4a948-857f-48fa-9e45-dfb25ac09898": {
     "src": "ee3042f70aa0",
     "pl": "Pomniejszy duch"
@@ -5366,6 +5522,10 @@
   "430b596f-5ea6-4d07-b67c-e94ff4074c0f": {
     "src": "ae1c7970b4f6",
     "pl": "Od 3. poziomu duelista, który nosi lekki pancerz lub żaden i nie używa tarczy, otrzymuje dodatkową {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack_Of_Opportunity}atakom okazyjnym{/g} wywołanym opuszczeniem {g|Encyclopedia:Threatened_Area}zagrożonego obszaru{/g}."
+  },
+  "434948ca-8696-4393-a11f-c454d8a68d9a": {
+    "src": "d49085ac00fa",
+    "pl": "Na 13. poziomie {g|Encyclopedia:Damage}obrażenia{/g} grzmotnięć rosną do {g|Encyclopedia:Dice}1k10{/g} (1k8, jeśli jest {g|Encyclopedia:Size}mały{/g})."
   },
   "434ba4aa-f220-4caa-a12b-a1af37f8f5b1": {
     "src": "bf2d4ef165eb",
@@ -5390,6 +5550,10 @@
   "43a83518-0f94-41ca-9f2c-849b3af76658": {
     "src": "3881ee13478c",
     "pl": "Mutacja zarazy: Niedowład mięśni"
+  },
+  "43af4005-1590-4b3d-b91d-517532edcc56": {
+    "src": "d3d3a90e9ccc",
+    "pl": "Gniewnokształtny potrafi zadawać ciosy, które miażdżą wrogów. Działa to jak zdolność klasowa pazury zmiennokształtnego, ale jego {g|Encyclopedia:NaturalAttack}broń naturalna{/g} liczy się jako grzmotnięcia. Ponadto straszliwe grzmotnięcie zadaje więcej {g|Encyclopedia:Damage}obrażeń{/g} niż zwykłe. Na 1. poziomie zadaje 2 dodatkowe punkty obrażeń. Liczba ta rośnie do 5 na 5. poziomie, 7 na 10. i 10 na 15. Konstruktom straszliwe grzmotnięcie szkodzi jeszcze bardziej: oprócz premii przeciwko wszystkim stworzeniom zadaje im 5 punktów obrażeń na 1. poziomie, 10 na 5., 15 na 10. i 20 na 15.\nGniewnokształtny w naturalnej postaci może bez ograniczeń w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} zyskać dwa grzmotnięcia i używać ich jako broni. Grzmotnięcie jest głównym atakiem naturalnym, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} (1k3, jeśli gniewnokształtny jest {g|Encyclopedia:Size}mały{/g}). Wraz z poziomami moc grzmotnięć rośnie. Na 3. poziomie grzmotnięcia omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro. Na 7. poziomie obrażenia grzmotnięć rosną do 1k6 (1k4, jeśli jest mały). Na 11. poziomie obrażenia grzmotnięć rosną do 1k8 (1k6, jeśli jest mały). Na 13. poziomie obrażenia grzmotnięć rosną do 1k10 (1k8, jeśli jest mały). Na 17. poziomie kość obrażeń nie rośnie, ale mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wynosi ×3. Na 19. poziomie grzmotnięcia omijają RO N/adamantyt i N/—."
   },
   "43e895d6-5d17-4a8c-bfad-2a08f9ca3c42": {
     "src": "a8c0f062feb6",
@@ -5435,6 +5599,10 @@
     "src": "2eb070fe1088",
     "pl": "Niezrównane zmysły"
   },
+  "4489eb41-2728-48a6-8a6b-b13218224f17": {
+    "src": "ad5453a380b7",
+    "pl": "Raz na użycie niszczycielskiej postaci gniewnokształtny może uderzyć w ziemię. Zadaje wtedy wszystkim wrogom w promieniu 20 stóp {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom zmiennokształtnego + dodatkowe 1k6 obrażeń obuchowych za każdego trafionego wroga i {g|ConditionProne}powala{/g} ich. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} gniewnokształtnego) zmniejsza obrażenia o połowę i zapobiega powaleniu."
+  },
   "448cc6b2-521a-4dc0-bbb5-7598aba97ddd": {
     "src": "24ebd688ff45",
     "pl": "Droga uzdrowiciela: na sobie"
@@ -5478,6 +5646,10 @@
   "44efa83c-1829-4653-875d-f70632e675a7": {
     "src": "12616d2c6e8b",
     "pl": "Mutacja zarazy: Obrażenia Zręczności"
+  },
+  "44f5768a-b39e-4ef7-add8-10756e2c2a4c": {
+    "src": "4da6d7980f0a",
+    "pl": "Smoczy kształt (czarny)"
   },
   "44f98602-ae31-4ec5-8d3f-a7f0c5b126dd": {
     "src": "a44df2a4a1d2",
@@ -5827,6 +5999,10 @@
     "src": "974c3ab8b630",
     "pl": "Rozprysk"
   },
+  "48fb8252-3eef-4820-8df1-2d051eebbfda": {
+    "src": "87012280ddde",
+    "pl": "Smoczy kształt (złoty)"
+  },
   "490f5202-1c1c-4a00-9334-1864d414a6b0": {
     "src": "9b2c0747599a",
     "pl": "Na 1. poziomie magiczny zwodziciel zyskuje zdolność tworzenia połączonych czarów, które łączą efekty dwóch zwykłych czarów z jego księgi. Nie otrzymuje dodatkowych czarów za atrybuty i nie może dodawać do księgi czarów z list innych klas. Z powodu odmiennych zasad używania magii nie może wybrać klas mistyczny teurg i mistrz wiedzy.\nKażdemu połączonemu czarowi magiczny zwodziciel nadaje nazwę i zapisuje go w księdze. Taki czar ma efekty obu czarów wyjściowych, które działają po kolei, jeden po drugim.\nPołączony czar zyskuje wszystkie deskryptory czarów wyjściowych, ma poziom równy wyższemu z ich poziomów, zawsze rzuca się go w ramach akcji standardowej i nie można go modyfikować metamagią. Jeśli czary wyjściowe należą do różnych szkół magii, mają różne kształty lub wymagają różnych rzutów obronnych, magiczny zwodziciel określa te właściwości podczas tworzenia, wybierając spośród właściwości czarów wyjściowych. Wybór kształtu określa też zasięg i cele oraz to, czy na czar wpływa odporność na czary celu (jeśli czary wyjściowe mają ten sam kształt, wybierane są najlepsze z tych właściwości). Jeśli jakieś efekty połączonego czaru wymagają od celu rzutów obronnych, cel zawsze wykonuje jeden rzut, chyba że po nieudanym musi wykonać kolejny (jak w przypadku czaru widmowy zabójca).\nMagiczny zwodziciel może mieć w księdze jednocześnie do 10 połączonych czarów.\nJeśli efekty połączonego czaru mają ograniczoną maksymalną liczbę kości obrażeń, obowiązują zamiast tego następujące limity:\nCzar 1. poziomu: do 5 kości obrażeń\nCzar 2. poziomu: do 7 kości obrażeń\nCzar 3. poziomu: do 10 kości obrażeń\nCzar 4. poziomu: do 15 kości obrażeń\nCzar 5. poziomu: do 20 kości obrażeń\nCzar 6. poziomu: nieograniczona liczba kości obrażeń"
@@ -6019,6 +6195,10 @@
     "src": "79ada27bf811",
     "pl": "Strach dobrze motywuje, a niektórzy dowódcy korzystają z tego, aby inspirować swoje oddziały, i wolą to od zwykłych metod."
   },
+  "4afe3719-d92e-41ec-af40-6a75fdfc12ab": {
+    "src": "39d84c862725",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na zimno równa odporności z czarciej wytrzymałości i {g|Encyclopedia:Bonus}premia{/g} +4 do {g|Encyclopedia:Damage}rzutów na obrażenia{/g} {g|Encyclopedia:NaturalAttack}atakami naturalnymi{/g}."
+  },
   "4b215a8e-90ed-44c0-be35-a70998629061": {
     "src": "1b9c10ee57fb",
     "pl": "Na 5. poziomie inkwizytor może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} nadać jednej ze swoich broni specjalną zdolność {g|EnhancementBane}zguba{/g}.\nBroń ze zgubą świetnie sprawdza się przeciwko określonym wrogom. Przeciwko wyznaczonemu wrogowi {g|Encyclopedia:Bonus}premia{/g} broni z usprawnienia jest o +2 wyższa niż zwykle. Zadaje też takim wrogom dodatkowo {g|Encyclopedia:Dice}2k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g}.\nZdolność działa tylko wtedy, gdy bronią włada inkwizytor. Jeśli inkwizytor upuści lub straci broń, zdolność zadziała ponownie, gdy ją odzyska przed upływem czasu działania.\nZdolność działa dziennie przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi inkwizytora. Rundy nie muszą następować po sobie."
@@ -6106,6 +6286,10 @@
   "4c424758-bc7f-487e-bf4c-064d470fd0f3": {
     "src": "b38115ce717f",
     "pl": "Czar inkwizytora (5. poziom)"
+  },
+  "4c4e5221-23cf-4c65-ad27-89404a2f65b7": {
+    "src": "fb129fdc9523",
+    "pl": "Tropiciel likantrop"
   },
   "4c56cbf9-faee-4e39-9b06-cc507e613170": {
     "src": "076d6ecfa9c2",
@@ -6523,6 +6707,10 @@
     "src": "76fb290f1fa3",
     "pl": "Na 4. poziomie duelista zyskuje dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 z kompetencji do wszystkich {g|Encyclopedia:Saving_Throw}rzutów na Refleks{/g}."
   },
+  "5163be2b-fb03-4c3c-b5c6-80ca6b0c44f5": {
+    "src": "8038e05657d1",
+    "pl": "Kształt gryfa"
+  },
   "5179b421-32ae-4d6b-9e78-49dbd88e7683": {
     "src": "499af3b3d72a",
     "pl": "Na 1. poziomie tancerz czarów może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby na 1 minutę otrzymać {g|Encyclopedia:Bonus}premię{/g} +10 z usprawnienia do szybkości ruchu i premię +2 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} przeciwko {g|Encyclopedia:Attack_Of_Opportunity}atakom okazyjnym{/g}. Za każde cztery poziomy powyżej 1. tancerz czarów otrzymuje kolejne +10 z usprawnienia do szybkości i +2 do KP przeciwko atakom okazyjnym. Od 5. poziomu tancerz czarów może raz na taniec czarów w ramach akcji szybkiej rzucić na siebie {g|SpellsBlur}rozmycie{/g} lub {g|SpellsHaste}przyspieszenie{/g}. Efekty te trwają 1 {g|Encyclopedia:Combat_Round}rundę{/g}. Od 9. poziomu może zamiast tego raz podczas tańca czarów w ramach akcji szybkiej użyć {g|SpellsDimensionDoor}drzwi przez wymiary{/g} jako {g|Encyclopedia:Special_Abilities}zdolności czaropodobnej{/g}. Od 13. poziomu może zamiast tego w ramach akcji szybkiej zyskać {g|SpellsFreedomOfMovement}swobodę ruchów{/g} na {g|Encyclopedia:Dice}1k4{/g} rundy."
@@ -6534,6 +6722,10 @@
   "51adddc9-921a-49b6-8ac0-39ace46975f7": {
     "src": "fddb718e41ec",
     "pl": "Kinetycy, którzy skupiają się na żywiole powietrza, nazywani są aerokinetykami. Aerokinetycy często władają prądami powietrza lub elektrycznością i specjalizują się w zwinności i walce na dystans."
+  },
+  "51b39820-7f22-4819-afdb-dbcb363fefb3": {
+    "src": "cb559bdf21fb",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}16k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} w stożku o długości 50 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę. Wrogów, którym nie powiedzie się rzut obronny, pokrywa lód: są {g|ConditionParalyzed}sparaliżowani{/g} i w każdej {g|Encyclopedia:Combat_Round}rundzie{/g} otrzymują 1 punkt obrażeń od zimna na poziom zmiennokształtnego. W każdej rundzie takie stworzenie wykonuje rzut na Wytrwałość przeciwko {g|Encyclopedia:DC}ST{/g} zionięcia, aby skruszyć lód."
   },
   "51b6012a-4441-4b8f-955b-c242cc982ce2": {
     "src": "c00764c869de",
@@ -6663,6 +6855,10 @@
     "src": "6c6eb472353f",
     "pl": "Premia do atrybutu towarzysza: Charyzma"
   },
+  "535ca984-bb6e-4a5a-960d-4768bc67f247": {
+    "src": "7257b3a9cccb",
+    "pl": "Czarci aspekt"
+  },
   "5373f21f-5338-4eaa-b07f-fcabffe8e2f0": {
     "src": "7cd5b1a420f0",
     "pl": "Domena szaleństwa"
@@ -6682,6 +6878,10 @@
   "539e9d53-10e9-4e8b-b062-4e497adfb61a": {
     "src": "f12c9a8b8c53",
     "pl": "Odporny dotyk"
+  },
+  "53c76e14-b7b9-4d91-bc71-b6ab239f2783": {
+    "src": "ff1c6acaf3dd",
+    "pl": "Baśniowy kształt"
   },
   "53e97500-fdb5-42fa-b507-75e35a67fc1b": {
     "src": "c274cc8b04d4",
@@ -6762,6 +6962,10 @@
   "54cbf951-aac9-4a0b-b882-878f102dac81": {
     "src": "dc3b1aa82587",
     "pl": "Magiczna broń (+4)"
+  },
+  "54cf08b9-b0cb-4715-833f-1c0e947bd48c": {
+    "src": "fcb4e361176a",
+    "pl": "Pokrycie żółcią"
   },
   "54cfef1d-644d-46a6-a735-fef35fcd0dd7": {
     "src": "85856091fe2c",
@@ -7171,6 +7375,10 @@
     "src": "406ba81d42f1",
     "pl": "Magus może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wydać 1 punkt z puli magii, aby do końca swojej tury otrzymać do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g} {g|Encyclopedia:Bonus}premię{/g} z intuicji równą swojej premii z {g|Encyclopedia:Charisma}Charyzmy{/g}."
   },
+  "5a53c3cf-f133-4b46-bbc4-5140625e5e8f": {
+    "src": "77576189af1d",
+    "pl": "Potężniejsza smocza przemiana"
+  },
   "5a6a7ea7-7ee7-48d3-b491-06de853a6596": {
     "src": "5c85574058ce",
     "pl": "Łaska: przerażenie"
@@ -7319,6 +7527,10 @@
     "src": "71223444cba2",
     "pl": "Wędrujące umiejętności"
   },
+  "5c34e6d8-ee06-4ab0-8638-468ef9a821c6": {
+    "src": "92e6911c97ce",
+    "pl": "Smoczy kształt (mosiężny)"
+  },
   "5c3e1140-3822-44df-9bb6-047b7f9c2d10": {
     "src": "2139644475c7",
     "pl": "Na 5. poziomie krwawemu jeźdźcowi zaczyna służyć dziki wierzchowiec. Działa to jak zwierzęcy towarzysz druida, a efektywny poziom druida jest równy poziomowi furiata krwi – 4. Towarzysz musi się nadawać na wierzchowca, którego jeździec może dosiadać. Podczas krwawego szału jeźdźca wierzchowiec otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g}."
@@ -7426,6 +7638,10 @@
   "5d4772ba-d3cf-435f-ac7a-5103e8ac76c4": {
     "src": "b0112c8cb288",
     "pl": "Zmieniasz się w dużego niedźwiedzia. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Dexterity}Zręczności{/g} i premię +4 z naturalnego pancerza postaci do {g|Encyclopedia:Armor_Class}KP{/g}. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Masz też dwa ataki pazurami ({g|Encyclopedia:Dice}1k6{/g}), jeden atak ugryzieniem (1k6) i zdolność Rozszarpanie.\nRozszarpanie: Gdy niedźwiedź trafi przeciwnika oboma pazurami, zadaje mu dodatkowo 1k6 plus 1,5-krotność swojego modyfikatora Siły {g|Encyclopedia:Damage_Type}obrażeń ciętych{/g}. Te dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} może zadać tylko raz na {g|Encyclopedia:Combat_Round}rundę{/g}."
+  },
+  "5d477ba2-e7e7-443e-bb3f-74780a881054": {
+    "src": "f97e08e48adc",
+    "pl": "Naelektryzowanie"
   },
   "5d4b3df1-9292-44a1-ac37-5ccec7d2180a": {
     "src": "d2250a10a72d",
@@ -8063,6 +8279,10 @@
     "src": "918dc1b6a529",
     "pl": "Bitewny uzdrowiciel"
   },
+  "65b8d50c-24e9-45d9-98c2-d027086a0d9d": {
+    "src": "2e7d768d4486",
+    "pl": "Rozgrzanie"
+  },
   "65ca5e3b-26f5-4e15-8d84-043169b8c8a6": {
     "src": "21654fa33f57",
     "pl": "{g|Encyclopedia:Speed}Szybkość{/g} furiata krwi na lądzie jest o 10 stóp większa niż typowa dla jego {g|Encyclopedia:Race}rasy{/g}. Działa to tylko wtedy, gdy nie nosi on pancerza lub ma lekki albo średni pancerz i nie dźwiga ciężkiego ładunku. Tę {g|Encyclopedia:Bonus}premię{/g} dolicza się przed zmianą szybkości z powodu pancerza lub obciążenia. Kumuluje się ona z innymi premiami do szybkości na lądzie."
@@ -8202,6 +8422,14 @@
   "6779ebf1-b9b0-46bd-8f4a-97f693ab2ce8": {
     "src": "b6756995c10b",
     "pl": "Kwasowa skóra"
+  },
+  "6780fc28-35b6-4650-a4a7-1bfed1ed1350": {
+    "src": "d46246e732be",
+    "pl": "Smoczy kształt (biały)"
+  },
+  "67914aeb-6f34-412d-bd03-e12440e3e995": {
+    "src": "81e066f0bd64",
+    "pl": "Na 4. poziomie kamienne aspekty dzikiego wizerunku nie potrzebują już do działania nawet pozorów ciała i krwi. Gdy dziki wizerunek przyjmuje mniejszy lub większy aspekt albo zmienia się w jeden ze swoich aspektów za pomocą zwierzęcej postaci, zyskuje dodatkowo zdolność {g|FeatureFerocity}zaciekłość{/g} i 25% szans na zignorowanie {g|Encyclopedia:Critical}trafienia krytycznego{/g} lub {g|Encyclopedia:Damage}obrażeń{/g} precyzyjnych. Nie kumuluje się to z właściwością pancerza fortyfikacja i podobnymi efektami.\nNa 9. poziomie szansa rośnie do 50%, a dziki wizerunek zyskuje niewrażliwość na petryfikację.\nNa 15. poziomie szansa rośnie do 75%, a dziki wizerunek zyskuje niewrażliwość na efekty krwawienia.\nZastępuje to instynkt obronny."
   },
   "67a97c6d-bae5-4024-84bb-c4c7fbcfa96b": {
     "src": "ac6936a969dd",
@@ -8486,6 +8714,18 @@
   "6a5b9336-0e54-4151-a19f-5470944245a0": {
     "src": "9de024293a4d",
     "pl": "Magus urocznik odkrył, jak za pomocą puli magii odtwarzać uroki wiedźm. Potrafi rzucać uroki na przyjaciół i wrogów, przeklinać tych, których trafi, a do swoich czarów dodaje wiele klątw i szkodliwych zaklęć."
+  },
+  "6a63a7e3-71b7-46a3-80d8-79ddae72728c": {
+    "src": "e3fd16fd0ad4",
+    "pl": "Zmiennokształtny o sercu gryfa leci prosto na przeciwnika. Zdolność działa i liczy się jak szarża, ale nie wymaga wolnej drogi do celu i można jej używać tylko w walce. {g|Encyclopedia:Attack}Atak{/g} ten daje też dodatkową {g|Encyclopedia:Bonus}premię{/g} +2 do rzutów na atak i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} w ramach szarży.\nSzarża to specjalna {g|Encyclopedia:CA_Types}akcja{/g}, która pozwala przemieścić się na odległość do dwukrotnej zwykłej {g|Encyclopedia:Speed}szybkości{/g} i zaatakować w tej samej akcji.\nRuch musi nastąpić przed atakiem, nie po nim. Musisz przebyć co najmniej 10 stóp, prosto w stronę wybranego przeciwnika.\nPo ruchu możesz wykonać pojedynczy {g|Encyclopedia:MeleeAttack}atak wręcz{/g}. Otrzymujesz premię +2 do rzutu na atak, a do początku swojej następnej tury {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}."
+  },
+  "6a655515-315f-49f1-b013-aa63a8fc5f40": {
+    "src": "2666a3a38dbe",
+    "pl": "Stwardniała skóra"
+  },
+  "6a6785fd-7925-41b8-a46e-0620d8116109": {
+    "src": "beebda5750cc",
+    "pl": "Na 1. poziomie dotknięty likantropią może przyjmować mniejszą formę dziennie przez liczbę minut równą 3 + jego poziom zmiennokształtnego. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie. Przyjęcie mniejszej formy to {g|Encyclopedia:Swift_Action}akcja szybka{/g}, a zakończenie efektu to {g|Encyclopedia:Free_Action}akcja darmowa{/g}. W tej formie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 wrodzoną do {g|Encyclopedia:Strength}Siły{/g}, {g|Encyclopedia:Dexterity}Zręczności{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}. Na 8. poziomie premia rośnie do +4, a na 16. do +6."
   },
   "6a6ab2a6-dfdf-465c-ac55-c9bf836935f6": {
     "src": "03d683e3a2d1",
@@ -9311,6 +9551,10 @@
     "src": "e26f3cb6768d",
     "pl": "Stabilność kamienia"
   },
+  "74778ca3-07d8-4bc4-9324-e0551b7eed76": {
+    "src": "c331b1e64abd",
+    "pl": "Smoczy kształt (czerwony)"
+  },
   "747f675a-2768-4051-ad1b-2098f827deac": {
     "src": "925dc4d59371",
     "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g}. Można go wybrać z następującej listy: Szarża byka, Większa szarża byka, Ulepszona walka na ślepo, Walka na ślepo, Większa walka na ślepo."
@@ -9511,6 +9755,10 @@
     "src": "d3ba8995dbea",
     "pl": "Na 15. poziomie kawalerzysta może raz dziennie rzucić wyzwanie rycerza. Działa ono jak zwykłe wyzwanie, ale kawalerzysta dodaje modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g} do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} przeciwko celowi. Otrzymuje też {g|Encyclopedia:Bonus}premię{/g} +4 z okoliczności do rzutów na potwierdzenie {g|Encyclopedia:Critical}trafień krytycznych{/g} przeciwko niemu."
   },
+  "77313fd7-1c71-47e5-b270-d57e7cdc2960": {
+    "src": "8ca0d5c6966f",
+    "pl": "Smoczy kształt (zielony)"
+  },
   "7731f512-dbdf-4291-8380-328187006cfc": {
     "src": "d3baf8f32245",
     "pl": "Dodatkowy czar: odporność na energię"
@@ -9663,6 +9911,10 @@
     "src": "9dc5bb9831ed",
     "pl": "Karząca przemiana"
   },
+  "7920352f-cfc6-458d-ac01-85d3a831a195": {
+    "src": "960ce6661717",
+    "pl": "Zdolność ta odblokowuje aspekt dumnego i nieustraszonego gryfa, stworzenia oddanego ochronie swojego terytorium. W wielu kulturach te królewskie bestie są czczone jako symbole wolności i siły. Zmiennokształtny o sercu gryfa może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} przyjąć aspekt gryfa i jego cechy. W tej formie zyskuje aurę, która daje jemu i sojusznikom w promieniu 30 stóp {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom strachu. Otrzymuje też premię +2 wrodzoną do {g|Encyclopedia:Strength}Siły{/g}. Dziennie może utrzymywać tę formę przez liczbę minut równą 3 + swój poziom zmiennokształtnego. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie.\nNa 5. poziomie wyrasta mu para ptasich skrzydeł, które dają mu niewrażliwość na efekty związane z gruntem.\nNa 10. poziomie premia do Siły rośnie do +4, a aura daje jemu i sojusznikom niewrażliwość na strach.\nNa 15. poziomie premia do Siły rośnie do +6, a on otrzymuje premię +4 wrodzoną do rzutów na Wolę.\nNa 20. poziomie premia do Siły rośnie do +8, wrodzona premia do rzutów na Wolę do +6, a on zyskuje odporność na efekty utrudniające ruch (jak dzięki czarowi {g|SpellsFreedomOfMovement}swoboda ruchów{/g}).\nZmienia to i zastępuje wszystkie ulepszenia aspektu zmiennokształtnego."
+  },
   "792c15ae-e0b0-43e5-b623-ff6001c5dd41": {
     "src": "76ca965f1633",
     "pl": "Stworzenie zarażone zarazą Abaddonu odczuwa drętwotę i sztywność. Liczy się jako {g|Encyclopedia:Flat_Footed}zaskoczone{/g} i nie otrzymuje {g|Encyclopedia:Bonus}premii{/g} ze {g|Encyclopedia:Dexterity}Zręczności{/g} do {g|Encyclopedia:Armor_Class}KP{/g}, nawet jeśli ma nieprawdopodobny unik. Nie może też wykonywać {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
@@ -9791,6 +10043,10 @@
     "src": "a48359a8655b",
     "pl": "Kapłan równowagi"
   },
+  "7afaece6-b4c0-4514-a9b4-2583abd8b670": {
+    "src": "7751a0376772",
+    "pl": "Nie wszyscy zmiennokształtni reprezentują równowagę natury. Gniewnokształtny to uosobienie jej niszczycielskiej siły, dzika i nieokiełznana machina zagłady napędzana gniewem. Gniewnokształtni wpadają w krwawy amok i sieją spustoszenie jak niepowstrzymane klęski żywiołowe."
+  },
   "7b1f9cd0-17af-473b-850a-20350d51676b": {
     "src": "52c829511371",
     "pl": "Zmysł taktyczny: zniszczenie"
@@ -9798,6 +10054,10 @@
   "7b251f9e-fe34-4cd4-b2cf-459c2dae56a1": {
     "src": "149338a09ee9",
     "pl": "Pożarte ciało: przybysz (chaotyczny)"
+  },
+  "7b5b12bd-6496-4fd1-acdb-738ad8914334": {
+    "src": "0b9a7a127d4d",
+    "pl": "Aspekt gryfa"
   },
   "7b5eb256-59a4-4cae-994b-4a8e386b3b61": {
     "src": "8fa48d329670",
@@ -9842,6 +10102,10 @@
   "7bd8e612-62f6-433a-a24a-820cc0e014fd": {
     "src": "2ff6a83d3705",
     "pl": "Wyrocznia z tajemnicą przodków dodaje do umiejętności klasowych wszystkie {g|Encyclopedia:Skills}umiejętności{/g} z grup Wiedza i Znawstwo."
+  },
+  "7bdf226a-ace1-4044-b5a5-6ec69ec5a139": {
+    "src": "ffd803b37b20",
+    "pl": "Stajesz się {g|Encyclopedia:Size}dużym{/g} smokokształtnym stworzeniem. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i odporność na jeden żywioł. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k6), dwa dodatkowe ataki skrzydłami (1k8) (dodatkowe ataki nie korzystają z pazurów zmiennokształtnego) i jedno uderzenie ogonem (1k8). Zionięcie i odporność zależą od rodzaju smoka, którego postać przybierasz. Możesz używać zionięcia tylko raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Każde zionięcie zadaje 8k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę."
   },
   "7be02c33-2ce9-4d5d-a866-94f5d9212667": {
     "src": "f61a60c56d64",
@@ -10315,6 +10579,10 @@
     "src": "2dbc3d34b9ea",
     "pl": "Jedną nogą w grobie"
   },
+  "81a80d7a-901e-41b6-888b-5d0d6504afe2": {
+    "src": "c46e6bd3cfe2",
+    "pl": "Na 9. poziomie baśniowy zmiennokształtny zyskuje drugi aspekt, wybrany spośród zwierzęcych aspektów zwykle dostępnych dla zmiennokształtnych. Gdy za pomocą aspektu zmiennokształtnego przyjmuje baśniowy aspekt, może wybrać drugi aspekt i przyjąć też jego mniejszą formę, dzięki czemu łączy baśniowy aspekt z dostępnymi aspektami zwierzęcymi.\nZmienia to aspekt chimery."
+  },
   "81c0bfd5-6acc-4090-a424-d4ac1ecfc7dc": {
     "src": "d940964e34aa",
     "pl": "Infuzja wampiryczna"
@@ -10362,6 +10630,10 @@
   "8243870b-c011-42f5-839c-45fa074c0029": {
     "src": "cc42d2f46939",
     "pl": "Alchemiczne zamroczenie"
+  },
+  "82533b82-a8c6-4ced-ae9d-5151210bb423": {
+    "src": "2f2b6a5fcaac",
+    "pl": "Na 19. poziomie grzmotnięcia omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/adamantyt i N/—."
   },
   "8253b2ce-8f78-4d20-acab-2f80f822a953": {
     "src": "b5618f3a051f",
@@ -10555,6 +10827,10 @@
     "src": "e0d65739ef4e",
     "pl": "Na 20. poziomie umysł zaklinacza spokoju całkowicie się zmienia. Staje się niewrażliwy na {g|ConditionConfusion}zdezorientowanie{/g} i efekty wpływające na umysł, a także liczy się jako przybysz."
   },
+  "855081b3-1c9a-43c5-9073-4cb7b8dedc85": {
+    "src": "4da6d7980f0a",
+    "pl": "Smoczy kształt (czarny)"
+  },
   "8551d13f-3e23-4055-9bdb-310c84980f57": {
     "src": "06d85f301566",
     "pl": "Na 4. poziomie zyskujesz odporność 5 na swój rodzaj energii i {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}. Na 8. poziomie {g|Encyclopedia:Energy_Resistance}odporność{/g} na energię rośnie do 10, a premia z naturalnego pancerza do KP do +2. Na 16. poziomie premia z naturalnego pancerza rośnie do +4."
@@ -10570,6 +10846,10 @@
   "8582477d-68e6-418a-b9c2-4849a07ca4a9": {
     "src": "7645d739b936",
     "pl": "Potężniejszy mutagen: zręczność i siła"
+  },
+  "8587b03c-87d3-475c-bc28-415edb750a26": {
+    "src": "0d0515450720",
+    "pl": "Porażenie prądem"
   },
   "8589ff36-94ea-499f-bad7-b6920974b580": {
     "src": "be8f44ca4447",
@@ -10626,6 +10906,10 @@
   "8601c10b-8db3-4e5e-87a6-be694e6a421b": {
     "src": "44a911c5430b",
     "pl": "Na 3. poziomie boski strażnik może przechwytywać {g|Encyclopedia:Attack}ataki{/g} wymierzone w cel jego boskiej przysięgi, jakby miał {g|Encyclopedia:Feat}atuty{/g} Ochroniarz i Przyjęcie ciosu. Aura odwagi boskiego strażnika nie daje {g|Encyclopedia:Bonus}premii{/g} sojusznikom w promieniu 10 stóp, ale nadal zapewnia jemu niewrażliwość na efekty strachu."
+  },
+  "8628bf67-ee98-455f-94c4-ed3b7b246e01": {
+    "src": "033d7c488369",
+    "pl": "Na 20. poziomie gniewnokształtny otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Strength}Siła{/g}, a w niszczycielskiej postaci {g|Encyclopedia:Improved_NaturalAttack}ulepszony atak naturalny{/g} dla grzmotnięcia. Jego szał liczy się teraz jako niszczycielski szał, jak zdolność barbarzyńcy o tej nazwie, a kość {g|Encyclopedia:Damage}obrażeń{/g} uderzenia w ziemię rośnie do {g|Encyclopedia:Dice}k10{/g}."
   },
   "863a7afe-c08a-440c-874a-f0cc1e8f117c": {
     "src": "50733fd759b3",
@@ -10850,6 +11134,10 @@
   "88fcbdde-1df5-4bbe-bec0-429affcb0565": {
     "src": "1df3854faa1e",
     "pl": "Niewrażliwy szaleniec"
+  },
+  "8903fb2c-3ce8-49bd-80a7-60534bc72112": {
+    "src": "463919109296",
+    "pl": "Potężniejsze uderzenie w ziemię"
   },
   "890453ef-55cc-406e-9c09-5591cb131476": {
     "src": "1908b83e7400",
@@ -11171,6 +11459,10 @@
     "src": "eb1e1c29824f",
     "pl": "Na 10. poziomie wszystkie stworzenia przywołane przez dziecko zimy zyskują {g|Encyclopedia:Energy_Resistance}odporność{/g} na zimno 10 i efekty {g|Encyclopedia:Spell}czaru{/g} mruganie."
   },
+  "8c6fbf06-1e00-4648-bc0f-8a42d6081305": {
+    "src": "52c56b2af696",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
+  },
   "8c80b9f8-b995-4f7f-93ba-b0dff1249ced": {
     "src": "791755d7daf6",
     "pl": "Na 1. poziomie szaman tworzy bliską więź ze zwierzęciem duchowym związanym z wybranym duchem. Zwierzę to jest jego łącznikiem ze światem duchów i prowadzi go ścieżką oświecenia. Pomaga mu też, zapewniając {g|Encyclopedia:Special_Abilities}zdolność specjalną{/g}. Szaman musi codziennie obcować ze swoim zwierzęciem duchowym, aby przygotować {g|Encyclopedia:Spell}czary{/g}."
@@ -11230,6 +11522,10 @@
   "8d368f6c-d645-4670-b5b8-c5e52ef2878c": {
     "src": "68f6d2a0d595",
     "pl": "{g|Encyclopedia:Size}Rozmiar{/g}: średni\n{g|Encyclopedia:Speed}Szybkość{/g}: 40 stóp\n{g|Encyclopedia:Armor_Class}KP{/g}: +4 z naturalnego pancerza\n{g|Encyclopedia:Attack}Ataki{/g}: ugryzienie ({g|Encyclopedia:Dice}1k6{/g}), 2 pazury (1k4)\n{g|Encyclopedia:Ability_Scores}Atrybuty{/g}: {g|Encyclopedia:Strength}Siła{/g} 13, {g|Encyclopedia:Dexterity}Zręczność{/g} 17, {g|Encyclopedia:Constitution}Kondycja{/g} 13, {g|Encyclopedia:Intelligence}Inteligencja{/g} 2, {g|Encyclopedia:Wisdom}Roztropność{/g} 15, {g|Encyclopedia:Charisma}Charyzma{/g} 10\nCechy specjalne: {g|Encyclopedia:Scent}węch{/g}\nNa 7. poziomie smilodon staje się duży i zyskuje Siłę +8, Zręczność –2, Kondycję +4, +2 do {g|Encyclopedia:Bonus}premii{/g} z naturalnego pancerza do KP, zdolności {g|FeaturePounce}skok{/g} i {g|Encyclopedia:Rake}rozszarpywanie{/g} oraz zdolność {g|FeatureGrab}chwyt{/g} przy atakach pazurami."
+  },
+  "8d37493e-0a38-49c0-9f3c-6e800fe7f80f": {
+    "src": "213eab35b91b",
+    "pl": "Dotknięty likantropią może wydać jedno użycie zwierzęcej postaci, aby wydać z siebie gromki ryk. Wszyscy wrogowie w stożku o długości 30 stóp muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 12 + połowa poziomu dotkniętego likantropią + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}), bo inaczej będą {g|ConditionShaken}wstrząśnięci{/g} przez liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą jego poziomowi. Przez ten sam czas dotknięty likantropią otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu."
   },
   "8d398108-7b8e-4bcf-8830-68a99fa625bd": {
     "src": "199fc19afedc",
@@ -11326,6 +11622,10 @@
   "8de8bd9a-9eb2-41f8-a2f1-5d9b7abd5555": {
     "src": "b8af0123ef13",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} szaman może wykonać {g|Encyclopedia:TouchAttack}atak dotykowy{/g} wręcz, który zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} + 1 punkt za każde 2 posiadane poziomy szamana. Szaman może używać tej zdolności dziennie tyle razy, ile wynosi 3 + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}. Na 11. poziomie każda broń, którą włada, liczy się jako broń porażająca."
+  },
+  "8e002bda-34a5-411d-a784-7e68533f622f": {
+    "src": "dba97aa20044",
+    "pl": "Zmiennokształtny smoczej krwi może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} tymczasowo nasycić ciało smoczym majestatem. Gdy uruchamia tę zdolność, musi wybrać jeden z rodzajów smoków chromatycznych lub metalicznych. Od wybranego rodzaju smoka zależą odporności i rodzaj {g|Encyclopedia:Damage}obrażeń{/g} smoczego aspektu. W tej formie zyskuje zdolność {g|Encyclopedia:Scent}węch{/g} i {g|Encyclopedia:Energy_Resistance}odporność{/g} 5 na energię właściwą dla wybranego smoka. Gdy dzięki odporności lub niewrażliwości ze smoczego aspektu uniknie obrażeń, {g|Encyclopedia:Healing}leczy się{/g} o liczbę {g|Encyclopedia:HP}punktów wytrzymałości{/g} równą liczbie unikniętych obrażeń. Dziennie może utrzymywać tę formę przez liczbę minut równą 3 + swój poziom zmiennokształtnego. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie. Przy każdym użyciu tej zdolności zmiennokształtny smoczej krwi może wybrać inny rodzaj smoka, ale aby go zmienić, musi zakończyć obecny smoczy aspekt i uruchomić zdolność ponownie. {g|Encyclopedia:Alignment}Źli{/g} zmiennokształtni smoczej krwi mogą wybierać tylko smoki chromatyczne, dobrzy tylko metaliczne, a neutralni dowolny rodzaj."
   },
   "8e08dcf0-efe8-432b-8635-eb805732db1f": {
     "src": "810853ec1122",
@@ -11767,6 +12067,10 @@
     "src": "824371454cf4",
     "pl": "Rezerwuar magii"
   },
+  "9340c61f-fd2d-4b35-9562-bd90f15c4b77": {
+    "src": "24d75f1669ee",
+    "pl": "Smoczy aspekt: uniwersalny"
+  },
   "934c0be9-c3c2-4e45-84e6-abaa38809e10": {
     "src": "80b6e946a04c",
     "pl": "W ramach {g|Encyclopedia:Move_Action}akcji ruchu{/g} pożeracz ciał może trysnąć krwią w linii o długości 60 stóp. Stworzenia na obszarze muszą wykonać udany {g|Encyclopedia:Saving_Throw}rzut obronny na Wytrwałość{/g}, bo inaczej zadziała na nie czar {g|SpellsBalefulPolymorph}zgubna polimorfia{/g} na liczbę {g|Encyclopedia:Combat_Round}rund{/g} równą poziomowi pożeracza ciał."
@@ -11855,6 +12159,10 @@
     "src": "d5d798d23f33",
     "pl": "Na 1. poziomie kinetyczny rycerz zyskuje infuzję formy Kinetyczne ostrze, która kosztuje 0 punktów przepalenia zamiast 1. Nie może używać kinetycznego podmuchu bez tej infuzji lub infuzji, która jej wymaga."
   },
+  "94a4dbc7-00f8-4711-9658-ae6cfffc34db": {
+    "src": "b10de03eaf82",
+    "pl": "Większa forma likantropa"
+  },
   "94a5cc46-0325-4afc-8b2b-09e044b72b5b": {
     "src": "83c50aed5bea",
     "pl": "Dzika przemiana I"
@@ -11895,6 +12203,10 @@
     "src": "5a9f42fbc373",
     "pl": "Żywioł: woda"
   },
+  "954cd509-ff83-4e30-bd10-470a4402c5bd": {
+    "src": "a56f2b0179a9",
+    "pl": "Czarcia chimera"
+  },
   "9554114f-ff0b-4471-85a6-e7a1f3e9cecc": {
     "src": "e1a888e9b7a0",
     "pl": "Tysiąc chorób"
@@ -11922,6 +12234,10 @@
   "95a5fa3e-2fc8-447a-906d-07fac2a291a3": {
     "src": "8c11e8fba0d9",
     "pl": "Biegłości kinetycznego strzelca"
+  },
+  "95d3aa65-0f1a-48bb-8c19-f2c104b69260": {
+    "src": "bb32877d8467",
+    "pl": "Na 1. poziomie dotknięty likantropią może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} za pomocą zwierzęcej postaci zmienić się w szczurołaka. W tej postaci zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 1/srebro, dwa ataki pazurami ({g|Encyclopedia:Dice}1k4{/g}), ugryzienie (1k6), darmową próbę rozbrojenia przy ugryzieniu oraz Zerwanie się, jak talent łotrzyka o tej nazwie. Może też w tej postaci wykonywać ataki z zaskoczenia (1k6 {g|Encyclopedia:Damage}obrażeń{/g}), jak zdolność łotrzyka o tej nazwie. Zdolność trwa 1 godzinę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Zdolności tej może używać raz dziennie, a na 8. i 12. poziomie o jeden raz dziennie więcej. Na 8. poziomie obrażenia z zaskoczenia rosną do 2k6, a RO do 3/srebro. Zyskuje też zwierzęcy ryk i Osłabiającą ochronę ranę, jak talent łotrzyka o tej nazwie. Na 15. poziomie obrażenia z zaskoczenia rosną do 3k6, a RO do 5/srebro. Zyskuje też Okaleczający cios i Oportunistę, jak talenty łotrzyka o tych nazwach."
   },
   "95d94527-ee9b-49da-ad85-93c282f73995": {
     "src": "2c7771aacc39",
@@ -12015,6 +12331,10 @@
     "src": "c140042ae6b7",
     "pl": "Gdy postać wykonuje atak z zaskoczenia przeciwko stworzeniu z {g|Encyclopedia:Damage_Reduction}redukcją obrażeń{/g}, jej {g|Encyclopedia:Attack}atak{/g} zmniejsza tę redukcję na dwie {g|Encyclopedia:Combat_Round}rundy{/g} o liczbę równą poziomowi postaci. Ta {g|Encyclopedia:Penalty}kara{/g} do redukcji obrażeń się nie kumuluje."
   },
+  "96e93b6f-9516-4289-b933-684e53a0700f": {
+    "src": "d4583216af73",
+    "pl": "Skóra likantropa"
+  },
   "96ec3b43-5c4c-4933-b815-d344fc484abd": {
     "src": "d3781ba24243",
     "pl": "Biegłości arkanisty"
@@ -12094,6 +12414,10 @@
   "97ef1f19-df04-4dc7-a5ed-cf572afaa0c7": {
     "src": "fe66cd999c32",
     "pl": "Na 6. poziomie przyzywacz gromów potrafi wzbudzić wściekły szał we wszystkich wrogach w promieniu 30 stóp. Efekt działa jak czar {g|SpellsRage}szał{/g} i trwa, dopóki cel słyszy występ przyzywacza. Działa także na niechętne stworzenia, jeśli nie powiedzie im się {g|Encyclopedia:Saving_Throw}rzut obronny na Wolę{/g} ({g|Encyclopedia:DC}ST{/g} 10 + 1/2 poziomu przyzywacza + jego modyfikator {g|Encyclopedia:Charisma}Charyzmy{/g}).\nUdany rzut sprawia, że cel jest niewrażliwy na tę moc przez 24 godziny. Przyzywacz gromów nie może obrać za cel samego siebie.\nKażde objęte efektem stworzenie otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z morale do {g|Encyclopedia:Strength}Siły{/g} i {g|Encyclopedia:Constitution}Kondycji{/g}, premię +1 z morale do rzutów na Wolę i {g|Encyclopedia:Penalty}karę{/g} –2 do {g|Encyclopedia:Armor_Class}KP{/g}, a także nie może rzucać czarów."
+  },
+  "97f1949c-0237-4cf6-81fe-ba4b7cbea80e": {
+    "src": "a16e7d053cae",
+    "pl": "Na 11. poziomie {g|Encyclopedia:Damage}obrażenia{/g} grzmotnięć rosną do {g|Encyclopedia:Dice}1k8{/g} (1k6, jeśli jest {g|Encyclopedia:Size}mały{/g})."
   },
   "97f5802b-1ebc-4ba3-a35a-ab330ad82668": {
     "src": "feb3b708d4c8",
@@ -12267,6 +12591,10 @@
     "src": "f1c3192611b5",
     "pl": "Sensei to otoczony czcią nauczyciel, który przekazuje nauki o jedności umysłu, ciała i ducha, a od czasu do czasu subtelnie i szybko udziela upomnienia. Nie używa mądrości tylko dla własnej korzyści, lecz doskonali nią tych, którzy go otaczają."
   },
+  "99dba806-38fd-40fd-bffb-8c8de174a852": {
+    "src": "cd47a166a5b2",
+    "pl": "Skucie lodem"
+  },
   "99e86f4d-f8e5-4f06-8e3f-ffc4028b9f69": {
     "src": "f06329e892bd",
     "pl": "Gdy rzucasz {g|Encyclopedia:Spell}czar{/g} {g|Encyclopedia:Healing}leczący{/g} rany, możesz zużyć dwa miejsca na czary, aby rzucić go w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}, jak {g|Encyclopedia:Feat}atutem{/g} {g|FeatureQuickenSpell}Przyspieszenie czaru{/g}. Nie zwiększa to poziomu czaru. Na 7. poziomie możesz używać tej zdolności raz dziennie i jeden raz więcej za każde cztery poziomy powyżej 7. Objawienie to można wybrać od 7. poziomu (jako objawienie tajemnicy bitwy)."
@@ -12335,6 +12663,10 @@
     "src": "e94da060cc2a",
     "pl": "Potężniejszy totem czarta"
   },
+  "9a9d66bf-20cc-4afb-8fbf-e8f72c5c4fe2": {
+    "src": "4e52c36a26c0",
+    "pl": "Baśniowa przemiana"
+  },
   "9aa05bbf-db52-43dc-a9c1-7342fa6c3b25": {
     "src": "83433f6a11af",
     "pl": "Na 4. poziomie poganiacz może obdarzyć sojuszników (i siebie) aspektem dzikiego zwierzęcia. W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wybiera totem zwierzęcy i zapewnia jego zdolności wszystkim sojusznikom w promieniu 30 stóp. Poza tym działa to jak {g|Encyclopedia:Spell}czar{/g} {g|SpellsAnimalAspect}zwierzęcy aspekt{/g}. Zdolności może używać dziennie przez 10 minut na poziom druida. Czas ten nie musi być ciągły, ale trzeba go zużywać po 10 minut. Jeśli użyje zdolności, aby zapewnić nowy aspekt, poprzedni natychmiast się kończy."
@@ -12382,6 +12714,10 @@
   "9b1a0ba1-2f72-473f-aa69-ca3d524270b5": {
     "src": "6d5372432d12",
     "pl": "Na 2. poziomie prorok pomoru zyskuje urok zaraza Abaddonu i wybiera jedną z jej mutacji. Na 6. poziomie i co 4 następne poziomy wybiera dodatkową mutację tego uroku. Zastępuje to wybór uroku na 2., 10., 14. i 18. poziomie oraz właściwość klasową wędrujący urok."
+  },
+  "9b1d9507-e28c-4e4f-b924-bf2f3f9741ef": {
+    "src": "390ee5e96970",
+    "pl": "Stopiony pancerz"
   },
   "9b4d195c-3a40-479d-a87e-af09eeeb303d": {
     "src": "2dd4e6b11cd3",
@@ -12470,6 +12806,10 @@
   "9c6c43c3-46e0-4e6f-9931-dcc914eed6a1": {
     "src": "ac51fc730912",
     "pl": "Trening finezji (sai)"
+  },
+  "9c6fbc4a-f55f-44f7-b2bc-a86d3b1afdac": {
+    "src": "bd6352169b4b",
+    "pl": "Zmiennokształtnych, którzy przejmują cechy likantropów, czy to dzięki dziedzictwu, czy w sposób nadprzyrodzony, nazywa się dotkniętymi likantropią."
   },
   "9c7064b2-4c5b-42d6-af72-a753258df26e": {
     "src": "13217445c293",
@@ -12599,6 +12939,10 @@
     "src": "840b29931042",
     "pl": "Na 8. poziomie tancerz płomieni dodaje do znanych {g|Encyclopedia:Spell}czarów{/g} barda {g|SpellsBurningHands}płonące dłonie{/g}, {g|SpellsBurningArc}płonący łuk{/g} i {g|SpellsFireball}kulę ognia{/g} (odpowiednio jako czary 1., 2. i 3. poziomu)."
   },
+  "9e371559-061f-4b1c-af39-c43720962438": {
+    "src": "7f8ba42c2c36",
+    "pl": "Na 14. poziomie czarcia chimera daje czarciemu zmiennokształtnemu dodatkowe premie podane poniżej.\nDaemon: {g|Encyclopedia:Bonus}Premia{/g} +4 wrodzona do {g|Encyclopedia:Constitution}Kondycji{/g} i niewrażliwość na choroby.\nDemon: Premia +4 wrodzona do {g|Encyclopedia:Strength}Siły{/g} i kość {g|Encyclopedia:Damage}obrażeń{/g} wszystkich {g|Encyclopedia:NaturalAttack}ataków naturalnych{/g} większa o jedną kategorię.\nDiabeł: Premia +4 wrodzona do {g|Encyclopedia:Dexterity}Zręczności{/g} i niewrażliwość na {g|ConditionBlind}ślepotę{/g}.\nZastępuje to potężniejszy aspekt chimery."
+  },
   "9e3767dc-130a-441d-be7b-843da67466bd": {
     "src": "0785be02f512",
     "pl": "Ilekroć magus wzmacnia broń z puli magii, do dostępnych opcji dochodzą specjalne zdolności {g|EnhancementAnarchic}anarchiczna{/g}, {g|EnhancementAxiomatic}aksjomatyczna{/g}, {g|EnhancementHoly}święta{/g} i {g|EnhancementUnholy}bluźniercza{/g}. Magus może dodać tylko taką z tych zdolności, która odpowiada jego {g|Encyclopedia:Alignment}charakterowi{/g}."
@@ -12678,6 +13022,10 @@
   "9f568a2f-df51-45d5-8832-ad02b2fbe910": {
     "src": "9ba0e842dbe0",
     "pl": "Na 20. poziomie zyskujesz {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na ogień i trucizny oraz {g|Encyclopedia:Energy_Resistance}odporność{/g} 10 na kwas i zimno. Zdolność działa stale, nawet poza krwawym szałem."
+  },
+  "9f6304db-751b-4ffe-977d-79e3e1a8ac74": {
+    "src": "b2dc8d322d3f",
+    "pl": "Baśniowy aspekt"
   },
   "9f66cb22-f3f6-4520-9520-3d18a6256304": {
     "src": "1d59aa89e8bc",
@@ -12903,6 +13251,10 @@
     "src": "e4af9d4b461c",
     "pl": "Ta zdolność pozwala postaci reagować na niebezpieczeństwo szybciej niż inni. Dzięki niej w niektórych sytuacjach unika {g|Encyclopedia:Penalty}kary{/g} do {g|Encyclopedia:Armor_Class}klasy pancerza{/g} i jest niewrażliwa na część taktycznych przewag wroga."
   },
+  "a28b60b1-6e59-4f43-aac2-6c9cdf5c0ee2": {
+    "src": "1dc86053cef3",
+    "pl": "Czarci zmiennokształtny"
+  },
   "a298d44c-82f6-4b5b-81f6-c2785d2b0f6d": {
     "src": "bad8617dc199",
     "pl": "Na 2. poziomie wściekły pies i jego bestia bojowa otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Attack}rzutów na atak{/g}, gdy {g|Encyclopedia:Flanking}oskrzydlają{/g} tego samego przeciwnika (zamiast zwykłej premii +2)."
@@ -12990,6 +13342,10 @@
   "a342a3f6-e0e1-4aeb-85c3-da195f908511": {
     "src": "52a7503b4fec",
     "pl": "Zmiennokształtny w naturalnej postaci może bez ograniczeń w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} wysunąć pazury i używać ich jako broni. Pazury każdej dłoni są głównym {g|Encyclopedia:NaturalAttack}atakiem naturalnym{/g}, który zadaje {g|Encyclopedia:Dice}1k4{/g} punktów {g|Encyclopedia:Damage_Type}obrażeń kłutych i ciętych{/g} (1k3, jeśli zmiennokształtny jest {g|Encyclopedia:Size}mały{/g}). Wraz z poziomami moc pazurów rośnie. Na 3. poziomie pazury omijają {g|Encyclopedia:Damage_Reduction}RO{/g} N/zimne żelazo, N/magia i N/srebro. Na 7. poziomie obrażenia pazurów rosną do 1k6 (1k4, jeśli jest mały). Na 11. poziomie obrażenia pazurów rosną do 1k8 (1k6, jeśli jest mały). Na 13. poziomie obrażenia pazurów rosną do 1k10 (1k8, jeśli jest mały). Na 17. poziomie kość obrażeń nie rośnie, ale mnożnik {g|Encyclopedia:Critical}trafienia krytycznego{/g} wynosi ×3. Na 19. poziomie pazury omijają RO N/adamantyt i N/—.\nGdy zmiennokształtny za pomocą zwierzęcej postaci przyjmuje większą formę aspektu, jego główne {g|Encyclopedia:Attack}ataki{/g} naturalne zyskują te same korzyści co pazury zmiennokształtnego. Może używać bazowych obrażeń pazurów lub obrażeń głównych ataków danej postaci, zależnie od tego, które są większe. Listę głównych ataków podano w opisie każdej większej formy."
+  },
+  "a3460467-9a47-4525-8815-4c1af957845a": {
+    "src": "385b3d639439",
+    "pl": "Na 1. poziomie dotknięty likantropią w postaci szczurołaka zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 1/srebro.\nRO rośnie do 3/srebro na 8. poziomie i 5/srebro na 15."
   },
   "a3499b3b-6f0e-43a7-990c-d5dca4d4f7bd": {
     "src": "33d023443fe8",
@@ -13179,6 +13535,10 @@
     "src": "b6c5040f61af",
     "pl": "Na 1. poziomie zaklinacz spokoju może swoim występem uspokajać sojuszników (i siebie), co wzmacnia ich obronę. Aby występ zadziałał, sojusznik musi go dostrzegać. Otrzymuje wtedy {g|Encyclopedia:Bonus}premię{/g} +1 z morale do {g|Encyclopedia:Armor_Class}KP{/g}, a efekty wszystkich rodzajów szału są u niego tłumione. Na 5. poziomie i co sześć następnych poziomów barda premia rośnie o 1, maksymalnie do +4 na 17. poziomie."
   },
+  "a51f95c2-2c78-42ff-bf30-786f9b57efad": {
+    "src": "06621bb89dc1",
+    "pl": "Ulepszona smocza przemiana"
+  },
   "a53255bf-2f87-43fb-b7e4-41a36daac40a": {
     "src": "6b745cf90870",
     "pl": "Niektórzy półelfi cały czas zdobywają nową wiedzę i umiejętności, aż stają się mistrzami wszystkiego."
@@ -13262,6 +13622,10 @@
   "a685e995-5b10-4bd1-b25a-d01db7490b41": {
     "src": "ef5df491dc21",
     "pl": "Na 10. poziomie chirurg dodaje {g|SpellsBreathOfLife}tchnienie życia{/g} do księgi formuł jako ekstrakt 4. poziomu. Zdolność Lecznicza infuzja działa też na ten ekstrakt."
+  },
+  "a68cdd01-0931-44ff-99c4-175e091c0d90": {
+    "src": "8976b69900b7",
+    "pl": "Większa forma likantropa (tygrysołak)"
   },
   "a69bc105-c08b-4958-af06-83db46a458f6": {
     "src": "5ffabf69337a",
@@ -13598,6 +13962,10 @@
   "abdc6c07-c10f-49a0-9360-a68555c5dac2": {
     "src": "8d3a64c5a896",
     "pl": "Pięść żywiołów: zimno"
+  },
+  "abed7975-0cfa-4ad8-8ff9-cda7a83d5c9d": {
+    "src": "487155e452f3",
+    "pl": "Smoczy aspekt: chromatyczny"
   },
   "abfb000f-9992-4d8d-a95f-589ed29c183f": {
     "src": "4d50fdaf2f46",
@@ -14107,6 +14475,10 @@
     "src": "7373d70e49ff",
     "pl": "Wspólni ulubieni wrogowie (zwierzęcy towarzysz)"
   },
+  "b253d80d-29a1-44ec-82a3-2c5abd55535d": {
+    "src": "65625e5bb75d",
+    "pl": "Raz na użycie niszczycielskiej postaci gniewnokształtny może uderzyć w ziemię. Zadaje wtedy wszystkim wrogom w promieniu 20 stóp {g|Encyclopedia:Dice}1k10{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom zmiennokształtnego + dodatkowe 1k10 obrażeń obuchowych za każdego trafionego wroga i {g|ConditionProne}powala{/g} ich. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} gniewnokształtnego) zmniejsza obrażenia o połowę i zapobiega powaleniu."
+  },
   "b261b2bd-3eea-47ff-8f08-586983b3dc10": {
     "src": "8e68e95486ac",
     "pl": "Wspólna umiejętność: Wiedza (świat)"
@@ -14162,6 +14534,10 @@
   "b3168d5f-ebbf-4d07-9218-253d19843073": {
     "src": "1cf93428cf94",
     "pl": "Smocza furia: zimno"
+  },
+  "b32478e6-8e94-4b08-8bfa-8212790be57c": {
+    "src": "1fa720c418f3",
+    "pl": "Ostateczny aspekt"
   },
   "b325c310-1aba-4195-8d1c-81d58a6ce8d7": {
     "src": "a14fab908af4",
@@ -14226,6 +14602,10 @@
   "b3f7ebb2-9afc-4c99-941e-9fedc3b5521a": {
     "src": "d8a27c2ac87b",
     "pl": "Niektórzy druidzi oddają się niszczycielskiej stronie natury i jej żywiołów, a ich moc zasila kunszt tych druidów w walce wręcz."
+  },
+  "b3f8a943-ec10-43e2-9e3b-55ef8422802d": {
+    "src": "17aa21dce8a9",
+    "pl": "Zwierzęcy ryk"
   },
   "b3ff2e0c-cf9a-4877-b138-e200a47af740": {
     "src": "b4fec2f8b2e2",
@@ -14799,6 +15179,14 @@
     "src": "fbfd7148672e",
     "pl": "Trening broni (broń miotana)"
   },
+  "bb4049aa-f31c-4d05-af80-d755214610bb": {
+    "src": "2f694ed901eb",
+    "pl": "Na 10. poziomie zmiennokształtny smoczej krwi zyskuje zionięcie swoją energią, które zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} na poziom zmiennokształtnego w stożku o długości 30 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} celu ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} zmiennokształtnego smoczej krwi) zmniejsza obrażenia o połowę. Zionięcia można używać dziennie tyle razy, ile wynosi połowa poziomu zmiennokształtnego + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "bb4eddbe-8858-469e-acc8-836ac94b5116": {
+    "src": "4ce51f947758",
+    "pl": "Smocza przemiana"
+  },
   "bb612921-6275-4f03-b446-b43252b6ead1": {
     "src": "57e930ba0086",
     "pl": "Na 20. poziomie koszt zdolności metamagicznych widmowego maga maleje o 1 punkt puli magii."
@@ -14887,6 +15275,10 @@
     "src": "9b7516bbb349",
     "pl": "Na 8. poziomie broń kawalerzysty przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g} nieumarłych liczy się tak, jakby miała jego {g|Encyclopedia:Alignment}charakter{/g}. Jeśli celem wyzwania jest nieumarły, kawalerzysta automatycznie przełamuje każdą jego redukcję obrażeń."
   },
+  "bc8d131a-2033-487a-a974-8a9ccbdb8825": {
+    "src": "4ed077248899",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDiabeł: {g|Encyclopedia:Bonus}Premia{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} i premia profanacyjna +4 do {g|Encyclopedia:Saving_Throw}rzutów na Refleks{/g}. Czarci zmiennokształtny otrzymuje też premię +4 wrodzoną do {g|Encyclopedia:Dexterity}Zręczności{/g} i niewrażliwość na {g|ConditionBlind}ślepotę{/g}."
+  },
   "bc949a7b-42dc-4f4a-8707-731aba5b1254": {
     "src": "37ccb5501878",
     "pl": "Boska więź z bronią (+6)"
@@ -14946,6 +15338,10 @@
   "bd1c1d47-9234-4b25-b69e-6cd9e4298c57": {
     "src": "4e1779a8b95f",
     "pl": "Twoje ciało powoli gnije.\nOtrzymujesz {g|Encyclopedia:Penalty}karę{/g} –4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Skills}umiejętności{/g} opartych na {g|Encyclopedia:Charisma}Charyzmie{/g}, oprócz testów umiejętności {g|Encyclopedia:Persuasion}Perswazja{/g} przy zastraszaniu. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z kompetencji do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom.\nNa 5. poziomie zyskujesz niewrażliwość na {g|ConditionSickened}zamroczenie{/g} (ale nie na {g|ConditionNauseated}mdłości{/g}).\nNa 10. poziomie zyskujesz niewrażliwość na choroby.\nNa 15. poziomie zyskujesz niewrażliwość na mdłości."
+  },
+  "bd1d6ab3-642c-4220-8297-9aa5e658f325": {
+    "src": "c0c3a672f16e",
+    "pl": "Na 1. poziomie czarci zmiennokształtny może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} tymczasowo zmienić swoje ciało w połączenie różnych nieziemskich {g|Encyclopedia:Alignment}złych{/g} stworzeń. W tej formie zyskuje atak bodnięciem, który zadaje {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} (1k4, jeśli jest mały), i {g|Encyclopedia:Damage_Reduction}RO{/g} 1/dobro. Dziennie może utrzymywać tę formę przez liczbę minut równą 3 + swój poziom zmiennokształtnego. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie.\nNa 5. poziomie RO czarciego zmiennokształtnego rośnie do 2/dobro, a w czarcim aspekcie wyrasta mu para skrzydeł podobnych do nietoperzych, które dają mu niewrażliwość na efekty związane z gruntem.\nNa 10. poziomie RO rośnie do 5/dobro, a {g|Encyclopedia:Energy_Resistance}odporność{/g} na elektryczność i ogień z czarciej wytrzymałości podwaja się w czarcim aspekcie.\nNa 15. poziomie RO rośnie do 7/dobro, a on otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 wrodzoną do {g|Encyclopedia:Saving_Throw}rzutów na Refleks{/g}.\nNa 20. poziomie RO rośnie do 10/dobro. Zyskuje też {g|Encyclopedia:Energy_Immunity}niewrażliwość{/g} na elektryczność i ogień oraz {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 15 + jego poziom zmiennokształtnego.\nZastępuje to zwierzęcą postać, aspekt zmiennokształtnego i wszystkie jego ulepszenia."
   },
   "bd3d1f51-edb4-4742-b575-7920978ab33c": {
     "src": "64d01ef1a246",
@@ -15255,6 +15651,10 @@
     "src": "2033f58d42d8",
     "pl": "Szybkość w pancerzu"
   },
+  "c0d9d5d9-5cea-4e5b-8339-5ab8cfbb9a4f": {
+    "src": "ad0c97abb795",
+    "pl": "Smoczy kształt (niebieski)"
+  },
   "c100ff3d-3b37-453d-bffd-48d9a435ed47": {
     "src": "f049e54b835e",
     "pl": "Od 3. poziomu dzięki ciosowi ki {g|Encyclopedia:UnarmedAttack}ciosy bez broni{/g} sohei i {g|Encyclopedia:Attack}ataki{/g} bronią, dla której ma on trening broni, liczą się jako magiczne przy przełamywaniu {g|Encyclopedia:Damage_Reduction}redukcji obrażeń{/g}."
@@ -15463,9 +15863,17 @@
     "src": "544936b2e7ac",
     "pl": "Czart z Czeluści"
   },
+  "c42d62d5-db46-4567-b41a-d0f46ee96c50": {
+    "src": "3773ece117a0",
+    "pl": "Smoczy kształt (miedziany)"
+  },
   "c44a4b83-4b9e-4a40-b460-cd4e916dbeed": {
     "src": "97c46ceafe6f",
     "pl": "Lód we krwi"
+  },
+  "c450ec3b-2535-4b00-87cc-f14c3ffedc7c": {
+    "src": "5db0501950ce",
+    "pl": "Wybór smoczego aspektu"
   },
   "c46778e5-517f-4fde-b1e6-a96a5ab0c49f": {
     "src": "6453f3b4ea5b",
@@ -15474,6 +15882,10 @@
   "c4755b33-f480-42ee-b458-7f6d6d96e4c0": {
     "src": "6500d0fd89e0",
     "pl": "Magiczny pancerz +2"
+  },
+  "c485b55e-3644-45c2-871b-d830fe2f0b9d": {
+    "src": "f2626b4bdc20",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od ognia{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
   },
   "c4898332-5347-49a4-bb1e-e59a5e040cee": {
     "src": "3b02dbd5fb68",
@@ -15498,6 +15910,10 @@
   "c4d8d4f4-b0c5-4445-8c39-56c5fb93fe56": {
     "src": "19dd014021f8",
     "pl": "Pijany mistrz wypija 1 butelkę alkoholu i zyskuje 2 punkty pijanego ki."
+  },
+  "c4eac042-aafb-4bad-a684-103e39cbc23d": {
+    "src": "b674b35674c1",
+    "pl": "Pazury czarciego zmiennokształtnego przepełnia gniew na jego stwórców ze złych Planów Zewnętrznych. Na 1. poziomie pazury te przełamują {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} wszystkich złych przybyszów. Poza tym zdolność działa jak właściwość klasowa pazury zmiennokształtnego.\nZmienia to pazury zmiennokształtnego."
   },
   "c4edcfde-507c-49a5-92e4-8689b5a8ea84": {
     "src": "a7ffd533a524",
@@ -15547,6 +15963,10 @@
     "src": "ac2d9b409ce1",
     "pl": "Na 1. poziomie trzy razy dziennie w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} możesz nasycić {g|Encyclopedia:MeleeAttack}ataki wręcz{/g} energią żywiołu. Przez 1 {g|Encyclopedia:Combat_Round}rundę{/g} zadają one dodatkowe {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} od twojego rodzaju energii. Na 8. poziomie możesz używać tej zdolności do pięciu razy dziennie. Na 20. poziomie wszystkie twoje ataki wręcz zadają te obrażenia, a zdolność nie wymaga już akcji szybkiej."
   },
+  "c5a4bede-e965-45fc-8f9d-b17e062cb636": {
+    "src": "500a973e552a",
+    "pl": "Baśniowy zmiennokształtny może w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} przyjąć aspekt Pierwszego Świata i cechy istot baśniowych. W tej formie zyskuje {g|Encyclopedia:Damage_Reduction}RO{/g} 1/zimne żelazo. Zarys jego ciała się rozmywa, co daje mu {g|Encyclopedia:Concealment}ukrycie{/g} (20% szans na chybienie). Dziennie może utrzymywać tę formę przez liczbę minut równą 3 + swój poziom zmiennokształtnego. Czas ten nie musi być ciągły, ale trzeba go zużywać w odcinkach po 1 minucie.\nNa 5. poziomie RO baśniowego zmiennokształtnego rośnie do 2/zimne żelazo, a z jego pleców wyrasta para skrzydeł podobnych do motylich, które dają mu niewrażliwość na efekty związane z gruntem.\nNa 10. poziomie RO rośnie do 5/zimne żelazo, a on otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 wrodzoną do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom wpływającym na umysł.\nNa 15. poziomie RO rośnie do 7/zimne żelazo, a premia do rzutów obronnych przeciwko efektom wpływającym na umysł do +6.\nNa 20. poziomie RO rośnie do 10/zimne żelazo. Zyskuje też odporność na efekty utrudniające ruch (jak dzięki czarowi {g|SpellsFreedomOfMovement}swoboda ruchów{/g}) i {g|Encyclopedia:Spell_Resistance}odporność na czary{/g} równą 10 + jego {g|Encyclopedia:Class_Level}poziom klasy{/g}.\nZmienia to i zastępuje wszystkie ulepszenia aspektu zmiennokształtnego."
+  },
   "c5a7cbf9-5da5-4419-bb33-12149531a373": {
     "src": "ce09c0e4d989",
     "pl": "Obronne wyzwanie"
@@ -15566,6 +15986,10 @@
   "c5eb2797-5b9d-4a13-ae23-77dd6bcbf9f7": {
     "src": "e84c8ce968f6",
     "pl": "Manifestacja: humanoid"
+  },
+  "c5f5e594-10ad-4258-aac8-a165928c4b6c": {
+    "src": "f26cd3017e8c",
+    "pl": "Zionięcie: zdolność nie jest jeszcze gotowa"
   },
   "c5f6a68d-2ae0-452a-8333-42ec9b98e1fb": {
     "src": "d558d7ee4731",
@@ -15723,6 +16147,10 @@
     "src": "a83ceca6f0e6",
     "pl": "Gdy władca mieczy 6. poziomu rozbroi przeciwnika mieczem pojedynkowym, zadaje mu też zwykłe {g|Encyclopedia:Damage}obrażenia{/g}, ale bez zwykłej {g|Encyclopedia:Bonus}premii{/g} z {g|Encyclopedia:Strength}Siły{/g}."
   },
+  "c7f3c976-8bc4-46b9-8271-3f64fda548a4": {
+    "src": "6ac19370a2fd",
+    "pl": "Na 14. poziomie więź zmiennokształtnego smoczej krwi ze smoczymi zdolnościami się umacnia. {g|Encyclopedia:Bonus}Premia{/g} do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom snu i {g|ConditionParalyzed}paraliżu{/g} rośnie do +4. Zwierzęca postać działa teraz jak czar {g|SpellsDragonkindII}smocza postać II{/g}.\nZmiennokształtny staje się {g|Encyclopedia:Size}dużym{/g} smokokształtnym stworzeniem. Otrzymuje premię +6 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +4 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +6 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 5/magia i odporność na jeden żywioł. Jego {g|Encyclopedia:Speed}szybkość{/g} ruchu rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}2k6{/g}), dwa ataki pazurami (1k6), dwa dodatkowe ataki skrzydłami (1k6) (dodatkowe ataki nie korzystają z pazurów zmiennokształtnego) i jedno uderzenie ogonem (1k8). Zionięcie i odporność zależą od rodzaju smoka. Zionięcia można używać tylko raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Wszystkie zionięcia zadają 8k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany rzut na Refleks zmniejsza obrażenia o połowę.\nZdolność trwa 1 godzinę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Użycie smoczego kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Smoczego kształtu można używać dziennie tyle razy, ile wynosi poziom zmiennokształtnego + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nZastępuje to potężniejszy aspekt chimery."
+  },
   "c7f489a9-282f-4332-9b57-27e16b79e2cb": {
     "src": "abe0a8dec86e",
     "pl": "Na 2. poziomie męczennik i wszyscy sojusznicy w promieniu 20 stóp od niego otrzymują {g|Encyclopedia:Bonus}premię{/g} +4 z morale do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom dźwiękowym i atakom spojrzeniem. Zdolność działa tylko wtedy, gdy męczennik jest przytomny."
@@ -15835,6 +16263,10 @@
     "src": "8b3f6ea2286f",
     "pl": "Zaprzysięgły wróg: dobry"
   },
+  "c99a19e3-0578-462b-9081-3a0ff56ce12c": {
+    "src": "f7d77e9008eb",
+    "pl": "Dotknięty likantropią zmiennokształtny chętnie przyjmuje swojego wewnętrznego zwierzęcego ducha i zyskuje cechy zwierzołaków."
+  },
   "c99cef32-13f7-4c1d-8ac3-eb0aaf4ffb98": {
     "src": "5c6939344f8d",
     "pl": "Od 13. poziomu, gdy święty miecza atakuje wybraną bronią {g|Encyclopedia:Flat_Footed}zaskoczonego{/g} przeciwnika, dodaje do {g|Encyclopedia:Damage}obrażeń{/g} modyfikator {g|Encyclopedia:Intelligence}Inteligencji{/g} (minimum 0)."
@@ -15930,6 +16362,10 @@
   "cad473a4-0f06-49b4-99b0-b319dd1ed590": {
     "src": "b37207879dce",
     "pl": "Żywioł: uniwersalny\nRodzaj: infuzja formy\nPoziom: 5\nPrzepalenie: 3\nWymagania: kinetyczne ostrze\nPowiązane podmuchy: dowolne\n{g|Encyclopedia:Saving_Throw}Rzut obronny{/g}: brak\nTworzysz kinetyczne ostrze i zataczasz nim łuk wokół siebie. Wykonujesz nim pojedynczy {g|Encyclopedia:Attack}atak{/g} przeciwko wszystkim wrogom w promieniu 10 stóp. Po ataku ostrze natychmiast znika."
+  },
+  "caf00905-ce06-42b0-a6ed-527a57a55f5d": {
+    "src": "36da89664967",
+    "pl": "Piekielne pazury"
   },
   "caf28181-92ad-47ff-891c-296cbde0316c": {
     "src": "d8714b5edb60",
@@ -16038,6 +16474,10 @@
   "cc04b2e8-6169-4f75-bdf4-cc3c3199a50c": {
     "src": "cb19fc8bc1c7",
     "pl": "Zmieniasz się w duży powłóczący kopiec. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z {g|Encyclopedia:Size}rozmiaru{/g} do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z rozmiaru do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza tej postaci do {g|Encyclopedia:Armor_Class}KP{/g}, {g|Encyclopedia:Energy_Resistance}odporność{/g} na ogień 20 i odporność na elektryczność 20. Twoja {g|Encyclopedia:Speed}szybkość{/g} maleje o 10 stóp. Masz też dwa grzmotnięcia {g|Encyclopedia:Dice}2k6{/g} oraz zdolności: krępujące pnącza i trucizna.\nDuszące pnącza: pnącza powłóczącego kopca oplatają każde trafione stworzenie. Przy grzmotnięciach powłóczący kopiec zyskuje zdolność {g|FeatureGrab}chwyt{/g}.\nTrucizna:\nUderzenie; {g|Encyclopedia:Saving_Throw}rzut obronny{/g}: Wytrwałość\nCzęstotliwość: 1/{g|Encyclopedia:Combat_Round}rundę{/g} przez 2 rundy\nEfekt: 1k2 {g|Encyclopedia:AbilityDamage}obrażeń{/g} Siły i 1k2 obrażeń {g|Encyclopedia:Dexterity}Zręczności{/g}\nWyleczenie: 1 udany rzut\n{g|Encyclopedia:DC}ST{/g} rzutu zależy od Kondycji."
+  },
+  "cc3d6e84-09eb-4367-a6d7-807d3f285c98": {
+    "src": "f56079d12ce7",
+    "pl": "Na 20. poziomie zmiennokształtny o sercu gryfa może bez ograniczeń używać swoich większych i mniejszych form."
   },
   "cc3e2fc6-d62f-4a24-ab6f-331b7dbd1265": {
     "src": "d29369ffde12",
@@ -16162,6 +16602,10 @@
   "cda79d1b-05bf-441d-906c-6b351699cc84": {
     "src": "6976a2b0362e",
     "pl": "Wędrujący duch"
+  },
+  "cdb7a9d4-5af7-4953-b192-37053f8db06b": {
+    "src": "159901a41c5e",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDaemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na kwas równa odporności z czarciej wytrzymałości, {g|Encyclopedia:Bonus}premia{/g} +4 wrodzona do {g|Encyclopedia:Constitution}Kondycji{/g} i niewrażliwość na choroby."
   },
   "cdbc6c80-5874-4363-9409-067088d986c2": {
     "src": "a3508b98bcbd",
@@ -16575,6 +17019,10 @@
     "src": "42028a619b9f",
     "pl": "Postać, która wybierze ten talent, zyskuje dodatkowy {g|Encyclopedia:Feat}atut{/g} Oślepiający krytyk, nawet jeśli nie spełnia jego wymagań."
   },
+  "d2e6df4b-6252-4886-8766-834432a55693": {
+    "src": "0aa82c4ca3eb",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od elektryczności{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
+  },
   "d2f0bfa7-9120-4561-8b9e-727eb254f168": {
     "src": "dc1702ee34d0",
     "pl": "To stworzenie zamarza i co turę otrzymuje {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Energy_Damage}obrażeń od zimna{/g}."
@@ -16635,6 +17083,10 @@
     "src": "4ba0ca7bd8ad",
     "pl": "Bastion"
   },
+  "d39c8f54-08f0-4983-8ccd-53ea1cd258cd": {
+    "src": "22d6afb233a0",
+    "pl": "Zmiennokształtny o sercu gryfa"
+  },
   "d3c63164-844a-41ef-983d-41f20182516e": {
     "src": "6976a2b0362e",
     "pl": "Wędrujący duch"
@@ -16691,6 +17143,10 @@
     "src": "fa006a3eea52",
     "pl": "Na 5. poziomie cheliaxańska diwa coraz mocniej stara się prześcignąć rywali. Może zużywać dodatkowe {g|Encyclopedia:Combat_Round}rundy{/g} występu barda, aby otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:DC}ST{/g} {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko tym występom. Każda runda używania Primadonny kosztuje jedną dodatkową rundę występu."
   },
+  "d48a3331-9171-4220-a3cc-351212eb73ec": {
+    "src": "66914cc9ec12",
+    "pl": "Potężniejszy aspekt demona"
+  },
   "d4dd5994-f50c-4615-bb41-7d598b89019b": {
     "src": "235cc4d3c8e0",
     "pl": "Postać płomienia"
@@ -16718,6 +17174,10 @@
   "d4fe7cd3-28ba-4203-9fb9-3fd1458079b4": {
     "src": "d9baf64d0037",
     "pl": "Żywa księga musi przygotowywać {g|Encyclopedia:Spell}czary{/g} z wyprzedzeniem i może znać dowolną liczbę czarów inkwizytora.\nMa tyle samo miejsc na czary dziennie co kapłan wojenny tego samego poziomu, a wysoka {g|Encyclopedia:Intelligence}Inteligencja{/g} zapewnia jej dodatkowe czary dziennie. Czary wybiera i przygotowuje codziennie podczas 1 godziny cichej kontemplacji nad świętą księgą.\nNa 1. poziomie święta księga zawiera wszystkie czary inkwizytora poziomu 0 oraz trzy wybrane czary inkwizytora 1. poziomu. Żywa księga dodaje też do niej liczbę czarów inkwizytora 1. poziomu równą swojemu modyfikatorowi Inteligencji. Na każdym nowym poziomie inkwizytora dodaje do świętej księgi dwa nowe czary inkwizytora dowolnych poziomów, które potrafi rzucać (zależnie od nowego poziomu inkwizytora). W każdej chwili może nauczyć się czarów inkwizytora ze zwojów i innych pism i dodać je do świętej księgi.\nPrzy określaniu liczby dziennych użyć i ST zdolności domeny żywa księga może używać Inteligencji zamiast Roztropności."
+  },
+  "d516ea34-0002-475c-8868-e930f63cb9bd": {
+    "src": "54fa51d76f54",
+    "pl": "Gniewnokształtny może wpaść w stan skrajnej furii i zmienić się w żywą machinę zniszczenia. Zdolność działa jak właściwość klasowa barbarzyńcy szał, ale wejście w ten stan wymaga {g|Encyclopedia:Swift_Action}akcji szybkiej{/g}. Gniewnokształtny może utrzymywać tę postać przez 1 minutę.\nZyskuje wszystkie korzyści szału barbarzyńcy i staje się większy o jedną kategorię {g|Encyclopedia:Size}rozmiaru{/g}.\nMoże używać niszczycielskiej postaci dziennie tyle razy, ile wynosi jego poziom zmiennokształtnego (mityczna zdolność Bezgraniczny szał znosi to ograniczenie).\nRaz na użycie niszczycielskiej postaci może użyć uderzenia w ziemię.\nUderzenie w ziemię: Raz na użycie niszczycielskiej postaci gniewnokształtny może uderzyć w ziemię. Zadaje wtedy wszystkim wrogom w promieniu 20 stóp {g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage_Type}obrażeń obuchowych{/g} na poziom zmiennokształtnego + dodatkowe 1k6 obrażeń obuchowych za każdego trafionego wroga i {g|ConditionProne}powala{/g} ich. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} ({g|Encyclopedia:DC}ST{/g} 10 + połowa poziomu zmiennokształtnego + modyfikator {g|Encyclopedia:Constitution}Kondycji{/g} gniewnokształtnego) zmniejsza obrażenia o połowę i zapobiega powaleniu.\nPo zakończeniu niszczycielskiej postaci gniewnokształtny jest {g|ConditionFatigued}zmęczony{/g} przez 5 {g|Encyclopedia:Combat_Round}rund{/g}. Nie może ponownie przyjąć niszczycielskiej postaci, dopóki jest zmęczony lub {g|ConditionExhausted}wyczerpany{/g}. Jeśli straci {g|Encyclopedia:Injury_Death}przytomność{/g}, niszczycielska postać natychmiast się kończy.\nNa 10. poziomie gniewnokształtny w niszczycielskiej postaci może stać się większy maksymalnie o dwie kategorie rozmiaru. Jego szał liczy się teraz jako potężniejszy szał, jak zdolność barbarzyńcy o tej nazwie, a kość obrażeń uderzenia w ziemię rośnie do k8.\nNa 20. poziomie gniewnokształtny otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +4 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Strength}Siła{/g}, a w niszczycielskiej postaci {g|Encyclopedia:Improved_NaturalAttack}ulepszony atak naturalny{/g} dla grzmotnięcia. Jego szał liczy się teraz jako niszczycielski szał, jak zdolność barbarzyńcy o tej nazwie, a kość obrażeń uderzenia w ziemię rośnie do k10.\nZastępuje to zwierzęcą postać, aspekt zmiennokształtnego i wszystkie jego ulepszenia."
   },
   "d5220c7f-4fb1-4a44-9a50-f8271aba4f08": {
     "src": "3c31fa256440",
@@ -16951,6 +17411,10 @@
     "src": "8f7e4eb54179",
     "pl": "Magia Planu Cienia"
   },
+  "d85476a1-0980-491b-ae1c-b51bf6690d78": {
+    "src": "4b65cd06e154",
+    "pl": "Od 2. poziomu trudno zranić gniewnokształtnego w niszczycielskiej postaci. Gdy przyjmuje niszczycielską postać, nie jest obciążony i nie nosi pancerza albo nosi lekki lub średni pancerz niemetalowy, otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Damage_Reduction}RO{/g} 2/—. Na 10. poziomie RO gniewnokształtnego rośnie do 5/—. Na 15. poziomie RO gniewnokształtnego rośnie do 7/—. Na 20. poziomie RO gniewnokształtnego rośnie do 10/—, a jego premia z naturalnego pancerza do KP do +4.\nZastępuje to instynkt obronny, aspekt chimery i potężniejszy aspekt chimery."
+  },
   "d86bfed2-0b69-47d9-9e20-faa36a3165e2": {
     "src": "df5ff0aaccfe",
     "pl": "Dezorientujący krytyk"
@@ -17038,6 +17502,10 @@
   "d9b2c322-cff6-43fe-83d3-eabce1bc1ff3": {
     "src": "9243e1cacf39",
     "pl": "Kości"
+  },
+  "d9bbb2c1-6643-448e-aa64-2f2a69ec13cd": {
+    "src": "5125d05c72bf",
+    "pl": "Smoczy aspekt: metaliczny"
   },
   "d9cbb3d2-3ea3-465d-a6cd-41e97f407f67": {
     "src": "97f39f51c027",
@@ -17190,6 +17658,10 @@
   "db488d85-81c4-4349-9356-e8858f2bb36e": {
     "src": "2827342b743c",
     "pl": "Mnich z tą mocą ki może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wydać 2 punkty z puli ki, aby udanym {g|Encyclopedia:TouchAttack}atakiem dotykowym{/g} wręcz zatruć cel straszliwą trucizną. Zadaje ona {g|Encyclopedia:Dice}1k3{/g} {g|Encyclopedia:AbilityDamage}obrażeń{/g} {g|Encyclopedia:Constitution}Kondycji{/g} na {g|Encyclopedia:Combat_Round}rundę{/g} przez 6 rund."
+  },
+  "db608112-fbc8-481d-aae9-6c45e4f45be4": {
+    "src": "693bc30a3bc3",
+    "pl": "Śmierć z góry"
   },
   "db7596b9-770d-4f7d-bbfa-4f75e5199ce6": {
     "src": "f7136edbecbe",
@@ -17351,6 +17823,10 @@
     "src": "a8bef0a83b99",
     "pl": "Archeolog"
   },
+  "dd206970-a1ba-406c-b0d7-8a109ecda56a": {
+    "src": "54a45b182136",
+    "pl": "Czarcia wytrzymałość"
+  },
   "dd258416-1a0c-4f8b-92ce-61cc4fd8fdd5": {
     "src": "d87b3fb9ca1c",
     "pl": "Boski potomek"
@@ -17410,6 +17886,10 @@
   "ddd3a362-a9ec-4fd3-930f-b5a91f76f6b4": {
     "src": "b074f8a72b22",
     "pl": "Nakładanie rąk to wyjątkowa zdolność, która pozwala paladynom {g|Encyclopedia:Healing}leczyć{/g} siebie i sojuszników. Wraz z rozwojem paladyn ulepsza tę zdolność i uczy się usuwać nią różne negatywne stany."
+  },
+  "ddd3e4c6-150f-4683-80e2-c2919c942759": {
+    "src": "3a4805c0143a",
+    "pl": "Na 2. poziomie zmysły dotkniętego likantropią stają się podobne do zmysłów likantropów. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +4 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Perception}Percepcji{/g} i zdolność {g|Encyclopedia:Scent}węch{/g} (10 stóp)."
   },
   "ddd48ffc-189d-45fa-b7fe-5bcd5a7c287f": {
     "src": "39616ddfc45d",
@@ -17658,6 +18138,10 @@
   "e145a31b-87c2-4c06-b0e7-a90055d53f82": {
     "src": "b13173201fe6",
     "pl": "Gdy wojownik z bronią dwuręczną 15. poziomu używa atutu Potężny atak z {g|Encyclopedia:Light_Weapon}dwuręczną{/g} bronią do walki wręcz, dodatkowe {g|Encyclopedia:Damage}obrażenia{/g} z tego atutu są podwojone (+100%), a nie większe o połowę (+50%)."
+  },
+  "e1509a5d-816a-404a-84ac-4b24e77ce0ee": {
+    "src": "1317e6ad8c92",
+    "pl": "Aspekt demona"
   },
   "e1660a7d-9ccc-42d7-86dc-c4f95db4965a": {
     "src": "446793fee970",
@@ -18127,9 +18611,17 @@
     "src": "13381ccd4451",
     "pl": "Potężniejszy mutagen: siła i zręczność"
   },
+  "e7f4bb4d-8d47-48c1-9abe-bbc857f56d0f": {
+    "src": "a261c5bb3b8e",
+    "pl": "Na 2. poziomie czarci zmiennokształtny otrzymuje {g|Encyclopedia:Bonus}premię{/g} +1 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g} i {g|Encyclopedia:Energy_Resistance}odporność{/g} 5 na elektryczność i ogień, ale tylko gdy nie jest obciążony i nie nosi pancerza albo nosi lekki lub średni pancerz niemetalowy. Na 4., 12. i 20. poziomie premia z naturalnego pancerza rośnie o 1. Na 8. i 16. poziomie odporność na elektryczność i ogień rośnie o 10.\nZastępuje to instynkt obronny."
+  },
   "e80e5122-9f36-42af-8998-7b9541d243ff": {
     "src": "9ff8e10ad0c7",
     "pl": "W ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} możesz dotknąć stworzenia, aby {g|Encyclopedia:Healing}wyleczyć{/g} mu {g|Encyclopedia:Dice}1k6{/g} punktów {g|Encyclopedia:Damage}obrażeń{/g} + 1 punkt za każdy poziom w klasie zapewniającej tę domenę. Dotyk usuwa też stany {g|ConditionFatigued}zmęczenie{/g}, {g|ConditionShaken}wstrząśnięcie{/g} i {g|ConditionSickened}zamroczenie{/g} (ale nie działa na poważniejsze stany). Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
+  },
+  "e81cc88b-1613-4b08-8faf-4238247aafd1": {
+    "src": "a0e402392b48",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w stożku o długości 40 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
   },
   "e8319c23-cabd-4b0a-a36c-673888c127ca": {
     "src": "82fe130c09ec",
@@ -18415,6 +18907,10 @@
     "src": "533080e8af2c",
     "pl": "W twojej krwi mieszka Czeluść. Może któregoś z twoich przodków uwiodły moce Piekła albo zawarł układ z diabłem. Tak czy inaczej, w twoim rodzie wrze jego spaczenie.\nPodczas krwawego szału piekielny ogień przenika twoją krew i wywołuje przerażające efekty.\nDodatkowe {g|Encyclopedia:Feat}atuty{/g}: Walka na ślepo, Refleks bojowy, Oszukańczość, Ulepszone rozbrojenie, Ulepszone zniszczenie broni, Zastraszająca siła, Żelazna wola.\nDodatkowe {g|Encyclopedia:Spell}czary{/g}: {g|SpellsProtectionFromGood}ochrona przed dobrem{/g} (7. poziom), {g|SpellsScorchingRay}palący promień{/g} (10. poziom), {g|SpellsFireball}kula ognia{/g} (13. poziom), {g|SpellsShout}okrzyk{/g} (16. poziom)."
   },
+  "eb2caaa2-4bba-4426-9e47-198d1c234a4d": {
+    "src": "80d48153f901",
+    "pl": "Potężniejsza czarcia chimera"
+  },
   "eb38bac7-4db8-4f38-a849-017e1538da32": {
     "src": "6ce2e83c428a",
     "pl": "Kapłan zguby demonów wybiera z listy swojego bóstwa tylko jedną domenę zamiast zwykłych dwóch. Poza tym zdolność działa jak zwykła zdolność domeny kapłana i ją zastępuje."
@@ -18459,9 +18955,17 @@
     "src": "4ecadf357515",
     "pl": "Paznokcie"
   },
+  "eba79e47-202a-42af-b4ed-d604871acda4": {
+    "src": "b57a0c339283",
+    "pl": "{g|Encyclopedia:Bonus}Premia{/g} gniewnokształtnego do rzutów na {g|Encyclopedia:MeleeAttack}atak wręcz{/g}, {g|Encyclopedia:Damage}rzutów na obrażenia{/g} wręcz, rzutów na obrażenia bronią miotaną i {g|Encyclopedia:Saving_Throw}rzutów na Wolę{/g} podczas szału rośnie do +4. Ponadto liczba {g|Encyclopedia:Temporary_HP}tymczasowych punktów wytrzymałości{/g} otrzymywanych przy wpadaniu w szał rośnie do 4 na {g|Encyclopedia:Hit_Dice}Kość Wytrzymałości{/g}. Ponadto otrzymuje premię rasową +4 do {g|Encyclopedia:Ability_Scores}atrybutu{/g} {g|Encyclopedia:Strength}Siła{/g}, w niszczycielskiej postaci {g|Encyclopedia:Improved_NaturalAttack}ulepszony atak naturalny{/g} dla grzmotnięcia, a kość obrażeń uderzenia w ziemię rośnie do {g|Encyclopedia:Dice}k10{/g}."
+  },
   "ebb383a0-3f43-48b8-9b60-f9bd345194be": {
     "src": "0d96ee8fef6f",
     "pl": "Specjalista thassiloński: nieumiarkowanie"
+  },
+  "ebc14f60-eb2a-40ec-9794-3a263397552a": {
+    "src": "b779aec5d0cc",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDiabeł: {g|Encyclopedia:Bonus}Premia{/g} +4 z uniku do {g|Encyclopedia:Armor_Class}KP{/g} i premia profanacyjna +4 do {g|Encyclopedia:Saving_Throw}rzutów na Refleks{/g}."
   },
   "ebc3ab9e-f051-4ccd-9768-8863fd12e6c3": {
     "src": "0d5f0c314968",
@@ -18519,6 +19023,10 @@
     "src": "34810a30b15d",
     "pl": "Wydając w ramach {g|Encyclopedia:Swift_Action}akcji szybkiej{/g} 1 punkt z puli ki, mnich może podczas {g|Encyclopedia:Attack}ataku{/g} gradem ciosów zadać jeden dodatkowy {g|Encyclopedia:UnarmedAttack}cios bez broni{/g} z najwyższą {g|Encyclopedia:BAB}podstawową premią do ataku{/g}. Ten dodatkowy atak kumuluje się ze wszystkimi dodatkowymi atakami z gradu ciosów, {g|SpellsHaste}przyspieszenia{/g} i podobnych efektów."
   },
+  "ecc5cb00-bed7-4c44-b14d-ed3a5ef85878": {
+    "src": "ddc259093515",
+    "pl": "Na 4. poziomie zmiennokształtny o sercu gryfa może za pomocą zwierzęcej postaci zmienić się w gryfa. Zdolność trwa 1 minutę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Użycie kształtu gryfa to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Może używać kształtu gryfa dziennie tyle razy, ile wynosi jego poziom zmiennokształtnego + modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}. W tej postaci zyskuje bazową {g|Encyclopedia:Speed}szybkość{/g} 50 stóp, dwa ataki pazurami ({g|Encyclopedia:Dice}1k6{/g} {g|Encyclopedia:Damage}obrażeń{/g}), ugryzienie (1k8 obrażeń) i niewrażliwość na efekty związane z gruntem. W tej postaci zyskuje też zdolność {g|FeatureGrab}chwyt{/g} przy atakach pazurami. Zyskuje również {g|Encyclopedia:Feat}atut{/g} bojowy. Przy spełnianiu wymagań jego poziom zmiennokształtnego liczy się jako efektywny poziom wojownika. Jeśli magus ma poziomy wojownika, sumują się one. Na 9. poziomie zyskuje zdolność {g|FeaturePounce}skok{/g} i {g|Encyclopedia:Improved_NaturalAttack}ulepszony atak naturalny{/g} dla ugryzienia oraz może wybrać kolejny atut bojowy. Na 14. poziomie może wybrać trzeci atut bojowy i zyskuje zdolność {g|Encyclopedia:Rake}rozszarpywanie{/g}."
+  },
   "ecc6f7c2-95f7-45a4-ba55-7a667348d8da": {
     "src": "42a4fefa03be",
     "pl": "Prawdziwe usprawnienie"
@@ -18562,6 +19070,10 @@
   "ed441369-3e81-4d0a-893f-1a81ca3bea3e": {
     "src": "64f1dcbda76a",
     "pl": "Gdy magus używa walki z {g|Encyclopedia:Spell}czarami{/g}, może otrzymać {g|Encyclopedia:Bonus}premię{/g} +2 z okoliczności do wszystkich {g|Encyclopedia:Attack}rzutów na atak{/g}."
+  },
+  "ed47de61-8fed-4202-8ac2-694ca0a370a1": {
+    "src": "d6e25369c526",
+    "pl": "Na 20. poziomie więź zmiennokształtnego smoczej krwi ze smoczymi zdolnościami osiąga szczyt. Zyskuje on niewrażliwość na efekty snu i {g|ConditionParalyzed}paraliżu{/g}. Może bez ograniczeń używać zwierzęcej postaci, aby przybrać nową, ostateczną postać.\nStaje się {g|Encyclopedia:Size}olbrzymim{/g} smokokształtnym stworzeniem. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +10 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +8 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +8 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie, {g|Encyclopedia:Damage_Reduction}redukcję obrażeń{/g} 10/magia i niewrażliwość na jeden żywioł. Jego {g|Encyclopedia:Speed}szybkość{/g} ruchu rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}2k8{/g}), dwa ataki pazurami (1k8), dwa dodatkowe ataki skrzydłami (2k6) (dodatkowe ataki nie korzystają z pazurów zmiennokształtnego) i jedno uderzenie ogonem (2k6). Zionięcie i niewrażliwość zależą od rodzaju smoka. Zionięcia można używać tylko raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Każde zionięcie zadaje 16k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę. Wszystkie zionięcia ignorują {g|Encyclopedia:Energy_Resistance}odporność{/g} i niewrażliwość na energię, a każde ma własny dodatkowy efekt.\nUżycie smoczego kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}."
   },
   "ed4c2e1a-6d93-4f6c-a1bf-e18b73941871": {
     "src": "bd6216ee037a",
@@ -18831,9 +19343,17 @@
     "src": "826505b7918b",
     "pl": "Na 2. poziomie mroczny czatownik zyskuje zdolność podróżowania między cieniami i zadawania ofiarom nagłych ciosów. W odległości do 5 stóp od większego stworzenia może w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} wejść w jego cień i wyjść z cienia większego od siebie wroga w promieniu 30 stóp, a potem wykonać przeciwko niemu pojedynczy atak z zaskoczenia bronią białą. W nocy otrzymuje do tego {g|Encyclopedia:Attack}ataku{/g} {g|Encyclopedia:Bonus}premię{/g} +2 z okoliczności.\nNa 14. poziomie może w podobny sposób w ramach {g|Encyclopedia:Full_Round_Action}akcji całorundowej{/g} wykonać pełny atak bronią białą. Pierwszy atak w ramach tej {g|Encyclopedia:CA_Types}akcji{/g} liczy się jako atak z zaskoczenia, a w nocy otrzymuje premię +2 z okoliczności.\nPonadto w nocy mroczny czatownik otrzymuje premię +2 do {g|Encyclopedia:Check}testów{/g} {g|Encyclopedia:Initiative}inicjatywy{/g}."
   },
+  "f01380f4-4ea1-42b0-ba92-a68599bb2d9a": {
+    "src": "e558056b6e22",
+    "pl": "Na 9. poziomie zmiennokształtny smoczej krwi potrafi jeszcze bardziej upodobnić się do prawdziwego smoka. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} rasową +2 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko efektom snu i {g|ConditionParalyzed}paraliżu{/g}. Zdolność zwierzęca postać zyskuje dopiero na 9. poziomie. Gdy jej używa, przybiera postać prawdziwego smoka. Zdolność działa jak czar {g|SpellsDragonkindI}smocza postać I{/g} zamiast {g|SpellsBeastShapeII}kształtu bestii II{/g}.\nStaje się {g|Encyclopedia:Size}średnim{/g} smokokształtnym stworzeniem. Otrzymuje premię +4 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i odporność na jeden żywioł. Jego {g|Encyclopedia:Speed}szybkość{/g} ruchu rośnie o 10 stóp. Zyskuje też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6) i dwa dodatkowe ataki skrzydłami (1k4) (dodatkowe ataki nie korzystają z pazurów zmiennokształtnego). Zionięcie i odporność zależą od rodzaju smoka. Zionięcia można używać tylko raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Wszystkie zionięcia zadają 6k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany rzut na Refleks zmniejsza obrażenia o połowę.\nZdolność trwa 1 minutę (z mityczną zdolnością Mistrz zmiennokształtności trwa stale). Użycie smoczego kształtu to {g|Encyclopedia:Standard_Actions}akcja standardowa{/g}, która nie prowokuje {g|Encyclopedia:Attack_Of_Opportunity}ataków okazyjnych{/g}. Smoczego kształtu można używać dziennie tyle razy, ile wynosi poziom zmiennokształtnego + jego modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}.\nZmienia to zwierzęcą postać i zastępuje aspekt chimery."
+  },
   "f01e8e67-de9e-4dd0-bf5b-b56334dbce82": {
     "src": "289dd444ed06",
     "pl": "Nieugięta postawa"
+  },
+  "f0350bf5-0dd0-4ce1-aeab-1f62d5bd8557": {
+    "src": "973d23fb4b96",
+    "pl": "Zmieniasz się w smokopodobną istotę {g|Encyclopedia:Size}średniego rozmiaru{/g}. Otrzymujesz {g|Encyclopedia:Bonus}premię{/g} +4 z polimorfii do {g|Encyclopedia:Strength}Siły{/g}, premię +2 z polimorfii do {g|Encyclopedia:Constitution}Kondycji{/g}, premię +4 z naturalnego pancerza do {g|Encyclopedia:Armor_Class}KP{/g}, niewrażliwość na trudny teren, zionięcie i odporność na jeden żywioł. Twoja {g|Encyclopedia:Speed}szybkość{/g} rośnie o 10 stóp. Zyskujesz też jedno ugryzienie ({g|Encyclopedia:Dice}1k8{/g}), dwa ataki pazurami (1k6) i dwa dodatkowe ataki skrzydłami (1k4) (dodatkowe ataki nie korzystają z pazurów zmiennokształtnego). Zionięcie i odporność zależą od rodzaju smoka, którego postać przybierasz. Możesz używać zionięcia tylko raz na 1k4 {g|Encyclopedia:Combat_Round}rund{/g}. Każde zionięcie zadaje 6k8 punktów {g|Encyclopedia:Damage}obrażeń{/g}, a udany {g|Encyclopedia:Saving_Throw}rzut obronny na Refleks{/g} zmniejsza obrażenia o połowę."
   },
   "f04d2b09-5d70-46b7-bfc5-e4612af731c4": {
     "src": "17636dd620d7",
@@ -19059,6 +19579,10 @@
     "src": "229da70a8e4b",
     "pl": "Potężniejszy zew burzy"
   },
+  "f344c03e-5ae8-421e-87ab-aa0ca672e6a1": {
+    "src": "9a5f2d5c3a2d",
+    "pl": "Baśniowy zmiennokształtny"
+  },
   "f3554fb3-be01-4363-b47f-e0b804bb03fc": {
     "src": "a36e98c9aaf7",
     "pl": "Magiczny pancerz: potężniejszy cień"
@@ -19118,6 +19642,10 @@
   "f4128431-e78a-40d0-9485-3eb1fd525a96": {
     "src": "286a93a0085e",
     "pl": "Wspólne umysły"
+  },
+  "f41abbb9-ec97-4bda-ba9e-9ff49374a7e4": {
+    "src": "df5cd0d8018b",
+    "pl": "Dotknięty likantropią"
   },
   "f42486a4-1dce-49ac-bcd4-ac13b5f64b13": {
     "src": "9fa116af3c3f",
@@ -19411,6 +19939,10 @@
     "src": "650f979bdadc",
     "pl": "Na 1. poziomie łowca wybiera typ stworzeń z listy ulubionych wrogów łowcy. Otrzymuje {g|Encyclopedia:Bonus}premię{/g} +2 do {g|Encyclopedia:Attack}rzutów na atak{/g} i {g|Encyclopedia:Damage}rzutów na obrażenia{/g} bronią przeciwko nim.\nNa 5. poziomie i co pięć następnych poziomów (10., 15. i 20.) może wybrać dodatkowego ulubionego wroga. Ponadto na każdym z tych poziomów premia przeciwko jednemu dowolnemu ulubionemu wrogowi (może to być ten właśnie wybrany) rośnie o 2.\nJeśli łowca wybierze jako ulubionego wroga humanoidów lub przybyszów, musi też wybrać podtyp zgodnie z poniższą tabelą. Jeśli dane stworzenie należy do więcej niż jednej kategorii ulubionych wrogów, premie łowcy się nie kumulują. Działa tylko wyższa.\nDemony magii to grupa demonów, które w bitwie wolą używać {g|Encyclopedia:Spell}czarów{/g}. Należą do nich między innymi drecz, ooliodru i sukkub."
   },
+  "f7e5ac18-a74b-4111-8020-536ceafa6dea": {
+    "src": "089b8a959a56",
+    "pl": "Niszczycielskie uderzenie w ziemię"
+  },
   "f7ea7892-32a1-4bdc-8607-6b906bff476f": {
     "src": "2ceb0960a85e",
     "pl": "Mistyczni łotrzy potrafią rzucać pewną liczbę {g|Encyclopedia:Cantrips_Orisons}sztuczek{/g}, czyli {g|Encyclopedia:Spell}czarów{/g} poziomu 0. Rzuca się je jak każdy inny czar, ale nie zużywają się i można ich używać ponownie."
@@ -19475,6 +20007,10 @@
     "src": "462a05d14556",
     "pl": "Zionięcie czerwonego smoka"
   },
+  "f8543225-91d3-4fb1-b826-0016339a8a20": {
+    "src": "6d7158da4af6",
+    "pl": "Twoje zionięcie zadaje {g|Encyclopedia:Dice}8k8{/g} punktów {g|Encyclopedia:Energy_Damage}obrażeń od kwasu{/g} w linii o długości 80 stóp. Udany {g|Encyclopedia:Saving_Throw}rzut na Refleks{/g} zmniejsza obrażenia o połowę."
+  },
   "f85c15cb-0d80-4442-9ff6-7422154a0a1b": {
     "src": "eb33c86fc999",
     "pl": "Wykonując wręcz {g|Encyclopedia:TouchAttack}atak dotykowy{/g}, możesz zesłać na stworzenie wizję szaleństwa. Wybierz jedno: {g|Encyclopedia:Attack}rzuty na atak{/g}, {g|Encyclopedia:Saving_Throw}rzuty obronne{/g} lub {g|Encyclopedia:Check}testy{/g} {g|Encyclopedia:Skills}umiejętności{/g}. Cel otrzymuje do wybranych {g|Encyclopedia:Dice}rzutów{/g} {g|Encyclopedia:Bonus}premię{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum +1), a do dwóch pozostałych rodzajów {g|Encyclopedia:Penalty}karę{/g} równą 1/2 twojego poziomu w klasie zapewniającej tę domenę (minimum –1). Efekt mija po 3 {g|Encyclopedia:Combat_Round}rundach{/g}. Zdolności możesz użyć dziennie tyle razy, ile wynosi 3 + twój modyfikator {g|Encyclopedia:Wisdom}Roztropności{/g}."
@@ -19515,6 +20051,10 @@
     "src": "fa6a6afe494d",
     "pl": "Tarcza duszy"
   },
+  "f896c164-8cbd-4438-b206-5f6ea1801f73": {
+    "src": "503e7920af2e",
+    "pl": "Na 20. poziomie baśniowy zmiennokształtny zyskuje czwarty aspekt. Gdy używa aspektu zmiennokształtnego, może oprócz baśniowego aspektu przyjąć mniejsze formy wszystkich swoich aspektów. Może też bez ograniczeń używać większych i mniejszych form."
+  },
   "f89dd4d4-4701-4701-91d9-3cd8a461399d": {
     "src": "d30a38a5738b",
     "pl": "Ilekroć magus zaklina broń z puli magii, może wydać z niej 1 dodatkowy punkt, aby wydłużyć czas działania zaklęcia do 1 minuty na poziom magusa."
@@ -19550,6 +20090,10 @@
   "f8fbf329-3a95-4c91-90e0-11a592f45647": {
     "src": "2fe1eef932c5",
     "pl": "Ta zdolność zadziałała już dziś na ten cel"
+  },
+  "f909dfa3-0a32-439d-b4bc-f8f26cd3bc7a": {
+    "src": "1fa720c418f3",
+    "pl": "Ostateczny aspekt"
   },
   "f9132499-cdad-470f-8a8f-3bdcd2453d1d": {
     "src": "ac060cb24b37",
@@ -19650,6 +20194,10 @@
   "fa8206d3-0dc2-4cb6-9cd9-36095d0918f2": {
     "src": "ff29bdf1bbb6",
     "pl": "Dar śmierci"
+  },
+  "fa8dee92-f6db-42c1-953f-2729a65666e3": {
+    "src": "c01cb61a35cc",
+    "pl": "Gdy czarci zmiennokształtny używa czarciego aspektu, może zyskać dodatkową zdolność. Przy każdym użyciu czarciego aspektu może wybrać inną zdolność.\nDaemon: {g|Encyclopedia:Energy_Resistance}Odporność{/g} na kwas równa odporności z czarciej wytrzymałości i {g|Encyclopedia:Bonus}premia{/g} profanacyjna +4 do {g|Encyclopedia:Saving_Throw}rzutów obronnych{/g} przeciwko chorobom."
   },
   "fa90b4a9-d39f-4d85-b1b9-f75206c87b3c": {
     "src": "2fb5028337f9",
@@ -19798,6 +20346,10 @@
   "fc2c81ab-6ac2-4565-be0e-ecc72cc69016": {
     "src": "1223e77b028c",
     "pl": "Na 9. poziomie strażnik płomienia potrafi rozdmuchać w pełny płomień ostatnią iskrę życia niedawno zabitego stworzenia. Raz dziennie w ramach {g|Encyclopedia:Standard_Actions}akcji standardowej{/g} może dotknąć ciała stworzenia, aby zadziałał na nie efekt czaru {g|SpellsBreathOfLife}tchnienie życia{/g}."
+  },
+  "fc3109c2-7a36-41c0-9ffd-1e5ab0c28e70": {
+    "src": "3bfc2f7837eb",
+    "pl": "Niezniszczalna obrona"
   },
   "fc3686cb-fff6-4b68-aff1-60ab98dc8d22": {
     "src": "0b64f78b65f7",
